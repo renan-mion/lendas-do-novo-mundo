@@ -1,0 +1,206 @@
+{
+  "padrao": {
+    "chanceBase": 0.015,
+    "intervaloMinimoPassos": 35,
+    "distanciaMinimaPercorrida": 28,
+    "intervaloVerificacaoPassos": 4,
+    "intervaloMinimoMs": 35000,
+    "cooldownPosCombatePassos": 45,
+    "cooldownPosCombateMs": 45000,
+    "distanciaMinimaVila": 14,
+    "distanciaMinimaConstrucoes": 4,
+    "fatorReducaoPorEventoRecente": 0.5,
+    "proporcaoEmboscada": 0.7,
+    "proporcaoRoubo": 0.3,
+    "multiplicadoresPerigo": {
+      "segura": 0.0,
+      "baixo": 0.45,
+      "moderado": 0.9,
+      "alto": 1.35,
+      "extremo": 1.75
+    },
+    "multiplicadorTerritorioLibertado": 0.25,
+    "multiplicadorProximidadeHostil": 1.25,
+    "limitesRoubo": {
+      "percentualMaximoBerries": 0.15,
+      "tetoMaximoBerries": 1500,
+      "minimoBerriesProtegido": 200,
+      "maximoItensConsumiveisRoubados": 1,
+      "categoriasProtegidas": [
+        "arma",
+        "armadura",
+        "acessorio",
+        "especial"
+      ],
+      "idsProtegidos": [
+        "bussola_log_pose",
+        "vivre_card_mestre"
+      ]
+    }
+  },
+  "ilhas": {
+    "foosha_village": {
+      "chanceBase": 0.012,
+      "intervaloMinimoPassos": 40,
+      "distanciaMinimaPercorrida": 32,
+      "gruposPossiveis": [
+        {
+          "id": "grp_bandidos_colina",
+          "nome": "Bando de Bandidos da Montanha",
+          "faccao": "pirata",
+          "tipoPreferido": "roubo",
+          "regioes": [
+            "reg_foosha_caverna",
+            "reg_foosha_bosque_norte"
+          ],
+          "dificuldade": 1,
+          "recompensaBerries": 650,
+          "recompensaXp": 45,
+          "composicao": [
+            {
+              "nome": "Líder dos Bandidos da Colina",
+              "categoriaInimigo": "chefe_bandido",
+              "hpMax": 26,
+              "defesa": 11,
+              "danoBase": 7,
+              "movimentoMax": 5
+            },
+            {
+              "nome": "Bandido da Montanha",
+              "categoriaInimigo": "bandido",
+              "hpMax": 18,
+              "defesa": 10,
+              "danoBase": 5,
+              "movimentoMax": 5
+            },
+            {
+              "nome": "Batedor da Colina",
+              "categoriaInimigo": "bandido",
+              "hpMax": 16,
+              "defesa": 10,
+              "danoBase": 5,
+              "movimentoMax": 5
+            }
+          ]
+        },
+        {
+          "id": "grp_patrulha_dawn",
+          "nome": "Patrulha Costeira da Marinha",
+          "faccao": "marinheiro",
+          "requerProcurado": true,
+          "tipoPreferido": "emboscada",
+          "regioes": [
+            "reg_foosha_guarnicao",
+            "reg_foosha_porto"
+          ],
+          "dificuldade": 1,
+          "recompensaBerries": 800,
+          "recompensaXp": 55,
+          "composicao": [
+            {
+              "nome": "Sargento da Patrulha Dawn",
+              "categoriaInimigo": "oficial_marinha",
+              "hpMax": 30,
+              "defesa": 12,
+              "danoBase": 7,
+              "movimentoMax": 5
+            },
+            {
+              "nome": "Fuzileiro da Patrulha",
+              "categoriaInimigo": "soldado_marinha",
+              "hpMax": 20,
+              "defesa": 10,
+              "danoBase": 5,
+              "movimentoMax": 5
+            }
+          ]
+        }
+      ]
+    },
+    "shells_town": {
+      "chanceBase": 0.02,
+      "intervaloMinimoPassos": 30,
+      "distanciaMinimaPercorrida": 24,
+      "gruposPossiveis": [
+        {
+          "id": "grp_esquadrao_153",
+          "nome": "Esquadrão de Patrulha da Base 153",
+          "faccao": "marinheiro",
+          "requerProcurado": true,
+          "tipoPreferido": "emboscada",
+          "regioes": [
+            "reg_shells_fortaleza",
+            "reg_shells_porto"
+          ],
+          "dificuldade": 2,
+          "recompensaBerries": 1400,
+          "recompensaXp": 95,
+          "composicao": [
+            {
+              "nome": "Tenente da Base 153",
+              "categoriaInimigo": "oficial_marinha",
+              "hpMax": 38,
+              "defesa": 13,
+              "danoBase": 9,
+              "movimentoMax": 5
+            },
+            {
+              "nome": "Fuzileiro da Base 153 A",
+              "categoriaInimigo": "soldado_marinha",
+              "hpMax": 24,
+              "defesa": 11,
+              "danoBase": 6,
+              "movimentoMax": 5
+            },
+            {
+              "nome": "Fuzileiro da Base 153 B",
+              "categoriaInimigo": "soldado_marinha",
+              "hpMax": 24,
+              "defesa": 11,
+              "danoBase": 6,
+              "movimentoMax": 5
+            }
+          ]
+        },
+        {
+          "id": "grp_saqueadores_cais",
+          "nome": "Saqueadores Clandestinos do Porto",
+          "faccao": "pirata",
+          "tipoPreferido": "roubo",
+          "regioes": [
+            "reg_shells_porto"
+          ],
+          "dificuldade": 2,
+          "recompensaBerries": 1100,
+          "recompensaXp": 80,
+          "composicao": [
+            {
+              "nome": "Contramestre Saqueador",
+              "categoriaInimigo": "chefe_pirata",
+              "hpMax": 34,
+              "defesa": 12,
+              "danoBase": 8,
+              "movimentoMax": 5
+            },
+            {
+              "nome": "Saqueador do Cais A",
+              "categoriaInimigo": "pirata",
+              "hpMax": 22,
+              "defesa": 10,
+              "danoBase": 6,
+              "movimentoMax": 5
+            },
+            {
+              "nome": "Saqueador do Cais B",
+              "categoriaInimigo": "pirata",
+              "hpMax": 20,
+              "defesa": 10,
+              "danoBase": 5,
+              "movimentoMax": 5
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

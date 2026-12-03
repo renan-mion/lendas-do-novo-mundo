@@ -1,0 +1,308 @@
+{
+  "regioes": {
+    "East Blue": {
+      "taxaSpawnBase": 0.35,
+      "modificadorVisibilidade": 1.0,
+      "modificadorDeteccaoRegiao": 0.9,
+      "patrulhas": [
+        {
+          "id": "patrulha_east_blue_costeira",
+          "nome": "153ª Patrulha Costeira (East Blue)",
+          "regiao": "East Blue",
+          "modeloNavioId": "barco_patrulha_marinha",
+          "quantidadeEmbarcacoes": 1,
+          "nivelInimigos": 2,
+          "composicaoTripulacao": [
+            {
+              "cargo": "comandante",
+              "nome": "Tenente Naval",
+              "qtd": 1
+            },
+            {
+              "cargo": "fuzileiro",
+              "nome": "Fuzileiro da Marinha",
+              "qtd": 2
+            }
+          ],
+          "comandante": {
+            "id": "cmd_tenente_east",
+            "nome": "Tenente Vane",
+            "titulo": "Oficial de Patrulha",
+            "nivel": 2
+          },
+          "distanciaDeteccao": 4,
+          "comportamento": "patrulha_padrao",
+          "probabilidadePerseguicao": 0.55,
+          "limiarBountyPerseguicao": 2000000
+        },
+        {
+          "id": "patrulha_east_blue_interceptora",
+          "nome": "Esquadrão Rápido de Loguetown",
+          "regiao": "East Blue",
+          "modeloNavioId": "corveta_interceptor_marinha",
+          "quantidadeEmbarcacoes": 1,
+          "nivelInimigos": 4,
+          "composicaoTripulacao": [
+            {
+              "cargo": "comandante",
+              "nome": "Capitão-Tenente",
+              "qtd": 1
+            },
+            {
+              "cargo": "artilheiro",
+              "nome": "Artilheiro Naval",
+              "qtd": 2
+            },
+            {
+              "cargo": "fuzileiro",
+              "nome": "Fuzileiro Veterano",
+              "qtd": 2
+            }
+          ],
+          "comandante": {
+            "id": "cmd_cap_logan",
+            "nome": "Capitão-Tenente Logan",
+            "titulo": "Caçador do East Blue",
+            "nivel": 4
+          },
+          "distanciaDeteccao": 5,
+          "comportamento": "agressivo",
+          "probabilidadePerseguicao": 0.78,
+          "limiarBountyPerseguicao": 5000000
+        }
+      ]
+    },
+    "North Blue": {
+      "taxaSpawnBase": 0.42,
+      "modificadorVisibilidade": 0.95,
+      "modificadorDeteccaoRegiao": 1.05,
+      "patrulhas": [
+        {
+          "id": "patrulha_north_blue_frota",
+          "nome": "Guarnição do Mar do Norte",
+          "regiao": "North Blue",
+          "modeloNavioId": "corveta_interceptor_marinha",
+          "quantidadeEmbarcacoes": 2,
+          "nivelInimigos": 4,
+          "composicaoTripulacao": [
+            {
+              "cargo": "comandante",
+              "nome": "Capitão Naval",
+              "qtd": 1
+            },
+            {
+              "cargo": "fuzileiro",
+              "nome": "Fuzileiro Ártico",
+              "qtd": 3
+            }
+          ],
+          "comandante": {
+            "id": "cmd_north_kessler",
+            "nome": "Capitão Kessler",
+            "titulo": "Vigia do Norte",
+            "nivel": 4
+          },
+          "distanciaDeteccao": 5,
+          "comportamento": "vigilante",
+          "probabilidadePerseguicao": 0.68,
+          "limiarBountyPerseguicao": 4000000
+        }
+      ]
+    },
+    "West Blue": {
+      "taxaSpawnBase": 0.4,
+      "modificadorVisibilidade": 1.0,
+      "modificadorDeteccaoRegiao": 1.0,
+      "patrulhas": [
+        {
+          "id": "patrulha_west_blue_escolta",
+          "nome": "Divisão de Escolta do Oeste",
+          "regiao": "West Blue",
+          "modeloNavioId": "corveta_interceptor_marinha",
+          "quantidadeEmbarcacoes": 1,
+          "nivelInimigos": 4,
+          "composicaoTripulacao": [
+            {
+              "cargo": "comandante",
+              "nome": "Capitão Naval",
+              "qtd": 1
+            },
+            {
+              "cargo": "fuzileiro",
+              "nome": "Fuzileiro Naval",
+              "qtd": 3
+            }
+          ],
+          "comandante": {
+            "id": "cmd_west_drake",
+            "nome": "Capitão Orlov",
+            "titulo": "Patrulheiro do Oeste",
+            "nivel": 4
+          },
+          "distanciaDeteccao": 5,
+          "comportamento": "patrulha_padrao",
+          "probabilidadePerseguicao": 0.65,
+          "limiarBountyPerseguicao": 4000000
+        }
+      ]
+    },
+    "South Blue": {
+      "taxaSpawnBase": 0.4,
+      "modificadorVisibilidade": 1.05,
+      "modificadorDeteccaoRegiao": 1.0,
+      "patrulhas": [
+        {
+          "id": "patrulha_south_blue_bloqueio",
+          "nome": "Frota de Bloqueio do Sul",
+          "regiao": "South Blue",
+          "modeloNavioId": "fragata_marinha",
+          "quantidadeEmbarcacoes": 1,
+          "nivelInimigos": 5,
+          "composicaoTripulacao": [
+            {
+              "cargo": "comandante",
+              "nome": "Comodoro",
+              "qtd": 1
+            },
+            {
+              "cargo": "fuzileiro",
+              "nome": "Fuzileiro de Elite",
+              "qtd": 3
+            }
+          ],
+          "comandante": {
+            "id": "cmd_south_brennan",
+            "nome": "Comodoro Brennan",
+            "titulo": "Guardião do Sul",
+            "nivel": 5
+          },
+          "distanciaDeteccao": 5,
+          "comportamento": "agressivo",
+          "probabilidadePerseguicao": 0.72,
+          "limiarBountyPerseguicao": 6000000
+        }
+      ]
+    },
+    "Grand Line (Paraíso)": {
+      "taxaSpawnBase": 0.55,
+      "modificadorVisibilidade": 0.9,
+      "modificadorDeteccaoRegiao": 1.25,
+      "patrulhas": [
+        {
+          "id": "patrulha_paraiso_fragata",
+          "nome": "Frota de Contenção do Paraíso",
+          "regiao": "Grand Line (Paraíso)",
+          "modeloNavioId": "fragata_marinha",
+          "quantidadeEmbarcacoes": 2,
+          "nivelInimigos": 6,
+          "composicaoTripulacao": [
+            {
+              "cargo": "comandante",
+              "nome": "Comodoro da Sede",
+              "qtd": 1
+            },
+            {
+              "cargo": "oficial",
+              "nome": "Oficial de Convés",
+              "qtd": 2
+            },
+            {
+              "cargo": "fuzileiro",
+              "nome": "Fuzileiro de Elite",
+              "qtd": 3
+            }
+          ],
+          "comandante": {
+            "id": "cmd_paraiso_valen",
+            "nome": "Comodoro Valen",
+            "titulo": "Muralha do Paraíso",
+            "nivel": 6
+          },
+          "distanciaDeteccao": 6,
+          "comportamento": "agressivo",
+          "probabilidadePerseguicao": 0.85,
+          "limiarBountyPerseguicao": 10000000
+        }
+      ]
+    },
+    "Grand Line (Novo Mundo)": {
+      "taxaSpawnBase": 0.65,
+      "modificadorVisibilidade": 0.85,
+      "modificadorDeteccaoRegiao": 1.4,
+      "patrulhas": [
+        {
+          "id": "patrulha_novo_mundo_g5",
+          "nome": "Força-Tarefa G-5 do Novo Mundo",
+          "regiao": "Grand Line (Novo Mundo)",
+          "modeloNavioId": "navio_guerra_vice_almirante",
+          "quantidadeEmbarcacoes": 2,
+          "nivelInimigos": 9,
+          "composicaoTripulacao": [
+            {
+              "cargo": "comandante",
+              "nome": "Vice-Almirante",
+              "qtd": 1
+            },
+            {
+              "cargo": "contra_almirante",
+              "nome": "Contra-Almirante",
+              "qtd": 1
+            },
+            {
+              "cargo": "fuzileiro",
+              "nome": "Veterano do G-5",
+              "qtd": 4
+            }
+          ],
+          "comandante": {
+            "id": "cmd_va_kurogane",
+            "nome": "Vice-Almirante Kurogane",
+            "titulo": "Punho de Ferro do G-5",
+            "nivel": 9
+          },
+          "distanciaDeteccao": 7,
+          "comportamento": "implacavel",
+          "probabilidadePerseguicao": 0.92,
+          "limiarBountyPerseguicao": 30000000
+        }
+      ]
+    },
+    "Calm Belt": {
+      "taxaSpawnBase": 0.2,
+      "modificadorVisibilidade": 1.1,
+      "modificadorDeteccaoRegiao": 0.8,
+      "patrulhas": [
+        {
+          "id": "patrulha_calm_belt_kairoseki",
+          "nome": "Navio Experimental com Casco de Kairoseki",
+          "regiao": "Calm Belt",
+          "modeloNavioId": "fragata_marinha",
+          "quantidadeEmbarcacoes": 1,
+          "nivelInimigos": 7,
+          "composicaoTripulacao": [
+            {
+              "cargo": "comandante",
+              "nome": "Contra-Almirante",
+              "qtd": 1
+            },
+            {
+              "cargo": "fuzileiro",
+              "nome": "Guarda Especial",
+              "qtd": 3
+            }
+          ],
+          "comandante": {
+            "id": "cmd_cb_silva",
+            "nome": "Contra-Almirante Thorne",
+            "titulo": "Navegador do Calm Belt",
+            "nivel": 7
+          },
+          "distanciaDeteccao": 5,
+          "comportamento": "vigilante",
+          "probabilidadePerseguicao": 0.75,
+          "limiarBountyPerseguicao": 15000000
+        }
+      ]
+    }
+  }
+}

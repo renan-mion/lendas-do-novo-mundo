@@ -1,0 +1,391 @@
+[
+  {
+    "id": "barco_costeiro_vela",
+    "nome": "Bote Costeiro à Vela",
+    "tipo": "bote",
+    "faccaoPadrao": "pirata",
+    "disponivelCompra": true,
+    "precoCompra": 2500,
+    "descricaoCompra": "Embarcação leve, acessível e confiável para iniciar sua jornada pelos mares do East Blue.",
+    "velocidade": 135,
+    "resistencia": 75,
+    "armaduraCasco": 4,
+    "capacidadeTripulacao": 4,
+    "capacidadeSuprimentos": 80,
+    "armamentos": [
+      {
+        "id": "canhao_proa_leve",
+        "nome": "Canhão de Proa Leve",
+        "danoBase": 12,
+        "alcance": 3,
+        "recarga": 1,
+        "municaoPorDisparo": 1
+      }
+    ],
+    "aparencia": {
+      "corCasco": "#92400e",
+      "corVela": "#fef3c7",
+      "emblema": "pirata",
+      "escala": 0.9
+    },
+    "nivelRecomendado": 1,
+    "caracteristicasEspeciais": [
+      "agilidade_costeira"
+    ],
+    "saqueBase": {
+      "berriesMin": 200,
+      "berriesMax": 400,
+      "suprimentos": 10,
+      "materiais": [],
+      "itens": []
+    },
+    "capacidadeCarga": 40
+  },
+  {
+    "id": "caravela_alvorada",
+    "nome": "Caravela Alvorada",
+    "tipo": "caravela",
+    "faccaoPadrao": "pirata",
+    "velocidade": 150,
+    "resistencia": 100,
+    "armaduraCasco": 6,
+    "capacidadeTripulacao": 6,
+    "capacidadeSuprimentos": 100,
+    "armamentos": [
+      {
+        "id": "canhao_proa_leve",
+        "nome": "Canhão de Proa Leve",
+        "danoBase": 16,
+        "alcance": 4,
+        "recarga": 1,
+        "municaoPorDisparo": 1
+      },
+      {
+        "id": "bateria_lateral_dupla",
+        "nome": "Bateria Lateral Dupla",
+        "danoBase": 22,
+        "alcance": 3,
+        "recarga": 2,
+        "municaoPorDisparo": 2
+      }
+    ],
+    "aparencia": {
+      "corCasco": "#78350f",
+      "corVela": "#f8fafc",
+      "emblema": "pirata",
+      "escala": 1.0
+    },
+    "nivelRecomendado": 1,
+    "caracteristicasEspeciais": [
+      "agilidade_costeira",
+      "baixa_assinatura_visual"
+    ],
+    "saqueBase": {
+      "berriesMin": 400,
+      "berriesMax": 900,
+      "suprimentos": 15,
+      "materiais": [
+        {
+          "id": "madeira_naval",
+          "nome": "Madeira Naval Reforçada",
+          "quantidade": 2
+        }
+      ],
+      "itens": [
+        "agua_pura"
+      ]
+    },
+    "disponivelCompra": true,
+    "precoCompra": 6500,
+    "descricaoCompra": "Caravela ágil com canhões laterais duplos, ideal para enfrentar patrulhas e explorar os Blues.",
+    "capacidadeCarga": 80
+  },
+  {
+    "id": "barco_patrulha_marinha",
+    "nome": "Barco de Patrulha da Marinha",
+    "tipo": "patrulheiro",
+    "faccaoPadrao": "marinheiro",
+    "velocidade": 145,
+    "resistencia": 95,
+    "armaduraCasco": 7,
+    "capacidadeTripulacao": 8,
+    "capacidadeSuprimentos": 90,
+    "armamentos": [
+      {
+        "id": "canhao_naval_padrao",
+        "nome": "Canhão Naval Padrão",
+        "danoBase": 18,
+        "alcance": 4,
+        "recarga": 1,
+        "municaoPorDisparo": 1
+      }
+    ],
+    "aparencia": {
+      "corCasco": "#334155",
+      "corVela": "#f8fafc",
+      "emblema": "marinheiro",
+      "escala": 1.0
+    },
+    "nivelRecomendado": 1,
+    "caracteristicasEspeciais": [
+      "vigia_costeira"
+    ],
+    "saqueBase": {
+      "berriesMin": 650,
+      "berriesMax": 1200,
+      "suprimentos": 20,
+      "materiais": [
+        {
+          "id": "polvora_naval",
+          "nome": "Barril de Pólvora Naval",
+          "quantidade": 2
+        }
+      ],
+      "itens": [
+        "kit_suprimentos"
+      ],
+      "equipamentoPossivel": "espada_cutelo"
+    }
+  },
+  {
+    "id": "corveta_interceptor_marinha",
+    "nome": "Corveta Interceptadora da Marinha",
+    "tipo": "corveta",
+    "faccaoPadrao": "marinheiro",
+    "velocidade": 175,
+    "resistencia": 130,
+    "armaduraCasco": 10,
+    "capacidadeTripulacao": 12,
+    "capacidadeSuprimentos": 120,
+    "armamentos": [
+      {
+        "id": "canhao_longo_alcance",
+        "nome": "Canhão de Longo Alcance",
+        "danoBase": 24,
+        "alcance": 5,
+        "recarga": 1,
+        "municaoPorDisparo": 1
+      },
+      {
+        "id": "arpao_abordagem",
+        "nome": "Canhão de Arpões",
+        "danoBase": 14,
+        "alcance": 2,
+        "recarga": 2,
+        "municaoPorDisparo": 1
+      }
+    ],
+    "aparencia": {
+      "corCasco": "#1e293b",
+      "corVela": "#e2e8f0",
+      "emblema": "marinheiro",
+      "escala": 1.1
+    },
+    "nivelRecomendado": 3,
+    "caracteristicasEspeciais": [
+      "perseguidor_veloz",
+      "luneta_vigia_aprimorada"
+    ],
+    "saqueBase": {
+      "berriesMin": 1400,
+      "berriesMax": 2600,
+      "suprimentos": 30,
+      "materiais": [
+        {
+          "id": "aco_naval",
+          "nome": "Placas de Aço Naval",
+          "quantidade": 2
+        },
+        {
+          "id": "polvora_naval",
+          "nome": "Barril de Pólvora Naval",
+          "quantidade": 3
+        }
+      ],
+      "itens": [
+        "carne_assada",
+        "kit_suprimentos"
+      ],
+      "equipamentoPossivel": "sobretudo_capitao"
+    }
+  },
+  {
+    "id": "fragata_marinha",
+    "nome": "Fragata de Guerra da Marinha",
+    "tipo": "fragata",
+    "faccaoPadrao": "marinheiro",
+    "velocidade": 160,
+    "resistencia": 185,
+    "armaduraCasco": 14,
+    "capacidadeTripulacao": 20,
+    "capacidadeSuprimentos": 160,
+    "armamentos": [
+      {
+        "id": "salva_estibordo",
+        "nome": "Salva Pesada de Estibordo",
+        "danoBase": 32,
+        "alcance": 5,
+        "recarga": 2,
+        "municaoPorDisparo": 2
+      },
+      {
+        "id": "canhao_proa_pesado",
+        "nome": "Canhão de Proa Pesado",
+        "danoBase": 25,
+        "alcance": 4,
+        "recarga": 1,
+        "municaoPorDisparo": 1
+      }
+    ],
+    "aparencia": {
+      "corCasco": "#0f172a",
+      "corVela": "#ffffff",
+      "emblema": "marinheiro",
+      "escala": 1.2
+    },
+    "nivelRecomendado": 5,
+    "caracteristicasEspeciais": [
+      "casco_revestido_kairoseki",
+      "artilharia_pesada"
+    ],
+    "saqueBase": {
+      "berriesMin": 3000,
+      "berriesMax": 5200,
+      "suprimentos": 40,
+      "materiais": [
+        {
+          "id": "fragmento_kairoseki",
+          "nome": "Fragmento de Kairoseki",
+          "quantidade": 1
+        },
+        {
+          "id": "aco_naval",
+          "nome": "Placas de Aço Naval",
+          "quantidade": 4
+        }
+      ],
+      "itens": [
+        "carne_assada",
+        "kit_suprimentos"
+      ],
+      "equipamentoPossivel": "sobretudo_capitao",
+      "itemEspecial": "carta_nautica_grand_line"
+    }
+  },
+  {
+    "id": "navio_guerra_vice_almirante",
+    "nome": "Couraçado da Sede da Marinha",
+    "tipo": "couracado",
+    "faccaoPadrao": "marinheiro",
+    "velocidade": 155,
+    "resistencia": 260,
+    "armaduraCasco": 18,
+    "capacidadeTripulacao": 30,
+    "capacidadeSuprimentos": 220,
+    "armamentos": [
+      {
+        "id": "bombardeio_bateria_completa",
+        "nome": "Bombardeio de Bateria Completa",
+        "danoBase": 42,
+        "alcance": 6,
+        "recarga": 2,
+        "municaoPorDisparo": 3
+      },
+      {
+        "id": "canhao_anti_casco",
+        "nome": "Canhão Perfurante de Casco",
+        "danoBase": 34,
+        "alcance": 5,
+        "recarga": 1,
+        "municaoPorDisparo": 1
+      }
+    ],
+    "aparencia": {
+      "corCasco": "#020617",
+      "corVela": "#f8fafc",
+      "emblema": "marinheiro",
+      "escala": 1.3
+    },
+    "nivelRecomendado": 8,
+    "caracteristicasEspeciais": [
+      "casco_revestido_kairoseki",
+      "artilharia_pesada",
+      "comando_elite"
+    ],
+    "saqueBase": {
+      "berriesMin": 6500,
+      "berriesMax": 11000,
+      "suprimentos": 55,
+      "materiais": [
+        {
+          "id": "fragmento_kairoseki",
+          "nome": "Fragmento de Kairoseki",
+          "quantidade": 2
+        },
+        {
+          "id": "aco_naval",
+          "nome": "Placas de Aço Naval",
+          "quantidade": 6
+        }
+      ],
+      "itens": [
+        "carne_assada",
+        "agua_pura",
+        "kit_suprimentos"
+      ],
+      "equipamentoPossivel": "sobretudo_capitao",
+      "itemEspecial": "eternal_pose_elite"
+    }
+  },
+  {
+    "id": "bergantim_corsario",
+    "nome": "Bergantim Corsário",
+    "tipo": "bergantim",
+    "faccaoPadrao": "pirata",
+    "disponivelCompra": true,
+    "precoCompra": 14000,
+    "descricaoCompra": "Navio robusto de dois mastros com casco reforçado e ampla capacidade para uma tripulação completa rumo à Grand Line.",
+    "velocidade": 165,
+    "resistencia": 150,
+    "armaduraCasco": 10,
+    "capacidadeTripulacao": 10,
+    "capacidadeSuprimentos": 140,
+    "armamentos": [
+      {
+        "id": "canhao_proa_medio",
+        "nome": "Canhão de Proa Reforçado",
+        "danoBase": 22,
+        "alcance": 4,
+        "recarga": 1,
+        "municaoPorDisparo": 1
+      },
+      {
+        "id": "bateria_lateral_dupla",
+        "nome": "Bateria Lateral Dupla",
+        "danoBase": 28,
+        "alcance": 4,
+        "recarga": 2,
+        "municaoPorDisparo": 2
+      }
+    ],
+    "aparencia": {
+      "corCasco": "#451a03",
+      "corVela": "#f8fafc",
+      "emblema": "pirata",
+      "escala": 1.15
+    },
+    "nivelRecomendado": 3,
+    "caracteristicasEspeciais": [
+      "casco_reforcado",
+      "velas_rapidas"
+    ],
+    "saqueBase": {
+      "berriesMin": 1200,
+      "berriesMax": 2200,
+      "suprimentos": 25,
+      "materiais": [],
+      "itens": []
+    },
+    "capacidadeCarga": 140
+  }
+]

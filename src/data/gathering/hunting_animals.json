@@ -1,0 +1,117 @@
+{
+  "animais": [
+    {
+      "id": "animal_javali_costeiro",
+      "nome": "Javali da Mata Costeira",
+      "aparencia": {
+        "corCorpo": "#78350f",
+        "corDetalhe": "#fef3c7",
+        "tamanho": "medio"
+      },
+      "habitat": [
+        "foosha_village",
+        "shells_town",
+        "tropical"
+      ],
+      "nivel": 1,
+      "comportamento": "territorial",
+      "agressividade": 0.45,
+      "chanceFuga": 0.35,
+      "dificuldadeCaca": 1,
+      "hpMax": 18,
+      "defesa": 10,
+      "danoBase": 4,
+      "movimentoMax": 5,
+      "xp": 25,
+      "recursosObtidos": [
+        {
+          "itemId": "carne_javali_costeiro",
+          "quantidadeMin": 1,
+          "quantidadeMax": 2,
+          "chance": 1.0
+        },
+        {
+          "itemId": "ervas_aromaticas",
+          "quantidadeMin": 1,
+          "quantidadeMax": 1,
+          "chance": 0.45
+        }
+      ]
+    },
+    {
+      "id": "animal_cervo_veloz",
+      "nome": "Cervo Pintado das Colinas",
+      "aparencia": {
+        "corCorpo": "#d97706",
+        "corDetalhe": "#ffffff",
+        "tamanho": "medio"
+      },
+      "habitat": [
+        "foosha_village",
+        "tropical"
+      ],
+      "nivel": 2,
+      "comportamento": "arisco",
+      "agressividade": 0.1,
+      "chanceFuga": 0.65,
+      "dificuldadeCaca": 2,
+      "hpMax": 16,
+      "defesa": 12,
+      "danoBase": 3,
+      "movimentoMax": 6,
+      "xp": 35,
+      "recursosObtidos": [
+        {
+          "itemId": "carne_javali_costeiro",
+          "quantidadeMin": 2,
+          "quantidadeMax": 3,
+          "chance": 1.0
+        },
+        {
+          "itemId": "frutas_tropicais",
+          "quantidadeMin": 1,
+          "quantidadeMax": 2,
+          "chance": 0.6
+        }
+      ]
+    },
+    {
+      "id": "animal_urso_colina",
+      "nome": "Urso Pardo das Montanhas",
+      "aparencia": {
+        "corCorpo": "#451a03",
+        "corDetalhe": "#92400e",
+        "tamanho": "grande"
+      },
+      "habitat": [
+        "foosha_village",
+        "shells_town",
+        "tropical"
+      ],
+      "nivel": 3,
+      "comportamento": "agressivo",
+      "agressividade": 0.85,
+      "chanceFuga": 0.1,
+      "dificuldadeCaca": 3,
+      "hpMax": 34,
+      "defesa": 12,
+      "danoBase": 7,
+      "movimentoMax": 5,
+      "xp": 60,
+      "recursosObtidos": [
+        {
+          "itemId": "carne_fera_colina",
+          "quantidadeMin": 1,
+          "quantidadeMax": 2,
+          "chance": 1.0
+        },
+        {
+          "itemId": "ervas_aromaticas",
+          "quantidadeMin": 1,
+          "quantidadeMax": 2,
+          "chance": 0.5
+        }
+      ]
+    }
+  ]
+}

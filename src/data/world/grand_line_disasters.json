@@ -1,0 +1,115 @@
+{
+  "climasExtremos": [
+    {
+      "id": "chuva_raios",
+      "nome": "Tempestade Elétrica (Ilha Raijin)",
+      "multiplicadorSuprimento": 2.0,
+      "velocidadeExtra": -30,
+      "danoCascoPasso": 2,
+      "riscoDoencaId": "shivering_disease",
+      "chanceDoenca": 0.12
+    },
+    {
+      "id": "nevasca_polar",
+      "nome": "Nevasca Glacial da Grand Line",
+      "multiplicadorSuprimento": 2.2,
+      "velocidadeExtra": -40,
+      "danoCascoPasso": 1,
+      "riscoDoencaId": "blue_disease",
+      "chanceDoenca": 0.15
+    },
+    {
+      "id": "calmaria_mortal",
+      "nome": "Calmaria do Calm Belt",
+      "multiplicadorSuprimento": 1.8,
+      "velocidadeExtra": -55,
+      "danoCascoPasso": 0,
+      "riscoDoencaId": "scurvy",
+      "chanceDoenca": 0.08
+    }
+  ],
+  "desastres": [
+    {
+      "id": "aqua_laguna",
+      "nome": "Aqua Laguna — A Maré Colossal",
+      "regioes": [
+        "Grand Line — Paradise",
+        "Grand Line — Novo Mundo",
+        "East Blue"
+      ],
+      "icone": "🌊",
+      "danoCascoBase": 24,
+      "gastoSuprimentosDesvio": 8,
+      "riscoDoencaId": "blue_disease",
+      "descricao": "Uma muralha de água com dezenas de metros avança sobre o navio! Decida como enfrentar a Aqua Laguna."
+    },
+    {
+      "id": "knock_up_stream",
+      "nome": "Knock Up Stream — Corrente Ascendente",
+      "regioes": [
+        "Grand Line — Paradise",
+        "Grand Line — Novo Mundo"
+      ],
+      "icone": "🌪️",
+      "danoCascoBase": 22,
+      "gastoSuprimentosDesvio": 6,
+      "recompensaBerriesAudacia": 3500,
+      "recompensaDialId": "dial_breath",
+      "descricao": "O oceano ferve sob a quilha e uma coluna gigantesca de água explode rumo às Ilhas do Céu!"
+    },
+    {
+      "id": "calm_belt_sea_kings",
+      "nome": "Ninho de Reis dos Mares (Calm Belt)",
+      "regioes": [
+        "Calm Belt",
+        "Grand Line — Paradise",
+        "Grand Line — Novo Mundo"
+      ],
+      "icone": "🐉",
+      "danoCascoBase": 30,
+      "gastoSuprimentosDesvio": 10,
+      "anuladoPorCascoKairoseki": true,
+      "descricao": "Sombras colossais emergem das profundezas cercando o navio! Apenas Casco de Kairoseki ou manobra extrema podem salvá-lo."
+    },
+    {
+      "id": "corrente_tarai",
+      "nome": "Redemoinho da Corrente Tarai",
+      "regioes": [
+        "East Blue",
+        "Grand Line — Paradise",
+        "Grand Line — Novo Mundo"
+      ],
+      "icone": "🌀",
+      "danoCascoBase": 16,
+      "gastoSuprimentosDesvio": 6,
+      "riscoDoencaId": "sea_sickness",
+      "descricao": "Um vórtice ciclônico puxa a embarcação para o centro das correntes marítimas."
+    },
+    {
+      "id": "nevoa_florian",
+      "nome": "Névoa Espectral do Triângulo Florian",
+      "regioes": [
+        "Grand Line — Paradise",
+        "Grand Line — Novo Mundo"
+      ],
+      "icone": "👻",
+      "danoCascoBase": 14,
+      "gastoSuprimentosDesvio": 5,
+      "recompensaBerriesAudacia": 2800,
+      "riscoDoencaId": "shivering_disease",
+      "descricao": "Uma neblina impenetrável engole o convés enquanto sinos de navios fantasma ecoam na escuridão."
+    },
+    {
+      "id": "mar_em_chamas",
+      "nome": "Mar Incandescente do Novo Mundo",
+      "regioes": [
+        "Grand Line — Novo Mundo"
+      ],
+      "icone": "🔥",
+      "danoCascoBase": 26,
+      "gastoSuprimentosDesvio": 9,
+      "riscoDoencaId": "emperor_fever",
+      "descricao": "Erupções submarinas cobrem a superfície do mar com chamas intensas e cinzas vulcânicas."
+    }
+  ]
+}

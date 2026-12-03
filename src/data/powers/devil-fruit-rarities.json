@@ -1,0 +1,125 @@
+{
+  "raridades": {
+    "zoan": {
+      "id": "zoan",
+      "nome": "Zoan",
+      "ordemRaridade": 1,
+      "multiplicadorValor": 1.0,
+      "multiplicadorProbabilidade": 1.0,
+      "distribuicaoMundo": {
+        "maresPermitidos": [
+          "east_blue",
+          "north_blue",
+          "west_blue",
+          "south_blue",
+          "paradise",
+          "novo_mundo"
+        ],
+        "nivelMinimoIlha": 1,
+        "pesoBaseSpawn": 45
+      },
+      "regrasObtencao": {
+        "lojasComunsPermitidas": false,
+        "mercadoresEspecializados": true,
+        "bausEspeciais": true,
+        "recompensaMissao": true,
+        "eventosEspeciais": true
+      }
+    },
+    "paramecia": {
+      "id": "paramecia",
+      "nome": "Paramecia",
+      "ordemRaridade": 2,
+      "multiplicadorValor": 1.45,
+      "multiplicadorProbabilidade": 0.65,
+      "distribuicaoMundo": {
+        "maresPermitidos": [
+          "east_blue",
+          "north_blue",
+          "west_blue",
+          "south_blue",
+          "paradise",
+          "novo_mundo"
+        ],
+        "nivelMinimoIlha": 1,
+        "pesoBaseSpawn": 30
+      },
+      "regrasObtencao": {
+        "lojasComunsPermitidas": false,
+        "mercadoresEspecializados": true,
+        "bausEspeciais": true,
+        "recompensaMissao": true,
+        "eventosEspeciais": true
+      }
+    },
+    "zoan_ancestral": {
+      "id": "zoan_ancestral",
+      "nome": "Zoan Ancestral",
+      "ordemRaridade": 3,
+      "multiplicadorValor": 2.2,
+      "multiplicadorProbabilidade": 0.32,
+      "distribuicaoMundo": {
+        "maresPermitidos": [
+          "paradise",
+          "novo_mundo",
+          "west_blue",
+          "south_blue"
+        ],
+        "nivelMinimoIlha": 3,
+        "pesoBaseSpawn": 14
+      },
+      "regrasObtencao": {
+        "lojasComunsPermitidas": false,
+        "mercadoresEspecializados": true,
+        "bausEspeciais": true,
+        "recompensaMissao": true,
+        "eventosEspeciais": true
+      }
+    },
+    "logia": {
+      "id": "logia",
+      "nome": "Logia",
+      "ordemRaridade": 4,
+      "multiplicadorValor": 3.4,
+      "multiplicadorProbabilidade": 0.16,
+      "distribuicaoMundo": {
+        "maresPermitidos": [
+          "paradise",
+          "novo_mundo",
+          "east_blue"
+        ],
+        "nivelMinimoIlha": 4,
+        "pesoBaseSpawn": 8
+      },
+      "regrasObtencao": {
+        "lojasComunsPermitidas": false,
+        "mercadoresEspecializados": true,
+        "bausEspeciais": true,
+        "recompensaMissao": true,
+        "eventosEspeciais": true
+      }
+    },
+    "zoan_mitica": {
+      "id": "zoan_mitica",
+      "nome": "Zoan Mítica",
+      "ordemRaridade": 5,
+      "multiplicadorValor": 5.5,
+      "multiplicadorProbabilidade": 0.05,
+      "distribuicaoMundo": {
+        "maresPermitidos": [
+          "novo_mundo",
+          "paradise"
+        ],
+        "nivelMinimoIlha": 8,
+        "pesoBaseSpawn": 3
+      },
+      "regrasObtencao": {
+        "lojasComunsPermitidas": false,
+        "mercadoresEspecializados": false,
+        "bausEspeciais": true,
+        "recompensaMissao": true,
+        "eventosEspeciais": true
+      }
+    }
+  }
+}

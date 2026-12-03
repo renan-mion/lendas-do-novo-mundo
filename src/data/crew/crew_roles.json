@@ -1,0 +1,495 @@
+{
+  "aliasesLegados": {
+    "capitao": "captain",
+    "imediato": "first_mate",
+    "combatente": "first_mate",
+    "navegador": "navigator",
+    "timoneiro": "helmsman",
+    "carpinteiro": "shipwright",
+    "medico": "doctor",
+    "cozinheiro": "cook",
+    "atirador": "sniper",
+    "musico": "musician",
+    "arqueologo": "archaeologist",
+    "vigia": "lookout",
+    "intendente": "quartermaster"
+  },
+  "roles": [
+    {
+      "id": "captain",
+      "nome": "Capitão",
+      "nomeOriginal": "Captain",
+      "icone": "👑",
+      "descricao": "Líder absoluto da tripulação, cuja ambição define o destino do bando.",
+      "salarioBaseSemanal": 0,
+      "tiers": [
+        {
+          "tier": 1,
+          "prestigioMinimo": 1,
+          "nome": "Comando Inspirador",
+          "descricao": "+2 Moral diária e +2 bônus de lealdade ao pagar salários.",
+          "modificadores": {
+            "bonusMoralDiario": 2,
+            "bonusLealdadePagamento": 2
+          }
+        },
+        {
+          "tier": 2,
+          "prestigioMinimo": 3,
+          "nome": "Ordem de Batalha",
+          "descricao": "+4 Dano Naval em salvas coordenadas e +10% Berries de vitória.",
+          "modificadores": {
+            "bonusDanoNaval": 4,
+            "multiplicadorBerries": 1.1
+          }
+        },
+        {
+          "tier": 3,
+          "prestigioMinimo": 5,
+          "nome": "Vontade do Imperador",
+          "descricao": "+1 Divisão extra no Comando da Frota e -15% risco de motim.",
+          "modificadores": {
+            "bonusCapacidadeFrota": 1,
+            "reducaoRiscoMotim": 0.15
+          }
+        }
+      ]
+    },
+    {
+      "id": "first_mate",
+      "nome": "Imediato (Vice-Capitão)",
+      "nomeOriginal": "First Mate",
+      "icone": "⚔️",
+      "descricao": "Braço direito do Capitão, responsável pela disciplina e pela linha de frente.",
+      "salarioBaseSemanal": 350,
+      "tiers": [
+        {
+          "tier": 1,
+          "prestigioMinimo": 1,
+          "nome": "Disciplina de Convés",
+          "descricao": "+3 Dano Naval em combates e -10% risco de motim.",
+          "modificadores": {
+            "bonusDanoNaval": 3,
+            "reducaoRiscoMotim": 0.1
+          }
+        },
+        {
+          "tier": 2,
+          "prestigioMinimo": 3,
+          "nome": "Vanguarda Implacável",
+          "descricao": "+5 Dano Naval adicional e +2 Moral diária.",
+          "modificadores": {
+            "bonusDanoNaval": 5,
+            "bonusMoralDiario": 2
+          }
+        },
+        {
+          "tier": 3,
+          "prestigioMinimo": 5,
+          "nome": "Braço Direito Lendário",
+          "descricao": "-20% risco de motim adicional e +6 Dano Naval de abordagem.",
+          "modificadores": {
+            "reducaoRiscoMotim": 0.2,
+            "bonusDanoNaval": 6
+          }
+        }
+      ]
+    },
+    {
+      "id": "navigator",
+      "nome": "Navegador",
+      "nomeOriginal": "Navigator",
+      "icone": "🧭",
+      "descricao": "Lê ventos, correntes e campos magnéticos para guiar o navio pela Grand Line.",
+      "salarioBaseSemanal": 320,
+      "tiers": [
+        {
+          "tier": 1,
+          "prestigioMinimo": 1,
+          "nome": "Leitura de Correntes",
+          "descricao": "+1 raio de percepção de ilhas e -1 consumo de suprimentos.",
+          "modificadores": {
+            "bonusRaioDeteccao": 1,
+            "reducaoConsumoSuprimentos": 1
+          }
+        },
+        {
+          "tier": 2,
+          "prestigioMinimo": 3,
+          "nome": "Rota Otimizada",
+          "descricao": "+15 velocidade de navegação e -1 turno de estabilização do Log Pose.",
+          "modificadores": {
+            "bonusVelocidadeNavio": 15,
+            "reducaoEstabilizacaoLogPose": 1
+          }
+        },
+        {
+          "tier": 3,
+          "prestigioMinimo": 5,
+          "nome": "Mestre do Novo Mundo",
+          "descricao": "+2 raio de percepção adicional e +20 velocidade de navegação.",
+          "modificadores": {
+            "bonusRaioDeteccao": 2,
+            "bonusVelocidadeNavio": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "helmsman",
+      "nome": "Timoneiro",
+      "nomeOriginal": "Helmsman",
+      "icone": "☸️",
+      "descricao": "Domina o leme mesmo sob redemoinhos e tsunamis, garantindo manobras impossíveis.",
+      "salarioBaseSemanal": 300,
+      "tiers": [
+        {
+          "tier": 1,
+          "prestigioMinimo": 1,
+          "nome": "Guinada Relâmpago",
+          "descricao": "+10 velocidade do navio e +10% evasão em combate naval.",
+          "modificadores": {
+            "bonusVelocidadeNavio": 10,
+            "bonusEvasaoNaval": 0.1
+          }
+        },
+        {
+          "tier": 2,
+          "prestigioMinimo": 3,
+          "nome": "Condução nas Ondas",
+          "descricao": "+15 velocidade adicional e +15% chance de fuga naval.",
+          "modificadores": {
+            "bonusVelocidadeNavio": 15,
+            "bonusFugaNaval": 0.15
+          }
+        },
+        {
+          "tier": 3,
+          "prestigioMinimo": 5,
+          "nome": "Leme das Correntes",
+          "descricao": "+15% evasão naval adicional contra salvas inimigas.",
+          "modificadores": {
+            "bonusEvasaoNaval": 0.15
+          }
+        }
+      ]
+    },
+    {
+      "id": "shipwright",
+      "nome": "Carpinteiro Naval",
+      "nomeOriginal": "Shipwright",
+      "icone": "🔨",
+      "descricao": "Constrói, reforça e repara o navio, nutrindo o espírito do Klabautermann.",
+      "salarioBaseSemanal": 340,
+      "tiers": [
+        {
+          "tier": 1,
+          "prestigioMinimo": 1,
+          "nome": "Reparo de Convés",
+          "descricao": "Restaura +4 Casco por turno naval e +2 vínculo Klabautermann por cuidado.",
+          "modificadores": {
+            "reparoCascoTurno": 4,
+            "bonusVinculoKlabautermann": 2
+          }
+        },
+        {
+          "tier": 2,
+          "prestigioMinimo": 3,
+          "nome": "Madeira Adam Reforçada",
+          "descricao": "+6 reparo de casco em viagem e +5 reparo por turno naval.",
+          "modificadores": {
+            "reparoCascoViagem": 6,
+            "reparoCascoTurno": 5
+          }
+        },
+        {
+          "tier": 3,
+          "prestigioMinimo": 5,
+          "nome": "Artesão do Klabautermann",
+          "descricao": "+5 vínculo Klabautermann por cuidado e +8 reparo por turno naval.",
+          "modificadores": {
+            "bonusVinculoKlabautermann": 5,
+            "reparoCascoTurno": 8
+          }
+        }
+      ]
+    },
+    {
+      "id": "doctor",
+      "nome": "Médico de Bordo",
+      "nomeOriginal": "Doctor",
+      "icone": "🩺",
+      "descricao": "Mantém a tripulação viva após batalhas sangrentas e tempestades tropicais.",
+      "salarioBaseSemanal": 330,
+      "tiers": [
+        {
+          "tier": 1,
+          "prestigioMinimo": 1,
+          "nome": "Triagem de Convés",
+          "descricao": "+3 HP recuperado por viagem e +2 Moral diária.",
+          "modificadores": {
+            "recuperacaoHpViagem": 3,
+            "bonusMoralDiario": 2
+          }
+        },
+        {
+          "tier": 2,
+          "prestigioMinimo": 3,
+          "nome": "Soro Revigorante",
+          "descricao": "+5 HP extra em viagem e +4 HP no Surto de Cura.",
+          "modificadores": {
+            "recuperacaoHpViagem": 5,
+            "bonusCuraSurto": 4
+          }
+        },
+        {
+          "tier": 3,
+          "prestigioMinimo": 5,
+          "nome": "Panaceia dos Mares",
+          "descricao": "+8 HP extra em viagem e +4 lealdade em pagamentos.",
+          "modificadores": {
+            "recuperacaoHpViagem": 8,
+            "bonusLealdadePagamento": 4
+          }
+        }
+      ]
+    },
+    {
+      "id": "cook",
+      "nome": "Cozinheiro",
+      "nomeOriginal": "Cook",
+      "icone": "🍳",
+      "descricao": "Prepara banquetes nutritivos que economizam provisões e mantêm a moral no topo.",
+      "salarioBaseSemanal": 290,
+      "tiers": [
+        {
+          "tier": 1,
+          "prestigioMinimo": 1,
+          "nome": "Racionamento Inteligente",
+          "descricao": "-1 consumo de suprimentos e +2 HP recuperado em viagem.",
+          "modificadores": {
+            "reducaoConsumoSuprimentos": 1,
+            "recuperacaoHpViagem": 2
+          }
+        },
+        {
+          "tier": 2,
+          "prestigioMinimo": 3,
+          "nome": "Banquete de Combate",
+          "descricao": "+20% cura de alimentos e +3 Moral diária.",
+          "modificadores": {
+            "multiplicadorCuraComida": 1.2,
+            "bonusMoralDiario": 3
+          }
+        },
+        {
+          "tier": 3,
+          "prestigioMinimo": 5,
+          "nome": "Receita do All Blue",
+          "descricao": "+25% cura adicional de alimentos e -10% risco de motim.",
+          "modificadores": {
+            "multiplicadorCuraComida": 1.25,
+            "reducaoRiscoMotim": 0.1
+          }
+        }
+      ]
+    },
+    {
+      "id": "sniper",
+      "nome": "Atirador / Artilheiro",
+      "nomeOriginal": "Sniper / Gunner",
+      "icone": "🎯",
+      "descricao": "Mestre dos canhões e disparos de longa distância entre navios.",
+      "salarioBaseSemanal": 310,
+      "tiers": [
+        {
+          "tier": 1,
+          "prestigioMinimo": 1,
+          "nome": "Mira de Canhão",
+          "descricao": "+4 Dano Naval e +10% precisão em tiros de artilharia.",
+          "modificadores": {
+            "bonusDanoNaval": 4,
+            "bonusAcertoNaval": 0.1
+          }
+        },
+        {
+          "tier": 2,
+          "prestigioMinimo": 3,
+          "nome": "Salva Perfurante",
+          "descricao": "+6 Dano Naval adicional e +10% precisão.",
+          "modificadores": {
+            "bonusDanoNaval": 6,
+            "bonusAcertoNaval": 0.1
+          }
+        },
+        {
+          "tier": 3,
+          "prestigioMinimo": 5,
+          "nome": "Rei dos Atiradores",
+          "descricao": "+10 Dano Naval adicional contra navios da Marinha e chefes.",
+          "modificadores": {
+            "bonusDanoNaval": 10
+          }
+        }
+      ]
+    },
+    {
+      "id": "musician",
+      "nome": "Músico",
+      "nomeOriginal": "Musician",
+      "icone": "🎵",
+      "descricao": "Suas canções afastam o desespero do alto-mar e unem a tripulação como família.",
+      "salarioBaseSemanal": 260,
+      "tiers": [
+        {
+          "tier": 1,
+          "prestigioMinimo": 1,
+          "nome": "Canção de Bordo",
+          "descricao": "+4 Moral diária e -10% risco de motim.",
+          "modificadores": {
+            "bonusMoralDiario": 4,
+            "reducaoRiscoMotim": 0.1
+          }
+        },
+        {
+          "tier": 2,
+          "prestigioMinimo": 3,
+          "nome": "Hino do Saquê de Binks",
+          "descricao": "+5 Lealdade ao pagar salários e -15% risco de motim.",
+          "modificadores": {
+            "bonusLealdadePagamento": 5,
+            "reducaoRiscoMotim": 0.15
+          }
+        },
+        {
+          "tier": 3,
+          "prestigioMinimo": 5,
+          "nome": "Sinfonia Lendária",
+          "descricao": "+6 Moral diária e +5% Berries de fama portuária.",
+          "modificadores": {
+            "bonusMoralDiario": 6,
+            "multiplicadorBerries": 1.05
+          }
+        }
+      ]
+    },
+    {
+      "id": "archaeologist",
+      "nome": "Arqueólogo / Historiador",
+      "nomeOriginal": "Archaeologist",
+      "icone": "📜",
+      "descricao": "Decifra mapas antigos, Poneglyphs e segredos esquecidos nas ilhas.",
+      "salarioBaseSemanal": 310,
+      "tiers": [
+        {
+          "tier": 1,
+          "prestigioMinimo": 1,
+          "nome": "Estudo de Ruínas",
+          "descricao": "+10% XP ganho em batalhas e explorações.",
+          "modificadores": {
+            "multiplicadorXp": 1.1
+          }
+        },
+        {
+          "tier": 2,
+          "prestigioMinimo": 3,
+          "nome": "Arquivo do Século Perdido",
+          "descricao": "+10% XP adicional e +1 raio de percepção de ilhas.",
+          "modificadores": {
+            "multiplicadorXp": 1.1,
+            "bonusRaioDeteccao": 1
+          }
+        },
+        {
+          "tier": 3,
+          "prestigioMinimo": 5,
+          "nome": "Leitor de Poneglyphs",
+          "descricao": "+15% XP adicional e +10% Berries em tesouros.",
+          "modificadores": {
+            "multiplicadorXp": 1.15,
+            "multiplicadorBerries": 1.1
+          }
+        }
+      ]
+    },
+    {
+      "id": "lookout",
+      "nome": "Vigia (Olheiro)",
+      "nomeOriginal": "Lookout",
+      "icone": "🔭",
+      "descricao": "Do cesto da gávea avista ilhas, monstros marinhos e patrulhas antes de todos.",
+      "salarioBaseSemanal": 270,
+      "tiers": [
+        {
+          "tier": 1,
+          "prestigioMinimo": 1,
+          "nome": "Olho de Águia",
+          "descricao": "+2 raio de detecção de ilhas e +5% evasão naval.",
+          "modificadores": {
+            "bonusRaioDeteccao": 2,
+            "bonusEvasaoNaval": 0.05
+          }
+        },
+        {
+          "tier": 2,
+          "prestigioMinimo": 3,
+          "nome": "Alerta Antecipado",
+          "descricao": "+10% precisão naval e +10% chance de fuga.",
+          "modificadores": {
+            "bonusAcertoNaval": 0.1,
+            "bonusFugaNaval": 0.1
+          }
+        },
+        {
+          "tier": 3,
+          "prestigioMinimo": 5,
+          "nome": "Horizonte Infinito",
+          "descricao": "+3 raio de detecção de ilhas adicional.",
+          "modificadores": {
+            "bonusRaioDeteccao": 3
+          }
+        }
+      ]
+    },
+    {
+      "id": "quartermaster",
+      "nome": "Intendente (Tesoureiro)",
+      "nomeOriginal": "Quartermaster",
+      "icone": "💰",
+      "descricao": "Administra o tesouro do bando, salários, suprimentos e partilha de saques.",
+      "salarioBaseSemanal": 280,
+      "tiers": [
+        {
+          "tier": 1,
+          "prestigioMinimo": 1,
+          "nome": "Contabilidade Pirata",
+          "descricao": "-15% custo de salários da tripulação e +10% Berries de saques.",
+          "modificadores": {
+            "descontoSalarios": 0.15,
+            "multiplicadorBerries": 1.1
+          }
+        },
+        {
+          "tier": 2,
+          "prestigioMinimo": 3,
+          "nome": "Negociação Portuária",
+          "descricao": "-10% preços em lojas/estaleiros e -10% manutenção de frota.",
+          "modificadores": {
+            "descontoLojas": 0.1,
+            "descontoSalarios": 0.1
+          }
+        },
+        {
+          "tier": 3,
+          "prestigioMinimo": 5,
+          "nome": "Partilha Justa dos Mares",
+          "descricao": "+15% Berries adicionais e +4 Lealdade em pagamentos.",
+          "modificadores": {
+            "multiplicadorBerries": 1.15,
+            "bonusLealdadePagamento": 4
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3980 @@
+{
+  "versao": 1,
+  "descricao": "Catálogo imutável de presets modulares de aparência (Etapa 24.5). Referencia exclusivamente peças catalogadas em character_parts_manifest.json (atualmente planejadas até a Etapa 24.6).",
+  "categoriasSuportadas": [
+    "protagonista",
+    "npc_comum",
+    "npc_importante",
+    "inimigo_comum",
+    "inimigo_especial",
+    "chefe"
+  ],
+  "presets": [
+    {
+      "id": "preset_protagonista_padrao",
+      "nome": "Capitão Aventureiro (Padrão)",
+      "categoria": "protagonista",
+      "racaId": "humano",
+      "rigId": "humanoide_padrao",
+      "formatoCorpo": "padrao",
+      "variacaoVisual": "padrao",
+      "pecasPorCamada": {
+        "body": "body_padrao",
+        "head": "head_padrao",
+        "eyes": "olhos_determinados",
+        "expression": "expr_sorriso",
+        "facialHair": null,
+        "faceMark": null,
+        "hair": "cabelo_curto",
+        "footwear": "footwear_sandalias_palha",
+        "bottom": "bottom_calca_aventureiro",
+        "top": "top_camisa_pirata",
+        "outerwear": null,
+        "backGear": null,
+        "headgear": "acc_chapeu_palha",
+        "accessories": null,
+        "weaponFront": null,
+        "weaponBack": null
+      },
+      "cores": {
+        "corPeleId": "pele_clara_pessego",
+        "corPele": "#f1c27d",
+        "corOlhos": "#0f172a",
+        "corCabelo": "#0f172a",
+        "corTop": "#dc2626",
+        "corBottom": "#1d4ed8",
+        "corFootwear": "#ca8a04",
+        "corOuterwear": null,
+        "corCape": null,
+        "corAccessory": "#facc15",
+        "corEyewear": null,
+        "corMask": null,
+        "corBackpack": null
+      },
+      "acessorios": {
+        "accessory": "acc_chapeu_palha",
+        "eyewear": null,
+        "mask": null,
+        "backpack": null
+      },
+      "equipamentosVisuais": {
+        "arma": null,
+        "armadura": null,
+        "acessorio": null
+      },
+      "caracteristicasEspeciais": [],
+      "configuracaoAnimacoes": {
+        "sistema": "CharacterDirectionalAnimator",
+        "direcoesSuportadas": [
+          "baixo",
+          "cima",
+          "esquerda",
+          "direita"
+        ],
+        "estados": {
+          "parado": {
+            "disponivel": true,
+            "origemFrames": "procedural_fallback",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 1
+          },
+          "caminhada": {
+            "disponivel": true,
+            "origemFrames": "procedural_fallback",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 3
+          },
+          "corrida": {
+            "disponivel": false,
+            "origemFrames": "fallback_caminhada",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          },
+          "ataque": {
+            "disponivel": false,
+            "origemFrames": "fallback_direcional",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          },
+          "dano": {
+            "disponivel": false,
+            "origemFrames": "fallback_direcional",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          },
+          "morte": {
+            "disponivel": false,
+            "origemFrames": "fallback_rotacao",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          }
+        }
+      },
+      "metadadosCompatibilidade": {
+        "versaoContrato": 2,
+        "imutavel": true,
+        "tags": [
+          "protagonista",
+          "east_blue",
+          "foosha_village"
+        ],
+        "dependeDeAssetsPlanejados": true
+      }
+    },
+    {
+      "id": "preset_npc_makino",
+      "nome": "Makino — Taverneira do Partys Bar",
+      "categoria": "npc_importante",
+      "racaId": "humano",
+      "rigId": "humanoide_padrao",
+      "formatoCorpo": "padrao",
+      "variacaoVisual": "padrao",
+      "pecasPorCamada": {
+        "body": "body_padrao",
+        "head": "head_padrao",
+        "eyes": "olhos_serenos",
+        "expression": "expr_sorriso",
+        "facialHair": null,
+        "faceMark": null,
+        "hair": "cabelo_rabo",
+        "footwear": "footwear_sandalias_palha",
+        "bottom": "bottom_saia_corsaria",
+        "top": "top_tunica_celeste",
+        "outerwear": null,
+        "backGear": null,
+        "headgear": "acc_bandana_pirata",
+        "accessories": null,
+        "weaponFront": null,
+        "weaponBack": null
+      },
+      "cores": {
+        "corPeleId": "pele_clara_pessego",
+        "corPele": "#f1c27d",
+        "corOlhos": "#0f172a",
+        "corCabelo": "#15803d",
+        "corTop": "#f59e0b",
+        "corBottom": "#991b1b",
+        "corFootwear": "#78350f",
+        "corOuterwear": null,
+        "corCape": null,
+        "corAccessory": "#15803d",
+        "corEyewear": null,
+        "corMask": null,
+        "corBackpack": null
+      },
+      "acessorios": {
+        "accessory": "acc_bandana_pirata",
+        "eyewear": null,
+        "mask": null,
+        "backpack": null
+      },
+      "equipamentosVisuais": {
+        "arma": null,
+        "armadura": null,
+        "acessorio": null
+      },
+      "caracteristicasEspeciais": [],
+      "configuracaoAnimacoes": {
+        "sistema": "CharacterDirectionalAnimator",
+        "direcoesSuportadas": [
+          "baixo",
+          "cima",
+          "esquerda",
+          "direita"
+        ],
+        "estados": {
+          "parado": {
+            "disponivel": true,
+            "origemFrames": "procedural_fallback",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 1
+          },
+          "caminhada": {
+            "disponivel": true,
+            "origemFrames": "procedural_fallback",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 3
+          },
+          "corrida": {
+            "disponivel": false,
+            "origemFrames": "fallback_caminhada",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          },
+          "ataque": {
+            "disponivel": false,
+            "origemFrames": "fallback_direcional",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          },
+          "dano": {
+            "disponivel": false,
+            "origemFrames": "fallback_direcional",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          },
+          "morte": {
+            "disponivel": false,
+            "origemFrames": "fallback_rotacao",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          }
+        }
+      },
+      "metadadosCompatibilidade": {
+        "versaoContrato": 2,
+        "imutavel": true,
+        "tags": [
+          "foosha_village",
+          "taverna",
+          "npc_importante"
+        ],
+        "dependeDeAssetsPlanejados": true
+      }
+    },
+    {
+      "id": "preset_npc_woop_slap",
+      "nome": "Prefeito Woop Slap",
+      "categoria": "npc_importante",
+      "racaId": "humano",
+      "rigId": "humanoide_padrao",
+      "formatoCorpo": "padrao",
+      "variacaoVisual": "padrao",
+      "pecasPorCamada": {
+        "body": "body_padrao",
+        "head": "head_padrao",
+        "eyes": "olhos_serenos",
+        "expression": "expr_seria",
+        "facialHair": "bigode_pirata",
+        "faceMark": null,
+        "hair": "cabelo_curto",
+        "footwear": "footwear_botas_couro",
+        "bottom": "bottom_calca_aventureiro",
+        "top": "top_casaco_capitao",
+        "outerwear": null,
+        "backGear": null,
+        "headgear": null,
+        "accessories": "eye_oculos_navegador",
+        "weaponFront": null,
+        "weaponBack": null
+      },
+      "cores": {
+        "corPeleId": "pele_clara_pessego",
+        "corPele": "#f1c27d",
+        "corOlhos": "#0f172a",
+        "corCabelo": "#e2e8f0",
+        "corTop": "#1e3a8a",
+        "corBottom": "#334155",
+        "corFootwear": "#0f172a",
+        "corOuterwear": null,
+        "corCape": null,
+        "corAccessory": "#ffffff",
+        "corEyewear": "#f59e0b",
+        "corMask": null,
+        "corBackpack": null
+      },
+      "acessorios": {
+        "accessory": "acc_nenhum",
+        "eyewear": "eye_oculos_navegador",
+        "mask": null,
+        "backpack": null
+      },
+      "equipamentosVisuais": {
+        "arma": null,
+        "armadura": null,
+        "acessorio": null
+      },
+      "caracteristicasEspeciais": [],
+      "configuracaoAnimacoes": {
+        "sistema": "CharacterDirectionalAnimator",
+        "direcoesSuportadas": [
+          "baixo",
+          "cima",
+          "esquerda",
+          "direita"
+        ],
+        "estados": {
+          "parado": {
+            "disponivel": true,
+            "origemFrames": "procedural_fallback",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 1
+          },
+          "caminhada": {
+            "disponivel": true,
+            "origemFrames": "procedural_fallback",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 3
+          },
+          "corrida": {
+            "disponivel": false,
+            "origemFrames": "fallback_caminhada",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          },
+          "ataque": {
+            "disponivel": false,
+            "origemFrames": "fallback_direcional",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          },
+          "dano": {
+            "disponivel": false,
+            "origemFrames": "fallback_direcional",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          },
+          "morte": {
+            "disponivel": false,
+            "origemFrames": "fallback_rotacao",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          }
+        }
+      },
+      "metadadosCompatibilidade": {
+        "versaoContrato": 2,
+        "imutavel": true,
+        "tags": [
+          "foosha_village",
+          "vila",
+          "npc_importante"
+        ],
+        "dependeDeAssetsPlanejados": true
+      }
+    },
+    {
+      "id": "preset_npc_mestre_koushi",
+      "nome": "Mestre Koushi — Dojo da Alvorada",
+      "categoria": "npc_importante",
+      "racaId": "humano",
+      "rigId": "humanoide_padrao",
+      "formatoCorpo": "padrao",
+      "variacaoVisual": "padrao",
+      "pecasPorCamada": {
+        "body": "body_padrao",
+        "head": "head_padrao",
+        "eyes": "olhos_determinados",
+        "expression": "expr_seria",
+        "facialHair": "cavanhaque",
+        "faceMark": null,
+        "hair": "cabelo_rabo",
+        "footwear": "footwear_sandalias_palha",
+        "bottom": "bottom_calca_aventureiro",
+        "top": "top_camisa_pirata",
+        "outerwear": null,
+        "backGear": null,
+        "headgear": null,
+        "accessories": null,
+        "weaponFront": "wpn_katana_meito",
+        "weaponBack": null
+      },
+      "cores": {
+        "corPeleId": "pele_bronzeada",
+        "corPele": "#e0ac69",
+        "corOlhos": "#0f172a",
+        "corCabelo": "#0f172a",
+        "corTop": "#dc2626",
+        "corBottom": "#1e293b",
+        "corFootwear": "#78350f",
+        "corOuterwear": null,
+        "corCape": null,
+        "corAccessory": "#ffffff",
+        "corEyewear": null,
+        "corMask": null,
+        "corBackpack": null
+      },
+      "acessorios": {
+        "accessory": "acc_nenhum",
+        "eyewear": null,
+        "mask": null,
+        "backpack": null
+      },
+      "equipamentosVisuais": {
+        "arma": "meito_shigure",
+        "armadura": null,
+        "acessorio": null
+      },
+      "caracteristicasEspeciais": [],
+      "configuracaoAnimacoes": {
+        "sistema": "CharacterDirectionalAnimator",
+        "direcoesSuportadas": [
+          "baixo",
+          "cima",
+          "esquerda",
+          "direita"
+        ],
+        "estados": {
+          "parado": {
+            "disponivel": true,
+            "origemFrames": "procedural_fallback",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 1
+          },
+          "caminhada": {
+            "disponivel": true,
+            "origemFrames": "procedural_fallback",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 3
+          },
+          "corrida": {
+            "disponivel": false,
+            "origemFrames": "fallback_caminhada",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          },
+          "ataque": {
+            "disponivel": false,
+            "origemFrames": "fallback_direcional",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          },
+          "dano": {
+            "disponivel": false,
+            "origemFrames": "fallback_direcional",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          },
+          "morte": {
+            "disponivel": false,
+            "origemFrames": "fallback_rotacao",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          }
+        }
+      },
+      "metadadosCompatibilidade": {
+        "versaoContrato": 2,
+        "imutavel": true,
+        "tags": [
+          "foosha_village",
+          "dojo",
+          "npc_importante"
+        ],
+        "dependeDeAssetsPlanejados": true
+      }
+    },
+    {
+      "id": "preset_npc_cacador_bren",
+      "nome": "Caçador Bren — Rastreador Colubo",
+      "categoria": "npc_importante",
+      "racaId": "humano",
+      "rigId": "humanoide_padrao",
+      "formatoCorpo": "padrao",
+      "variacaoVisual": "padrao",
+      "pecasPorCamada": {
+        "body": "body_padrao",
+        "head": "head_padrao",
+        "eyes": "olhos_determinados",
+        "expression": "expr_seria",
+        "facialHair": "barba_curta",
+        "faceMark": null,
+        "hair": "cabelo_espetado",
+        "footwear": "footwear_botas_couro",
+        "bottom": "bottom_calca_aventureiro",
+        "top": "top_camisa_pirata",
+        "outerwear": null,
+        "backGear": "back_mochila_explorador",
+        "headgear": "acc_bandana_pirata",
+        "accessories": null,
+        "weaponFront": null,
+        "weaponBack": null
+      },
+      "cores": {
+        "corPeleId": "pele_bronzeada",
+        "corPele": "#e0ac69",
+        "corOlhos": "#0f172a",
+        "corCabelo": "#78350f",
+        "corTop": "#16a34a",
+        "corBottom": "#78350f",
+        "corFootwear": "#451a03",
+        "corOuterwear": null,
+        "corCape": null,
+        "corAccessory": "#15803d",
+        "corEyewear": null,
+        "corMask": null,
+        "corBackpack": "#78350f"
+      },
+      "acessorios": {
+        "accessory": "acc_bandana_pirata",
+        "eyewear": null,
+        "mask": null,
+        "backpack": "back_mochila_explorador"
+      },
+      "equipamentosVisuais": {
+        "arma": null,
+        "armadura": null,
+        "acessorio": null
+      },
+      "caracteristicasEspeciais": [],
+      "configuracaoAnimacoes": {
+        "sistema": "CharacterDirectionalAnimator",
+        "direcoesSuportadas": [
+          "baixo",
+          "cima",
+          "esquerda",
+          "direita"
+        ],
+        "estados": {
+          "parado": {
+            "disponivel": true,
+            "origemFrames": "procedural_fallback",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 1
+          },
+          "caminhada": {
+            "disponivel": true,
+            "origemFrames": "procedural_fallback",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 3
+          },
+          "corrida": {
+            "disponivel": false,
+            "origemFrames": "fallback_caminhada",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          },
+          "ataque": {
+            "disponivel": false,
+            "origemFrames": "fallback_direcional",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          },
+          "dano": {
+            "disponivel": false,
+            "origemFrames": "fallback_direcional",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          },
+          "morte": {
+            "disponivel": false,
+            "origemFrames": "fallback_rotacao",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          }
+        }
+      },
+      "metadadosCompatibilidade": {
+        "versaoContrato": 2,
+        "imutavel": true,
+        "tags": [
+          "foosha_village",
+          "bosque_norte",
+          "npc_importante"
+        ],
+        "dependeDeAssetsPlanejados": true
+      }
+    },
+    {
+      "id": "preset_npc_estalajadeira_nina",
+      "nome": "Estalajadeira Nina",
+      "categoria": "npc_importante",
+      "racaId": "humano",
+      "rigId": "humanoide_padrao",
+      "formatoCorpo": "padrao",
+      "variacaoVisual": "padrao",
+      "pecasPorCamada": {
+        "body": "body_padrao",
+        "head": "head_padrao",
+        "eyes": "olhos_serenos",
+        "expression": "expr_sorriso",
+        "facialHair": null,
+        "faceMark": null,
+        "hair": "cabelo_longo",
+        "footwear": "footwear_botas_couro",
+        "bottom": "bottom_saia_corsaria",
+        "top": "top_tunica_celeste",
+        "outerwear": null,
+        "backGear": null,
+        "headgear": null,
+        "accessories": null,
+        "weaponFront": null,
+        "weaponBack": null
+      },
+      "cores": {
+        "corPeleId": "pele_clara_pessego",
+        "corPele": "#f1c27d",
+        "corOlhos": "#0f172a",
+        "corCabelo": "#dc2626",
+        "corTop": "#f59e0b",
+        "corBottom": "#1e3a8a",
+        "corFootwear": "#451a03",
+        "corOuterwear": null,
+        "corCape": null,
+        "corAccessory": "#ffffff",
+        "corEyewear": null,
+        "corMask": null,
+        "corBackpack": null
+      },
+      "acessorios": {
+        "accessory": "acc_nenhum",
+        "eyewear": null,
+        "mask": null,
+        "backpack": null
+      },
+      "equipamentosVisuais": {
+        "arma": null,
+        "armadura": null,
+        "acessorio": null
+      },
+      "caracteristicasEspeciais": [],
+      "configuracaoAnimacoes": {
+        "sistema": "CharacterDirectionalAnimator",
+        "direcoesSuportadas": [
+          "baixo",
+          "cima",
+          "esquerda",
+          "direita"
+        ],
+        "estados": {
+          "parado": {
+            "disponivel": true,
+            "origemFrames": "procedural_fallback",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 1
+          },
+          "caminhada": {
+            "disponivel": true,
+            "origemFrames": "procedural_fallback",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 3
+          },
+          "corrida": {
+            "disponivel": false,
+            "origemFrames": "fallback_caminhada",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          },
+          "ataque": {
+            "disponivel": false,
+            "origemFrames": "fallback_direcional",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          },
+          "dano": {
+            "disponivel": false,
+            "origemFrames": "fallback_direcional",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          },
+          "morte": {
+            "disponivel": false,
+            "origemFrames": "fallback_rotacao",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          }
+        }
+      },
+      "metadadosCompatibilidade": {
+        "versaoContrato": 2,
+        "imutavel": true,
+        "tags": [
+          "foosha_village",
+          "hospedaria",
+          "npc_importante"
+        ],
+        "dependeDeAssetsPlanejados": true
+      }
+    },
+    {
+      "id": "preset_npc_carpinteiro_danton",
+      "nome": "Mestre Danton — Estaleiro Quilha de Ouro",
+      "categoria": "npc_importante",
+      "racaId": "humano",
+      "rigId": "humanoide_robusto",
+      "formatoCorpo": "robusto",
+      "variacaoVisual": "padrao",
+      "pecasPorCamada": {
+        "body": "body_robusto",
+        "head": "head_robusta",
+        "eyes": "olhos_determinados",
+        "expression": "expr_sorriso",
+        "facialHair": "barba_curta",
+        "faceMark": null,
+        "hair": "cabelo_curto",
+        "footwear": "footwear_botas_couro",
+        "bottom": "bottom_calca_aventureiro",
+        "top": "top_colete_marujo",
+        "outerwear": null,
+        "backGear": null,
+        "headgear": "acc_bandana_pirata",
+        "accessories": null,
+        "weaponFront": null,
+        "weaponBack": null
+      },
+      "cores": {
+        "corPeleId": "pele_bronzeada",
+        "corPele": "#e0ac69",
+        "corOlhos": "#0f172a",
+        "corCabelo": "#78350f",
+        "corTop": "#78350f",
+        "corBottom": "#1e293b",
+        "corFootwear": "#451a03",
+        "corOuterwear": null,
+        "corCape": null,
+        "corAccessory": "#991b1b",
+        "corEyewear": null,
+        "corMask": null,
+        "corBackpack": null
+      },
+      "acessorios": {
+        "accessory": "acc_bandana_pirata",
+        "eyewear": null,
+        "mask": null,
+        "backpack": null
+      },
+      "equipamentosVisuais": {
+        "arma": null,
+        "armadura": null,
+        "acessorio": null
+      },
+      "caracteristicasEspeciais": [],
+      "configuracaoAnimacoes": {
+        "sistema": "CharacterDirectionalAnimator",
+        "direcoesSuportadas": [
+          "baixo",
+          "cima",
+          "esquerda",
+          "direita"
+        ],
+        "estados": {
+          "parado": {
+            "disponivel": true,
+            "origemFrames": "procedural_fallback",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 1
+          },
+          "caminhada": {
+            "disponivel": true,
+            "origemFrames": "procedural_fallback",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 3
+          },
+          "corrida": {
+            "disponivel": false,
+            "origemFrames": "fallback_caminhada",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          },
+          "ataque": {
+            "disponivel": false,
+            "origemFrames": "fallback_direcional",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          },
+          "dano": {
+            "disponivel": false,
+            "origemFrames": "fallback_direcional",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          },
+          "morte": {
+            "disponivel": false,
+            "origemFrames": "fallback_rotacao",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          }
+        }
+      },
+      "metadadosCompatibilidade": {
+        "versaoContrato": 2,
+        "imutavel": true,
+        "tags": [
+          "foosha_village",
+          "porto",
+          "estaleiro",
+          "npc_importante"
+        ],
+        "dependeDeAssetsPlanejados": true
+      }
+    },
+    {
+      "id": "preset_npc_pescador_tomas",
+      "nome": "Velho Tomás — Pescador do Cais",
+      "categoria": "npc_importante",
+      "racaId": "humano",
+      "rigId": "humanoide_padrao",
+      "formatoCorpo": "padrao",
+      "variacaoVisual": "padrao",
+      "pecasPorCamada": {
+        "body": "body_padrao",
+        "head": "head_padrao",
+        "eyes": "olhos_serenos",
+        "expression": "expr_neutra",
+        "facialHair": "barba_curta",
+        "faceMark": null,
+        "hair": "cabelo_curto",
+        "footwear": "footwear_botas_couro",
+        "bottom": "bottom_calca_aventureiro",
+        "top": "top_tunica_celeste",
+        "outerwear": null,
+        "backGear": null,
+        "headgear": "acc_bandana_pirata",
+        "accessories": null,
+        "weaponFront": null,
+        "weaponBack": null
+      },
+      "cores": {
+        "corPeleId": "pele_bronzeada",
+        "corPele": "#e0ac69",
+        "corOlhos": "#0f172a",
+        "corCabelo": "#cbd5e1",
+        "corTop": "#0284c7",
+        "corBottom": "#334155",
+        "corFootwear": "#334155",
+        "corOuterwear": null,
+        "corCape": null,
+        "corAccessory": "#1d4ed8",
+        "corEyewear": null,
+        "corMask": null,
+        "corBackpack": null
+      },
+      "acessorios": {
+        "accessory": "acc_bandana_pirata",
+        "eyewear": null,
+        "mask": null,
+        "backpack": null
+      },
+      "equipamentosVisuais": {
+        "arma": null,
+        "armadura": null,
+        "acessorio": null
+      },
+      "caracteristicasEspeciais": [],
+      "configuracaoAnimacoes": {
+        "sistema": "CharacterDirectionalAnimator",
+        "direcoesSuportadas": [
+          "baixo",
+          "cima",
+          "esquerda",
+          "direita"
+        ],
+        "estados": {
+          "parado": {
+            "disponivel": true,
+            "origemFrames": "procedural_fallback",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 1
+          },
+          "caminhada": {
+            "disponivel": true,
+            "origemFrames": "procedural_fallback",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 3
+          },
+          "corrida": {
+            "disponivel": false,
+            "origemFrames": "fallback_caminhada",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          },
+          "ataque": {
+            "disponivel": false,
+            "origemFrames": "fallback_direcional",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          },
+          "dano": {
+            "disponivel": false,
+            "origemFrames": "fallback_direcional",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          },
+          "morte": {
+            "disponivel": false,
+            "origemFrames": "fallback_rotacao",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          }
+        }
+      },
+      "metadadosCompatibilidade": {
+        "versaoContrato": 2,
+        "imutavel": true,
+        "tags": [
+          "foosha_village",
+          "porto",
+          "npc_dinamico"
+        ],
+        "dependeDeAssetsPlanejados": true
+      }
+    },
+    {
+      "id": "preset_npc_exploradora_lina",
+      "nome": "Lina Cartógrafa",
+      "categoria": "npc_importante",
+      "racaId": "humano",
+      "rigId": "humanoide_padrao",
+      "formatoCorpo": "padrao",
+      "variacaoVisual": "padrao",
+      "pecasPorCamada": {
+        "body": "body_padrao",
+        "head": "head_padrao",
+        "eyes": "olhos_determinados",
+        "expression": "expr_sorriso",
+        "facialHair": null,
+        "faceMark": null,
+        "hair": "cabelo_rabo",
+        "footwear": "footwear_botas_couro",
+        "bottom": "bottom_calca_aventureiro",
+        "top": "top_camisa_pirata",
+        "outerwear": null,
+        "backGear": "back_mochila_explorador",
+        "headgear": "acc_chapeu_palha",
+        "accessories": "eye_oculos_navegador",
+        "weaponFront": null,
+        "weaponBack": null
+      },
+      "cores": {
+        "corPeleId": "pele_clara_pessego",
+        "corPele": "#f1c27d",
+        "corOlhos": "#0f172a",
+        "corCabelo": "#d97706",
+        "corTop": "#16a34a",
+        "corBottom": "#78350f",
+        "corFootwear": "#451a03",
+        "corOuterwear": null,
+        "corCape": null,
+        "corAccessory": "#facc15",
+        "corEyewear": "#38bdf8",
+        "corMask": null,
+        "corBackpack": "#15803d"
+      },
+      "acessorios": {
+        "accessory": "acc_chapeu_palha",
+        "eyewear": "eye_oculos_navegador",
+        "mask": null,
+        "backpack": "back_mochila_explorador"
+      },
+      "equipamentosVisuais": {
+        "arma": null,
+        "armadura": null,
+        "acessorio": null
+      },
+      "caracteristicasEspeciais": [],
+      "configuracaoAnimacoes": {
+        "sistema": "CharacterDirectionalAnimator",
+        "direcoesSuportadas": [
+          "baixo",
+          "cima",
+          "esquerda",
+          "direita"
+        ],
+        "estados": {
+          "parado": {
+            "disponivel": true,
+            "origemFrames": "procedural_fallback",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 1
+          },
+          "caminhada": {
+            "disponivel": true,
+            "origemFrames": "procedural_fallback",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 3
+          },
+          "corrida": {
+            "disponivel": false,
+            "origemFrames": "fallback_caminhada",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          },
+          "ataque": {
+            "disponivel": false,
+            "origemFrames": "fallback_direcional",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          },
+          "dano": {
+            "disponivel": false,
+            "origemFrames": "fallback_direcional",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          },
+          "morte": {
+            "disponivel": false,
+            "origemFrames": "fallback_rotacao",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          }
+        }
+      },
+      "metadadosCompatibilidade": {
+        "versaoContrato": 2,
+        "imutavel": true,
+        "tags": [
+          "foosha_village",
+          "caverna",
+          "npc_dinamico"
+        ],
+        "dependeDeAssetsPlanejados": true
+      }
+    },
+    {
+      "id": "preset_npc_rebelde_kaio",
+      "nome": "Kaio Vigia — Informante da Vila",
+      "categoria": "npc_importante",
+      "racaId": "humano",
+      "rigId": "humanoide_padrao",
+      "formatoCorpo": "padrao",
+      "variacaoVisual": "padrao",
+      "pecasPorCamada": {
+        "body": "body_padrao",
+        "head": "head_padrao",
+        "eyes": "olhos_determinados",
+        "expression": "expr_seria",
+        "facialHair": null,
+        "faceMark": null,
+        "hair": "cabelo_espetado",
+        "footwear": "footwear_botas_couro",
+        "bottom": "bottom_calca_aventureiro",
+        "top": "top_camisa_pirata",
+        "outerwear": null,
+        "backGear": null,
+        "headgear": "acc_bandana_pirata",
+        "accessories": null,
+        "weaponFront": null,
+        "weaponBack": null
+      },
+      "cores": {
+        "corPeleId": "pele_oliva",
+        "corPele": "#c68642",
+        "corOlhos": "#0f172a",
+        "corCabelo": "#0f172a",
+        "corTop": "#dc2626",
+        "corBottom": "#1e293b",
+        "corFootwear": "#0f172a",
+        "corOuterwear": null,
+        "corCape": null,
+        "corAccessory": "#991b1b",
+        "corEyewear": null,
+        "corMask": null,
+        "corBackpack": null
+      },
+      "acessorios": {
+        "accessory": "acc_bandana_pirata",
+        "eyewear": null,
+        "mask": null,
+        "backpack": null
+      },
+      "equipamentosVisuais": {
+        "arma": null,
+        "armadura": null,
+        "acessorio": null
+      },
+      "caracteristicasEspeciais": [],
+      "configuracaoAnimacoes": {
+        "sistema": "CharacterDirectionalAnimator",
+        "direcoesSuportadas": [
+          "baixo",
+          "cima",
+          "esquerda",
+          "direita"
+        ],
+        "estados": {
+          "parado": {
+            "disponivel": true,
+            "origemFrames": "procedural_fallback",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 1
+          },
+          "caminhada": {
+            "disponivel": true,
+            "origemFrames": "procedural_fallback",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 3
+          },
+          "corrida": {
+            "disponivel": false,
+            "origemFrames": "fallback_caminhada",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          },
+          "ataque": {
+            "disponivel": false,
+            "origemFrames": "fallback_direcional",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          },
+          "dano": {
+            "disponivel": false,
+            "origemFrames": "fallback_direcional",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          },
+          "morte": {
+            "disponivel": false,
+            "origemFrames": "fallback_rotacao",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          }
+        }
+      },
+      "metadadosCompatibilidade": {
+        "versaoContrato": 2,
+        "imutavel": true,
+        "tags": [
+          "foosha_village",
+          "vila",
+          "npc_dinamico"
+        ],
+        "dependeDeAssetsPlanejados": true
+      }
+    },
+    {
+      "id": "preset_npc_comum_marinheiro",
+      "nome": "Marinheiro / Pescador Comum",
+      "categoria": "npc_comum",
+      "racaId": "humano",
+      "rigId": "humanoide_padrao",
+      "formatoCorpo": "padrao",
+      "variacaoVisual": "padrao",
+      "pecasPorCamada": {
+        "body": "body_padrao",
+        "head": "head_padrao",
+        "eyes": "olhos_determinados",
+        "expression": "expr_neutra",
+        "facialHair": null,
+        "faceMark": null,
+        "hair": "cabelo_curto",
+        "footwear": "footwear_botas_couro",
+        "bottom": "bottom_calca_aventureiro",
+        "top": "top_tunica_celeste",
+        "outerwear": null,
+        "backGear": null,
+        "headgear": "acc_bandana_pirata",
+        "accessories": null,
+        "weaponFront": null,
+        "weaponBack": null
+      },
+      "cores": {
+        "corPeleId": "pele_bronzeada",
+        "corPele": "#e0ac69",
+        "corOlhos": "#0f172a",
+        "corCabelo": "#0f172a",
+        "corTop": "#0284c7",
+        "corBottom": "#334155",
+        "corFootwear": "#334155",
+        "corOuterwear": null,
+        "corCape": null,
+        "corAccessory": "#1d4ed8",
+        "corEyewear": null,
+        "corMask": null,
+        "corBackpack": null
+      },
+      "acessorios": {
+        "accessory": "acc_bandana_pirata",
+        "eyewear": null,
+        "mask": null,
+        "backpack": null
+      },
+      "equipamentosVisuais": {
+        "arma": null,
+        "armadura": null,
+        "acessorio": null
+      },
+      "caracteristicasEspeciais": [],
+      "configuracaoAnimacoes": {
+        "sistema": "CharacterDirectionalAnimator",
+        "direcoesSuportadas": [
+          "baixo",
+          "cima",
+          "esquerda",
+          "direita"
+        ],
+        "estados": {
+          "parado": {
+            "disponivel": true,
+            "origemFrames": "procedural_fallback",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 1
+          },
+          "caminhada": {
+            "disponivel": true,
+            "origemFrames": "procedural_fallback",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 3
+          },
+          "corrida": {
+            "disponivel": false,
+            "origemFrames": "fallback_caminhada",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          },
+          "ataque": {
+            "disponivel": false,
+            "origemFrames": "fallback_direcional",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          },
+          "dano": {
+            "disponivel": false,
+            "origemFrames": "fallback_direcional",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          },
+          "morte": {
+            "disponivel": false,
+            "origemFrames": "fallback_rotacao",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          }
+        }
+      },
+      "metadadosCompatibilidade": {
+        "versaoContrato": 2,
+        "imutavel": true,
+        "tags": [
+          "npc_comum",
+          "porto",
+          "taverna"
+        ],
+        "dependeDeAssetsPlanejados": true
+      }
+    },
+    {
+      "id": "preset_npc_comum_artesao",
+      "nome": "Artesão / Morador da Vila",
+      "categoria": "npc_comum",
+      "racaId": "humano",
+      "rigId": "humanoide_padrao",
+      "formatoCorpo": "padrao",
+      "variacaoVisual": "padrao",
+      "pecasPorCamada": {
+        "body": "body_padrao",
+        "head": "head_padrao",
+        "eyes": "olhos_serenos",
+        "expression": "expr_sorriso",
+        "facialHair": null,
+        "faceMark": null,
+        "hair": "cabelo_rabo",
+        "footwear": "footwear_botas_couro",
+        "bottom": "bottom_calca_aventureiro",
+        "top": "top_camisa_pirata",
+        "outerwear": null,
+        "backGear": null,
+        "headgear": null,
+        "accessories": null,
+        "weaponFront": null,
+        "weaponBack": null
+      },
+      "cores": {
+        "corPeleId": "pele_clara_pessego",
+        "corPele": "#f1c27d",
+        "corOlhos": "#0f172a",
+        "corCabelo": "#78350f",
+        "corTop": "#16a34a",
+        "corBottom": "#1e293b",
+        "corFootwear": "#451a03",
+        "corOuterwear": null,
+        "corCape": null,
+        "corAccessory": "#ffffff",
+        "corEyewear": null,
+        "corMask": null,
+        "corBackpack": null
+      },
+      "acessorios": {
+        "accessory": "acc_nenhum",
+        "eyewear": null,
+        "mask": null,
+        "backpack": null
+      },
+      "equipamentosVisuais": {
+        "arma": null,
+        "armadura": null,
+        "acessorio": null
+      },
+      "caracteristicasEspeciais": [],
+      "configuracaoAnimacoes": {
+        "sistema": "CharacterDirectionalAnimator",
+        "direcoesSuportadas": [
+          "baixo",
+          "cima",
+          "esquerda",
+          "direita"
+        ],
+        "estados": {
+          "parado": {
+            "disponivel": true,
+            "origemFrames": "procedural_fallback",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 1
+          },
+          "caminhada": {
+            "disponivel": true,
+            "origemFrames": "procedural_fallback",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 3
+          },
+          "corrida": {
+            "disponivel": false,
+            "origemFrames": "fallback_caminhada",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          },
+          "ataque": {
+            "disponivel": false,
+            "origemFrames": "fallback_direcional",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          },
+          "dano": {
+            "disponivel": false,
+            "origemFrames": "fallback_direcional",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          },
+          "morte": {
+            "disponivel": false,
+            "origemFrames": "fallback_rotacao",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          }
+        }
+      },
+      "metadadosCompatibilidade": {
+        "versaoContrato": 2,
+        "imutavel": true,
+        "tags": [
+          "npc_comum",
+          "casa",
+          "vila"
+        ],
+        "dependeDeAssetsPlanejados": true
+      }
+    },
+    {
+      "id": "preset_npc_comum_atendente",
+      "nome": "Atendente de Taverna / Estalagem",
+      "categoria": "npc_comum",
+      "racaId": "humano",
+      "rigId": "humanoide_padrao",
+      "formatoCorpo": "padrao",
+      "variacaoVisual": "padrao",
+      "pecasPorCamada": {
+        "body": "body_padrao",
+        "head": "head_padrao",
+        "eyes": "olhos_serenos",
+        "expression": "expr_sorriso",
+        "facialHair": null,
+        "faceMark": null,
+        "hair": "cabelo_curto",
+        "footwear": "footwear_sandalias_palha",
+        "bottom": "bottom_calca_aventureiro",
+        "top": "top_tunica_celeste",
+        "outerwear": null,
+        "backGear": null,
+        "headgear": null,
+        "accessories": null,
+        "weaponFront": null,
+        "weaponBack": null
+      },
+      "cores": {
+        "corPeleId": "pele_clara_pessego",
+        "corPele": "#f1c27d",
+        "corOlhos": "#0f172a",
+        "corCabelo": "#78350f",
+        "corTop": "#f8fafc",
+        "corBottom": "#1e293b",
+        "corFootwear": "#78350f",
+        "corOuterwear": null,
+        "corCape": null,
+        "corAccessory": "#ffffff",
+        "corEyewear": null,
+        "corMask": null,
+        "corBackpack": null
+      },
+      "acessorios": {
+        "accessory": "acc_nenhum",
+        "eyewear": null,
+        "mask": null,
+        "backpack": null
+      },
+      "equipamentosVisuais": {
+        "arma": null,
+        "armadura": null,
+        "acessorio": null
+      },
+      "caracteristicasEspeciais": [],
+      "configuracaoAnimacoes": {
+        "sistema": "CharacterDirectionalAnimator",
+        "direcoesSuportadas": [
+          "baixo",
+          "cima",
+          "esquerda",
+          "direita"
+        ],
+        "estados": {
+          "parado": {
+            "disponivel": true,
+            "origemFrames": "procedural_fallback",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 1
+          },
+          "caminhada": {
+            "disponivel": true,
+            "origemFrames": "procedural_fallback",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 3
+          },
+          "corrida": {
+            "disponivel": false,
+            "origemFrames": "fallback_caminhada",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          },
+          "ataque": {
+            "disponivel": false,
+            "origemFrames": "fallback_direcional",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          },
+          "dano": {
+            "disponivel": false,
+            "origemFrames": "fallback_direcional",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          },
+          "morte": {
+            "disponivel": false,
+            "origemFrames": "fallback_rotacao",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          }
+        }
+      },
+      "metadadosCompatibilidade": {
+        "versaoContrato": 2,
+        "imutavel": true,
+        "tags": [
+          "npc_comum",
+          "taverna",
+          "hospedaria",
+          "loja"
+        ],
+        "dependeDeAssetsPlanejados": true
+      }
+    },
+    {
+      "id": "preset_npc_comum_mercador",
+      "nome": "Mercador de Empório",
+      "categoria": "npc_comum",
+      "racaId": "humano",
+      "rigId": "humanoide_padrao",
+      "formatoCorpo": "padrao",
+      "variacaoVisual": "padrao",
+      "pecasPorCamada": {
+        "body": "body_padrao",
+        "head": "head_padrao",
+        "eyes": "olhos_serenos",
+        "expression": "expr_sorriso",
+        "facialHair": "bigode_pirata",
+        "faceMark": null,
+        "hair": "cabelo_curto",
+        "footwear": "footwear_botas_couro",
+        "bottom": "bottom_calca_aventureiro",
+        "top": "top_colete_marujo",
+        "outerwear": null,
+        "backGear": null,
+        "headgear": null,
+        "accessories": null,
+        "weaponFront": null,
+        "weaponBack": null
+      },
+      "cores": {
+        "corPeleId": "pele_bronzeada",
+        "corPele": "#e0ac69",
+        "corOlhos": "#0f172a",
+        "corCabelo": "#475569",
+        "corTop": "#0f766e",
+        "corBottom": "#1e293b",
+        "corFootwear": "#451a03",
+        "corOuterwear": null,
+        "corCape": null,
+        "corAccessory": "#ffffff",
+        "corEyewear": null,
+        "corMask": null,
+        "corBackpack": null
+      },
+      "acessorios": {
+        "accessory": "acc_nenhum",
+        "eyewear": null,
+        "mask": null,
+        "backpack": null
+      },
+      "equipamentosVisuais": {
+        "arma": null,
+        "armadura": null,
+        "acessorio": null
+      },
+      "caracteristicasEspeciais": [],
+      "configuracaoAnimacoes": {
+        "sistema": "CharacterDirectionalAnimator",
+        "direcoesSuportadas": [
+          "baixo",
+          "cima",
+          "esquerda",
+          "direita"
+        ],
+        "estados": {
+          "parado": {
+            "disponivel": true,
+            "origemFrames": "procedural_fallback",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 1
+          },
+          "caminhada": {
+            "disponivel": true,
+            "origemFrames": "procedural_fallback",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 3
+          },
+          "corrida": {
+            "disponivel": false,
+            "origemFrames": "fallback_caminhada",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          },
+          "ataque": {
+            "disponivel": false,
+            "origemFrames": "fallback_direcional",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          },
+          "dano": {
+            "disponivel": false,
+            "origemFrames": "fallback_direcional",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          },
+          "morte": {
+            "disponivel": false,
+            "origemFrames": "fallback_rotacao",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          }
+        }
+      },
+      "metadadosCompatibilidade": {
+        "versaoContrato": 2,
+        "imutavel": true,
+        "tags": [
+          "npc_comum",
+          "loja"
+        ],
+        "dependeDeAssetsPlanejados": true
+      }
+    },
+    {
+      "id": "preset_npc_comum_discipulo",
+      "nome": "Discípulo do Dojo",
+      "categoria": "npc_comum",
+      "racaId": "humano",
+      "rigId": "humanoide_padrao",
+      "formatoCorpo": "padrao",
+      "variacaoVisual": "padrao",
+      "pecasPorCamada": {
+        "body": "body_padrao",
+        "head": "head_padrao",
+        "eyes": "olhos_determinados",
+        "expression": "expr_seria",
+        "facialHair": null,
+        "faceMark": null,
+        "hair": "cabelo_espetado",
+        "footwear": "footwear_sandalias_palha",
+        "bottom": "bottom_calca_aventureiro",
+        "top": "top_tunica_celeste",
+        "outerwear": null,
+        "backGear": null,
+        "headgear": "acc_bandana_pirata",
+        "accessories": null,
+        "weaponFront": null,
+        "weaponBack": null
+      },
+      "cores": {
+        "corPeleId": "pele_bronzeada",
+        "corPele": "#e0ac69",
+        "corOlhos": "#0f172a",
+        "corCabelo": "#0f172a",
+        "corTop": "#0284c7",
+        "corBottom": "#1e293b",
+        "corFootwear": "#ca8a04",
+        "corOuterwear": null,
+        "corCape": null,
+        "corAccessory": "#0f172a",
+        "corEyewear": null,
+        "corMask": null,
+        "corBackpack": null
+      },
+      "acessorios": {
+        "accessory": "acc_bandana_pirata",
+        "eyewear": null,
+        "mask": null,
+        "backpack": null
+      },
+      "equipamentosVisuais": {
+        "arma": null,
+        "armadura": null,
+        "acessorio": null
+      },
+      "caracteristicasEspeciais": [],
+      "configuracaoAnimacoes": {
+        "sistema": "CharacterDirectionalAnimator",
+        "direcoesSuportadas": [
+          "baixo",
+          "cima",
+          "esquerda",
+          "direita"
+        ],
+        "estados": {
+          "parado": {
+            "disponivel": true,
+            "origemFrames": "procedural_fallback",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 1
+          },
+          "caminhada": {
+            "disponivel": true,
+            "origemFrames": "procedural_fallback",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 3
+          },
+          "corrida": {
+            "disponivel": false,
+            "origemFrames": "fallback_caminhada",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          },
+          "ataque": {
+            "disponivel": false,
+            "origemFrames": "fallback_direcional",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          },
+          "dano": {
+            "disponivel": false,
+            "origemFrames": "fallback_direcional",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          },
+          "morte": {
+            "disponivel": false,
+            "origemFrames": "fallback_rotacao",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          }
+        }
+      },
+      "metadadosCompatibilidade": {
+        "versaoContrato": 2,
+        "imutavel": true,
+        "tags": [
+          "npc_comum",
+          "dojo"
+        ],
+        "dependeDeAssetsPlanejados": true
+      }
+    },
+    {
+      "id": "preset_npc_comum_viajante",
+      "nome": "Viajante / Cartógrafo de Estalagem",
+      "categoria": "npc_comum",
+      "racaId": "humano",
+      "rigId": "humanoide_padrao",
+      "formatoCorpo": "padrao",
+      "variacaoVisual": "padrao",
+      "pecasPorCamada": {
+        "body": "body_padrao",
+        "head": "head_padrao",
+        "eyes": "olhos_determinados",
+        "expression": "expr_neutra",
+        "facialHair": null,
+        "faceMark": null,
+        "hair": "cabelo_curto",
+        "footwear": "footwear_botas_couro",
+        "bottom": "bottom_calca_aventureiro",
+        "top": "top_camisa_pirata",
+        "outerwear": null,
+        "backGear": null,
+        "headgear": "acc_chapeu_palha",
+        "accessories": null,
+        "weaponFront": null,
+        "weaponBack": null
+      },
+      "cores": {
+        "corPeleId": "pele_bronzeada",
+        "corPele": "#e0ac69",
+        "corOlhos": "#0f172a",
+        "corCabelo": "#0f172a",
+        "corTop": "#2563eb",
+        "corBottom": "#78350f",
+        "corFootwear": "#451a03",
+        "corOuterwear": null,
+        "corCape": null,
+        "corAccessory": "#eab308",
+        "corEyewear": null,
+        "corMask": null,
+        "corBackpack": null
+      },
+      "acessorios": {
+        "accessory": "acc_chapeu_palha",
+        "eyewear": null,
+        "mask": null,
+        "backpack": null
+      },
+      "equipamentosVisuais": {
+        "arma": null,
+        "armadura": null,
+        "acessorio": null
+      },
+      "caracteristicasEspeciais": [],
+      "configuracaoAnimacoes": {
+        "sistema": "CharacterDirectionalAnimator",
+        "direcoesSuportadas": [
+          "baixo",
+          "cima",
+          "esquerda",
+          "direita"
+        ],
+        "estados": {
+          "parado": {
+            "disponivel": true,
+            "origemFrames": "procedural_fallback",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 1
+          },
+          "caminhada": {
+            "disponivel": true,
+            "origemFrames": "procedural_fallback",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 3
+          },
+          "corrida": {
+            "disponivel": false,
+            "origemFrames": "fallback_caminhada",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          },
+          "ataque": {
+            "disponivel": false,
+            "origemFrames": "fallback_direcional",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          },
+          "dano": {
+            "disponivel": false,
+            "origemFrames": "fallback_direcional",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          },
+          "morte": {
+            "disponivel": false,
+            "origemFrames": "fallback_rotacao",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          }
+        }
+      },
+      "metadadosCompatibilidade": {
+        "versaoContrato": 2,
+        "imutavel": true,
+        "tags": [
+          "npc_comum",
+          "hospedaria"
+        ],
+        "dependeDeAssetsPlanejados": true
+      }
+    },
+    {
+      "id": "preset_inimigo_bandido",
+      "nome": "Bandido da Montanha",
+      "categoria": "inimigo_comum",
+      "racaId": "humano",
+      "rigId": "humanoide_padrao",
+      "formatoCorpo": "padrao",
+      "variacaoVisual": "padrao",
+      "pecasPorCamada": {
+        "body": "body_padrao",
+        "head": "head_padrao",
+        "eyes": "olhos_determinados",
+        "expression": "expr_feroz",
+        "facialHair": null,
+        "faceMark": null,
+        "hair": "cabelo_espetado",
+        "footwear": "footwear_botas_couro",
+        "bottom": "bottom_calca_aventureiro",
+        "top": "top_colete_marujo",
+        "outerwear": null,
+        "backGear": null,
+        "headgear": "acc_bandana_pirata",
+        "accessories": "mask_lenco_bandido",
+        "weaponFront": "wpn_espada_cutelo",
+        "weaponBack": null
+      },
+      "cores": {
+        "corPeleId": "pele_bronzeada",
+        "corPele": "#e0ac69",
+        "corOlhos": "#0f172a",
+        "corCabelo": "#0f172a",
+        "corTop": "#78350f",
+        "corBottom": "#1e293b",
+        "corFootwear": "#451a03",
+        "corOuterwear": null,
+        "corCape": null,
+        "corAccessory": "#991b1b",
+        "corEyewear": null,
+        "corMask": "#0f172a",
+        "corBackpack": null
+      },
+      "acessorios": {
+        "accessory": "acc_bandana_pirata",
+        "eyewear": null,
+        "mask": "mask_lenco_bandido",
+        "backpack": null
+      },
+      "equipamentosVisuais": {
+        "arma": "espada_cutelo",
+        "armadura": null,
+        "acessorio": null
+      },
+      "caracteristicasEspeciais": [],
+      "configuracaoAnimacoes": {
+        "sistema": "CharacterDirectionalAnimator",
+        "direcoesSuportadas": [
+          "baixo",
+          "cima",
+          "esquerda",
+          "direita"
+        ],
+        "estados": {
+          "parado": {
+            "disponivel": true,
+            "origemFrames": "procedural_fallback",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 1
+          },
+          "caminhada": {
+            "disponivel": true,
+            "origemFrames": "procedural_fallback",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 3
+          },
+          "corrida": {
+            "disponivel": false,
+            "origemFrames": "fallback_caminhada",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          },
+          "ataque": {
+            "disponivel": false,
+            "origemFrames": "fallback_direcional",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          },
+          "dano": {
+            "disponivel": false,
+            "origemFrames": "fallback_direcional",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          },
+          "morte": {
+            "disponivel": false,
+            "origemFrames": "fallback_rotacao",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          }
+        }
+      },
+      "metadadosCompatibilidade": {
+        "versaoContrato": 2,
+        "imutavel": true,
+        "tags": [
+          "inimigo_comum",
+          "bandido",
+          "east_blue"
+        ],
+        "dependeDeAssetsPlanejados": true
+      }
+    },
+    {
+      "id": "preset_inimigo_chefe_bandido",
+      "nome": "Líder dos Bandidos da Colina",
+      "categoria": "inimigo_especial",
+      "racaId": "humano",
+      "rigId": "humanoide_robusto",
+      "formatoCorpo": "robusto",
+      "variacaoVisual": "padrao",
+      "pecasPorCamada": {
+        "body": "body_robusto",
+        "head": "head_robusta",
+        "eyes": "olhos_determinados",
+        "expression": "expr_feroz",
+        "facialHair": "barba_curta",
+        "faceMark": "marca_cicatriz_olho",
+        "hair": "cabelo_espetado",
+        "footwear": "footwear_botas_couro",
+        "bottom": "bottom_calca_aventureiro",
+        "top": "top_casaco_capitao",
+        "outerwear": null,
+        "backGear": null,
+        "headgear": "acc_bandana_pirata",
+        "accessories": null,
+        "weaponFront": "wpn_espada_cutelo",
+        "weaponBack": null
+      },
+      "cores": {
+        "corPeleId": "pele_bronzeada",
+        "corPele": "#e0ac69",
+        "corOlhos": "#0f172a",
+        "corCabelo": "#0f172a",
+        "corTop": "#7f1d1d",
+        "corBottom": "#1e293b",
+        "corFootwear": "#0f172a",
+        "corOuterwear": null,
+        "corCape": null,
+        "corAccessory": "#991b1b",
+        "corEyewear": null,
+        "corMask": null,
+        "corBackpack": null
+      },
+      "acessorios": {
+        "accessory": "acc_bandana_pirata",
+        "eyewear": null,
+        "mask": null,
+        "backpack": null
+      },
+      "equipamentosVisuais": {
+        "arma": "espada_cutelo",
+        "armadura": null,
+        "acessorio": null
+      },
+      "caracteristicasEspeciais": [],
+      "configuracaoAnimacoes": {
+        "sistema": "CharacterDirectionalAnimator",
+        "direcoesSuportadas": [
+          "baixo",
+          "cima",
+          "esquerda",
+          "direita"
+        ],
+        "estados": {
+          "parado": {
+            "disponivel": true,
+            "origemFrames": "procedural_fallback",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 1
+          },
+          "caminhada": {
+            "disponivel": true,
+            "origemFrames": "procedural_fallback",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 3
+          },
+          "corrida": {
+            "disponivel": false,
+            "origemFrames": "fallback_caminhada",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          },
+          "ataque": {
+            "disponivel": false,
+            "origemFrames": "fallback_direcional",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          },
+          "dano": {
+            "disponivel": false,
+            "origemFrames": "fallback_direcional",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          },
+          "morte": {
+            "disponivel": false,
+            "origemFrames": "fallback_rotacao",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          }
+        }
+      },
+      "metadadosCompatibilidade": {
+        "versaoContrato": 2,
+        "imutavel": true,
+        "tags": [
+          "inimigo_especial",
+          "bandido",
+          "east_blue"
+        ],
+        "dependeDeAssetsPlanejados": true
+      }
+    },
+    {
+      "id": "preset_inimigo_soldado_marinha",
+      "nome": "Fuzileiro da Marinha",
+      "categoria": "inimigo_comum",
+      "racaId": "humano",
+      "rigId": "humanoide_padrao",
+      "formatoCorpo": "padrao",
+      "variacaoVisual": "padrao",
+      "pecasPorCamada": {
+        "body": "body_padrao",
+        "head": "head_padrao",
+        "eyes": "olhos_determinados",
+        "expression": "expr_seria",
+        "facialHair": null,
+        "faceMark": null,
+        "hair": "cabelo_curto",
+        "footwear": "footwear_botas_couro",
+        "bottom": "bottom_calca_aventureiro",
+        "top": "top_camisa_pirata",
+        "outerwear": null,
+        "backGear": null,
+        "headgear": "acc_bandana_pirata",
+        "accessories": null,
+        "weaponFront": "wpn_pistola_pederneira",
+        "weaponBack": null
+      },
+      "cores": {
+        "corPeleId": "pele_clara_pessego",
+        "corPele": "#f1c27d",
+        "corOlhos": "#0f172a",
+        "corCabelo": "#0f172a",
+        "corTop": "#f8fafc",
+        "corBottom": "#1d4ed8",
+        "corFootwear": "#0f172a",
+        "corOuterwear": null,
+        "corCape": null,
+        "corAccessory": "#1d4ed8",
+        "corEyewear": null,
+        "corMask": null,
+        "corBackpack": null
+      },
+      "acessorios": {
+        "accessory": "acc_bandana_pirata",
+        "eyewear": null,
+        "mask": null,
+        "backpack": null
+      },
+      "equipamentosVisuais": {
+        "arma": "pistola_pederneira",
+        "armadura": "colete_marinha",
+        "acessorio": null
+      },
+      "caracteristicasEspeciais": [],
+      "configuracaoAnimacoes": {
+        "sistema": "CharacterDirectionalAnimator",
+        "direcoesSuportadas": [
+          "baixo",
+          "cima",
+          "esquerda",
+          "direita"
+        ],
+        "estados": {
+          "parado": {
+            "disponivel": true,
+            "origemFrames": "procedural_fallback",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 1
+          },
+          "caminhada": {
+            "disponivel": true,
+            "origemFrames": "procedural_fallback",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 3
+          },
+          "corrida": {
+            "disponivel": false,
+            "origemFrames": "fallback_caminhada",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          },
+          "ataque": {
+            "disponivel": false,
+            "origemFrames": "fallback_direcional",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          },
+          "dano": {
+            "disponivel": false,
+            "origemFrames": "fallback_direcional",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          },
+          "morte": {
+            "disponivel": false,
+            "origemFrames": "fallback_rotacao",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          }
+        }
+      },
+      "metadadosCompatibilidade": {
+        "versaoContrato": 2,
+        "imutavel": true,
+        "tags": [
+          "inimigo_comum",
+          "marinha",
+          "east_blue"
+        ],
+        "dependeDeAssetsPlanejados": true
+      }
+    },
+    {
+      "id": "preset_inimigo_oficial_marinha",
+      "nome": "Oficial da Marinha",
+      "categoria": "inimigo_especial",
+      "racaId": "humano",
+      "rigId": "humanoide_padrao",
+      "formatoCorpo": "padrao",
+      "variacaoVisual": "padrao",
+      "pecasPorCamada": {
+        "body": "body_padrao",
+        "head": "head_padrao",
+        "eyes": "olhos_determinados",
+        "expression": "expr_seria",
+        "facialHair": null,
+        "faceMark": null,
+        "hair": "cabelo_curto",
+        "footwear": "footwear_botas_couro",
+        "bottom": "bottom_calca_aventureiro",
+        "top": "top_camisa_pirata",
+        "outerwear": null,
+        "backGear": "cape_manto_justica",
+        "headgear": "acc_bandana_pirata",
+        "accessories": null,
+        "weaponFront": "wpn_espada_cutelo",
+        "weaponBack": null
+      },
+      "cores": {
+        "corPeleId": "pele_bronzeada",
+        "corPele": "#e0ac69",
+        "corOlhos": "#0f172a",
+        "corCabelo": "#1e293b",
+        "corTop": "#f8fafc",
+        "corBottom": "#1d4ed8",
+        "corFootwear": "#0f172a",
+        "corOuterwear": null,
+        "corCape": "#f8fafc",
+        "corAccessory": "#1d4ed8",
+        "corEyewear": null,
+        "corMask": null,
+        "corBackpack": null
+      },
+      "acessorios": {
+        "accessory": "acc_bandana_pirata",
+        "eyewear": null,
+        "mask": null,
+        "backpack": null
+      },
+      "equipamentosVisuais": {
+        "arma": "espada_cutelo",
+        "armadura": "colete_marinha",
+        "acessorio": null
+      },
+      "caracteristicasEspeciais": [],
+      "configuracaoAnimacoes": {
+        "sistema": "CharacterDirectionalAnimator",
+        "direcoesSuportadas": [
+          "baixo",
+          "cima",
+          "esquerda",
+          "direita"
+        ],
+        "estados": {
+          "parado": {
+            "disponivel": true,
+            "origemFrames": "procedural_fallback",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 1
+          },
+          "caminhada": {
+            "disponivel": true,
+            "origemFrames": "procedural_fallback",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 3
+          },
+          "corrida": {
+            "disponivel": false,
+            "origemFrames": "fallback_caminhada",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          },
+          "ataque": {
+            "disponivel": false,
+            "origemFrames": "fallback_direcional",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          },
+          "dano": {
+            "disponivel": false,
+            "origemFrames": "fallback_direcional",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          },
+          "morte": {
+            "disponivel": false,
+            "origemFrames": "fallback_rotacao",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          }
+        }
+      },
+      "metadadosCompatibilidade": {
+        "versaoContrato": 2,
+        "imutavel": true,
+        "tags": [
+          "inimigo_especial",
+          "marinha",
+          "east_blue"
+        ],
+        "dependeDeAssetsPlanejados": true
+      }
+    },
+    {
+      "id": "preset_inimigo_pirata_comum",
+      "nome": "Saqueador Pirata",
+      "categoria": "inimigo_comum",
+      "racaId": "humano",
+      "rigId": "humanoide_padrao",
+      "formatoCorpo": "padrao",
+      "variacaoVisual": "padrao",
+      "pecasPorCamada": {
+        "body": "body_padrao",
+        "head": "head_padrao",
+        "eyes": "olhos_determinados",
+        "expression": "expr_feroz",
+        "facialHair": null,
+        "faceMark": null,
+        "hair": "cabelo_curto",
+        "footwear": "footwear_botas_couro",
+        "bottom": "bottom_bermuda_pirata",
+        "top": "top_camisa_pirata",
+        "outerwear": null,
+        "backGear": null,
+        "headgear": "acc_bandana_pirata",
+        "accessories": null,
+        "weaponFront": "wpn_espada_cutelo",
+        "weaponBack": null
+      },
+      "cores": {
+        "corPeleId": "pele_bronzeada",
+        "corPele": "#e0ac69",
+        "corOlhos": "#0f172a",
+        "corCabelo": "#78350f",
+        "corTop": "#dc2626",
+        "corBottom": "#0f172a",
+        "corFootwear": "#451a03",
+        "corOuterwear": null,
+        "corCape": null,
+        "corAccessory": "#991b1b",
+        "corEyewear": null,
+        "corMask": null,
+        "corBackpack": null
+      },
+      "acessorios": {
+        "accessory": "acc_bandana_pirata",
+        "eyewear": null,
+        "mask": null,
+        "backpack": null
+      },
+      "equipamentosVisuais": {
+        "arma": "espada_cutelo",
+        "armadura": null,
+        "acessorio": null
+      },
+      "caracteristicasEspeciais": [],
+      "configuracaoAnimacoes": {
+        "sistema": "CharacterDirectionalAnimator",
+        "direcoesSuportadas": [
+          "baixo",
+          "cima",
+          "esquerda",
+          "direita"
+        ],
+        "estados": {
+          "parado": {
+            "disponivel": true,
+            "origemFrames": "procedural_fallback",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 1
+          },
+          "caminhada": {
+            "disponivel": true,
+            "origemFrames": "procedural_fallback",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 3
+          },
+          "corrida": {
+            "disponivel": false,
+            "origemFrames": "fallback_caminhada",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          },
+          "ataque": {
+            "disponivel": false,
+            "origemFrames": "fallback_direcional",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          },
+          "dano": {
+            "disponivel": false,
+            "origemFrames": "fallback_direcional",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          },
+          "morte": {
+            "disponivel": false,
+            "origemFrames": "fallback_rotacao",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          }
+        }
+      },
+      "metadadosCompatibilidade": {
+        "versaoContrato": 2,
+        "imutavel": true,
+        "tags": [
+          "inimigo_comum",
+          "pirata",
+          "east_blue"
+        ],
+        "dependeDeAssetsPlanejados": true
+      }
+    },
+    {
+      "id": "preset_inimigo_chefe_pirata",
+      "nome": "Contramestre / Capitão Pirata",
+      "categoria": "inimigo_especial",
+      "racaId": "humano",
+      "rigId": "humanoide_padrao",
+      "formatoCorpo": "padrao",
+      "variacaoVisual": "padrao",
+      "pecasPorCamada": {
+        "body": "body_padrao",
+        "head": "head_padrao",
+        "eyes": "olhos_determinados",
+        "expression": "expr_feroz",
+        "facialHair": "bigode_pirata",
+        "faceMark": null,
+        "hair": "cabelo_longo",
+        "footwear": "footwear_botas_couro",
+        "bottom": "bottom_calca_aventureiro",
+        "top": "top_casaco_capitao",
+        "outerwear": "outer_sobretudo_capitao",
+        "backGear": null,
+        "headgear": null,
+        "accessories": "eye_tapa_olho",
+        "weaponFront": "wpn_espada_cutelo",
+        "weaponBack": null
+      },
+      "cores": {
+        "corPeleId": "pele_oliva",
+        "corPele": "#c68642",
+        "corOlhos": "#0f172a",
+        "corCabelo": "#0f172a",
+        "corTop": "#7f1d1d",
+        "corBottom": "#1e293b",
+        "corFootwear": "#0f172a",
+        "corOuterwear": "#7f1d1d",
+        "corCape": null,
+        "corAccessory": "#ffffff",
+        "corEyewear": "#0f172a",
+        "corMask": null,
+        "corBackpack": null
+      },
+      "acessorios": {
+        "accessory": "acc_nenhum",
+        "eyewear": "eye_tapa_olho",
+        "mask": null,
+        "backpack": null
+      },
+      "equipamentosVisuais": {
+        "arma": "espada_cutelo",
+        "armadura": null,
+        "acessorio": null
+      },
+      "caracteristicasEspeciais": [],
+      "configuracaoAnimacoes": {
+        "sistema": "CharacterDirectionalAnimator",
+        "direcoesSuportadas": [
+          "baixo",
+          "cima",
+          "esquerda",
+          "direita"
+        ],
+        "estados": {
+          "parado": {
+            "disponivel": true,
+            "origemFrames": "procedural_fallback",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 1
+          },
+          "caminhada": {
+            "disponivel": true,
+            "origemFrames": "procedural_fallback",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 3
+          },
+          "corrida": {
+            "disponivel": false,
+            "origemFrames": "fallback_caminhada",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          },
+          "ataque": {
+            "disponivel": false,
+            "origemFrames": "fallback_direcional",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          },
+          "dano": {
+            "disponivel": false,
+            "origemFrames": "fallback_direcional",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          },
+          "morte": {
+            "disponivel": false,
+            "origemFrames": "fallback_rotacao",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          }
+        }
+      },
+      "metadadosCompatibilidade": {
+        "versaoContrato": 2,
+        "imutavel": true,
+        "tags": [
+          "inimigo_especial",
+          "pirata",
+          "east_blue"
+        ],
+        "dependeDeAssetsPlanejados": true
+      }
+    },
+    {
+      "id": "preset_chefe_tenente_bren",
+      "nome": "Tenente Bren (Fiscal do Cais)",
+      "categoria": "chefe",
+      "racaId": "humano",
+      "rigId": "humanoide_padrao",
+      "formatoCorpo": "padrao",
+      "variacaoVisual": "padrao",
+      "pecasPorCamada": {
+        "body": "body_padrao",
+        "head": "head_padrao",
+        "eyes": "olhos_determinados",
+        "expression": "expr_seria",
+        "facialHair": null,
+        "faceMark": null,
+        "hair": "cabelo_curto",
+        "footwear": "footwear_botas_couro",
+        "bottom": "bottom_calca_aventureiro",
+        "top": "top_camisa_pirata",
+        "outerwear": null,
+        "backGear": "cape_manto_justica",
+        "headgear": "acc_bandana_pirata",
+        "accessories": null,
+        "weaponFront": "wpn_espada_cutelo",
+        "weaponBack": null
+      },
+      "cores": {
+        "corPeleId": "pele_clara_pessego",
+        "corPele": "#f1c27d",
+        "corOlhos": "#0f172a",
+        "corCabelo": "#334155",
+        "corTop": "#f8fafc",
+        "corBottom": "#1d4ed8",
+        "corFootwear": "#0f172a",
+        "corOuterwear": null,
+        "corCape": "#f8fafc",
+        "corAccessory": "#1d4ed8",
+        "corEyewear": null,
+        "corMask": null,
+        "corBackpack": null
+      },
+      "acessorios": {
+        "accessory": "acc_bandana_pirata",
+        "eyewear": null,
+        "mask": null,
+        "backpack": null
+      },
+      "equipamentosVisuais": {
+        "arma": "espada_cutelo",
+        "armadura": "colete_marinha",
+        "acessorio": null
+      },
+      "caracteristicasEspeciais": [
+        "mini_chefe_foosha"
+      ],
+      "configuracaoAnimacoes": {
+        "sistema": "CharacterDirectionalAnimator",
+        "direcoesSuportadas": [
+          "baixo",
+          "cima",
+          "esquerda",
+          "direita"
+        ],
+        "estados": {
+          "parado": {
+            "disponivel": true,
+            "origemFrames": "procedural_fallback",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 1
+          },
+          "caminhada": {
+            "disponivel": true,
+            "origemFrames": "procedural_fallback",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 3
+          },
+          "corrida": {
+            "disponivel": false,
+            "origemFrames": "fallback_caminhada",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          },
+          "ataque": {
+            "disponivel": false,
+            "origemFrames": "fallback_direcional",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          },
+          "dano": {
+            "disponivel": false,
+            "origemFrames": "fallback_direcional",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          },
+          "morte": {
+            "disponivel": false,
+            "origemFrames": "fallback_rotacao",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          }
+        }
+      },
+      "metadadosCompatibilidade": {
+        "versaoContrato": 2,
+        "imutavel": true,
+        "tags": [
+          "chefe",
+          "mini_chefe",
+          "foosha_village",
+          "marinha"
+        ],
+        "dependeDeAssetsPlanejados": true
+      }
+    },
+    {
+      "id": "preset_chefe_higuma",
+      "nome": "Higuma (Líder dos Bandidos)",
+      "categoria": "chefe",
+      "racaId": "humano",
+      "rigId": "humanoide_robusto",
+      "formatoCorpo": "robusto",
+      "variacaoVisual": "padrao",
+      "pecasPorCamada": {
+        "body": "body_robusto",
+        "head": "head_robusta",
+        "eyes": "olhos_determinados",
+        "expression": "expr_feroz",
+        "facialHair": "barba_curta",
+        "faceMark": "marca_cicatriz_olho",
+        "hair": "cabelo_espetado",
+        "footwear": "footwear_botas_couro",
+        "bottom": "bottom_calca_aventureiro",
+        "top": "top_casaco_capitao",
+        "outerwear": null,
+        "backGear": null,
+        "headgear": "acc_bandana_pirata",
+        "accessories": null,
+        "weaponFront": "wpn_espada_cutelo",
+        "weaponBack": null
+      },
+      "cores": {
+        "corPeleId": "pele_bronzeada",
+        "corPele": "#e0ac69",
+        "corOlhos": "#0f172a",
+        "corCabelo": "#0f172a",
+        "corTop": "#7f1d1d",
+        "corBottom": "#1e293b",
+        "corFootwear": "#0f172a",
+        "corOuterwear": null,
+        "corCape": null,
+        "corAccessory": "#991b1b",
+        "corEyewear": null,
+        "corMask": null,
+        "corBackpack": null
+      },
+      "acessorios": {
+        "accessory": "acc_bandana_pirata",
+        "eyewear": null,
+        "mask": null,
+        "backpack": null
+      },
+      "equipamentosVisuais": {
+        "arma": "espada_cutelo",
+        "armadura": "sobretudo_capitao",
+        "acessorio": null
+      },
+      "caracteristicasEspeciais": [
+        "mini_chefe_foosha"
+      ],
+      "configuracaoAnimacoes": {
+        "sistema": "CharacterDirectionalAnimator",
+        "direcoesSuportadas": [
+          "baixo",
+          "cima",
+          "esquerda",
+          "direita"
+        ],
+        "estados": {
+          "parado": {
+            "disponivel": true,
+            "origemFrames": "procedural_fallback",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 1
+          },
+          "caminhada": {
+            "disponivel": true,
+            "origemFrames": "procedural_fallback",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 3
+          },
+          "corrida": {
+            "disponivel": false,
+            "origemFrames": "fallback_caminhada",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          },
+          "ataque": {
+            "disponivel": false,
+            "origemFrames": "fallback_direcional",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          },
+          "dano": {
+            "disponivel": false,
+            "origemFrames": "fallback_direcional",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          },
+          "morte": {
+            "disponivel": false,
+            "origemFrames": "fallback_rotacao",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          }
+        }
+      },
+      "metadadosCompatibilidade": {
+        "versaoContrato": 2,
+        "imutavel": true,
+        "tags": [
+          "chefe",
+          "mini_chefe",
+          "foosha_village",
+          "bandido"
+        ],
+        "dependeDeAssetsPlanejados": true
+      }
+    },
+    {
+      "id": "preset_chefe_capitao_garrick",
+      "nome": "Capitão Garrick (Guarnição Dawn)",
+      "categoria": "chefe",
+      "racaId": "humano",
+      "rigId": "humanoide_robusto",
+      "formatoCorpo": "robusto",
+      "variacaoVisual": "padrao",
+      "pecasPorCamada": {
+        "body": "body_robusto",
+        "head": "head_robusta",
+        "eyes": "olhos_determinados",
+        "expression": "expr_seria",
+        "facialHair": "cavanhaque",
+        "faceMark": null,
+        "hair": "cabelo_curto",
+        "footwear": "footwear_botas_couro",
+        "bottom": "bottom_calca_aventureiro",
+        "top": "top_camisa_pirata",
+        "outerwear": "outer_sobretudo_capitao",
+        "backGear": "cape_manto_justica",
+        "headgear": "acc_bandana_pirata",
+        "accessories": null,
+        "weaponFront": "wpn_katana_meito",
+        "weaponBack": null
+      },
+      "cores": {
+        "corPeleId": "pele_bronzeada",
+        "corPele": "#e0ac69",
+        "corOlhos": "#0f172a",
+        "corCabelo": "#1e293b",
+        "corTop": "#f8fafc",
+        "corBottom": "#1d4ed8",
+        "corFootwear": "#0f172a",
+        "corOuterwear": "#f8fafc",
+        "corCape": "#f8fafc",
+        "corAccessory": "#1d4ed8",
+        "corEyewear": null,
+        "corMask": null,
+        "corBackpack": null
+      },
+      "acessorios": {
+        "accessory": "acc_bandana_pirata",
+        "eyewear": null,
+        "mask": null,
+        "backpack": null
+      },
+      "equipamentosVisuais": {
+        "arma": "meito_shigure",
+        "armadura": "colete_marinha",
+        "acessorio": null
+      },
+      "caracteristicasEspeciais": [
+        "chefe_principal_foosha"
+      ],
+      "configuracaoAnimacoes": {
+        "sistema": "CharacterDirectionalAnimator",
+        "direcoesSuportadas": [
+          "baixo",
+          "cima",
+          "esquerda",
+          "direita"
+        ],
+        "estados": {
+          "parado": {
+            "disponivel": true,
+            "origemFrames": "procedural_fallback",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 1
+          },
+          "caminhada": {
+            "disponivel": true,
+            "origemFrames": "procedural_fallback",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 3
+          },
+          "corrida": {
+            "disponivel": false,
+            "origemFrames": "fallback_caminhada",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          },
+          "ataque": {
+            "disponivel": false,
+            "origemFrames": "fallback_direcional",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          },
+          "dano": {
+            "disponivel": false,
+            "origemFrames": "fallback_direcional",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          },
+          "morte": {
+            "disponivel": false,
+            "origemFrames": "fallback_rotacao",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          }
+        }
+      },
+      "metadadosCompatibilidade": {
+        "versaoContrato": 2,
+        "imutavel": true,
+        "tags": [
+          "chefe",
+          "boss",
+          "foosha_village",
+          "marinha"
+        ],
+        "dependeDeAssetsPlanejados": true
+      }
+    },
+    {
+      "id": "preset_chefe_helmeppo",
+      "nome": "Helmeppo (Filho do Comandante)",
+      "categoria": "chefe",
+      "racaId": "humano",
+      "rigId": "humanoide_padrao",
+      "formatoCorpo": "esguio",
+      "variacaoVisual": "padrao",
+      "pecasPorCamada": {
+        "body": "body_esguio",
+        "head": "head_padrao",
+        "eyes": "olhos_determinados",
+        "expression": "expr_feroz",
+        "facialHair": null,
+        "faceMark": null,
+        "hair": "cabelo_espetado",
+        "footwear": "footwear_botas_couro",
+        "bottom": "bottom_calca_aventureiro",
+        "top": "top_casaco_capitao",
+        "outerwear": null,
+        "backGear": null,
+        "headgear": null,
+        "accessories": null,
+        "weaponFront": null,
+        "weaponBack": null
+      },
+      "cores": {
+        "corPeleId": "pele_clara_pessego",
+        "corPele": "#f1c27d",
+        "corOlhos": "#0f172a",
+        "corCabelo": "#facc15",
+        "corTop": "#6b21a8",
+        "corBottom": "#1e293b",
+        "corFootwear": "#0f172a",
+        "corOuterwear": null,
+        "corCape": null,
+        "corAccessory": "#ffffff",
+        "corEyewear": null,
+        "corMask": null,
+        "corBackpack": null
+      },
+      "acessorios": {
+        "accessory": "acc_nenhum",
+        "eyewear": null,
+        "mask": null,
+        "backpack": null
+      },
+      "equipamentosVisuais": {
+        "arma": null,
+        "armadura": null,
+        "acessorio": null
+      },
+      "caracteristicasEspeciais": [
+        "mini_chefe_shells_town"
+      ],
+      "configuracaoAnimacoes": {
+        "sistema": "CharacterDirectionalAnimator",
+        "direcoesSuportadas": [
+          "baixo",
+          "cima",
+          "esquerda",
+          "direita"
+        ],
+        "estados": {
+          "parado": {
+            "disponivel": true,
+            "origemFrames": "procedural_fallback",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 1
+          },
+          "caminhada": {
+            "disponivel": true,
+            "origemFrames": "procedural_fallback",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 3
+          },
+          "corrida": {
+            "disponivel": false,
+            "origemFrames": "fallback_caminhada",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          },
+          "ataque": {
+            "disponivel": false,
+            "origemFrames": "fallback_direcional",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          },
+          "dano": {
+            "disponivel": false,
+            "origemFrames": "fallback_direcional",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          },
+          "morte": {
+            "disponivel": false,
+            "origemFrames": "fallback_rotacao",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          }
+        }
+      },
+      "metadadosCompatibilidade": {
+        "versaoContrato": 2,
+        "imutavel": true,
+        "tags": [
+          "chefe",
+          "mini_chefe",
+          "shells_town",
+          "marinha"
+        ],
+        "dependeDeAssetsPlanejados": true
+      }
+    },
+    {
+      "id": "preset_chefe_sargento_rippa",
+      "nome": "Sargento Rippa",
+      "categoria": "chefe",
+      "racaId": "humano",
+      "rigId": "humanoide_padrao",
+      "formatoCorpo": "padrao",
+      "variacaoVisual": "padrao",
+      "pecasPorCamada": {
+        "body": "body_padrao",
+        "head": "head_padrao",
+        "eyes": "olhos_determinados",
+        "expression": "expr_seria",
+        "facialHair": null,
+        "faceMark": null,
+        "hair": "cabelo_curto",
+        "footwear": "footwear_botas_couro",
+        "bottom": "bottom_calca_aventureiro",
+        "top": "top_camisa_pirata",
+        "outerwear": null,
+        "backGear": null,
+        "headgear": "acc_bandana_pirata",
+        "accessories": null,
+        "weaponFront": "wpn_pistola_pederneira",
+        "weaponBack": null
+      },
+      "cores": {
+        "corPeleId": "pele_bronzeada",
+        "corPele": "#e0ac69",
+        "corOlhos": "#0f172a",
+        "corCabelo": "#0f172a",
+        "corTop": "#f8fafc",
+        "corBottom": "#1d4ed8",
+        "corFootwear": "#0f172a",
+        "corOuterwear": null,
+        "corCape": null,
+        "corAccessory": "#1d4ed8",
+        "corEyewear": null,
+        "corMask": null,
+        "corBackpack": null
+      },
+      "acessorios": {
+        "accessory": "acc_bandana_pirata",
+        "eyewear": null,
+        "mask": null,
+        "backpack": null
+      },
+      "equipamentosVisuais": {
+        "arma": "pistola_pederneira",
+        "armadura": "colete_marinha",
+        "acessorio": null
+      },
+      "caracteristicasEspeciais": [
+        "mini_chefe_shells_town"
+      ],
+      "configuracaoAnimacoes": {
+        "sistema": "CharacterDirectionalAnimator",
+        "direcoesSuportadas": [
+          "baixo",
+          "cima",
+          "esquerda",
+          "direita"
+        ],
+        "estados": {
+          "parado": {
+            "disponivel": true,
+            "origemFrames": "procedural_fallback",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 1
+          },
+          "caminhada": {
+            "disponivel": true,
+            "origemFrames": "procedural_fallback",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 3
+          },
+          "corrida": {
+            "disponivel": false,
+            "origemFrames": "fallback_caminhada",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          },
+          "ataque": {
+            "disponivel": false,
+            "origemFrames": "fallback_direcional",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          },
+          "dano": {
+            "disponivel": false,
+            "origemFrames": "fallback_direcional",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          },
+          "morte": {
+            "disponivel": false,
+            "origemFrames": "fallback_rotacao",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          }
+        }
+      },
+      "metadadosCompatibilidade": {
+        "versaoContrato": 2,
+        "imutavel": true,
+        "tags": [
+          "chefe",
+          "mini_chefe",
+          "shells_town",
+          "marinha"
+        ],
+        "dependeDeAssetsPlanejados": true
+      }
+    },
+    {
+      "id": "preset_chefe_capitao_morgan",
+      "nome": "Capitão Morgan (Mão de Machado)",
+      "categoria": "chefe",
+      "racaId": "humano",
+      "rigId": "humanoide_robusto",
+      "formatoCorpo": "robusto",
+      "variacaoVisual": "padrao",
+      "pecasPorCamada": {
+        "body": "body_robusto",
+        "head": "head_robusta",
+        "eyes": "olhos_determinados",
+        "expression": "expr_feroz",
+        "facialHair": null,
+        "faceMark": null,
+        "hair": "cabelo_curto",
+        "footwear": "footwear_botas_couro",
+        "bottom": "bottom_calca_aventureiro",
+        "top": "top_camisa_pirata",
+        "outerwear": null,
+        "backGear": "cape_manto_justica",
+        "headgear": "acc_bandana_pirata",
+        "accessories": null,
+        "weaponFront": "wpn_bastao_kairoseki",
+        "weaponBack": null
+      },
+      "cores": {
+        "corPeleId": "pele_bronzeada",
+        "corPele": "#e0ac69",
+        "corOlhos": "#0f172a",
+        "corCabelo": "#facc15",
+        "corTop": "#f8fafc",
+        "corBottom": "#1d4ed8",
+        "corFootwear": "#0f172a",
+        "corOuterwear": null,
+        "corCape": "#f8fafc",
+        "corAccessory": "#1d4ed8",
+        "corEyewear": null,
+        "corMask": null,
+        "corBackpack": null
+      },
+      "acessorios": {
+        "accessory": "acc_bandana_pirata",
+        "eyewear": null,
+        "mask": null,
+        "backpack": null
+      },
+      "equipamentosVisuais": {
+        "arma": "bastao_kairoseki",
+        "armadura": "colete_marinha",
+        "acessorio": null
+      },
+      "caracteristicasEspeciais": [
+        "chefe_principal_shells_town",
+        "queixo_metalico"
+      ],
+      "configuracaoAnimacoes": {
+        "sistema": "CharacterDirectionalAnimator",
+        "direcoesSuportadas": [
+          "baixo",
+          "cima",
+          "esquerda",
+          "direita"
+        ],
+        "estados": {
+          "parado": {
+            "disponivel": true,
+            "origemFrames": "procedural_fallback",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 1
+          },
+          "caminhada": {
+            "disponivel": true,
+            "origemFrames": "procedural_fallback",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 3
+          },
+          "corrida": {
+            "disponivel": false,
+            "origemFrames": "fallback_caminhada",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          },
+          "ataque": {
+            "disponivel": false,
+            "origemFrames": "fallback_direcional",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          },
+          "dano": {
+            "disponivel": false,
+            "origemFrames": "fallback_direcional",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          },
+          "morte": {
+            "disponivel": false,
+            "origemFrames": "fallback_rotacao",
+            "direcoes": [
+              "baixo",
+              "cima",
+              "esquerda",
+              "direita"
+            ],
+            "frames": 0
+          }
+        }
+      },
+      "metadadosCompatibilidade": {
+        "versaoContrato": 2,
+        "imutavel": true,
+        "tags": [
+          "chefe",
+          "boss",
+          "shells_town",
+          "marinha"
+        ],
+        "dependeDeAssetsPlanejados": true
+      }
+    }
+  ]
+}

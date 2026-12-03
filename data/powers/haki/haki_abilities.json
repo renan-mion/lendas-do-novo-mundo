@@ -1,0 +1,203 @@
+{
+  "habilidades": [
+    {
+      "id": "kenbun_leitura_presenca",
+      "nome": "Leitura de Presença",
+      "tipo": "ativa",
+      "origem": "haki",
+      "custo_energia": 12,
+      "alcance": 0,
+      "padrao_area": "alvo_unico",
+      "dano_base": 0,
+      "empurrao": 0,
+      "efeito_visual": "transformacao",
+      "paleta_cores": [
+        "#00ffcc",
+        "#7fffd4",
+        "#ffffff"
+      ],
+      "categoriaHaki": "esquiva_previsao",
+      "descricao": "Antecipa o próximo golpe inimigo, garantindo esquiva completa e elevando a precisão.",
+      "requisitos": {
+        "hakiId": "haki_observacao",
+        "nivelDominioMinimo": 1,
+        "nivelMinimo": 2
+      },
+      "interacaoAkumaNoMi": {
+        "compativelComFruta": true,
+        "regra": "Complementa reflexos de usuários de Paramecia/Zoan sem interferir nos poderes da fruta."
+      }
+    },
+    {
+      "id": "kenbun_visao_futura",
+      "nome": "Previsão de Contra-Ataque",
+      "tipo": "ativa",
+      "origem": "haki",
+      "custo_energia": 20,
+      "alcance": 0,
+      "padrao_area": "alvo_unico",
+      "dano_base": 0,
+      "empurrao": 0,
+      "efeito_visual": "transformacao",
+      "paleta_cores": [
+        "#38bdf8",
+        "#00ffcc",
+        "#ffffff"
+      ],
+      "categoriaHaki": "esquiva_previsao",
+      "descricao": "Prevê segundos à frente, concedendo 2 cargas de esquiva garantida e bônus de precisão.",
+      "requisitos": {
+        "hakiId": "haki_observacao",
+        "nivelDominioMinimo": 3,
+        "nivelMinimo": 4
+      },
+      "interacaoAkumaNoMi": {
+        "compativelComFruta": true,
+        "regra": "Permite antecipar trajetórias de projéteis elementais."
+      }
+    },
+    {
+      "id": "buso_revestimento_koka",
+      "nome": "Revestimento Koka",
+      "tipo": "ativa",
+      "origem": "haki",
+      "custo_energia": 15,
+      "alcance": 1,
+      "padrao_area": "alvo_unico",
+      "dano_base": 18,
+      "empurrao": 1,
+      "efeito_visual": "particulas_area",
+      "paleta_cores": [
+        "#1a1a1a",
+        "#4b0082",
+        "#ff0055"
+      ],
+      "categoriaHaki": "armamento_ofensivo",
+      "descricao": "Reveste membros ou armas em armadura espiritual negra, atingindo usuários de Logia e elevando dano e defesa.",
+      "requisitos": {
+        "hakiId": "haki_armamento",
+        "nivelDominioMinimo": 1,
+        "nivelMinimo": 2
+      },
+      "interacaoAkumaNoMi": {
+        "compativelComFruta": true,
+        "anulaLogia": true,
+        "regra": "Permite que golpes físicos ou habilidades corporais de fruta atinjam o corpo real de usuários Logia."
+      }
+    },
+    {
+      "id": "buso_emissao_ryuo",
+      "nome": "Emissão Espiritual (Ryuo)",
+      "tipo": "ativa",
+      "origem": "haki",
+      "custo_energia": 24,
+      "alcance": 2,
+      "padrao_area": "linha",
+      "dano_base": 26,
+      "empurrao": 2,
+      "efeito_visual": "projetil",
+      "paleta_cores": [
+        "#0f172a",
+        "#ec4899",
+        "#f43f5e"
+      ],
+      "categoriaHaki": "armamento_avancado",
+      "descricao": "Projeta o Haki do Armamento para além do corpo, rompendo defesas e atingindo usuários de Logia à curta distância.",
+      "requisitos": {
+        "hakiId": "haki_armamento",
+        "nivelDominioMinimo": 3,
+        "nivelMinimo": 4
+      },
+      "interacaoAkumaNoMi": {
+        "compativelComFruta": true,
+        "anulaLogia": true,
+        "regra": "Projeção de Haki atravessa barreiras elementais de Logia sem contato direto."
+      }
+    },
+    {
+      "id": "haoshoku_pulso_conquistador",
+      "nome": "Pulso do Conquistador",
+      "tipo": "ativa",
+      "origem": "haki",
+      "custo_energia": 35,
+      "alcance": 4,
+      "padrao_area": "ao_redor",
+      "dano_base": 22,
+      "empurrao": 2,
+      "efeito_visual": "particulas_area",
+      "paleta_cores": [
+        "#8b0000",
+        "#000000",
+        "#ff0000"
+      ],
+      "categoriaHaki": "pressao_rei",
+      "descricao": "Libera uma onda de pressão espiritual que nocauteia inimigos mais fracos instantaneamente e intimida combatentes resistentes.",
+      "requisitos": {
+        "hakiId": "haki_rei",
+        "nivelDominioMinimo": 1,
+        "nivelMinimo": 5
+      },
+      "interacaoAkumaNoMi": {
+        "compativelComFruta": true,
+        "regra": "Independência total de Akuma no Mi; efeito baseado puramente na vontade e nível do usuário."
+      }
+    },
+    {
+      "id": "haoshoku_intimidacao_soberana",
+      "nome": "Intimidação Soberana",
+      "tipo": "ativa",
+      "origem": "haki",
+      "custo_energia": 25,
+      "alcance": 5,
+      "padrao_area": "cone",
+      "dano_base": 14,
+      "empurrao": 1,
+      "efeito_visual": "particulas_area",
+      "paleta_cores": [
+        "#7f1d1d",
+        "#dc2626",
+        "#000000"
+      ],
+      "categoriaHaki": "intimidacao_rei",
+      "descricao": "Foca a presença avassaladora em direção frontal, reduzindo ataque/defesa dos inimigos e atordoando os mais fracos.",
+      "requisitos": {
+        "hakiId": "haki_rei",
+        "nivelDominioMinimo": 2,
+        "nivelMinimo": 6
+      },
+      "interacaoAkumaNoMi": {
+        "compativelComFruta": true,
+        "regra": "Pode ser combinada taticamente antes de investidas físicas ou habilidades de fruta."
+      }
+    },
+    {
+      "id": "haoshoku_choque_supremo",
+      "nome": "Choque de Vontade Suprema",
+      "tipo": "ativa",
+      "origem": "haki",
+      "custo_energia": 45,
+      "alcance": 3,
+      "padrao_area": "ao_redor",
+      "dano_base": 36,
+      "empurrao": 3,
+      "efeito_visual": "particulas_area",
+      "paleta_cores": [
+        "#000000",
+        "#ef4444",
+        "#facc15"
+      ],
+      "categoriaHaki": "combate_especial_rei",
+      "descricao": "Concentra o Haki do Rei em um impacto devastador de curto alcance contra chefes e inimigos de elite.",
+      "requisitos": {
+        "hakiId": "haki_rei",
+        "nivelDominioMinimo": 4,
+        "nivelMinimo": 8
+      },
+      "interacaoAkumaNoMi": {
+        "compativelComFruta": true,
+        "anulaLogia": true,
+        "regra": "Quando combinado com Haki do Armamento, amplifica o impacto contra usuários de Akuma no Mi."
+      }
+    }
+  ]
+}

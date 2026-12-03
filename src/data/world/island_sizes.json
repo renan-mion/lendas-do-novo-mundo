@@ -1,0 +1,124 @@
+{
+  "categorias": {
+    "ilhota": {
+      "id": "ilhota",
+      "nome": "Ilhota",
+      "larguraMapa": 120,
+      "alturaMapa": 120,
+      "nivelChefeMin": 1,
+      "nivelChefeMax": 10,
+      "regioesSugeridasMin": 2,
+      "regioesSugeridasMax": 3,
+      "miniChefesMin": 1,
+      "miniChefesMax": 2,
+      "dificuldadeGeral": "iniciante",
+      "multiplicadorAtributos": 1.0,
+      "multiplicadorRecompensas": 1.0,
+      "recompensasBase": {
+        "xp": 150,
+        "berries": 3000,
+        "fama": 25
+      }
+    },
+    "ilha_pequena": {
+      "id": "ilha_pequena",
+      "nome": "Ilha Pequena",
+      "larguraMapa": 160,
+      "alturaMapa": 160,
+      "nivelChefeMin": 11,
+      "nivelChefeMax": 20,
+      "regioesSugeridasMin": 3,
+      "regioesSugeridasMax": 4,
+      "miniChefesMin": 2,
+      "miniChefesMax": 3,
+      "dificuldadeGeral": "moderada",
+      "multiplicadorAtributos": 1.35,
+      "multiplicadorRecompensas": 1.6,
+      "recompensasBase": {
+        "xp": 350,
+        "berries": 8000,
+        "fama": 50
+      }
+    },
+    "ilha_media": {
+      "id": "ilha_media",
+      "nome": "Ilha Média",
+      "larguraMapa": 220,
+      "alturaMapa": 220,
+      "nivelChefeMin": 21,
+      "nivelChefeMax": 35,
+      "regioesSugeridasMin": 4,
+      "regioesSugeridasMax": 6,
+      "miniChefesMin": 3,
+      "miniChefesMax": 4,
+      "dificuldadeGeral": "desafiadora",
+      "multiplicadorAtributos": 1.75,
+      "multiplicadorRecompensas": 2.4,
+      "recompensasBase": {
+        "xp": 700,
+        "berries": 18000,
+        "fama": 95
+      }
+    },
+    "ilha_grande": {
+      "id": "ilha_grande",
+      "nome": "Ilha Grande",
+      "larguraMapa": 280,
+      "alturaMapa": 280,
+      "nivelChefeMin": 36,
+      "nivelChefeMax": 50,
+      "regioesSugeridasMin": 6,
+      "regioesSugeridasMax": 8,
+      "miniChefesMin": 4,
+      "miniChefesMax": 5,
+      "dificuldadeGeral": "alta",
+      "multiplicadorAtributos": 2.2,
+      "multiplicadorRecompensas": 3.5,
+      "recompensasBase": {
+        "xp": 1400,
+        "berries": 40000,
+        "fama": 160
+      }
+    },
+    "ilha_colossal": {
+      "id": "ilha_colossal",
+      "nome": "Ilha Colossal",
+      "larguraMapa": 340,
+      "alturaMapa": 340,
+      "nivelChefeMin": 51,
+      "nivelChefeMax": 65,
+      "regioesSugeridasMin": 7,
+      "regioesSugeridasMax": 10,
+      "miniChefesMin": 5,
+      "miniChefesMax": 6,
+      "dificuldadeGeral": "extrema",
+      "multiplicadorAtributos": 2.75,
+      "multiplicadorRecompensas": 5.0,
+      "recompensasBase": {
+        "xp": 2600,
+        "berries": 85000,
+        "fama": 250
+      }
+    },
+    "territorio_lendario": {
+      "id": "territorio_lendario",
+      "nome": "Território Lendário",
+      "larguraMapa": 400,
+      "alturaMapa": 400,
+      "nivelChefeMin": 66,
+      "nivelChefeMax": 80,
+      "regioesSugeridasMin": 8,
+      "regioesSugeridasMax": 12,
+      "miniChefesMin": 6,
+      "miniChefesMax": 8,
+      "dificuldadeGeral": "lendaria",
+      "multiplicadorAtributos": 3.4,
+      "multiplicadorRecompensas": 8.0,
+      "recompensasBase": {
+        "xp": 5000,
+        "berries": 200000,
+        "fama": 400
+      }
+    }
+  }
+}

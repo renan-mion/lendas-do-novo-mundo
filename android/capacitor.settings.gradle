@@ -1,0 +1,6 @@
+// Generated Capacitor Android settings — resolved automatically on `npx cap sync android`
+def capAndroidDir = new File(rootProject.projectDir, '../node_modules/@capacitor/android/capacitor')
+if (capAndroidDir.exists()) {
+    include ':capacitor-android'
+    project(':capacitor-android').projectDir = capAndroidDir
+}

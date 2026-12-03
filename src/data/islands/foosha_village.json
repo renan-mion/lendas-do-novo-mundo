@@ -1,0 +1,1617 @@
+{
+  "id": "foosha_village",
+  "nome": "Vila Foosha (Ilha Dawn)",
+  "mar": "east_blue",
+  "bioma": "tropical",
+  "nivel_recomendado": 1,
+  "largura": 120,
+  "altura": 120,
+  "tamanhoTile": 32,
+  "tileset": {
+    "chave": "tileset_tropical_hd",
+    "larguraTile": 32,
+    "alturaTile": 32
+  },
+  "pontosEntrada": {
+    "padrao": {
+      "x": 60,
+      "y": 60
+    },
+    "porto": {
+      "x": 60,
+      "y": 67
+    },
+    "floresta_norte": {
+      "x": 60,
+      "y": 28
+    },
+    "praia_leste": {
+      "x": 96,
+      "y": 60
+    }
+  },
+  "pontosSaida": [
+    {
+      "id": "saida_porto_foosha",
+      "x": 60,
+      "y": 68,
+      "destinoTipo": "oceano",
+      "destinoId": "east_blue",
+      "destinoCoord": {
+        "x": 185,
+        "y": 22
+      },
+      "rotulo": "Zarpar pelo Porto de Vila Foosha"
+    }
+  ],
+  "construcoesMultitile": [
+    {
+      "id": "bld_taverna",
+      "chaveTextura": "edificio_taverna_foosha",
+      "x": 55,
+      "y": 57,
+      "larguraTiles": 2,
+      "alturaTiles": 2,
+      "porta": {
+        "x": 56,
+        "y": 58
+      }
+    },
+    {
+      "id": "bld_dojo",
+      "chaveTextura": "edificio_dojo_foosha",
+      "x": 63,
+      "y": 57,
+      "larguraTiles": 2,
+      "alturaTiles": 2,
+      "porta": {
+        "x": 64,
+        "y": 58
+      }
+    },
+    {
+      "id": "bld_marinha",
+      "chaveTextura": "edificio_base_marinha_foosha",
+      "x": 59,
+      "y": 53,
+      "larguraTiles": 2,
+      "alturaTiles": 2,
+      "porta": {
+        "x": 60,
+        "y": 54
+      }
+    },
+    {
+      "id": "bld_porto",
+      "chaveTextura": "edificio_porto_foosha",
+      "x": 59,
+      "y": 67,
+      "larguraTiles": 2,
+      "alturaTiles": 2,
+      "porta": {
+        "x": 60,
+        "y": 68
+      }
+    },
+    {
+      "id": "bld_loja_casa",
+      "chaveTextura": "edificio_casa_madeira_foosha",
+      "x": 57,
+      "y": 61,
+      "larguraTiles": 2,
+      "alturaTiles": 2,
+      "porta": {
+        "x": 58,
+        "y": 62
+      }
+    },
+    {
+      "id": "bld_casa_oeste",
+      "chaveTextura": "edificio_casa_madeira_foosha",
+      "x": 54,
+      "y": 62,
+      "larguraTiles": 2,
+      "alturaTiles": 2,
+      "porta": {
+        "x": 55,
+        "y": 63
+      }
+    },
+    {
+      "id": "bld_casa_leste",
+      "chaveTextura": "edificio_casa_madeira_foosha",
+      "x": 64,
+      "y": 62,
+      "larguraTiles": 2,
+      "alturaTiles": 2,
+      "porta": {
+        "x": 65,
+        "y": 63
+      }
+    },
+    {
+      "id": "bld_cabana_bosque",
+      "chaveTextura": "edificio_casa_madeira_foosha",
+      "x": 58,
+      "y": 26,
+      "larguraTiles": 2,
+      "alturaTiles": 2,
+      "porta": {
+        "x": 59,
+        "y": 27
+      }
+    },
+    {
+      "id": "bld_hospedaria_porto",
+      "chaveTextura": "edificio_taverna_foosha",
+      "x": 65,
+      "y": 66,
+      "larguraTiles": 2,
+      "alturaTiles": 2,
+      "porta": {
+        "x": 66,
+        "y": 67
+      }
+    }
+  ],
+  "decoracoes": [
+    {
+      "chave": "decor_barril",
+      "x": 54,
+      "y": 58,
+      "solido": true
+    },
+    {
+      "chave": "decor_barril",
+      "x": 57,
+      "y": 58,
+      "solido": true
+    },
+    {
+      "chave": "decor_banco",
+      "x": 57,
+      "y": 59,
+      "solido": false
+    },
+    {
+      "chave": "decor_placa",
+      "x": 59,
+      "y": 59,
+      "solido": true
+    },
+    {
+      "chave": "decor_lanterna",
+      "x": 59,
+      "y": 60,
+      "solido": false,
+      "iluminada": true
+    },
+    {
+      "chave": "decor_lanterna",
+      "x": 61,
+      "y": 60,
+      "solido": false,
+      "iluminada": true
+    },
+    {
+      "chave": "decor_lanterna",
+      "x": 59,
+      "y": 66,
+      "solido": false,
+      "iluminada": true
+    },
+    {
+      "chave": "decor_caixa",
+      "x": 59,
+      "y": 62,
+      "solido": true
+    },
+    {
+      "chave": "decor_vaso",
+      "x": 62,
+      "y": 58,
+      "solido": true
+    },
+    {
+      "chave": "decor_rede_maritima",
+      "x": 58,
+      "y": 67,
+      "solido": false
+    },
+    {
+      "chave": "decor_caixa",
+      "x": 61,
+      "y": 67,
+      "solido": true
+    },
+    {
+      "chave": "decor_barril",
+      "x": 62,
+      "y": 67,
+      "solido": true
+    }
+  ],
+  "pontosInteresse": [
+    {
+      "id": "poi_taverna_partys",
+      "tipo": "taverna",
+      "nome": "Partys Bar (Taverna de Makino)",
+      "x": 56,
+      "y": 58,
+      "interacao": {
+        "tipo": "edificio",
+        "subtipo": "taverna",
+        "atividadeUnicaId": "taverna_rumores",
+        "xpUnico": 30,
+        "custoDescanso": 500,
+        "textoAmbiente": "O bar acolhedor da Makino cheira a carne assada e suco fresco. Viajantes comentam sobre os perigos da Grand Line.",
+        "textoRumor": "Um velho marinheiro comenta: 'Para cruzar para a Grand Line, navegue até a Reverse Mountain no centro dos quatro mares!'"
+      }
+    },
+    {
+      "id": "poi_dojo_foosha",
+      "tipo": "dojo",
+      "nome": "Dojo Espada da Alvorada",
+      "x": 64,
+      "y": 58,
+      "interacao": {
+        "tipo": "edificio",
+        "subtipo": "dojo",
+        "atividadeUnicaId": "dojo_treino",
+        "xpUnico": 45,
+        "custoEnergiaTreino": 15,
+        "recuperacaoMeditacao": 20,
+        "textoAmbiente": "Mestres locais praticam golpes básicos e técnicas de respiração sob a sombra das árvores."
+      }
+    },
+    {
+      "id": "poi_base_marinha",
+      "tipo": "base_marinha",
+      "nome": "Guarnição Costeira da Marinha",
+      "x": 60,
+      "y": 54,
+      "interacao": {
+        "tipo": "edificio",
+        "subtipo": "base_marinha",
+        "encontroPirata": "patrulha_marinha",
+        "encontroMarinheiro": "bando_pirata",
+        "suprimentosOficiais": 35
+      }
+    },
+    {
+      "id": "poi_porto_foosha",
+      "tipo": "porto",
+      "nome": "Cais dos Ventos de Foosha",
+      "x": 60,
+      "y": 68,
+      "interacao": {
+        "tipo": "porto",
+        "subtipo": "porto",
+        "custoSuprimentos": 800,
+        "qtdSuprimentos": 40,
+        "destinoOceano": {
+          "x": 185,
+          "y": 22
+        }
+      }
+    },
+    {
+      "id": "poi_loja_geral",
+      "tipo": "loja",
+      "nome": "Empório Mercantil de Woop Slap",
+      "x": 58,
+      "y": 62,
+      "interacao": {
+        "tipo": "loja",
+        "subtipo": "loja",
+        "itens": [
+          {
+            "id": "carne_assada",
+            "nome": "Pedaço de Carne Suculenta",
+            "preco": 300,
+            "efeito": "hp",
+            "valor": 15,
+            "descricao": "Recupera +15 HP imediatamente."
+          },
+          {
+            "id": "agua_pura",
+            "nome": "Cantil de Água Pura",
+            "preco": 250,
+            "efeito": "energia",
+            "valor": 20,
+            "descricao": "Recupera +20 Energia imediatamente."
+          },
+          {
+            "id": "kit_suprimentos",
+            "nome": "Caixa de Provisões Navais",
+            "preco": 500,
+            "efeito": "suprimentos",
+            "valor": 25,
+            "descricao": "Adiciona +25% de suprimentos ao navio."
+          }
+        ]
+      }
+    },
+    {
+      "id": "poi_caverna_foosha",
+      "tipo": "caverna",
+      "nome": "Gruta da Maré Oculta",
+      "x": 66,
+      "y": 56,
+      "interacao": {
+        "tipo": "caverna",
+        "subtipo": "caverna"
+      }
+    },
+    {
+      "id": "poi_foosha_bau_costa",
+      "tipo": "bau_tesouro",
+      "categoriaPoi": "bau",
+      "regiaoId": "reg_foosha_porto",
+      "nome": "Arca Soterrada da Enseada Sul",
+      "x": 62,
+      "y": 66,
+      "interacao": {
+        "tipo": "bau_tesouro",
+        "subtipo": "bau_tesouro",
+        "recompensaBerries": 600,
+        "recompensaItemId": "carne_assada"
+      }
+    },
+    {
+      "id": "poi_foosha_diario_nautico",
+      "tipo": "documento",
+      "categoriaPoi": "documento",
+      "regiaoId": "reg_foosha_vila",
+      "nome": "Diário Náutico do Cais",
+      "x": 57,
+      "y": 60,
+      "interacao": {
+        "tipo": "documento",
+        "subtipo": "documento",
+        "textoDocumento": "Anotação náutica: 'As correntes da Reverse Mountain convergem no centro dos Quatro Blues.'",
+        "xpLeitura": 25
+      }
+    },
+    {
+      "id": "poi_foosha_passagem_secreta",
+      "tipo": "passagem_secreta",
+      "categoriaPoi": "passagem_secreta",
+      "regiaoId": "reg_foosha_caverna",
+      "nome": "Fenda dos Contrabandistas",
+      "x": 67,
+      "y": 57,
+      "interacao": {
+        "tipo": "passagem_secreta",
+        "subtipo": "passagem_secreta",
+        "recompensaBerries": 400
+      }
+    },
+    {
+      "id": "poi_hospedaria_foosha",
+      "tipo": "hospedaria",
+      "nome": "Estalagem Brisa do Leste",
+      "x": 66,
+      "y": 67,
+      "interacao": {
+        "tipo": "edificio",
+        "subtipo": "taverna",
+        "custoDescanso": 350
+      }
+    },
+    {
+      "id": "poi_mirante_colina_norte",
+      "tipo": "documento",
+      "nome": "Mirante do Monte Colubo",
+      "x": 60,
+      "y": 22,
+      "interacao": {
+        "tipo": "documento",
+        "subtipo": "documento",
+        "textoDocumento": "Do alto do Monte Colubo avista-se todo o arquipélago do East Blue e as rotas de patrulha da Marinha.",
+        "xpLeitura": 50
+      }
+    },
+    {
+      "id": "poi_naufragio_praia_leste",
+      "tipo": "bau_tesouro",
+      "nome": "Cofre do Naufrágio Dourado",
+      "x": 95,
+      "y": 60,
+      "interacao": {
+        "tipo": "bau_tesouro",
+        "subtipo": "bau_tesouro",
+        "recompensaBerries": 1200,
+        "recompensaItemId": "kit_suprimentos"
+      }
+    },
+    {
+      "id": "poi_estaleiro_foosha",
+      "tipo": "estaleiro",
+      "nome": "Estaleiro Quilha de Ouro",
+      "x": 57,
+      "y": 67,
+      "interacao": {
+        "tipo": "estaleiro",
+        "subtipo": "estaleiro"
+      }
+    }
+  ],
+  "npcs": [
+    {
+      "id": "npc_makino",
+      "nome": "Makino",
+      "papel": "Taverneira",
+      "x": 55,
+      "y": 59,
+      "direcao": "baixo",
+      "aparencia": {
+        "corPele": "#f1c27d",
+        "corCabelo": "#15803d",
+        "corRoupa": "#f59e0b",
+        "corCalca": "#78350f",
+        "acessorio": "bandana"
+      },
+      "dialogo": {
+        "saudacao": "Bem-vindo ao Partys Bar! Se precisar descansar ou recuperar suas forças antes de ir ao mar, conte conosco.",
+        "opcoes": [
+          {
+            "rotulo": "Perguntar sobre a ilha",
+            "resposta": "Vila Foosha é tranquila, mas muitos jovens sonham em zarpar pelo Porto ao sul."
+          },
+          {
+            "rotulo": "Descansar no balcão (Grátis: +5 HP)",
+            "acao": "descanso_rapido",
+            "valor": 5
+          }
+        ]
+      }
+    },
+    {
+      "id": "npc_woop_slap",
+      "nome": "Prefeito Woop Slap",
+      "papel": "Prefeito",
+      "x": 61,
+      "y": 61,
+      "direcao": "esquerda",
+      "aparencia": {
+        "corPele": "#f1c27d",
+        "corCabelo": "#e2e8f0",
+        "corRoupa": "#1e3a8a",
+        "corCalca": "#334155",
+        "acessorio": ""
+      },
+      "dialogo": {
+        "saudacao": "Hmph! Mais um querendo se aventurar pelos mares perigosos? Tenha juízo e verifique seus suprimentos!",
+        "opcoes": [
+          {
+            "rotulo": "Ouvir conselho do Prefeito",
+            "resposta": "O Dojo fica a Leste, a Taverna a Oeste e o Posto da Marinha ao Norte. Não arrume confusão sem motivo!"
+          }
+        ]
+      }
+    },
+    {
+      "id": "npc_mestre_dojo",
+      "nome": "Mestre Koushi",
+      "papel": "Instrutor de Combate",
+      "x": 63,
+      "y": 59,
+      "direcao": "esquerda",
+      "aparencia": {
+        "corPele": "#e0ac69",
+        "corCabelo": "#0f172a",
+        "corRoupa": "#dc2626",
+        "corCalca": "#0f172a",
+        "acessorio": ""
+      },
+      "dialogo": {
+        "saudacao": "A disciplina molda o corpo e desperta a vontade. Entre no Dojo ao lado quando estiver pronto para treinar.",
+        "opcoes": [
+          {
+            "rotulo": "Pedir dica tática",
+            "resposta": "Em combate, empurrar usuários de Akuma no Mi na água encerra a luta na hora!"
+          }
+        ]
+      }
+    },
+    {
+      "id": "npc_foosha_cacador_bren",
+      "nome": "Caçador Bren",
+      "papel": "Rastreador do Monte Colubo",
+      "x": 58,
+      "y": 28,
+      "direcao": "baixo",
+      "comportamento": "circular_area",
+      "raioPatrulha": 2,
+      "aparencia": {
+        "corPele": "#e0ac69",
+        "corCabelo": "#78350f",
+        "corRoupa": "#15803d",
+        "corCalca": "#451a03",
+        "acessorio": "bandana"
+      },
+      "dialogo": {
+        "saudacao": "As trilhas do Monte Colubo são extensas. Tome cuidado com emboscadas nos arbustos!",
+        "opcoes": [
+          {
+            "rotulo": "Perguntar sobre a floresta",
+            "resposta": "Há um mirante antigo mais ao norte e uma praia isolada a leste."
+          }
+        ]
+      }
+    },
+    {
+      "id": "npc_foosha_estalajadeira_nina",
+      "nome": "Estalajadeira Nina",
+      "papel": "Dona da Hospedaria",
+      "x": 64,
+      "y": 67,
+      "direcao": "direita",
+      "comportamento": "trabalho_posto",
+      "aparencia": {
+        "corPele": "#f1c27d",
+        "corCabelo": "#dc2626",
+        "corRoupa": "#f59e0b",
+        "corCalca": "#1e293b",
+        "acessorio": ""
+      },
+      "dialogo": {
+        "saudacao": "Bem-vindo ao cais sul! Precisa de descanso antes de navegar?",
+        "opcoes": [
+          {
+            "rotulo": "Descansar na varanda (+12 HP)",
+            "acao": "descanso_rapido",
+            "valor": 12
+          }
+        ]
+      }
+    },
+    {
+      "id": "npc_carpinteiro_danton",
+      "nome": "Mestre Danton",
+      "papel": "Vendedor de Barcos & Carpinteiro",
+      "x": 56,
+      "y": 67,
+      "direcao": "direita",
+      "comportamento": "trabalho_posto",
+      "aparencia": {
+        "corPele": "#e0ac69",
+        "corCabelo": "#78350f",
+        "corRoupa": "#b45309",
+        "corCalca": "#1e293b",
+        "acessorio": "bandana"
+      },
+      "dialogo": {
+        "saudacao": "Procurando seu primeiro barco? Aqui no Estaleiro do Porto temos embarcações prontas para zarpar!",
+        "opcoes": [
+          {
+            "rotulo": "⛵ Ver Embarcações à Venda no Estaleiro",
+            "acao": "abrir_estaleiro"
+          }
+        ]
+      }
+    }
+  ],
+  "entradas": [
+    {
+      "id": "ent_foosha_taverna",
+      "mapaOrigem": "foosha_village",
+      "coordOrigem": {
+        "x": 56,
+        "y": 58
+      },
+      "mapaDestino": "foosha_int_taverna",
+      "tipoInterior": "taverna",
+      "nomeDestino": "Partys Bar — Salão Principal",
+      "coordDestino": {
+        "x": 7,
+        "y": 9
+      },
+      "rotulo": "Entrar no Partys Bar",
+      "efeitoTransicao": "fade"
+    },
+    {
+      "id": "ent_foosha_loja",
+      "mapaOrigem": "foosha_village",
+      "coordOrigem": {
+        "x": 58,
+        "y": 62
+      },
+      "mapaDestino": "foosha_int_loja",
+      "tipoInterior": "loja",
+      "nomeDestino": "Empório Mercantil de Woop Slap",
+      "coordDestino": {
+        "x": 6,
+        "y": 7
+      },
+      "rotulo": "Entrar no Empório Mercantil",
+      "efeitoTransicao": "fade"
+    },
+    {
+      "id": "ent_foosha_casa_oeste",
+      "mapaOrigem": "foosha_village",
+      "coordOrigem": {
+        "x": 55,
+        "y": 63
+      },
+      "mapaDestino": "foosha_int_casa_oeste",
+      "tipoInterior": "casa",
+      "nomeDestino": "Casa dos Pescadores da Brisa",
+      "coordDestino": {
+        "x": 5,
+        "y": 6
+      },
+      "rotulo": "Entrar na Casa dos Pescadores",
+      "efeitoTransicao": "fade"
+    },
+    {
+      "id": "ent_foosha_caverna",
+      "mapaOrigem": "foosha_village",
+      "coordOrigem": {
+        "x": 66,
+        "y": 56
+      },
+      "mapaDestino": "foosha_int_caverna",
+      "tipoInterior": "caverna",
+      "nomeDestino": "Gruta da Maré Oculta",
+      "coordDestino": {
+        "x": 8,
+        "y": 11
+      },
+      "rotulo": "Explorar Gruta da Maré Oculta",
+      "efeitoTransicao": "fade"
+    },
+    {
+      "id": "ent_foosha_hospedaria",
+      "mapaOrigem": "foosha_village",
+      "coordOrigem": {
+        "x": 66,
+        "y": 67
+      },
+      "mapaDestino": "foosha_int_hospedaria",
+      "tipoInterior": "hospedaria",
+      "nomeDestino": "Estalagem Brisa do Leste",
+      "coordDestino": {
+        "x": 7,
+        "y": 9
+      },
+      "rotulo": "Entrar na Estalagem Brisa do Leste",
+      "efeitoTransicao": "fade"
+    },
+    {
+      "id": "ent_foosha_cabana_bosque",
+      "mapaOrigem": "foosha_village",
+      "coordOrigem": {
+        "x": 59,
+        "y": 27
+      },
+      "mapaDestino": "foosha_int_cabana_bosque",
+      "tipoInterior": "casa",
+      "nomeDestino": "Refúgio do Rastreador Colubo",
+      "coordDestino": {
+        "x": 6,
+        "y": 8
+      },
+      "rotulo": "Entrar no Refúgio do Rastreador",
+      "efeitoTransicao": "fade"
+    },
+    {
+      "id": "ent_foosha_dojo",
+      "mapaOrigem": "foosha_village",
+      "coordOrigem": {
+        "x": 64,
+        "y": 58
+      },
+      "mapaDestino": "foosha_int_dojo",
+      "tipoInterior": "dojo",
+      "nomeDestino": "Dojo Espada da Alvorada",
+      "coordDestino": {
+        "x": 9,
+        "y": 11
+      },
+      "rotulo": "Entrar no Dojo Espada da Alvorada",
+      "efeitoTransicao": "fade"
+    }
+  ],
+  "categoriaTamanho": "ilhota",
+  "tipoMapa": "canonico",
+  "versaoLayoutVisual": 2,
+  "referenciaVisual": "vila_foosha_canonica",
+  "objetosCenario": [],
+  "visualThemeId": "tropical_foosha",
+  "composicaoVisual": {
+    "temaId": "tropical_foosha",
+    "construcoes": {
+      "bld_loja_casa": {
+        "assetId": "shop_awning_01",
+        "escala": 0.34,
+        "offsetY": 2
+      },
+      "bld_casa_oeste": {
+        "assetId": "house_blue_roof_01",
+        "escala": 0.28,
+        "offsetY": 2
+      },
+      "bld_casa_leste": {
+        "assetId": "house_red_roof_01",
+        "escala": 0.31,
+        "offsetY": 2
+      },
+      "bld_hospedaria_porto": {
+        "assetId": "house_red_roof_01",
+        "escala": 0.31,
+        "offsetY": 2
+      },
+      "bld_cabana_bosque": {
+        "assetId": "house_blue_roof_01",
+        "escala": 0.27,
+        "offsetY": 2
+      }
+    },
+    "decoracoesPorChave": {
+      "decor_barril": [
+        "barrel_wood_01",
+        "barrel_large_01",
+        "barrel_open_01"
+      ],
+      "decor_caixa": [
+        "crate_x_01",
+        "crate_slatted_01",
+        "crate_x_02"
+      ],
+      "decor_banco": [
+        "bench_wood_01",
+        "bench_wood_small_01"
+      ],
+      "decor_placa": [
+        "sign_wood_directional_01"
+      ],
+      "decor_lanterna": [
+        "lamp_post_wood_01",
+        "lamp_post_iron_01",
+        "lamp_post_wood_02"
+      ],
+      "decor_vaso": [
+        "planter_box_flowers_01"
+      ],
+      "decor_rede_maritima": [
+        "life_buoy_01",
+        "anchor_01"
+      ]
+    },
+    "zonasPracaPedra": [
+      {
+        "xMin": 55,
+        "xMax": 65,
+        "yMin": 55,
+        "yMax": 64
+      }
+    ],
+    "elementos": [
+      {
+        "id": "vis_moinho_foosha",
+        "assetId": "windmill_01",
+        "x": 52,
+        "y": 55,
+        "escala": 0.42,
+        "camada": "objetos_altos",
+        "regiao": "vila"
+      },
+      {
+        "id": "vis_moinho_cerca_1",
+        "assetId": "fence_wood_long_01",
+        "x": 50,
+        "y": 56,
+        "escala": 0.26,
+        "camada": "objetos_altos",
+        "regiao": "vila"
+      },
+      {
+        "id": "vis_moinho_feno_1",
+        "assetId": "hay_bale_01",
+        "x": 53,
+        "y": 56,
+        "escala": 0.28,
+        "camada": "objetos_altos",
+        "regiao": "vila"
+      },
+      {
+        "id": "vis_moinho_tabuas",
+        "assetId": "wood_plank_pile_01",
+        "x": 50,
+        "y": 54,
+        "escala": 0.28,
+        "camada": "objetos_baixos",
+        "regiao": "vila"
+      },
+      {
+        "id": "vis_moinho_flores_1",
+        "assetId": "flower_cream_yellow_01",
+        "x": 51,
+        "y": 57,
+        "escala": 0.34,
+        "camada": "detalhes_terreno",
+        "regiao": "vila"
+      },
+      {
+        "id": "vis_moinho_arbusto_1",
+        "assetId": "bush_round_02",
+        "x": 49,
+        "y": 55,
+        "escala": 0.32,
+        "camada": "objetos_baixos",
+        "regiao": "vila"
+      },
+      {
+        "id": "vis_praca_poco",
+        "assetId": "well_stone_red_roof_01",
+        "x": 61,
+        "y": 58,
+        "escala": 0.31,
+        "camada": "objetos_altos",
+        "regiao": "vila"
+      },
+      {
+        "id": "vis_praca_balde_poco",
+        "assetId": "bucket_wood_01",
+        "x": 62,
+        "y": 59,
+        "escala": 0.3,
+        "camada": "objetos_baixos",
+        "regiao": "vila"
+      },
+      {
+        "id": "vis_praca_barraca",
+        "assetId": "cart_market_stall_01",
+        "x": 62,
+        "y": 62,
+        "escala": 0.32,
+        "camada": "objetos_altos",
+        "regiao": "vila"
+      },
+      {
+        "id": "vis_praca_mesa_taverna",
+        "assetId": "table_wood_01",
+        "x": 54,
+        "y": 60,
+        "escala": 0.3,
+        "camada": "objetos_altos",
+        "regiao": "vila"
+      },
+      {
+        "id": "vis_praca_banco_leste",
+        "assetId": "bench_wood_01",
+        "x": 63,
+        "y": 60,
+        "escala": 0.29,
+        "camada": "objetos_altos",
+        "regiao": "vila"
+      },
+      {
+        "id": "vis_praca_banco_sul",
+        "assetId": "bench_wood_small_01",
+        "x": 59,
+        "y": 64,
+        "escala": 0.3,
+        "camada": "objetos_altos",
+        "regiao": "vila"
+      },
+      {
+        "id": "vis_praca_estatua",
+        "assetId": "statue_stone_01",
+        "x": 58,
+        "y": 64,
+        "escala": 0.34,
+        "camada": "objetos_altos",
+        "regiao": "vila"
+      },
+      {
+        "id": "vis_praca_portico_norte",
+        "assetId": "gate_wood_arch_01",
+        "x": 60,
+        "y": 51,
+        "escala": 0.38,
+        "camada": "objetos_altos",
+        "regiao": "vila"
+      },
+      {
+        "id": "vis_praca_portico_leste",
+        "assetId": "gate_wood_arch_01",
+        "x": 69,
+        "y": 60,
+        "escala": 0.36,
+        "camada": "objetos_altos",
+        "regiao": "vila"
+      },
+      {
+        "id": "vis_vila_galpao_oeste",
+        "assetId": "shed_wood_small_01",
+        "x": 51,
+        "y": 61,
+        "escala": 0.34,
+        "camada": "objetos_altos",
+        "regiao": "vila"
+      },
+      {
+        "id": "vis_vila_floreira_1",
+        "assetId": "planter_box_flowers_01",
+        "x": 56,
+        "y": 60,
+        "escala": 0.3,
+        "camada": "objetos_baixos",
+        "regiao": "vila"
+      },
+      {
+        "id": "vis_vila_floreira_2",
+        "assetId": "planter_box_flowers_01",
+        "x": 64,
+        "y": 61,
+        "escala": 0.3,
+        "camada": "objetos_baixos",
+        "regiao": "vila"
+      },
+      {
+        "id": "vis_vila_poste_oeste",
+        "assetId": "lamp_post_wood_02",
+        "x": 53,
+        "y": 59,
+        "escala": 0.34,
+        "camada": "objetos_altos",
+        "regiao": "vila"
+      },
+      {
+        "id": "vis_vila_poste_leste",
+        "assetId": "lamp_post_wood_01",
+        "x": 66,
+        "y": 60,
+        "escala": 0.34,
+        "camada": "objetos_altos",
+        "regiao": "vila"
+      },
+      {
+        "id": "vis_vila_cerca_oeste",
+        "assetId": "fence_wood_long_02",
+        "x": 52,
+        "y": 64,
+        "escala": 0.28,
+        "camada": "objetos_altos",
+        "regiao": "vila"
+      },
+      {
+        "id": "vis_vila_cerca_leste",
+        "assetId": "fence_wood_short_01",
+        "x": 67,
+        "y": 63,
+        "escala": 0.3,
+        "camada": "objetos_altos",
+        "regiao": "vila"
+      },
+      {
+        "id": "vis_vila_barril_taverna",
+        "assetId": "barrel_wood_02",
+        "x": 54,
+        "y": 57,
+        "escala": 0.3,
+        "camada": "objetos_altos",
+        "regiao": "vila"
+      },
+      {
+        "id": "vis_vila_barril_emp",
+        "assetId": "barrel_wood_03",
+        "x": 56,
+        "y": 63,
+        "escala": 0.3,
+        "camada": "objetos_altos",
+        "regiao": "vila"
+      },
+      {
+        "id": "vis_vila_arvore_praca_nw",
+        "assetId": "tree_round_medium_01",
+        "x": 53,
+        "y": 52,
+        "escala": 0.32,
+        "camada": "objetos_altos",
+        "regiao": "vila"
+      },
+      {
+        "id": "vis_vila_arvore_praca_ne",
+        "assetId": "tree_broadleaf_02",
+        "x": 67,
+        "y": 53,
+        "escala": 0.3,
+        "camada": "objetos_altos",
+        "regiao": "vila"
+      },
+      {
+        "id": "vis_vila_arvore_praca_sw",
+        "assetId": "tree_round_small_01",
+        "x": 52,
+        "y": 66,
+        "escala": 0.33,
+        "camada": "objetos_altos",
+        "regiao": "vila"
+      },
+      {
+        "id": "vis_vila_flores_2",
+        "assetId": "flower_pink_cluster_01",
+        "x": 62,
+        "y": 56,
+        "escala": 0.36,
+        "camada": "detalhes_terreno",
+        "regiao": "vila"
+      },
+      {
+        "id": "vis_vila_flores_3",
+        "assetId": "flower_orange_bush_01",
+        "x": 55,
+        "y": 65,
+        "escala": 0.35,
+        "camada": "detalhes_terreno",
+        "regiao": "vila"
+      },
+      {
+        "id": "vis_vila_feno_muro",
+        "assetId": "hay_bale_with_wall_composite_01",
+        "x": 51,
+        "y": 58,
+        "escala": 0.29,
+        "camada": "objetos_altos",
+        "regiao": "vila"
+      },
+      {
+        "id": "vis_marinha_muro_esq",
+        "assetId": "wall_stone_long_01",
+        "x": 57,
+        "y": 53,
+        "escala": 0.26,
+        "camada": "objetos_altos",
+        "regiao": "base_militar"
+      },
+      {
+        "id": "vis_marinha_muro_dir",
+        "assetId": "wall_stone_long_01",
+        "x": 63,
+        "y": 53,
+        "escala": 0.26,
+        "camada": "objetos_altos",
+        "regiao": "base_militar"
+      },
+      {
+        "id": "vis_marinha_poste_1",
+        "assetId": "lamp_post_iron_01",
+        "x": 58,
+        "y": 55,
+        "escala": 0.34,
+        "camada": "objetos_altos",
+        "regiao": "base_militar"
+      },
+      {
+        "id": "vis_marinha_poste_2",
+        "assetId": "lamp_post_iron_01",
+        "x": 62,
+        "y": 55,
+        "escala": 0.34,
+        "camada": "objetos_altos",
+        "regiao": "base_militar"
+      },
+      {
+        "id": "vis_marinha_caixas",
+        "assetId": "crate_slatted_01",
+        "x": 58,
+        "y": 54,
+        "escala": 0.3,
+        "camada": "objetos_altos",
+        "regiao": "base_militar"
+      },
+      {
+        "id": "vis_marinha_barril",
+        "assetId": "barrel_wood_01",
+        "x": 62,
+        "y": 54,
+        "escala": 0.3,
+        "camada": "objetos_altos",
+        "regiao": "base_militar"
+      },
+      {
+        "id": "vis_caverna_rocha_1",
+        "assetId": "rock_large_01",
+        "x": 65,
+        "y": 55,
+        "escala": 0.34,
+        "camada": "objetos_altos",
+        "regiao": "caverna"
+      },
+      {
+        "id": "vis_caverna_rocha_2",
+        "assetId": "rock_large_02",
+        "x": 68,
+        "y": 55,
+        "escala": 0.34,
+        "camada": "objetos_altos",
+        "regiao": "caverna"
+      },
+      {
+        "id": "vis_caverna_rocha_3",
+        "assetId": "rock_medium_mossy_01",
+        "x": 68,
+        "y": 58,
+        "escala": 0.34,
+        "camada": "objetos_altos",
+        "regiao": "caverna"
+      },
+      {
+        "id": "vis_caverna_rocha_4",
+        "assetId": "rock_small_mossy_01",
+        "x": 65,
+        "y": 57,
+        "escala": 0.36,
+        "camada": "objetos_baixos",
+        "regiao": "caverna"
+      },
+      {
+        "id": "vis_caverna_arbusto",
+        "assetId": "bush_dark_round_01",
+        "x": 67,
+        "y": 54,
+        "escala": 0.34,
+        "camada": "objetos_baixos",
+        "regiao": "caverna"
+      },
+      {
+        "id": "vis_caverna_placa",
+        "assetId": "sign_wood_directional_01",
+        "x": 65,
+        "y": 56,
+        "escala": 0.3,
+        "camada": "objetos_altos",
+        "regiao": "caverna"
+      },
+      {
+        "id": "vis_porto_bandeira",
+        "assetId": "flag_pirate_banner_01",
+        "x": 61,
+        "y": 68,
+        "escala": 0.36,
+        "camada": "objetos_altos",
+        "regiao": "porto"
+      },
+      {
+        "id": "vis_porto_ancora",
+        "assetId": "anchor_01",
+        "x": 58,
+        "y": 68,
+        "escala": 0.34,
+        "camada": "objetos_baixos",
+        "regiao": "porto"
+      },
+      {
+        "id": "vis_porto_boia",
+        "assetId": "life_buoy_01",
+        "x": 62,
+        "y": 68,
+        "escala": 0.32,
+        "camada": "objetos_baixos",
+        "regiao": "porto"
+      },
+      {
+        "id": "vis_porto_tabuas",
+        "assetId": "wood_plank_pile_01",
+        "x": 56,
+        "y": 68,
+        "escala": 0.3,
+        "camada": "objetos_baixos",
+        "regiao": "porto"
+      },
+      {
+        "id": "vis_porto_barril_aberto",
+        "assetId": "barrel_open_01",
+        "x": 63,
+        "y": 67,
+        "escala": 0.3,
+        "camada": "objetos_altos",
+        "regiao": "porto"
+      },
+      {
+        "id": "vis_porto_caixa_2",
+        "assetId": "crate_x_02",
+        "x": 63,
+        "y": 68,
+        "escala": 0.3,
+        "camada": "objetos_altos",
+        "regiao": "porto"
+      },
+      {
+        "id": "vis_porto_poste_1",
+        "assetId": "wooden_post_01",
+        "x": 58,
+        "y": 69,
+        "escala": 0.34,
+        "camada": "objetos_altos",
+        "regiao": "porto"
+      },
+      {
+        "id": "vis_porto_poste_2",
+        "assetId": "wooden_post_02",
+        "x": 62,
+        "y": 69,
+        "escala": 0.34,
+        "camada": "objetos_altos",
+        "regiao": "porto"
+      },
+      {
+        "id": "vis_porto_poste_luz",
+        "assetId": "lamp_post_iron_01",
+        "x": 64,
+        "y": 66,
+        "escala": 0.34,
+        "camada": "objetos_altos",
+        "regiao": "porto"
+      },
+      {
+        "id": "vis_cais_doca_sul",
+        "assetId": "dock_wood_01",
+        "x": 60,
+        "y": 110,
+        "escala": 0.44,
+        "camada": "objetos_baixos",
+        "regiao": "porto"
+      },
+      {
+        "id": "vis_cais_barco_atracado",
+        "assetId": "boat_rowboat_01",
+        "x": 64,
+        "y": 111,
+        "escala": 0.38,
+        "camada": "objetos_altos",
+        "regiao": "porto"
+      },
+      {
+        "id": "vis_cais_ancora_sul",
+        "assetId": "anchor_01",
+        "x": 58,
+        "y": 107,
+        "escala": 0.34,
+        "camada": "objetos_baixos",
+        "regiao": "porto"
+      },
+      {
+        "id": "vis_cais_boia_sul",
+        "assetId": "life_buoy_01",
+        "x": 62,
+        "y": 107,
+        "escala": 0.32,
+        "camada": "objetos_baixos",
+        "regiao": "porto"
+      },
+      {
+        "id": "vis_cais_bandeira_sul",
+        "assetId": "flag_pirate_banner_01",
+        "x": 63,
+        "y": 106,
+        "escala": 0.36,
+        "camada": "objetos_altos",
+        "regiao": "porto"
+      },
+      {
+        "id": "vis_cais_barril_sul",
+        "assetId": "barrel_large_01",
+        "x": 59,
+        "y": 106,
+        "escala": 0.32,
+        "camada": "objetos_altos",
+        "regiao": "porto"
+      },
+      {
+        "id": "vis_cais_caixa_sul",
+        "assetId": "crate_x_01",
+        "x": 58,
+        "y": 106,
+        "escala": 0.32,
+        "camada": "objetos_altos",
+        "regiao": "porto"
+      },
+      {
+        "id": "vis_cais_poste_sul_1",
+        "assetId": "wooden_post_03",
+        "x": 57,
+        "y": 108,
+        "escala": 0.34,
+        "camada": "objetos_altos",
+        "regiao": "porto"
+      },
+      {
+        "id": "vis_cais_poste_sul_2",
+        "assetId": "wooden_post_04",
+        "x": 63,
+        "y": 108,
+        "escala": 0.34,
+        "camada": "objetos_altos",
+        "regiao": "porto"
+      },
+      {
+        "id": "vis_cais_lanterna_sul",
+        "assetId": "lamp_post_wood_01",
+        "x": 61,
+        "y": 105,
+        "escala": 0.34,
+        "camada": "objetos_altos",
+        "regiao": "porto"
+      },
+      {
+        "id": "vis_cais_palmeira_esq",
+        "assetId": "palm_tree_01",
+        "x": 54,
+        "y": 105,
+        "escala": 0.34,
+        "camada": "objetos_altos",
+        "regiao": "porto"
+      },
+      {
+        "id": "vis_cais_palmeira_dir",
+        "assetId": "palm_tree_01",
+        "x": 67,
+        "y": 105,
+        "escala": 0.33,
+        "flipX": true,
+        "camada": "objetos_altos",
+        "regiao": "porto"
+      },
+      {
+        "id": "vis_bosque_galpao_cabana",
+        "assetId": "shed_wood_small_01",
+        "x": 55,
+        "y": 27,
+        "escala": 0.32,
+        "camada": "objetos_altos",
+        "regiao": "floresta"
+      },
+      {
+        "id": "vis_bosque_lenha",
+        "assetId": "wood_plank_pile_01",
+        "x": 56,
+        "y": 28,
+        "escala": 0.3,
+        "camada": "objetos_baixos",
+        "regiao": "floresta"
+      },
+      {
+        "id": "vis_bosque_placa_trilha",
+        "assetId": "sign_wood_directional_01",
+        "x": 62,
+        "y": 30,
+        "escala": 0.32,
+        "camada": "objetos_altos",
+        "regiao": "floresta"
+      },
+      {
+        "id": "vis_bosque_banco_mirante",
+        "assetId": "bench_wood_small_01",
+        "x": 59,
+        "y": 22,
+        "escala": 0.3,
+        "camada": "objetos_altos",
+        "regiao": "floresta"
+      },
+      {
+        "id": "vis_bosque_muro_ruina",
+        "assetId": "wall_stone_block_01",
+        "x": 62,
+        "y": 22,
+        "escala": 0.28,
+        "camada": "objetos_altos",
+        "regiao": "floresta"
+      },
+      {
+        "id": "vis_bosque_arvore_1",
+        "assetId": "tree_broadleaf_01",
+        "x": 54,
+        "y": 24,
+        "escala": 0.34,
+        "camada": "objetos_altos",
+        "regiao": "floresta"
+      },
+      {
+        "id": "vis_bosque_arvore_2",
+        "assetId": "tree_broadleaf_02",
+        "x": 64,
+        "y": 25,
+        "escala": 0.33,
+        "flipX": true,
+        "camada": "objetos_altos",
+        "regiao": "floresta"
+      },
+      {
+        "id": "vis_bosque_arvore_3",
+        "assetId": "tree_broadleaf_03",
+        "x": 55,
+        "y": 32,
+        "escala": 0.32,
+        "camada": "objetos_altos",
+        "regiao": "floresta"
+      },
+      {
+        "id": "vis_bosque_arvore_4",
+        "assetId": "tree_round_medium_01",
+        "x": 65,
+        "y": 32,
+        "escala": 0.33,
+        "camada": "objetos_altos",
+        "regiao": "floresta"
+      },
+      {
+        "id": "vis_bosque_arvore_5",
+        "assetId": "tree_dead_01",
+        "x": 67,
+        "y": 27,
+        "escala": 0.32,
+        "camada": "objetos_altos",
+        "regiao": "floresta"
+      },
+      {
+        "id": "vis_bosque_rocha_musgo",
+        "assetId": "rock_with_bush_01",
+        "x": 63,
+        "y": 27,
+        "escala": 0.34,
+        "camada": "objetos_altos",
+        "regiao": "floresta"
+      },
+      {
+        "id": "vis_bosque_arbusto_1",
+        "assetId": "bush_leafy_large_01",
+        "x": 57,
+        "y": 30,
+        "escala": 0.34,
+        "camada": "objetos_baixos",
+        "regiao": "floresta"
+      },
+      {
+        "id": "vis_bosque_arbusto_2",
+        "assetId": "bush_large_01",
+        "x": 63,
+        "y": 29,
+        "escala": 0.32,
+        "camada": "objetos_baixos",
+        "regiao": "floresta"
+      },
+      {
+        "id": "vis_bosque_arbusto_3",
+        "assetId": "bush_wide_01",
+        "x": 56,
+        "y": 25,
+        "escala": 0.32,
+        "camada": "objetos_baixos",
+        "regiao": "floresta"
+      },
+      {
+        "id": "vis_bosque_flores_1",
+        "assetId": "flower_red_01",
+        "x": 62,
+        "y": 28,
+        "escala": 0.36,
+        "camada": "detalhes_terreno",
+        "regiao": "floresta"
+      },
+      {
+        "id": "vis_praia_palmeira_1",
+        "assetId": "palm_tree_01",
+        "x": 98,
+        "y": 56,
+        "escala": 0.35,
+        "camada": "objetos_altos",
+        "regiao": "praia"
+      },
+      {
+        "id": "vis_praia_palmeira_2",
+        "assetId": "palm_tree_01",
+        "x": 100,
+        "y": 64,
+        "escala": 0.34,
+        "flipX": true,
+        "camada": "objetos_altos",
+        "regiao": "praia"
+      },
+      {
+        "id": "vis_praia_palmeira_3",
+        "assetId": "palm_tree_01",
+        "x": 93,
+        "y": 55,
+        "escala": 0.32,
+        "camada": "objetos_altos",
+        "regiao": "praia"
+      },
+      {
+        "id": "vis_praia_barco_encalhado",
+        "assetId": "boat_rowboat_01",
+        "x": 106,
+        "y": 61,
+        "escala": 0.34,
+        "flipX": true,
+        "camada": "objetos_altos",
+        "regiao": "praia"
+      },
+      {
+        "id": "vis_praia_ancora",
+        "assetId": "anchor_01",
+        "x": 97,
+        "y": 61,
+        "escala": 0.32,
+        "camada": "objetos_baixos",
+        "regiao": "praia"
+      },
+      {
+        "id": "vis_praia_barril_nauf",
+        "assetId": "barrel_open_01",
+        "x": 94,
+        "y": 61,
+        "escala": 0.3,
+        "camada": "objetos_altos",
+        "regiao": "praia"
+      },
+      {
+        "id": "vis_praia_caixa_nauf",
+        "assetId": "crate_x_01",
+        "x": 96,
+        "y": 59,
+        "escala": 0.3,
+        "camada": "objetos_altos",
+        "regiao": "praia"
+      },
+      {
+        "id": "vis_praia_tabuas_nauf",
+        "assetId": "wood_plank_pile_01",
+        "x": 94,
+        "y": 59,
+        "escala": 0.3,
+        "camada": "objetos_baixos",
+        "regiao": "praia"
+      },
+      {
+        "id": "vis_praia_rocha_1",
+        "assetId": "rock_large_01",
+        "x": 102,
+        "y": 57,
+        "escala": 0.34,
+        "camada": "objetos_altos",
+        "regiao": "praia"
+      },
+      {
+        "id": "vis_praia_rocha_2",
+        "assetId": "rock_small_01",
+        "x": 103,
+        "y": 63,
+        "escala": 0.34,
+        "camada": "objetos_baixos",
+        "regiao": "praia"
+      },
+      {
+        "id": "vis_praia_rocha_3",
+        "assetId": "rock_flat_01",
+        "x": 101,
+        "y": 60,
+        "escala": 0.36,
+        "camada": "detalhes_terreno",
+        "regiao": "praia"
+      },
+      {
+        "id": "vis_praia_planta_1",
+        "assetId": "plant_tall_grass_01",
+        "x": 96,
+        "y": 57,
+        "escala": 0.34,
+        "camada": "objetos_baixos",
+        "regiao": "praia"
+      },
+      {
+        "id": "vis_praia_planta_2",
+        "assetId": "grass_tall_02",
+        "x": 97,
+        "y": 64,
+        "escala": 0.34,
+        "camada": "objetos_baixos",
+        "regiao": "praia"
+      }
+    ]
+  }
+}

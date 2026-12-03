@@ -1,0 +1,966 @@
+{
+  "tiposInteriores": {
+    "taverna": {
+      "id": "int_taverna_partys",
+      "nome": "Partys Bar — Salão Principal",
+      "tipoInterior": "taverna",
+      "bioma": "tropical",
+      "largura": 18,
+      "altura": 14,
+      "pisoTile": 23,
+      "paredeTile": 24,
+      "moveis": [
+        {
+          "tipo": "balcao",
+          "tile": 26,
+          "x": 4,
+          "y": 4,
+          "solido": true
+        },
+        {
+          "tipo": "balcao",
+          "tile": 26,
+          "x": 5,
+          "y": 4,
+          "solido": true
+        },
+        {
+          "tipo": "balcao",
+          "tile": 26,
+          "x": 6,
+          "y": 4,
+          "solido": true
+        },
+        {
+          "tipo": "balcao",
+          "tile": 26,
+          "x": 7,
+          "y": 4,
+          "solido": true
+        },
+        {
+          "tipo": "balcao",
+          "tile": 26,
+          "x": 8,
+          "y": 4,
+          "solido": true
+        },
+        {
+          "tipo": "estante",
+          "tile": 29,
+          "x": 4,
+          "y": 1,
+          "solido": true
+        },
+        {
+          "tipo": "estante",
+          "tile": 29,
+          "x": 6,
+          "y": 1,
+          "solido": true
+        },
+        {
+          "tipo": "estante",
+          "tile": 29,
+          "x": 8,
+          "y": 1,
+          "solido": true
+        },
+        {
+          "tipo": "barril",
+          "tile": 14,
+          "x": 2,
+          "y": 2,
+          "solido": true
+        },
+        {
+          "tipo": "barril",
+          "tile": 14,
+          "x": 2,
+          "y": 3,
+          "solido": true
+        },
+        {
+          "tipo": "barril",
+          "tile": 14,
+          "x": 15,
+          "y": 2,
+          "solido": true
+        },
+        {
+          "tipo": "mesa",
+          "tile": 27,
+          "x": 3,
+          "y": 8,
+          "solido": true
+        },
+        {
+          "tipo": "mesa",
+          "tile": 27,
+          "x": 8,
+          "y": 8,
+          "solido": true
+        },
+        {
+          "tipo": "mesa",
+          "tile": 27,
+          "x": 13,
+          "y": 7,
+          "solido": true
+        },
+        {
+          "tipo": "mesa",
+          "tile": 27,
+          "x": 13,
+          "y": 10,
+          "solido": true
+        },
+        {
+          "tipo": "planta",
+          "tile": 15,
+          "x": 1,
+          "y": 11,
+          "solido": false
+        },
+        {
+          "tipo": "planta",
+          "tile": 15,
+          "x": 16,
+          "y": 11,
+          "solido": false
+        },
+        {
+          "tipo": "bau",
+          "tile": 29,
+          "x": 15,
+          "y": 3,
+          "solido": true
+        }
+      ],
+      "objetosInterativos": [
+        {
+          "id": "obj_balcao_taverna",
+          "nome": "Balcão do Partys Bar",
+          "x": 6,
+          "y": 5,
+          "tipo": "edificio",
+          "subtipo": "taverna",
+          "atividadeUnicaId": "taverna_rumores",
+          "xpUnico": 30,
+          "custoDescanso": 500
+        },
+        {
+          "id": "obj_prateleira_garrafas",
+          "nome": "Prateleira de Bebidas & Especiarias",
+          "x": 5,
+          "y": 2,
+          "tipo": "documento",
+          "subtipo": "documento",
+          "textoDocumento": "Rótulos antigos de rum do West Blue, garrafas de suco tropical e anotações de receitas marinheiras.",
+          "xpLeitura": 15
+        },
+        {
+          "id": "obj_bau_taverna",
+          "nome": "Baú de Reservas da Taverna",
+          "x": 15,
+          "y": 4,
+          "tipo": "bau_tesouro",
+          "recompensaBerries": 450,
+          "recompensaItemId": "carne_assada"
+        }
+      ],
+      "npcs": [
+        {
+          "id": "npc_makino_int",
+          "nome": "Makino",
+          "papel": "Taverneira",
+          "x": 6,
+          "y": 3,
+          "direcao": "baixo",
+          "comportamento": "trabalho_posto",
+          "aparencia": {
+            "corPele": "#f1c27d",
+            "corCabelo": "#15803d",
+            "corRoupa": "#f59e0b",
+            "corCalca": "#78350f",
+            "acessorio": "bandana"
+          },
+          "dialogo": {
+            "saudacao": "Bem-vindo ao Partys Bar! O salão está cheio hoje, fique à vontade.",
+            "opcoes": [
+              {
+                "rotulo": "Descansar no salão (+10 HP)",
+                "acao": "descanso_rapido",
+                "valor": 10
+              }
+            ]
+          }
+        },
+        {
+          "id": "npc_cliente_taverna_1",
+          "nome": "Navegador Bento",
+          "papel": "Cliente Veterano",
+          "x": 3,
+          "y": 7,
+          "direcao": "baixo",
+          "comportamento": "sentado_mesa",
+          "aparencia": {
+            "corPele": "#e0ac69",
+            "corCabelo": "#0f172a",
+            "corRoupa": "#0284c7",
+            "corCalca": "#334155",
+            "acessorio": "bandana"
+          },
+          "dialogo": {
+            "saudacao": "As correntes próximas à Reverse Mountain ficam agitadas nesta época do ano.",
+            "opcoes": [
+              {
+                "rotulo": "Ouvir dicas de navegação",
+                "resposta": "Sempre leve suprimentos extras e ingredientes preparados antes de cruzar os Blues!"
+              }
+            ]
+          }
+        },
+        {
+          "id": "npc_cliente_taverna_2",
+          "nome": "Carpinteira Mira",
+          "papel": "Cliente & Artesã",
+          "x": 8,
+          "y": 7,
+          "direcao": "baixo",
+          "comportamento": "sentado_mesa",
+          "aparencia": {
+            "corPele": "#f1c27d",
+            "corCabelo": "#b45309",
+            "corRoupa": "#dc2626",
+            "corCalca": "#1e293b",
+            "acessorio": ""
+          },
+          "dialogo": {
+            "saudacao": "Um bom navio precisa de madeira reforçada e uma tripulação bem alimentada!",
+            "opcoes": [
+              {
+                "rotulo": "Conversar sobre embarcações",
+                "resposta": "Derrotar patrulhas da Marinha rende placas de aço e pólvora naval para o navio."
+              }
+            ]
+          }
+        },
+        {
+          "id": "npc_garcom_taverna",
+          "nome": "Ajudante Téo",
+          "papel": "Garçom do Salão",
+          "x": 11,
+          "y": 6,
+          "direcao": "esquerda",
+          "comportamento": "circular_area",
+          "raioPatrulha": 2,
+          "aparencia": {
+            "corPele": "#f1c27d",
+            "corCabelo": "#475569",
+            "corRoupa": "#f8fafc",
+            "corCalca": "#0f172a",
+            "acessorio": ""
+          },
+          "dialogo": {
+            "saudacao": "Servindo carne assada e sucos gelados para todas as mesas!",
+            "opcoes": [
+              {
+                "rotulo": "Pedir um copo d'água (+5 HP)",
+                "acao": "descanso_rapido",
+                "valor": 5
+              }
+            ]
+          }
+        }
+      ],
+      "portaSaida": {
+        "x": 9,
+        "y": 12
+      }
+    },
+    "loja": {
+      "id": "int_loja_woop_slap",
+      "nome": "Empório Mercantil do Cais",
+      "tipoInterior": "loja",
+      "bioma": "tropical",
+      "largura": 16,
+      "altura": 13,
+      "pisoTile": 23,
+      "paredeTile": 24,
+      "moveis": [
+        {
+          "tipo": "balcao",
+          "tile": 26,
+          "x": 6,
+          "y": 4,
+          "solido": true
+        },
+        {
+          "tipo": "balcao",
+          "tile": 26,
+          "x": 7,
+          "y": 4,
+          "solido": true
+        },
+        {
+          "tipo": "balcao",
+          "tile": 26,
+          "x": 8,
+          "y": 4,
+          "solido": true
+        },
+        {
+          "tipo": "bau",
+          "tile": 29,
+          "x": 2,
+          "y": 2,
+          "solido": true
+        },
+        {
+          "tipo": "bau",
+          "tile": 29,
+          "x": 3,
+          "y": 2,
+          "solido": true
+        },
+        {
+          "tipo": "bau",
+          "tile": 29,
+          "x": 12,
+          "y": 2,
+          "solido": true
+        },
+        {
+          "tipo": "bau",
+          "tile": 29,
+          "x": 13,
+          "y": 2,
+          "solido": true
+        },
+        {
+          "tipo": "barril",
+          "tile": 14,
+          "x": 2,
+          "y": 7,
+          "solido": true
+        },
+        {
+          "tipo": "barril",
+          "tile": 14,
+          "x": 2,
+          "y": 8,
+          "solido": true
+        },
+        {
+          "tipo": "mesa",
+          "tile": 27,
+          "x": 12,
+          "y": 8,
+          "solido": true
+        },
+        {
+          "tipo": "planta",
+          "tile": 15,
+          "x": 14,
+          "y": 10,
+          "solido": false
+        }
+      ],
+      "objetosInterativos": [
+        {
+          "id": "obj_balcao_loja",
+          "nome": "Balcão de Comércio",
+          "x": 7,
+          "y": 5,
+          "tipo": "loja",
+          "subtipo": "loja",
+          "itens": [
+            {
+              "id": "carne_assada",
+              "nome": "Pedaço de Carne Suculenta",
+              "preco": 300,
+              "efeito": "hp",
+              "valor": 15,
+              "descricao": "Recupera +15 HP."
+            },
+            {
+              "id": "agua_pura",
+              "nome": "Cantil de Água Pura",
+              "preco": 250,
+              "efeito": "energia",
+              "valor": 20,
+              "descricao": "Recupera +20 Energia."
+            },
+            {
+              "id": "ervas_aromaticas",
+              "nome": "Ervas Aromáticas Silvestres",
+              "preco": 75,
+              "descricao": "Tempero essencial para receitas."
+            }
+          ]
+        },
+        {
+          "id": "obj_inventario_estoque",
+          "nome": "Livro de Controle de Carga",
+          "x": 12,
+          "y": 9,
+          "tipo": "documento",
+          "subtipo": "documento",
+          "textoDocumento": "Registro de suprimentos recebidos dos pescadores do East Blue e rotas comerciais.",
+          "xpLeitura": 15
+        }
+      ],
+      "npcs": [
+        {
+          "id": "npc_mercador_int",
+          "nome": "Mercador Goro",
+          "papel": "Boticário & Mercador",
+          "x": 7,
+          "y": 3,
+          "direcao": "baixo",
+          "comportamento": "trabalho_posto",
+          "aparencia": {
+            "corPele": "#e0ac69",
+            "corCabelo": "#475569",
+            "corRoupa": "#065f46",
+            "corCalca": "#1e293b",
+            "acessorio": ""
+          },
+          "dialogo": {
+            "saudacao": "Temos provisões, armas e temperos frescos para sua próxima travessia!",
+            "opcoes": [
+              {
+                "rotulo": "Perguntar sobre mercadorias",
+                "resposta": "Aproxime-se do balcão central para comprar itens."
+              }
+            ]
+          }
+        },
+        {
+          "id": "npc_estoquista_loja",
+          "nome": "Estoquista Léo",
+          "papel": "Organizador de Cargas",
+          "x": 4,
+          "y": 7,
+          "direcao": "esquerda",
+          "comportamento": "circular_area",
+          "raioPatrulha": 2,
+          "aparencia": {
+            "corPele": "#f1c27d",
+            "corCabelo": "#78350f",
+            "corRoupa": "#d97706",
+            "corCalca": "#334155",
+            "acessorio": "bandana"
+          },
+          "dialogo": {
+            "saudacao": "Estou conferindo os barris de pólvora e caixas de mantimentos!",
+            "opcoes": [
+              {
+                "rotulo": "Cumprimentar",
+                "resposta": "Se pescar ou caçar na ilha, pode cozinhar tudo na taverna ou no navio."
+              }
+            ]
+          }
+        }
+      ],
+      "portaSaida": {
+        "x": 8,
+        "y": 11
+      }
+    },
+    "dojo": {
+      "id": "int_dojo_treino",
+      "nome": "Salão do Dojo Espada da Alvorada",
+      "tipoInterior": "dojo",
+      "bioma": "tropical",
+      "largura": 18,
+      "altura": 14,
+      "pisoTile": 23,
+      "paredeTile": 24,
+      "moveis": [
+        {
+          "tipo": "balcao",
+          "tile": 26,
+          "x": 8,
+          "y": 3,
+          "solido": true
+        },
+        {
+          "tipo": "balcao",
+          "tile": 26,
+          "x": 9,
+          "y": 3,
+          "solido": true
+        },
+        {
+          "tipo": "bau",
+          "tile": 29,
+          "x": 2,
+          "y": 2,
+          "solido": true
+        },
+        {
+          "tipo": "bau",
+          "tile": 29,
+          "x": 15,
+          "y": 2,
+          "solido": true
+        },
+        {
+          "tipo": "planta",
+          "tile": 15,
+          "x": 2,
+          "y": 11,
+          "solido": false
+        },
+        {
+          "tipo": "planta",
+          "tile": 15,
+          "x": 15,
+          "y": 11,
+          "solido": false
+        }
+      ],
+      "objetosInterativos": [
+        {
+          "id": "obj_altar_dojo",
+          "nome": "Tatame Central de Treinamento",
+          "x": 8,
+          "y": 4,
+          "tipo": "edificio",
+          "subtipo": "dojo",
+          "atividadeUnicaId": "dojo_treino",
+          "xpUnico": 45,
+          "custoEnergiaTreino": 15,
+          "recuperacaoMeditacao": 20
+        },
+        {
+          "id": "obj_pergaminho_haki",
+          "nome": "Pergaminho dos Três Hakis",
+          "x": 15,
+          "y": 3,
+          "tipo": "documento",
+          "subtipo": "documento",
+          "textoDocumento": "Kenbunshoku aguça a percepção; Busoshoku reveste o espírito como armadura; Haoshoku impõe a vontade do Rei.",
+          "xpLeitura": 25
+        }
+      ],
+      "npcs": [
+        {
+          "id": "npc_mestre_dojo_int",
+          "nome": "Mestre Koushi",
+          "papel": "Mestre de Artes Marciais",
+          "x": 8,
+          "y": 2,
+          "direcao": "baixo",
+          "comportamento": "trabalho_posto",
+          "aparencia": {
+            "corPele": "#f1c27d",
+            "corCabelo": "#f8fafc",
+            "corRoupa": "#f8fafc",
+            "corCalca": "#1e293b",
+            "acessorio": ""
+          },
+          "dialogo": {
+            "saudacao": "Disciplina e foco forjam tanto a lâmina quanto o Haki!",
+            "opcoes": [
+              {
+                "rotulo": "Meditar no tatame (+15 Energia)",
+                "acao": "descanso_rapido",
+                "valor": 15
+              }
+            ]
+          }
+        },
+        {
+          "id": "npc_discipulo_1",
+          "nome": "Discípulo Kenji",
+          "papel": "Praticante de Espada",
+          "x": 5,
+          "y": 7,
+          "direcao": "direita",
+          "comportamento": "circular_area",
+          "raioPatrulha": 2,
+          "aparencia": {
+            "corPele": "#e0ac69",
+            "corCabelo": "#0f172a",
+            "corRoupa": "#334155",
+            "corCalca": "#0f172a",
+            "acessorio": "bandana"
+          },
+          "dialogo": {
+            "saudacao": "Mil cortes por dia até sentir o fluxo do Haki do Armamento!",
+            "opcoes": [
+              {
+                "rotulo": "Observar postura",
+                "resposta": "Mantenha a guarda firme e respire antes de atacar."
+              }
+            ]
+          }
+        },
+        {
+          "id": "npc_discipulo_2",
+          "nome": "Discípula Hana",
+          "papel": "Praticante de Reflexos",
+          "x": 12,
+          "y": 7,
+          "direcao": "esquerda",
+          "comportamento": "circular_area",
+          "raioPatrulha": 2,
+          "aparencia": {
+            "corPele": "#f1c27d",
+            "corCabelo": "#15803d",
+            "corRoupa": "#0284c7",
+            "corCalca": "#1e293b",
+            "acessorio": ""
+          },
+          "dialogo": {
+            "saudacao": "Treino com os olhos vendados para despertar o Haki da Observação.",
+            "opcoes": [
+              {
+                "rotulo": "Perguntar sobre o treino",
+                "resposta": "Converse com o Mestre Koushi no tatame central quando atingir o Nível 2!"
+              }
+            ]
+          }
+        }
+      ],
+      "portaSaida": {
+        "x": 9,
+        "y": 12
+      }
+    },
+    "hospedaria": {
+      "id": "int_hospedaria_brisa",
+      "nome": "Estalagem Brisa do Leste",
+      "tipoInterior": "hospedaria",
+      "bioma": "tropical",
+      "largura": 16,
+      "altura": 13,
+      "pisoTile": 23,
+      "paredeTile": 24,
+      "moveis": [
+        {
+          "tipo": "balcao",
+          "tile": 26,
+          "x": 3,
+          "y": 4,
+          "solido": true
+        },
+        {
+          "tipo": "balcao",
+          "tile": 26,
+          "x": 4,
+          "y": 4,
+          "solido": true
+        },
+        {
+          "tipo": "cama",
+          "tile": 28,
+          "x": 11,
+          "y": 2,
+          "solido": true
+        },
+        {
+          "tipo": "cama",
+          "tile": 28,
+          "x": 13,
+          "y": 2,
+          "solido": true
+        },
+        {
+          "tipo": "cama",
+          "tile": 28,
+          "x": 11,
+          "y": 6,
+          "solido": true
+        },
+        {
+          "tipo": "cama",
+          "tile": 28,
+          "x": 13,
+          "y": 6,
+          "solido": true
+        },
+        {
+          "tipo": "mesa",
+          "tile": 27,
+          "x": 4,
+          "y": 8,
+          "solido": true
+        },
+        {
+          "tipo": "bau",
+          "tile": 29,
+          "x": 2,
+          "y": 2,
+          "solido": true
+        },
+        {
+          "tipo": "planta",
+          "tile": 15,
+          "x": 14,
+          "y": 10,
+          "solido": false
+        }
+      ],
+      "objetosInterativos": [
+        {
+          "id": "obj_recepcao_hospedaria",
+          "nome": "Recepção da Hospedaria",
+          "x": 4,
+          "y": 5,
+          "tipo": "edificio",
+          "subtipo": "taverna",
+          "custoDescanso": 300
+        },
+        {
+          "id": "obj_bau_hospedaria",
+          "nome": "Baú dos Hóspedes",
+          "x": 2,
+          "y": 3,
+          "tipo": "bau_tesouro",
+          "recompensaBerries": 350,
+          "recompensaItemId": "agua_pura"
+        }
+      ],
+      "npcs": [
+        {
+          "id": "npc_recepcionista_hosp",
+          "nome": "Recepcionista Clara",
+          "papel": "Gerente da Hospedaria",
+          "x": 4,
+          "y": 3,
+          "direcao": "baixo",
+          "comportamento": "trabalho_posto",
+          "aparencia": {
+            "corPele": "#f1c27d",
+            "corCabelo": "#f59e0b",
+            "corRoupa": "#ec4899",
+            "corCalca": "#334155",
+            "acessorio": ""
+          },
+          "dialogo": {
+            "saudacao": "Quartos limpos com vista para o porto! Descanse para recuperar suas forças.",
+            "opcoes": [
+              {
+                "rotulo": "Descansar nos quartos (+20 HP)",
+                "acao": "descanso_rapido",
+                "valor": 20
+              }
+            ]
+          }
+        },
+        {
+          "id": "npc_hospede_viajante",
+          "nome": "Cartógrafo Dante",
+          "papel": "Hóspede Explorador",
+          "x": 4,
+          "y": 7,
+          "direcao": "baixo",
+          "comportamento": "sentado_mesa",
+          "aparencia": {
+            "corPele": "#e0ac69",
+            "corCabelo": "#0f172a",
+            "corRoupa": "#1d4ed8",
+            "corCalca": "#451a03",
+            "acessorio": "chapeu_pirata"
+          },
+          "dialogo": {
+            "saudacao": "Estou mapeando toda a extensão da Ilha Dawn — há tesouros na costa leste!",
+            "opcoes": [
+              {
+                "rotulo": "Consultar anotações de mapa",
+                "resposta": "Siga pela estrada leste até a praia dourada para encontrar destroços."
+              }
+            ]
+          }
+        }
+      ],
+      "portaSaida": {
+        "x": 7,
+        "y": 11
+      }
+    },
+    "casa": {
+      "id": "int_casa_aldeao",
+      "nome": "Casa dos Pescadores da Brisa",
+      "tipoInterior": "casa",
+      "bioma": "tropical",
+      "largura": 14,
+      "altura": 11,
+      "pisoTile": 23,
+      "paredeTile": 24,
+      "moveis": [
+        {
+          "tipo": "cama",
+          "tile": 28,
+          "x": 2,
+          "y": 2,
+          "solido": true
+        },
+        {
+          "tipo": "cama",
+          "tile": 28,
+          "x": 4,
+          "y": 2,
+          "solido": true
+        },
+        {
+          "tipo": "mesa",
+          "tile": 27,
+          "x": 8,
+          "y": 5,
+          "solido": true
+        },
+        {
+          "tipo": "balcao",
+          "tile": 26,
+          "x": 10,
+          "y": 2,
+          "solido": true
+        },
+        {
+          "tipo": "bau",
+          "tile": 29,
+          "x": 11,
+          "y": 2,
+          "solido": true
+        },
+        {
+          "tipo": "planta",
+          "tile": 15,
+          "x": 2,
+          "y": 8,
+          "solido": false
+        }
+      ],
+      "objetosInterativos": [
+        {
+          "id": "obj_bau_casa",
+          "nome": "Baú Náutico dos Pescadores",
+          "x": 11,
+          "y": 3,
+          "tipo": "bau_tesouro",
+          "recompensaBerries": 300,
+          "recompensaItemId": "agua_pura"
+        }
+      ],
+      "npcs": [
+        {
+          "id": "npc_morador_casa",
+          "nome": "Pescador Mateus",
+          "papel": "Mestre de Redes",
+          "x": 7,
+          "y": 5,
+          "direcao": "direita",
+          "comportamento": "sentado_mesa",
+          "aparencia": {
+            "corPele": "#f1c27d",
+            "corCabelo": "#78350f",
+            "corRoupa": "#2563eb",
+            "corCalca": "#334155",
+            "acessorio": ""
+          },
+          "dialogo": {
+            "saudacao": "Olá! Poucos viajantes entram para conhecer as casas da vila.",
+            "opcoes": [
+              {
+                "rotulo": "Cumprimentar",
+                "resposta": "Se precisar de provisões, o Armazém fica logo ao lado!"
+              }
+            ]
+          }
+        },
+        {
+          "id": "npc_moradora_casa_2",
+          "nome": "Artesã Helena",
+          "papel": "Moradora",
+          "x": 9,
+          "y": 7,
+          "direcao": "cima",
+          "comportamento": "circular_area",
+          "raioPatrulha": 2,
+          "aparencia": {
+            "corPele": "#f1c27d",
+            "corCabelo": "#92400e",
+            "corRoupa": "#16a34a",
+            "corCalca": "#1e293b",
+            "acessorio": ""
+          },
+          "dialogo": {
+            "saudacao": "Colhemos ervas aromáticas e frutas frescas todas as manhãs!",
+            "opcoes": [
+              {
+                "rotulo": "Aceitar lanche caseiro (+8 HP)",
+                "acao": "descanso_rapido",
+                "valor": 8
+              }
+            ]
+          }
+        }
+      ],
+      "portaSaida": {
+        "x": 6,
+        "y": 9
+      }
+    },
+    "caverna": {
+      "id": "int_caverna_costeira",
+      "nome": "Gruta da Maré Oculta",
+      "tipoInterior": "caverna",
+      "bioma": "vulcanico",
+      "largura": 18,
+      "altura": 15,
+      "pisoTile": 13,
+      "paredeTile": 3,
+      "moveis": [
+        {
+          "tipo": "pedra",
+          "tile": 3,
+          "x": 5,
+          "y": 5,
+          "solido": true
+        },
+        {
+          "tipo": "pedra",
+          "tile": 3,
+          "x": 12,
+          "y": 6,
+          "solido": true
+        },
+        {
+          "tipo": "pedra",
+          "tile": 3,
+          "x": 7,
+          "y": 9,
+          "solido": true
+        },
+        {
+          "tipo": "bau",
+          "tile": 29,
+          "x": 9,
+          "y": 2,
+          "solido": true
+        }
+      ],
+      "objetosInterativos": [
+        {
+          "id": "obj_bau_caverna",
+          "nome": "Arca Esquecida dos Corsários",
+          "x": 9,
+          "y": 3,
+          "tipo": "bau_tesouro",
+          "recompensaBerries": 1500,
+          "recompensaItemId": "amuleto_vontade"
+        }
+      ],
+      "npcs": [],
+      "portaSaida": {
+        "x": 9,
+        "y": 13
+      }
+    }
+  }
+}

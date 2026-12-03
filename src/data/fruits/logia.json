@@ -1,0 +1,464 @@
+[
+  {
+    "id": "mera_mera",
+    "nome": "Mera Mera no Mi (Fruta do Fogo)",
+    "categoria": "Logia",
+    "custo_energia": 25,
+    "alcance": 5,
+    "padrao_area": "cone",
+    "dano_base": 24,
+    "empurrao": 1,
+    "efeito_visual": "particulas_area",
+    "paleta_cores": [
+      "#ff4500",
+      "#ffae00",
+      "#ffffff"
+    ],
+    "descricao": "Permite criar, controlar e transformar-se em chamas devastadoras. Dispara o 'Punho de Fogo' em cone.",
+    "requisitos": {
+      "nivelMinimo": 1,
+      "semOutraFruta": true
+    },
+    "efeitos": {
+      "tipoVisual": "particulas_area",
+      "intangibilidadeElemental": true,
+      "transformacaoZoan": false,
+      "alteraTerreno": false
+    },
+    "dominio": {
+      "nivelAtual": 1,
+      "nivelMaximo": 5,
+      "xpAtual": 0,
+      "xpPorNivel": 100
+    },
+    "despertar": {
+      "desbloqueado": false,
+      "nivelRequerido": 5,
+      "dominioRequerido": 5,
+      "bonusDano": 15,
+      "descricao": "Despertar de Mera Mera no Mi (Fruta do Fogo): amplia alcance e afeta o ambiente ao redor."
+    },
+    "fraquezas": [
+      "agua_profunda",
+      "kairoseki"
+    ],
+    "tecnicas": [
+      {
+        "id": "mera_mera_base",
+        "nome": "Técnica Base: Mera Mera no Mi",
+        "dominioMinimo": 1,
+        "custo_energia": 25,
+        "alcance": 5,
+        "padrao_area": "cone",
+        "dano_base": 24,
+        "empurrao": 1,
+        "efeito_visual": "particulas_area",
+        "paleta_cores": [
+          "#ff4500",
+          "#ffae00",
+          "#ffffff"
+        ]
+      },
+      {
+        "id": "mera_mera_avancada",
+        "nome": "Técnica Avançada: Impacto Logia",
+        "dominioMinimo": 3,
+        "custo_energia": 35,
+        "alcance": 6,
+        "padrao_area": "cone",
+        "dano_base": 34,
+        "empurrao": 2,
+        "efeito_visual": "particulas_area",
+        "paleta_cores": [
+          "#ff4500",
+          "#ffae00",
+          "#ffffff"
+        ]
+      }
+    ],
+    "nomeAlternativo": "Fruta do Fogo",
+    "raridade": "logia",
+    "icone": "icon_fruit_mera_mera",
+    "aparenciaItem": {
+      "corPrimaria": "#ff4500",
+      "corSecundaria": "#ffae00",
+      "padraoEspiral": "logia"
+    },
+    "habilidadesConcedidas": [
+      "mera_mera_base",
+      "mera_mera_avancada"
+    ],
+    "efeitosPassivos": [
+      {
+        "id": "pass_calor_interno",
+        "descricao": "Resistência a frio e +2 dano elemental de fogo",
+        "bonusAtributos": {
+          "forca": 1
+        }
+      }
+    ],
+    "transformacao": null,
+    "valorComercio": 48000,
+    "metodosAquisicao": [
+      "bau_especial",
+      "recompensa_missao",
+      "local_secreto",
+      "evento_especial",
+      "comercio_npc"
+    ],
+    "ilhasDistribuicao": [
+      "alabasta",
+      "water_seven",
+      "thriller_bark",
+      "sabaody",
+      "punk_hazard",
+      "dressrosa",
+      "wano_kingdom"
+    ]
+  },
+  {
+    "id": "hie_hie",
+    "nome": "Hie Hie no Mi (Fruta do Gelo)",
+    "categoria": "Logia",
+    "custo_energia": 25,
+    "alcance": 4,
+    "padrao_area": "ao_redor",
+    "dano_base": 20,
+    "empurrao": 0,
+    "efeito_visual": "terreno",
+    "paleta_cores": [
+      "#00ffff",
+      "#87cefa",
+      "#ffffff"
+    ],
+    "descricao": "Congela instantaneamente o ar e a água ao redor ('Era do Gelo'), transformando pisos adjacentes em gelo.",
+    "requisitos": {
+      "nivelMinimo": 1,
+      "semOutraFruta": true
+    },
+    "efeitos": {
+      "tipoVisual": "terreno",
+      "intangibilidadeElemental": true,
+      "transformacaoZoan": false,
+      "alteraTerreno": true
+    },
+    "dominio": {
+      "nivelAtual": 1,
+      "nivelMaximo": 5,
+      "xpAtual": 0,
+      "xpPorNivel": 100
+    },
+    "despertar": {
+      "desbloqueado": false,
+      "nivelRequerido": 5,
+      "dominioRequerido": 5,
+      "bonusDano": 15,
+      "descricao": "Despertar de Hie Hie no Mi (Fruta do Gelo): amplia alcance e afeta o ambiente ao redor."
+    },
+    "fraquezas": [
+      "agua_profunda",
+      "kairoseki"
+    ],
+    "tecnicas": [
+      {
+        "id": "hie_hie_base",
+        "nome": "Técnica Base: Hie Hie no Mi",
+        "dominioMinimo": 1,
+        "custo_energia": 25,
+        "alcance": 4,
+        "padrao_area": "ao_redor",
+        "dano_base": 20,
+        "empurrao": 0,
+        "efeito_visual": "terreno",
+        "paleta_cores": [
+          "#00ffff",
+          "#87cefa",
+          "#ffffff"
+        ]
+      },
+      {
+        "id": "hie_hie_avancada",
+        "nome": "Técnica Avançada: Impacto Logia",
+        "dominioMinimo": 3,
+        "custo_energia": 35,
+        "alcance": 5,
+        "padrao_area": "ao_redor",
+        "dano_base": 30,
+        "empurrao": 1,
+        "efeito_visual": "terreno",
+        "paleta_cores": [
+          "#00ffff",
+          "#87cefa",
+          "#ffffff"
+        ]
+      }
+    ],
+    "nomeAlternativo": "Fruta do Gelo",
+    "raridade": "logia",
+    "icone": "icon_fruit_hie_hie",
+    "aparenciaItem": {
+      "corPrimaria": "#00ffff",
+      "corSecundaria": "#87cefa",
+      "padraoEspiral": "logia"
+    },
+    "habilidadesConcedidas": [
+      "hie_hie_base",
+      "hie_hie_avancada"
+    ],
+    "efeitosPassivos": [
+      {
+        "id": "pass_frio_glacial",
+        "descricao": "Congela superfícies e concede +1 Defesa",
+        "bonusDefesa": 1
+      }
+    ],
+    "transformacao": null,
+    "valorComercio": 48000,
+    "metodosAquisicao": [
+      "bau_especial",
+      "recompensa_missao",
+      "local_secreto",
+      "evento_especial",
+      "comercio_npc"
+    ],
+    "ilhasDistribuicao": [
+      "alabasta",
+      "water_seven",
+      "thriller_bark",
+      "sabaody",
+      "punk_hazard",
+      "dressrosa",
+      "wano_kingdom"
+    ]
+  },
+  {
+    "id": "goro_goro",
+    "nome": "Goro Goro no Mi (Fruta do Trovão)",
+    "categoria": "Logia",
+    "custo_energia": 30,
+    "alcance": 6,
+    "padrao_area": "linha",
+    "dano_base": 28,
+    "empurrao": 1,
+    "efeito_visual": "projetil",
+    "paleta_cores": [
+      "#00bfff",
+      "#e0ffff",
+      "#ffff00"
+    ],
+    "descricao": "Concede o poder dos relâmpagos. Dispara o 'Julgamento Divino', um feixe elétrico em linha reta.",
+    "requisitos": {
+      "nivelMinimo": 1,
+      "semOutraFruta": true
+    },
+    "efeitos": {
+      "tipoVisual": "projetil",
+      "intangibilidadeElemental": true,
+      "transformacaoZoan": false,
+      "alteraTerreno": false
+    },
+    "dominio": {
+      "nivelAtual": 1,
+      "nivelMaximo": 5,
+      "xpAtual": 0,
+      "xpPorNivel": 100
+    },
+    "despertar": {
+      "desbloqueado": false,
+      "nivelRequerido": 5,
+      "dominioRequerido": 5,
+      "bonusDano": 15,
+      "descricao": "Despertar de Goro Goro no Mi (Fruta do Trovão): amplia alcance e afeta o ambiente ao redor."
+    },
+    "fraquezas": [
+      "agua_profunda",
+      "kairoseki"
+    ],
+    "tecnicas": [
+      {
+        "id": "goro_goro_base",
+        "nome": "Técnica Base: Goro Goro no Mi",
+        "dominioMinimo": 1,
+        "custo_energia": 30,
+        "alcance": 6,
+        "padrao_area": "linha",
+        "dano_base": 28,
+        "empurrao": 1,
+        "efeito_visual": "projetil",
+        "paleta_cores": [
+          "#00bfff",
+          "#e0ffff",
+          "#ffff00"
+        ]
+      },
+      {
+        "id": "goro_goro_avancada",
+        "nome": "Técnica Avançada: Impacto Logia",
+        "dominioMinimo": 3,
+        "custo_energia": 40,
+        "alcance": 7,
+        "padrao_area": "linha",
+        "dano_base": 38,
+        "empurrao": 2,
+        "efeito_visual": "projetil",
+        "paleta_cores": [
+          "#00bfff",
+          "#e0ffff",
+          "#ffff00"
+        ]
+      }
+    ],
+    "nomeAlternativo": "Fruta do Trovão",
+    "raridade": "logia",
+    "icone": "icon_fruit_goro_goro",
+    "aparenciaItem": {
+      "corPrimaria": "#00bfff",
+      "corSecundaria": "#e0ffff",
+      "padraoEspiral": "logia"
+    },
+    "habilidadesConcedidas": [
+      "goro_goro_base",
+      "goro_goro_avancada"
+    ],
+    "efeitosPassivos": [
+      {
+        "id": "pass_impulso_eletrico",
+        "descricao": "Aumenta +1 Movimento tático",
+        "bonusMovimento": 1
+      }
+    ],
+    "transformacao": null,
+    "valorComercio": 48000,
+    "metodosAquisicao": [
+      "bau_especial",
+      "recompensa_missao",
+      "local_secreto",
+      "evento_especial",
+      "comercio_npc"
+    ],
+    "ilhasDistribuicao": [
+      "alabasta",
+      "water_seven",
+      "thriller_bark",
+      "sabaody",
+      "punk_hazard",
+      "dressrosa",
+      "wano_kingdom"
+    ]
+  },
+  {
+    "id": "moku_moku",
+    "nome": "Moku Moku no Mi (Fruta da Fumaça)",
+    "categoria": "Logia",
+    "custo_energia": 20,
+    "alcance": 4,
+    "padrao_area": "ao_redor",
+    "dano_base": 16,
+    "empurrao": 2,
+    "efeito_visual": "terreno",
+    "paleta_cores": [
+      "#d3d3d3",
+      "#a9a9a9",
+      "#ffffff"
+    ],
+    "descricao": "Cria nuvens densas de fumaça ('Névoa Branca') que alteram o terreno ao redor e empurram adversários.",
+    "requisitos": {
+      "nivelMinimo": 1,
+      "semOutraFruta": true
+    },
+    "efeitos": {
+      "tipoVisual": "terreno",
+      "intangibilidadeElemental": true,
+      "transformacaoZoan": false,
+      "alteraTerreno": true
+    },
+    "dominio": {
+      "nivelAtual": 1,
+      "nivelMaximo": 5,
+      "xpAtual": 0,
+      "xpPorNivel": 100
+    },
+    "despertar": {
+      "desbloqueado": false,
+      "nivelRequerido": 5,
+      "dominioRequerido": 5,
+      "bonusDano": 15,
+      "descricao": "Despertar de Moku Moku no Mi (Fruta da Fumaça): amplia alcance e afeta o ambiente ao redor."
+    },
+    "fraquezas": [
+      "agua_profunda",
+      "kairoseki"
+    ],
+    "tecnicas": [
+      {
+        "id": "moku_moku_base",
+        "nome": "Técnica Base: Moku Moku no Mi",
+        "dominioMinimo": 1,
+        "custo_energia": 20,
+        "alcance": 4,
+        "padrao_area": "ao_redor",
+        "dano_base": 16,
+        "empurrao": 2,
+        "efeito_visual": "terreno",
+        "paleta_cores": [
+          "#d3d3d3",
+          "#a9a9a9",
+          "#ffffff"
+        ]
+      },
+      {
+        "id": "moku_moku_avancada",
+        "nome": "Técnica Avançada: Impacto Logia",
+        "dominioMinimo": 3,
+        "custo_energia": 30,
+        "alcance": 5,
+        "padrao_area": "ao_redor",
+        "dano_base": 26,
+        "empurrao": 3,
+        "efeito_visual": "terreno",
+        "paleta_cores": [
+          "#d3d3d3",
+          "#a9a9a9",
+          "#ffffff"
+        ]
+      }
+    ],
+    "nomeAlternativo": "Fruta da Fumaça",
+    "raridade": "logia",
+    "icone": "icon_fruit_moku_moku",
+    "aparenciaItem": {
+      "corPrimaria": "#d3d3d3",
+      "corSecundaria": "#a9a9a9",
+      "padraoEspiral": "logia"
+    },
+    "habilidadesConcedidas": [
+      "moku_moku_base",
+      "moku_moku_avancada"
+    ],
+    "efeitosPassivos": [
+      {
+        "id": "pass_dispersao_fumaca",
+        "descricao": "Aumenta +1 Defesa por dispersão",
+        "bonusDefesa": 1
+      }
+    ],
+    "transformacao": null,
+    "valorComercio": 48000,
+    "metodosAquisicao": [
+      "bau_especial",
+      "recompensa_missao",
+      "local_secreto",
+      "evento_especial",
+      "comercio_npc"
+    ],
+    "ilhasDistribuicao": [
+      "alabasta",
+      "water_seven",
+      "thriller_bark",
+      "sabaody",
+      "punk_hazard",
+      "dressrosa",
+      "wano_kingdom"
+    ]
+  }
+]

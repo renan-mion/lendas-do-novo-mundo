@@ -1,0 +1,3390 @@
+{
+  "versao": 2,
+  "etapa": "24.10.5.14",
+  "descricao": "Biblioteca modular unissex SD (128x128 RGBA) com Camisa de Aventureiro corrigida (walk 2 lateral preservando integralmente a gola traseira elevada e o decote vazado sem recorte indevido da máscara da cabeça).",
+  "unissex": true,
+  "direcoesNativas": [
+    "baixo",
+    "cima",
+    "esquerda"
+  ],
+  "espelhamentoDireita": "flipX",
+  "fallenUnificadoFrente": true,
+  "rigCompativel": "humanoide_sd_hd_128",
+  "ordemCamadas": [
+    "body",
+    "bottom",
+    "footwear",
+    "top"
+  ],
+  "racasCompativeis": [
+    "humano",
+    "homem_peixe",
+    "habitante_do_ceu",
+    "mink",
+    "ciborgue"
+  ],
+  "totalSprites": 80,
+  "assets": [
+    {
+      "id": "clothing_sd_v1_sd_top_adventurer_idle_down_01",
+      "pecaId": "sd_top_adventurer",
+      "nome": "Camisa de Aventureiro",
+      "estilo": "aventureiro",
+      "categoria": "top",
+      "categoriaPasta": "tops",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#d6c5a3",
+      "direcao": "down",
+      "direcaoPt": "baixo",
+      "animacao": "idle",
+      "quadroIndice": 1,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sprites/characters/clothing_sd_v1/tops/sd_top_adventurer/idle/down/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/tops/sd_top_adventurer/idle/down/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 32,
+        "y": 55,
+        "largura": 62,
+        "altura": 33
+      },
+      "espelhamentoPermitido": false,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 1322,
+        "pixelsTransparentes": 15062,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "85991cc57f90e9a17049b0b4c4a5f0a7f52eb57b5743d7723ff124bd024a7bbc"
+    },
+    {
+      "id": "clothing_sd_v1_sd_top_adventurer_walk_down_01",
+      "pecaId": "sd_top_adventurer",
+      "nome": "Camisa de Aventureiro",
+      "estilo": "aventureiro",
+      "categoria": "top",
+      "categoriaPasta": "tops",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#d6c5a3",
+      "direcao": "down",
+      "direcaoPt": "baixo",
+      "animacao": "walk",
+      "quadroIndice": 1,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sprites/characters/clothing_sd_v1/tops/sd_top_adventurer/walk/down/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/tops/sd_top_adventurer/walk/down/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 32,
+        "y": 56,
+        "largura": 57,
+        "altura": 33
+      },
+      "espelhamentoPermitido": false,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 1099,
+        "pixelsTransparentes": 15285,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "940cd8e24b61b0f7c88acacd0fccf856844909d62b3b6cf0b7542d00c320ce05"
+    },
+    {
+      "id": "clothing_sd_v1_sd_top_adventurer_walk_down_02",
+      "pecaId": "sd_top_adventurer",
+      "nome": "Camisa de Aventureiro",
+      "estilo": "aventureiro",
+      "categoria": "top",
+      "categoriaPasta": "tops",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#d6c5a3",
+      "direcao": "down",
+      "direcaoPt": "baixo",
+      "animacao": "walk",
+      "quadroIndice": 2,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sprites/characters/clothing_sd_v1/tops/sd_top_adventurer/walk/down/frame_02.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/tops/sd_top_adventurer/walk/down/frame_02.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 33,
+        "y": 56,
+        "largura": 62,
+        "altura": 33
+      },
+      "espelhamentoPermitido": false,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 1196,
+        "pixelsTransparentes": 15188,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "7613eebab56f920bc2023ac1dd453455fbe0935af8e95908af88d0f1e45018ef"
+    },
+    {
+      "id": "clothing_sd_v1_sd_top_adventurer_fallen_down_01",
+      "pecaId": "sd_top_adventurer",
+      "nome": "Camisa de Aventureiro",
+      "estilo": "aventureiro",
+      "categoria": "top",
+      "categoriaPasta": "tops",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#d6c5a3",
+      "direcao": "down",
+      "direcaoPt": "baixo",
+      "animacao": "fallen",
+      "quadroIndice": 1,
+      "fallenUnificadoFrente": true,
+      "caminho": "assets/sprites/characters/clothing_sd_v1/tops/sd_top_adventurer/fallen/down/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/tops/sd_top_adventurer/fallen/down/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 49,
+        "y": 74,
+        "largura": 35,
+        "altura": 40
+      },
+      "espelhamentoPermitido": false,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 897,
+        "pixelsTransparentes": 15487,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "d9daff80acafbfccf872b7498096738f9f4541d98446970b8cd96140ed9a471d"
+    },
+    {
+      "id": "clothing_sd_v1_sd_top_adventurer_idle_up_01",
+      "pecaId": "sd_top_adventurer",
+      "nome": "Camisa de Aventureiro",
+      "estilo": "aventureiro",
+      "categoria": "top",
+      "categoriaPasta": "tops",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#d6c5a3",
+      "direcao": "up",
+      "direcaoPt": "cima",
+      "animacao": "idle",
+      "quadroIndice": 1,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sprites/characters/clothing_sd_v1/tops/sd_top_adventurer/idle/up/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/tops/sd_top_adventurer/idle/up/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 32,
+        "y": 54,
+        "largura": 63,
+        "altura": 34
+      },
+      "espelhamentoPermitido": false,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 1446,
+        "pixelsTransparentes": 14938,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "06e9f18ae1f3504cdb2c6d3fbbdb43460b3933a7e87f86cf5cee8d282f43b72f"
+    },
+    {
+      "id": "clothing_sd_v1_sd_top_adventurer_walk_up_01",
+      "pecaId": "sd_top_adventurer",
+      "nome": "Camisa de Aventureiro",
+      "estilo": "aventureiro",
+      "categoria": "top",
+      "categoriaPasta": "tops",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#d6c5a3",
+      "direcao": "up",
+      "direcaoPt": "cima",
+      "animacao": "walk",
+      "quadroIndice": 1,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sprites/characters/clothing_sd_v1/tops/sd_top_adventurer/walk/up/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/tops/sd_top_adventurer/walk/up/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 38,
+        "y": 54,
+        "largura": 57,
+        "altura": 34
+      },
+      "espelhamentoPermitido": false,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 1271,
+        "pixelsTransparentes": 15113,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "5605995b60b940faf8088a2cf0c558024dc2891f9963373de22b8bddc4e241e7"
+    },
+    {
+      "id": "clothing_sd_v1_sd_top_adventurer_walk_up_02",
+      "pecaId": "sd_top_adventurer",
+      "nome": "Camisa de Aventureiro",
+      "estilo": "aventureiro",
+      "categoria": "top",
+      "categoriaPasta": "tops",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#d6c5a3",
+      "direcao": "up",
+      "direcaoPt": "cima",
+      "animacao": "walk",
+      "quadroIndice": 2,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sprites/characters/clothing_sd_v1/tops/sd_top_adventurer/walk/up/frame_02.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/tops/sd_top_adventurer/walk/up/frame_02.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 32,
+        "y": 54,
+        "largura": 63,
+        "altura": 34
+      },
+      "espelhamentoPermitido": false,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 1385,
+        "pixelsTransparentes": 14999,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "b835d1de691fc66aa6ccfcb6cd956e6e678d35d1130a9fb43340f8cba0fe7ac0"
+    },
+    {
+      "id": "clothing_sd_v1_sd_top_adventurer_idle_left_01",
+      "pecaId": "sd_top_adventurer",
+      "nome": "Camisa de Aventureiro",
+      "estilo": "aventureiro",
+      "categoria": "top",
+      "categoriaPasta": "tops",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#d6c5a3",
+      "direcao": "left",
+      "direcaoPt": "esquerda",
+      "animacao": "idle",
+      "quadroIndice": 1,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sprites/characters/clothing_sd_v1/tops/sd_top_adventurer/idle/left/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/tops/sd_top_adventurer/idle/left/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 36,
+        "y": 54,
+        "largura": 56,
+        "altura": 33
+      },
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 1101,
+        "pixelsTransparentes": 15283,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "80b6e1c6f3d7ec64e87851e08911e6a56e34b0e9c63697269f09cdc347060ba4"
+    },
+    {
+      "id": "clothing_sd_v1_sd_top_adventurer_walk_left_01",
+      "pecaId": "sd_top_adventurer",
+      "nome": "Camisa de Aventureiro",
+      "estilo": "aventureiro",
+      "categoria": "top",
+      "categoriaPasta": "tops",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#d6c5a3",
+      "direcao": "left",
+      "direcaoPt": "esquerda",
+      "animacao": "walk",
+      "quadroIndice": 1,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sprites/characters/clothing_sd_v1/tops/sd_top_adventurer/walk/left/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/tops/sd_top_adventurer/walk/left/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 40,
+        "y": 56,
+        "largura": 50,
+        "altura": 33
+      },
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 977,
+        "pixelsTransparentes": 15407,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "c0481ee1d36969d51f9472fd2e435d5355108608a75acaf321117070861259aa"
+    },
+    {
+      "id": "clothing_sd_v1_sd_top_adventurer_walk_left_02",
+      "pecaId": "sd_top_adventurer",
+      "nome": "Camisa de Aventureiro",
+      "estilo": "aventureiro",
+      "categoria": "top",
+      "categoriaPasta": "tops",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#d6c5a3",
+      "direcao": "left",
+      "direcaoPt": "esquerda",
+      "animacao": "walk",
+      "quadroIndice": 2,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sprites/characters/clothing_sd_v1/tops/sd_top_adventurer/walk/left/frame_02.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/tops/sd_top_adventurer/walk/left/frame_02.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 50,
+        "y": 57,
+        "largura": 38,
+        "altura": 33
+      },
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 764,
+        "pixelsTransparentes": 15620,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "d0a2a33d4f2f396f21e377bf895cd34cf80b19e28f923ecf4adeb214f433e1e5"
+    },
+    {
+      "id": "clothing_sd_v1_sd_top_pirate_idle_down_01",
+      "pecaId": "sd_top_pirate",
+      "nome": "Camisa Aberta Pirata",
+      "estilo": "pirata",
+      "categoria": "top",
+      "categoriaPasta": "tops",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#b91c1c",
+      "direcao": "down",
+      "direcaoPt": "baixo",
+      "animacao": "idle",
+      "quadroIndice": 1,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sprites/characters/clothing_sd_v1/tops/sd_top_pirate/idle/down/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/tops/sd_top_pirate/idle/down/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 36,
+        "y": 55,
+        "largura": 56,
+        "altura": 32
+      },
+      "espelhamentoPermitido": false,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 939,
+        "pixelsTransparentes": 15445,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "39591749b19a71f6fb7fbb3f727a1e883b113e53ecb2ec0336648c4dec5f4eff"
+    },
+    {
+      "id": "clothing_sd_v1_sd_top_pirate_walk_down_01",
+      "pecaId": "sd_top_pirate",
+      "nome": "Camisa Aberta Pirata",
+      "estilo": "pirata",
+      "categoria": "top",
+      "categoriaPasta": "tops",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#b91c1c",
+      "direcao": "down",
+      "direcaoPt": "baixo",
+      "animacao": "walk",
+      "quadroIndice": 1,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sprites/characters/clothing_sd_v1/tops/sd_top_pirate/walk/down/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/tops/sd_top_pirate/walk/down/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 36,
+        "y": 54,
+        "largura": 55,
+        "altura": 32
+      },
+      "espelhamentoPermitido": false,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 907,
+        "pixelsTransparentes": 15477,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "158ad7b49be89151c08ab1058dce9ad24870786762ff615e20c6b995c8e636b3"
+    },
+    {
+      "id": "clothing_sd_v1_sd_top_pirate_walk_down_02",
+      "pecaId": "sd_top_pirate",
+      "nome": "Camisa Aberta Pirata",
+      "estilo": "pirata",
+      "categoria": "top",
+      "categoriaPasta": "tops",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#b91c1c",
+      "direcao": "down",
+      "direcaoPt": "baixo",
+      "animacao": "walk",
+      "quadroIndice": 2,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sprites/characters/clothing_sd_v1/tops/sd_top_pirate/walk/down/frame_02.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/tops/sd_top_pirate/walk/down/frame_02.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 36,
+        "y": 54,
+        "largura": 55,
+        "altura": 32
+      },
+      "espelhamentoPermitido": false,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 910,
+        "pixelsTransparentes": 15474,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "761b342654ea31ccf633a29e001cca4f685ebc69c258dbeb19a786d353d97999"
+    },
+    {
+      "id": "clothing_sd_v1_sd_top_pirate_fallen_down_01",
+      "pecaId": "sd_top_pirate",
+      "nome": "Camisa Aberta Pirata",
+      "estilo": "pirata",
+      "categoria": "top",
+      "categoriaPasta": "tops",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#b91c1c",
+      "direcao": "down",
+      "direcaoPt": "baixo",
+      "animacao": "fallen",
+      "quadroIndice": 1,
+      "fallenUnificadoFrente": true,
+      "caminho": "assets/sprites/characters/clothing_sd_v1/tops/sd_top_pirate/fallen/down/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/tops/sd_top_pirate/fallen/down/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 50,
+        "y": 75,
+        "largura": 35,
+        "altura": 38
+      },
+      "espelhamentoPermitido": false,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 803,
+        "pixelsTransparentes": 15581,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "f2f9db9b295c545c126604ab0efcc24daeb2e011c88f76aae5e45bcc791491cd"
+    },
+    {
+      "id": "clothing_sd_v1_sd_top_pirate_idle_up_01",
+      "pecaId": "sd_top_pirate",
+      "nome": "Camisa Aberta Pirata",
+      "estilo": "pirata",
+      "categoria": "top",
+      "categoriaPasta": "tops",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#b91c1c",
+      "direcao": "up",
+      "direcaoPt": "cima",
+      "animacao": "idle",
+      "quadroIndice": 1,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sprites/characters/clothing_sd_v1/tops/sd_top_pirate/idle/up/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/tops/sd_top_pirate/idle/up/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 36,
+        "y": 56,
+        "largura": 56,
+        "altura": 32
+      },
+      "espelhamentoPermitido": false,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 1067,
+        "pixelsTransparentes": 15317,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "c08bf877b29b0f5ac49e54aae53d8f769ed1fd7a994971ed4ceb2ea300fc1bcc"
+    },
+    {
+      "id": "clothing_sd_v1_sd_top_pirate_walk_up_01",
+      "pecaId": "sd_top_pirate",
+      "nome": "Camisa Aberta Pirata",
+      "estilo": "pirata",
+      "categoria": "top",
+      "categoriaPasta": "tops",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#b91c1c",
+      "direcao": "up",
+      "direcaoPt": "cima",
+      "animacao": "walk",
+      "quadroIndice": 1,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sprites/characters/clothing_sd_v1/tops/sd_top_pirate/walk/up/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/tops/sd_top_pirate/walk/up/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 36,
+        "y": 56,
+        "largura": 55,
+        "altura": 32
+      },
+      "espelhamentoPermitido": false,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 1056,
+        "pixelsTransparentes": 15328,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "353d7d05ed767baa1ccb5e91999a09045058f8fa3bb16bf77ad07fdb0fffee9b"
+    },
+    {
+      "id": "clothing_sd_v1_sd_top_pirate_walk_up_02",
+      "pecaId": "sd_top_pirate",
+      "nome": "Camisa Aberta Pirata",
+      "estilo": "pirata",
+      "categoria": "top",
+      "categoriaPasta": "tops",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#b91c1c",
+      "direcao": "up",
+      "direcaoPt": "cima",
+      "animacao": "walk",
+      "quadroIndice": 2,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sprites/characters/clothing_sd_v1/tops/sd_top_pirate/walk/up/frame_02.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/tops/sd_top_pirate/walk/up/frame_02.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 36,
+        "y": 56,
+        "largura": 55,
+        "altura": 32
+      },
+      "espelhamentoPermitido": false,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 1052,
+        "pixelsTransparentes": 15332,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "c77350501a5549720ef38205abdb7b2560f454d1a317debf9270a9f155cd0c9b"
+    },
+    {
+      "id": "clothing_sd_v1_sd_top_pirate_idle_left_01",
+      "pecaId": "sd_top_pirate",
+      "nome": "Camisa Aberta Pirata",
+      "estilo": "pirata",
+      "categoria": "top",
+      "categoriaPasta": "tops",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#b91c1c",
+      "direcao": "left",
+      "direcaoPt": "esquerda",
+      "animacao": "idle",
+      "quadroIndice": 1,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sprites/characters/clothing_sd_v1/tops/sd_top_pirate/idle/left/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/tops/sd_top_pirate/idle/left/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 38,
+        "y": 56,
+        "largura": 50,
+        "altura": 31
+      },
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 854,
+        "pixelsTransparentes": 15530,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "434b6e7666435ebb8820b4251f87054a260736457684ce7873f87854bb462c3a"
+    },
+    {
+      "id": "clothing_sd_v1_sd_top_pirate_walk_left_01",
+      "pecaId": "sd_top_pirate",
+      "nome": "Camisa Aberta Pirata",
+      "estilo": "pirata",
+      "categoria": "top",
+      "categoriaPasta": "tops",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#b91c1c",
+      "direcao": "left",
+      "direcaoPt": "esquerda",
+      "animacao": "walk",
+      "quadroIndice": 1,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sprites/characters/clothing_sd_v1/tops/sd_top_pirate/walk/left/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/tops/sd_top_pirate/walk/left/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 38,
+        "y": 57,
+        "largura": 53,
+        "altura": 31
+      },
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 840,
+        "pixelsTransparentes": 15544,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "5e32cd4ca269233bbd9f4078e71c50663d4d61ebdf5ff11b04a132abffecf0f3"
+    },
+    {
+      "id": "clothing_sd_v1_sd_top_pirate_walk_left_02",
+      "pecaId": "sd_top_pirate",
+      "nome": "Camisa Aberta Pirata",
+      "estilo": "pirata",
+      "categoria": "top",
+      "categoriaPasta": "tops",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#b91c1c",
+      "direcao": "left",
+      "direcaoPt": "esquerda",
+      "animacao": "walk",
+      "quadroIndice": 2,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sprites/characters/clothing_sd_v1/tops/sd_top_pirate/walk/left/frame_02.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/tops/sd_top_pirate/walk/left/frame_02.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 53,
+        "y": 56,
+        "largura": 26,
+        "altura": 30
+      },
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 479,
+        "pixelsTransparentes": 15905,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "15e75ad861787ef06e945d22b3bc029ddf51a05b6db494cf7631c7d82dcf93cf"
+    },
+    {
+      "id": "clothing_sd_v1_sd_top_sailor_idle_down_01",
+      "pecaId": "sd_top_sailor",
+      "nome": "Túnica Naval",
+      "estilo": "marinheiro",
+      "categoria": "top",
+      "categoriaPasta": "tops",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#f8fafc",
+      "direcao": "down",
+      "direcaoPt": "baixo",
+      "animacao": "idle",
+      "quadroIndice": 1,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sprites/characters/clothing_sd_v1/tops/sd_top_sailor/idle/down/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/tops/sd_top_sailor/idle/down/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 36,
+        "y": 55,
+        "largura": 56,
+        "altura": 32
+      },
+      "espelhamentoPermitido": false,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 1238,
+        "pixelsTransparentes": 15146,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "8b7c42c78bd0d16d8d5510f6898d664ffec993609530062e75620c484e64a9a3"
+    },
+    {
+      "id": "clothing_sd_v1_sd_top_sailor_walk_down_01",
+      "pecaId": "sd_top_sailor",
+      "nome": "Túnica Naval",
+      "estilo": "marinheiro",
+      "categoria": "top",
+      "categoriaPasta": "tops",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#f8fafc",
+      "direcao": "down",
+      "direcaoPt": "baixo",
+      "animacao": "walk",
+      "quadroIndice": 1,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sprites/characters/clothing_sd_v1/tops/sd_top_sailor/walk/down/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/tops/sd_top_sailor/walk/down/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 36,
+        "y": 54,
+        "largura": 55,
+        "altura": 32
+      },
+      "espelhamentoPermitido": false,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 1223,
+        "pixelsTransparentes": 15161,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "dd5e84f072e837ccc1b4bed4baecb5e23d11f2a1702cd05a971b0e5de3522d22"
+    },
+    {
+      "id": "clothing_sd_v1_sd_top_sailor_walk_down_02",
+      "pecaId": "sd_top_sailor",
+      "nome": "Túnica Naval",
+      "estilo": "marinheiro",
+      "categoria": "top",
+      "categoriaPasta": "tops",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#f8fafc",
+      "direcao": "down",
+      "direcaoPt": "baixo",
+      "animacao": "walk",
+      "quadroIndice": 2,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sprites/characters/clothing_sd_v1/tops/sd_top_sailor/walk/down/frame_02.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/tops/sd_top_sailor/walk/down/frame_02.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 36,
+        "y": 54,
+        "largura": 55,
+        "altura": 32
+      },
+      "espelhamentoPermitido": false,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 1219,
+        "pixelsTransparentes": 15165,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "4a6fb1e7f5d266ac837a27e199b64b32519d396bebe870d7b7128aa52bb47537"
+    },
+    {
+      "id": "clothing_sd_v1_sd_top_sailor_fallen_down_01",
+      "pecaId": "sd_top_sailor",
+      "nome": "Túnica Naval",
+      "estilo": "marinheiro",
+      "categoria": "top",
+      "categoriaPasta": "tops",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#f8fafc",
+      "direcao": "down",
+      "direcaoPt": "baixo",
+      "animacao": "fallen",
+      "quadroIndice": 1,
+      "fallenUnificadoFrente": true,
+      "caminho": "assets/sprites/characters/clothing_sd_v1/tops/sd_top_sailor/fallen/down/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/tops/sd_top_sailor/fallen/down/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 50,
+        "y": 75,
+        "largura": 35,
+        "altura": 38
+      },
+      "espelhamentoPermitido": false,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 1000,
+        "pixelsTransparentes": 15384,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "ea7ab19a0d4272a0ae182d8a8d9533a0593dde82654b42589b16b8e58bcac1db"
+    },
+    {
+      "id": "clothing_sd_v1_sd_top_sailor_idle_up_01",
+      "pecaId": "sd_top_sailor",
+      "nome": "Túnica Naval",
+      "estilo": "marinheiro",
+      "categoria": "top",
+      "categoriaPasta": "tops",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#f8fafc",
+      "direcao": "up",
+      "direcaoPt": "cima",
+      "animacao": "idle",
+      "quadroIndice": 1,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sprites/characters/clothing_sd_v1/tops/sd_top_sailor/idle/up/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/tops/sd_top_sailor/idle/up/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 36,
+        "y": 56,
+        "largura": 56,
+        "altura": 32
+      },
+      "espelhamentoPermitido": false,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 1302,
+        "pixelsTransparentes": 15082,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "2a1327d8e4806e8fcc1a5d9c59f53085df53f4a9568cb89faf3de415681bcb2e"
+    },
+    {
+      "id": "clothing_sd_v1_sd_top_sailor_walk_up_01",
+      "pecaId": "sd_top_sailor",
+      "nome": "Túnica Naval",
+      "estilo": "marinheiro",
+      "categoria": "top",
+      "categoriaPasta": "tops",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#f8fafc",
+      "direcao": "up",
+      "direcaoPt": "cima",
+      "animacao": "walk",
+      "quadroIndice": 1,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sprites/characters/clothing_sd_v1/tops/sd_top_sailor/walk/up/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/tops/sd_top_sailor/walk/up/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 36,
+        "y": 56,
+        "largura": 55,
+        "altura": 32
+      },
+      "espelhamentoPermitido": false,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 1286,
+        "pixelsTransparentes": 15098,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "27eb29253ab30eb86324fe0789371f38e728099e8223af1b72af5baa71e4333c"
+    },
+    {
+      "id": "clothing_sd_v1_sd_top_sailor_walk_up_02",
+      "pecaId": "sd_top_sailor",
+      "nome": "Túnica Naval",
+      "estilo": "marinheiro",
+      "categoria": "top",
+      "categoriaPasta": "tops",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#f8fafc",
+      "direcao": "up",
+      "direcaoPt": "cima",
+      "animacao": "walk",
+      "quadroIndice": 2,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sprites/characters/clothing_sd_v1/tops/sd_top_sailor/walk/up/frame_02.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/tops/sd_top_sailor/walk/up/frame_02.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 36,
+        "y": 56,
+        "largura": 55,
+        "altura": 32
+      },
+      "espelhamentoPermitido": false,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 1290,
+        "pixelsTransparentes": 15094,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "ce859d5f93fb1a33cec47484a5a5b6bf5f4358b674c922d7854582eaeb0f379e"
+    },
+    {
+      "id": "clothing_sd_v1_sd_top_sailor_idle_left_01",
+      "pecaId": "sd_top_sailor",
+      "nome": "Túnica Naval",
+      "estilo": "marinheiro",
+      "categoria": "top",
+      "categoriaPasta": "tops",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#f8fafc",
+      "direcao": "left",
+      "direcaoPt": "esquerda",
+      "animacao": "idle",
+      "quadroIndice": 1,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sprites/characters/clothing_sd_v1/tops/sd_top_sailor/idle/left/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/tops/sd_top_sailor/idle/left/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 38,
+        "y": 56,
+        "largura": 50,
+        "altura": 31
+      },
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 1117,
+        "pixelsTransparentes": 15267,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "cc3f1caf392444fbee69c4a842156cd267d5c357a8f185254524589a7cfbf476"
+    },
+    {
+      "id": "clothing_sd_v1_sd_top_sailor_walk_left_01",
+      "pecaId": "sd_top_sailor",
+      "nome": "Túnica Naval",
+      "estilo": "marinheiro",
+      "categoria": "top",
+      "categoriaPasta": "tops",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#f8fafc",
+      "direcao": "left",
+      "direcaoPt": "esquerda",
+      "animacao": "walk",
+      "quadroIndice": 1,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sprites/characters/clothing_sd_v1/tops/sd_top_sailor/walk/left/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/tops/sd_top_sailor/walk/left/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 38,
+        "y": 57,
+        "largura": 53,
+        "altura": 31
+      },
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 1055,
+        "pixelsTransparentes": 15329,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "ed1a45e8a7a6c845d4739b856c062f25765a8032b6c11f7b83ed5ae11e56b354"
+    },
+    {
+      "id": "clothing_sd_v1_sd_top_sailor_walk_left_02",
+      "pecaId": "sd_top_sailor",
+      "nome": "Túnica Naval",
+      "estilo": "marinheiro",
+      "categoria": "top",
+      "categoriaPasta": "tops",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#f8fafc",
+      "direcao": "left",
+      "direcaoPt": "esquerda",
+      "animacao": "walk",
+      "quadroIndice": 2,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sprites/characters/clothing_sd_v1/tops/sd_top_sailor/walk/left/frame_02.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/tops/sd_top_sailor/walk/left/frame_02.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 52,
+        "y": 56,
+        "largura": 28,
+        "altura": 31
+      },
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 621,
+        "pixelsTransparentes": 15763,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "6593a0e8b4db783644c71eca9ad17976819f64613314860dfd244c5bf55eca0f"
+    },
+    {
+      "id": "clothing_sd_v1_sd_bottom_adventurer_idle_down_01",
+      "pecaId": "sd_bottom_adventurer",
+      "nome": "Calça de Aventureiro",
+      "estilo": "aventureiro",
+      "categoria": "bottom",
+      "categoriaPasta": "bottoms",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#78350f",
+      "direcao": "down",
+      "direcaoPt": "baixo",
+      "animacao": "idle",
+      "quadroIndice": 1,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sprites/characters/clothing_sd_v1/bottoms/sd_bottom_adventurer/idle/down/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/bottoms/sd_bottom_adventurer/idle/down/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 41,
+        "y": 80,
+        "largura": 44,
+        "altura": 31
+      },
+      "espelhamentoPermitido": false,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 916,
+        "pixelsTransparentes": 15468,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "1856a47a72605b08e7968276c73b074470a10c8f2688c85d15a66a46eed24c2d"
+    },
+    {
+      "id": "clothing_sd_v1_sd_bottom_adventurer_walk_down_01",
+      "pecaId": "sd_bottom_adventurer",
+      "nome": "Calça de Aventureiro",
+      "estilo": "aventureiro",
+      "categoria": "bottom",
+      "categoriaPasta": "bottoms",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#78350f",
+      "direcao": "down",
+      "direcaoPt": "baixo",
+      "animacao": "walk",
+      "quadroIndice": 1,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sprites/characters/clothing_sd_v1/bottoms/sd_bottom_adventurer/walk/down/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/bottoms/sd_bottom_adventurer/walk/down/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 46,
+        "y": 80,
+        "largura": 33,
+        "altura": 31
+      },
+      "espelhamentoPermitido": false,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 825,
+        "pixelsTransparentes": 15559,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "420eb0727c729edc6017904b9f316c6b2c9d8712895c6b048fe38d132a1d715f"
+    },
+    {
+      "id": "clothing_sd_v1_sd_bottom_adventurer_walk_down_02",
+      "pecaId": "sd_bottom_adventurer",
+      "nome": "Calça de Aventureiro",
+      "estilo": "aventureiro",
+      "categoria": "bottom",
+      "categoriaPasta": "bottoms",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#78350f",
+      "direcao": "down",
+      "direcaoPt": "baixo",
+      "animacao": "walk",
+      "quadroIndice": 2,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sprites/characters/clothing_sd_v1/bottoms/sd_bottom_adventurer/walk/down/frame_02.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/bottoms/sd_bottom_adventurer/walk/down/frame_02.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 48,
+        "y": 80,
+        "largura": 33,
+        "altura": 31
+      },
+      "espelhamentoPermitido": false,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 826,
+        "pixelsTransparentes": 15558,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "357de6e2eec5e00bbbb372d34310ae2dca0e7c3ad34f93faa167ce974ec411c2"
+    },
+    {
+      "id": "clothing_sd_v1_sd_bottom_adventurer_fallen_down_01",
+      "pecaId": "sd_bottom_adventurer",
+      "nome": "Calça de Aventureiro",
+      "estilo": "aventureiro",
+      "categoria": "bottom",
+      "categoriaPasta": "bottoms",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#78350f",
+      "direcao": "down",
+      "direcaoPt": "baixo",
+      "animacao": "fallen",
+      "quadroIndice": 1,
+      "fallenUnificadoFrente": true,
+      "caminho": "assets/sprites/characters/clothing_sd_v1/bottoms/sd_bottom_adventurer/fallen/down/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/bottoms/sd_bottom_adventurer/fallen/down/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 72,
+        "y": 79,
+        "largura": 33,
+        "altura": 30
+      },
+      "espelhamentoPermitido": false,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 788,
+        "pixelsTransparentes": 15596,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "39610e890664e4038b36ee4ee8763ab6873e281cbbe5453d8ad110887ee658c2"
+    },
+    {
+      "id": "clothing_sd_v1_sd_bottom_adventurer_idle_up_01",
+      "pecaId": "sd_bottom_adventurer",
+      "nome": "Calça de Aventureiro",
+      "estilo": "aventureiro",
+      "categoria": "bottom",
+      "categoriaPasta": "bottoms",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#78350f",
+      "direcao": "up",
+      "direcaoPt": "cima",
+      "animacao": "idle",
+      "quadroIndice": 1,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sprites/characters/clothing_sd_v1/bottoms/sd_bottom_adventurer/idle/up/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/bottoms/sd_bottom_adventurer/idle/up/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 42,
+        "y": 80,
+        "largura": 43,
+        "altura": 31
+      },
+      "espelhamentoPermitido": false,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 893,
+        "pixelsTransparentes": 15491,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "400cd3382b873a9b445fdc5c8c5ee77dbc4a94ba165435b330677105cede893c"
+    },
+    {
+      "id": "clothing_sd_v1_sd_bottom_adventurer_walk_up_01",
+      "pecaId": "sd_bottom_adventurer",
+      "nome": "Calça de Aventureiro",
+      "estilo": "aventureiro",
+      "categoria": "bottom",
+      "categoriaPasta": "bottoms",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#78350f",
+      "direcao": "up",
+      "direcaoPt": "cima",
+      "animacao": "walk",
+      "quadroIndice": 1,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sprites/characters/clothing_sd_v1/bottoms/sd_bottom_adventurer/walk/up/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/bottoms/sd_bottom_adventurer/walk/up/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 48,
+        "y": 80,
+        "largura": 33,
+        "altura": 31
+      },
+      "espelhamentoPermitido": false,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 815,
+        "pixelsTransparentes": 15569,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "8e622ddf3ad6ea1b09e0f209d894023fda4bd2bc8300accb641f52bc002ffabf"
+    },
+    {
+      "id": "clothing_sd_v1_sd_bottom_adventurer_walk_up_02",
+      "pecaId": "sd_bottom_adventurer",
+      "nome": "Calça de Aventureiro",
+      "estilo": "aventureiro",
+      "categoria": "bottom",
+      "categoriaPasta": "bottoms",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#78350f",
+      "direcao": "up",
+      "direcaoPt": "cima",
+      "animacao": "walk",
+      "quadroIndice": 2,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sprites/characters/clothing_sd_v1/bottoms/sd_bottom_adventurer/walk/up/frame_02.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/bottoms/sd_bottom_adventurer/walk/up/frame_02.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 46,
+        "y": 80,
+        "largura": 33,
+        "altura": 31
+      },
+      "espelhamentoPermitido": false,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 820,
+        "pixelsTransparentes": 15564,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "0cbb99b9ec9ed7d11e0b5fc7cbe34ad9766999a7dc73f7cfd78ad702895b72f1"
+    },
+    {
+      "id": "clothing_sd_v1_sd_bottom_adventurer_idle_left_01",
+      "pecaId": "sd_bottom_adventurer",
+      "nome": "Calça de Aventureiro",
+      "estilo": "aventureiro",
+      "categoria": "bottom",
+      "categoriaPasta": "bottoms",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#78350f",
+      "direcao": "left",
+      "direcaoPt": "esquerda",
+      "animacao": "idle",
+      "quadroIndice": 1,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sprites/characters/clothing_sd_v1/bottoms/sd_bottom_adventurer/idle/left/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/bottoms/sd_bottom_adventurer/idle/left/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 44,
+        "y": 80,
+        "largura": 36,
+        "altura": 31
+      },
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 849,
+        "pixelsTransparentes": 15535,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "b1ca054094ce8d8943c7608e135a1f88b24807246107c71aa791f9fddc0b1c62"
+    },
+    {
+      "id": "clothing_sd_v1_sd_bottom_adventurer_walk_left_01",
+      "pecaId": "sd_bottom_adventurer",
+      "nome": "Calça de Aventureiro",
+      "estilo": "aventureiro",
+      "categoria": "bottom",
+      "categoriaPasta": "bottoms",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#78350f",
+      "direcao": "left",
+      "direcaoPt": "esquerda",
+      "animacao": "walk",
+      "quadroIndice": 1,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sprites/characters/clothing_sd_v1/bottoms/sd_bottom_adventurer/walk/left/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/bottoms/sd_bottom_adventurer/walk/left/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 36,
+        "y": 80,
+        "largura": 48,
+        "altura": 31
+      },
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 951,
+        "pixelsTransparentes": 15433,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "5a86c9e498b8ccec184a8fbf5ef17f5112037f6a9109e954b28e524ea0045bfe"
+    },
+    {
+      "id": "clothing_sd_v1_sd_bottom_adventurer_walk_left_02",
+      "pecaId": "sd_bottom_adventurer",
+      "nome": "Calça de Aventureiro",
+      "estilo": "aventureiro",
+      "categoria": "bottom",
+      "categoriaPasta": "bottoms",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#78350f",
+      "direcao": "left",
+      "direcaoPt": "esquerda",
+      "animacao": "walk",
+      "quadroIndice": 2,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sprites/characters/clothing_sd_v1/bottoms/sd_bottom_adventurer/walk/left/frame_02.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/bottoms/sd_bottom_adventurer/walk/left/frame_02.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 40,
+        "y": 80,
+        "largura": 48,
+        "altura": 31
+      },
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 821,
+        "pixelsTransparentes": 15563,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "4a8393198183bcf91946e5eb8ddfe9d57b4f7673afb8f099de53825c7e963d42"
+    },
+    {
+      "id": "clothing_sd_v1_sd_bottom_pirate_idle_down_01",
+      "pecaId": "sd_bottom_pirate",
+      "nome": "Calça Larga Pirata",
+      "estilo": "pirata",
+      "categoria": "bottom",
+      "categoriaPasta": "bottoms",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#1e293b",
+      "direcao": "down",
+      "direcaoPt": "baixo",
+      "animacao": "idle",
+      "quadroIndice": 1,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sprites/characters/clothing_sd_v1/bottoms/sd_bottom_pirate/idle/down/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/bottoms/sd_bottom_pirate/idle/down/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 41,
+        "y": 80,
+        "largura": 44,
+        "altura": 31
+      },
+      "espelhamentoPermitido": false,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 982,
+        "pixelsTransparentes": 15402,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "d0acd353a2319b5eb53121131c18b27cd1e538997c79ed9900fdbabf9d7b4521"
+    },
+    {
+      "id": "clothing_sd_v1_sd_bottom_pirate_walk_down_01",
+      "pecaId": "sd_bottom_pirate",
+      "nome": "Calça Larga Pirata",
+      "estilo": "pirata",
+      "categoria": "bottom",
+      "categoriaPasta": "bottoms",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#1e293b",
+      "direcao": "down",
+      "direcaoPt": "baixo",
+      "animacao": "walk",
+      "quadroIndice": 1,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sprites/characters/clothing_sd_v1/bottoms/sd_bottom_pirate/walk/down/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/bottoms/sd_bottom_pirate/walk/down/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 46,
+        "y": 80,
+        "largura": 33,
+        "altura": 31
+      },
+      "espelhamentoPermitido": false,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 625,
+        "pixelsTransparentes": 15759,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "ca7967e433bd73e7099f38f68a8a99871c1e71c73f50a67db8e99ad7ac5f1267"
+    },
+    {
+      "id": "clothing_sd_v1_sd_bottom_pirate_walk_down_02",
+      "pecaId": "sd_bottom_pirate",
+      "nome": "Calça Larga Pirata",
+      "estilo": "pirata",
+      "categoria": "bottom",
+      "categoriaPasta": "bottoms",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#1e293b",
+      "direcao": "down",
+      "direcaoPt": "baixo",
+      "animacao": "walk",
+      "quadroIndice": 2,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sprites/characters/clothing_sd_v1/bottoms/sd_bottom_pirate/walk/down/frame_02.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/bottoms/sd_bottom_pirate/walk/down/frame_02.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 48,
+        "y": 80,
+        "largura": 33,
+        "altura": 31
+      },
+      "espelhamentoPermitido": false,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 612,
+        "pixelsTransparentes": 15772,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "80b4fd2a59a6845cb46268fd99ae7a5b61e709076e445ce220c7d0c4b090a417"
+    },
+    {
+      "id": "clothing_sd_v1_sd_bottom_pirate_fallen_down_01",
+      "pecaId": "sd_bottom_pirate",
+      "nome": "Calça Larga Pirata",
+      "estilo": "pirata",
+      "categoria": "bottom",
+      "categoriaPasta": "bottoms",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#1e293b",
+      "direcao": "down",
+      "direcaoPt": "baixo",
+      "animacao": "fallen",
+      "quadroIndice": 1,
+      "fallenUnificadoFrente": true,
+      "caminho": "assets/sprites/characters/clothing_sd_v1/bottoms/sd_bottom_pirate/fallen/down/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/bottoms/sd_bottom_pirate/fallen/down/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 72,
+        "y": 79,
+        "largura": 33,
+        "altura": 30
+      },
+      "espelhamentoPermitido": false,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 748,
+        "pixelsTransparentes": 15636,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "185ef966cca80e70c0ab59f100de99fbdd6e8a956a7acdf520f3a7166e60c479"
+    },
+    {
+      "id": "clothing_sd_v1_sd_bottom_pirate_idle_up_01",
+      "pecaId": "sd_bottom_pirate",
+      "nome": "Calça Larga Pirata",
+      "estilo": "pirata",
+      "categoria": "bottom",
+      "categoriaPasta": "bottoms",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#1e293b",
+      "direcao": "up",
+      "direcaoPt": "cima",
+      "animacao": "idle",
+      "quadroIndice": 1,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sprites/characters/clothing_sd_v1/bottoms/sd_bottom_pirate/idle/up/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/bottoms/sd_bottom_pirate/idle/up/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 42,
+        "y": 80,
+        "largura": 43,
+        "altura": 31
+      },
+      "espelhamentoPermitido": false,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 964,
+        "pixelsTransparentes": 15420,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "43a482fa26fb7d30ee0298a2605711d6f3465276793911605e975571aca292de"
+    },
+    {
+      "id": "clothing_sd_v1_sd_bottom_pirate_walk_up_01",
+      "pecaId": "sd_bottom_pirate",
+      "nome": "Calça Larga Pirata",
+      "estilo": "pirata",
+      "categoria": "bottom",
+      "categoriaPasta": "bottoms",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#1e293b",
+      "direcao": "up",
+      "direcaoPt": "cima",
+      "animacao": "walk",
+      "quadroIndice": 1,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sprites/characters/clothing_sd_v1/bottoms/sd_bottom_pirate/walk/up/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/bottoms/sd_bottom_pirate/walk/up/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 48,
+        "y": 80,
+        "largura": 33,
+        "altura": 30
+      },
+      "espelhamentoPermitido": false,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 655,
+        "pixelsTransparentes": 15729,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "03447b88a35e6c22a5cd02f42554a6966eb97222a2cddeb13c59b31e7b51ab97"
+    },
+    {
+      "id": "clothing_sd_v1_sd_bottom_pirate_walk_up_02",
+      "pecaId": "sd_bottom_pirate",
+      "nome": "Calça Larga Pirata",
+      "estilo": "pirata",
+      "categoria": "bottom",
+      "categoriaPasta": "bottoms",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#1e293b",
+      "direcao": "up",
+      "direcaoPt": "cima",
+      "animacao": "walk",
+      "quadroIndice": 2,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sprites/characters/clothing_sd_v1/bottoms/sd_bottom_pirate/walk/up/frame_02.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/bottoms/sd_bottom_pirate/walk/up/frame_02.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 46,
+        "y": 80,
+        "largura": 33,
+        "altura": 31
+      },
+      "espelhamentoPermitido": false,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 656,
+        "pixelsTransparentes": 15728,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "2bd588966eb93ed9e995e19f92990e5368add3a9bb2aa326a209c6a3a8c1ba10"
+    },
+    {
+      "id": "clothing_sd_v1_sd_bottom_pirate_idle_left_01",
+      "pecaId": "sd_bottom_pirate",
+      "nome": "Calça Larga Pirata",
+      "estilo": "pirata",
+      "categoria": "bottom",
+      "categoriaPasta": "bottoms",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#1e293b",
+      "direcao": "left",
+      "direcaoPt": "esquerda",
+      "animacao": "idle",
+      "quadroIndice": 1,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sprites/characters/clothing_sd_v1/bottoms/sd_bottom_pirate/idle/left/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/bottoms/sd_bottom_pirate/idle/left/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 44,
+        "y": 80,
+        "largura": 36,
+        "altura": 31
+      },
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 841,
+        "pixelsTransparentes": 15543,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "63eabca660a6bcc452e7b2b4565a417014e47a3961e42f93059ff0762f875ae1"
+    },
+    {
+      "id": "clothing_sd_v1_sd_bottom_pirate_walk_left_01",
+      "pecaId": "sd_bottom_pirate",
+      "nome": "Calça Larga Pirata",
+      "estilo": "pirata",
+      "categoria": "bottom",
+      "categoriaPasta": "bottoms",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#1e293b",
+      "direcao": "left",
+      "direcaoPt": "esquerda",
+      "animacao": "walk",
+      "quadroIndice": 1,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sprites/characters/clothing_sd_v1/bottoms/sd_bottom_pirate/walk/left/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/bottoms/sd_bottom_pirate/walk/left/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 36,
+        "y": 80,
+        "largura": 48,
+        "altura": 31
+      },
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 962,
+        "pixelsTransparentes": 15422,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "0325febd830048e6c34e5ae8ecb75561f4af0c54fe62b1991633029332c218d2"
+    },
+    {
+      "id": "clothing_sd_v1_sd_bottom_pirate_walk_left_02",
+      "pecaId": "sd_bottom_pirate",
+      "nome": "Calça Larga Pirata",
+      "estilo": "pirata",
+      "categoria": "bottom",
+      "categoriaPasta": "bottoms",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#1e293b",
+      "direcao": "left",
+      "direcaoPt": "esquerda",
+      "animacao": "walk",
+      "quadroIndice": 2,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sprites/characters/clothing_sd_v1/bottoms/sd_bottom_pirate/walk/left/frame_02.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/bottoms/sd_bottom_pirate/walk/left/frame_02.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 40,
+        "y": 80,
+        "largura": 48,
+        "altura": 31
+      },
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 896,
+        "pixelsTransparentes": 15488,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "127ea32a1967712fbee230548019216ca10b17c037eec97e705d37e13fd01397"
+    },
+    {
+      "id": "clothing_sd_v1_sd_bottom_sailor_idle_down_01",
+      "pecaId": "sd_bottom_sailor",
+      "nome": "Calça Naval",
+      "estilo": "marinheiro",
+      "categoria": "bottom",
+      "categoriaPasta": "bottoms",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#1e3a8a",
+      "direcao": "down",
+      "direcaoPt": "baixo",
+      "animacao": "idle",
+      "quadroIndice": 1,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sprites/characters/clothing_sd_v1/bottoms/sd_bottom_sailor/idle/down/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/bottoms/sd_bottom_sailor/idle/down/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 41,
+        "y": 80,
+        "largura": 44,
+        "altura": 31
+      },
+      "espelhamentoPermitido": false,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 924,
+        "pixelsTransparentes": 15460,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "143b4e5f086286a32383e8db6973afbd163f91ae618b94a12e7f91a29a91670c"
+    },
+    {
+      "id": "clothing_sd_v1_sd_bottom_sailor_walk_down_01",
+      "pecaId": "sd_bottom_sailor",
+      "nome": "Calça Naval",
+      "estilo": "marinheiro",
+      "categoria": "bottom",
+      "categoriaPasta": "bottoms",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#1e3a8a",
+      "direcao": "down",
+      "direcaoPt": "baixo",
+      "animacao": "walk",
+      "quadroIndice": 1,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sprites/characters/clothing_sd_v1/bottoms/sd_bottom_sailor/walk/down/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/bottoms/sd_bottom_sailor/walk/down/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 46,
+        "y": 80,
+        "largura": 33,
+        "altura": 31
+      },
+      "espelhamentoPermitido": false,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 840,
+        "pixelsTransparentes": 15544,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "dcc0415aee2ca0b290cad3e218bb8ccbcbc57107bd9b6f65de709add4aa56aea"
+    },
+    {
+      "id": "clothing_sd_v1_sd_bottom_sailor_walk_down_02",
+      "pecaId": "sd_bottom_sailor",
+      "nome": "Calça Naval",
+      "estilo": "marinheiro",
+      "categoria": "bottom",
+      "categoriaPasta": "bottoms",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#1e3a8a",
+      "direcao": "down",
+      "direcaoPt": "baixo",
+      "animacao": "walk",
+      "quadroIndice": 2,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sprites/characters/clothing_sd_v1/bottoms/sd_bottom_sailor/walk/down/frame_02.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/bottoms/sd_bottom_sailor/walk/down/frame_02.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 48,
+        "y": 80,
+        "largura": 33,
+        "altura": 31
+      },
+      "espelhamentoPermitido": false,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 831,
+        "pixelsTransparentes": 15553,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "5df01451e8349bc15f595c73d37d92bb1754bdce3fd4195043d2004c5c4de673"
+    },
+    {
+      "id": "clothing_sd_v1_sd_bottom_sailor_fallen_down_01",
+      "pecaId": "sd_bottom_sailor",
+      "nome": "Calça Naval",
+      "estilo": "marinheiro",
+      "categoria": "bottom",
+      "categoriaPasta": "bottoms",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#1e3a8a",
+      "direcao": "down",
+      "direcaoPt": "baixo",
+      "animacao": "fallen",
+      "quadroIndice": 1,
+      "fallenUnificadoFrente": true,
+      "caminho": "assets/sprites/characters/clothing_sd_v1/bottoms/sd_bottom_sailor/fallen/down/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/bottoms/sd_bottom_sailor/fallen/down/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 72,
+        "y": 79,
+        "largura": 33,
+        "altura": 30
+      },
+      "espelhamentoPermitido": false,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 808,
+        "pixelsTransparentes": 15576,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "24bb242544fb51c399cc41f40f0be6b283693cf2d2b006b2d1fcfa96671fe3f5"
+    },
+    {
+      "id": "clothing_sd_v1_sd_bottom_sailor_idle_up_01",
+      "pecaId": "sd_bottom_sailor",
+      "nome": "Calça Naval",
+      "estilo": "marinheiro",
+      "categoria": "bottom",
+      "categoriaPasta": "bottoms",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#1e3a8a",
+      "direcao": "up",
+      "direcaoPt": "cima",
+      "animacao": "idle",
+      "quadroIndice": 1,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sprites/characters/clothing_sd_v1/bottoms/sd_bottom_sailor/idle/up/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/bottoms/sd_bottom_sailor/idle/up/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 42,
+        "y": 80,
+        "largura": 43,
+        "altura": 31
+      },
+      "espelhamentoPermitido": false,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 845,
+        "pixelsTransparentes": 15539,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "917bbcc8966651e820aca230ec3c9d5909e5264a586600d72f1dd05958ebfd4a"
+    },
+    {
+      "id": "clothing_sd_v1_sd_bottom_sailor_walk_up_01",
+      "pecaId": "sd_bottom_sailor",
+      "nome": "Calça Naval",
+      "estilo": "marinheiro",
+      "categoria": "bottom",
+      "categoriaPasta": "bottoms",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#1e3a8a",
+      "direcao": "up",
+      "direcaoPt": "cima",
+      "animacao": "walk",
+      "quadroIndice": 1,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sprites/characters/clothing_sd_v1/bottoms/sd_bottom_sailor/walk/up/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/bottoms/sd_bottom_sailor/walk/up/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 48,
+        "y": 80,
+        "largura": 33,
+        "altura": 31
+      },
+      "espelhamentoPermitido": false,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 848,
+        "pixelsTransparentes": 15536,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "73ecdf2b0cd2e9d275b88fa423d0e72eebf6e2a5b29ad726b4aaba52ee9e02a0"
+    },
+    {
+      "id": "clothing_sd_v1_sd_bottom_sailor_walk_up_02",
+      "pecaId": "sd_bottom_sailor",
+      "nome": "Calça Naval",
+      "estilo": "marinheiro",
+      "categoria": "bottom",
+      "categoriaPasta": "bottoms",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#1e3a8a",
+      "direcao": "up",
+      "direcaoPt": "cima",
+      "animacao": "walk",
+      "quadroIndice": 2,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sprites/characters/clothing_sd_v1/bottoms/sd_bottom_sailor/walk/up/frame_02.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/bottoms/sd_bottom_sailor/walk/up/frame_02.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 46,
+        "y": 80,
+        "largura": 33,
+        "altura": 31
+      },
+      "espelhamentoPermitido": false,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 849,
+        "pixelsTransparentes": 15535,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "473114f66fc8c6599d7e2a3fd0fac15d16ab935120348a2055cd883d47628bab"
+    },
+    {
+      "id": "clothing_sd_v1_sd_bottom_sailor_idle_left_01",
+      "pecaId": "sd_bottom_sailor",
+      "nome": "Calça Naval",
+      "estilo": "marinheiro",
+      "categoria": "bottom",
+      "categoriaPasta": "bottoms",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#1e3a8a",
+      "direcao": "left",
+      "direcaoPt": "esquerda",
+      "animacao": "idle",
+      "quadroIndice": 1,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sprites/characters/clothing_sd_v1/bottoms/sd_bottom_sailor/idle/left/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/bottoms/sd_bottom_sailor/idle/left/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 44,
+        "y": 80,
+        "largura": 36,
+        "altura": 31
+      },
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 874,
+        "pixelsTransparentes": 15510,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "74f1ae9cd63ae5d5dcb3e97bb7762eb5197aeaf6680a76a48bfe176877114ee7"
+    },
+    {
+      "id": "clothing_sd_v1_sd_bottom_sailor_walk_left_01",
+      "pecaId": "sd_bottom_sailor",
+      "nome": "Calça Naval",
+      "estilo": "marinheiro",
+      "categoria": "bottom",
+      "categoriaPasta": "bottoms",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#1e3a8a",
+      "direcao": "left",
+      "direcaoPt": "esquerda",
+      "animacao": "walk",
+      "quadroIndice": 1,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sprites/characters/clothing_sd_v1/bottoms/sd_bottom_sailor/walk/left/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/bottoms/sd_bottom_sailor/walk/left/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 36,
+        "y": 80,
+        "largura": 48,
+        "altura": 31
+      },
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 869,
+        "pixelsTransparentes": 15515,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "666c6c3a008e7a9d3ff7648e822d759ccc52afe51c180aea880f75d7450024af"
+    },
+    {
+      "id": "clothing_sd_v1_sd_bottom_sailor_walk_left_02",
+      "pecaId": "sd_bottom_sailor",
+      "nome": "Calça Naval",
+      "estilo": "marinheiro",
+      "categoria": "bottom",
+      "categoriaPasta": "bottoms",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#1e3a8a",
+      "direcao": "left",
+      "direcaoPt": "esquerda",
+      "animacao": "walk",
+      "quadroIndice": 2,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sprites/characters/clothing_sd_v1/bottoms/sd_bottom_sailor/walk/left/frame_02.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/bottoms/sd_bottom_sailor/walk/left/frame_02.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 40,
+        "y": 80,
+        "largura": 48,
+        "altura": 31
+      },
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 825,
+        "pixelsTransparentes": 15559,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "e6d2b5cfa091909d41ae3de4b73446dc241af27a175a20d84fd9cf5aa1f89d3d"
+    },
+    {
+      "id": "clothing_sd_v1_sd_boots_adventurer_idle_down_01",
+      "pecaId": "sd_boots_adventurer",
+      "nome": "Botas de Couro Dobradas",
+      "estilo": "aventureiro",
+      "categoria": "footwear",
+      "categoriaPasta": "footwear",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#78350f",
+      "direcao": "down",
+      "direcaoPt": "baixo",
+      "animacao": "idle",
+      "quadroIndice": 1,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sprites/characters/clothing_sd_v1/footwear/sd_boots_adventurer/idle/down/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/footwear/sd_boots_adventurer/idle/down/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 37,
+        "y": 100,
+        "largura": 53,
+        "altura": 17
+      },
+      "espelhamentoPermitido": false,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 436,
+        "pixelsTransparentes": 15948,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "ae7566fffd6d534a8ec1d6ac585271fc0f6d7b351f0f3871cd4c029598a25ce2"
+    },
+    {
+      "id": "clothing_sd_v1_sd_boots_adventurer_walk_down_01",
+      "pecaId": "sd_boots_adventurer",
+      "nome": "Botas de Couro Dobradas",
+      "estilo": "aventureiro",
+      "categoria": "footwear",
+      "categoriaPasta": "footwear",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#78350f",
+      "direcao": "down",
+      "direcaoPt": "baixo",
+      "animacao": "walk",
+      "quadroIndice": 1,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sprites/characters/clothing_sd_v1/footwear/sd_boots_adventurer/walk/down/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/footwear/sd_boots_adventurer/walk/down/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 48,
+        "y": 100,
+        "largura": 31,
+        "altura": 17
+      },
+      "espelhamentoPermitido": false,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 330,
+        "pixelsTransparentes": 16054,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "8ce8d0f30c911d11d7517d3675b044404e9b543807d9a39dd346cea7680a4691"
+    },
+    {
+      "id": "clothing_sd_v1_sd_boots_adventurer_walk_down_02",
+      "pecaId": "sd_boots_adventurer",
+      "nome": "Botas de Couro Dobradas",
+      "estilo": "aventureiro",
+      "categoria": "footwear",
+      "categoriaPasta": "footwear",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#78350f",
+      "direcao": "down",
+      "direcaoPt": "baixo",
+      "animacao": "walk",
+      "quadroIndice": 2,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sprites/characters/clothing_sd_v1/footwear/sd_boots_adventurer/walk/down/frame_02.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/footwear/sd_boots_adventurer/walk/down/frame_02.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 48,
+        "y": 100,
+        "largura": 31,
+        "altura": 17
+      },
+      "espelhamentoPermitido": false,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 316,
+        "pixelsTransparentes": 16068,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "a0d696f755eee1977393518a945980f9b75ca182fb4618657cbfcdda31dd3f72"
+    },
+    {
+      "id": "clothing_sd_v1_sd_boots_adventurer_fallen_down_01",
+      "pecaId": "sd_boots_adventurer",
+      "nome": "Botas de Couro Dobradas",
+      "estilo": "aventureiro",
+      "categoria": "footwear",
+      "categoriaPasta": "footwear",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#78350f",
+      "direcao": "down",
+      "direcaoPt": "baixo",
+      "animacao": "fallen",
+      "quadroIndice": 1,
+      "fallenUnificadoFrente": true,
+      "caminho": "assets/sprites/characters/clothing_sd_v1/footwear/sd_boots_adventurer/fallen/down/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/footwear/sd_boots_adventurer/fallen/down/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 97,
+        "y": 80,
+        "largura": 17,
+        "altura": 28
+      },
+      "espelhamentoPermitido": false,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 296,
+        "pixelsTransparentes": 16088,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "fa987e1892473bba8af6b032d03b184bacc14cc2598297a0e2cfdbf9f35a659b"
+    },
+    {
+      "id": "clothing_sd_v1_sd_boots_adventurer_idle_up_01",
+      "pecaId": "sd_boots_adventurer",
+      "nome": "Botas de Couro Dobradas",
+      "estilo": "aventureiro",
+      "categoria": "footwear",
+      "categoriaPasta": "footwear",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#78350f",
+      "direcao": "up",
+      "direcaoPt": "cima",
+      "animacao": "idle",
+      "quadroIndice": 1,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sprites/characters/clothing_sd_v1/footwear/sd_boots_adventurer/idle/up/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/footwear/sd_boots_adventurer/idle/up/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 37,
+        "y": 100,
+        "largura": 53,
+        "altura": 17
+      },
+      "espelhamentoPermitido": false,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 446,
+        "pixelsTransparentes": 15938,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "8cee9f6d15ba09aed71f64f997fe5da921f2cee9bd5024582a2724381915cbda"
+    },
+    {
+      "id": "clothing_sd_v1_sd_boots_adventurer_walk_up_01",
+      "pecaId": "sd_boots_adventurer",
+      "nome": "Botas de Couro Dobradas",
+      "estilo": "aventureiro",
+      "categoria": "footwear",
+      "categoriaPasta": "footwear",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#78350f",
+      "direcao": "up",
+      "direcaoPt": "cima",
+      "animacao": "walk",
+      "quadroIndice": 1,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sprites/characters/clothing_sd_v1/footwear/sd_boots_adventurer/walk/up/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/footwear/sd_boots_adventurer/walk/up/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 52,
+        "y": 100,
+        "largura": 28,
+        "altura": 17
+      },
+      "espelhamentoPermitido": false,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 317,
+        "pixelsTransparentes": 16067,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "a9e0cf551a81388cf9b1b46bc3c2be815fb3e8032ea96d6a533c95db66882277"
+    },
+    {
+      "id": "clothing_sd_v1_sd_boots_adventurer_walk_up_02",
+      "pecaId": "sd_boots_adventurer",
+      "nome": "Botas de Couro Dobradas",
+      "estilo": "aventureiro",
+      "categoria": "footwear",
+      "categoriaPasta": "footwear",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#78350f",
+      "direcao": "up",
+      "direcaoPt": "cima",
+      "animacao": "walk",
+      "quadroIndice": 2,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sprites/characters/clothing_sd_v1/footwear/sd_boots_adventurer/walk/up/frame_02.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/footwear/sd_boots_adventurer/walk/up/frame_02.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 48,
+        "y": 100,
+        "largura": 28,
+        "altura": 17
+      },
+      "espelhamentoPermitido": false,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 316,
+        "pixelsTransparentes": 16068,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "03c099d69fe9d560eb401dc33226ae93b5b8335409136c2a3b67fb1576cd0834"
+    },
+    {
+      "id": "clothing_sd_v1_sd_boots_adventurer_idle_left_01",
+      "pecaId": "sd_boots_adventurer",
+      "nome": "Botas de Couro Dobradas",
+      "estilo": "aventureiro",
+      "categoria": "footwear",
+      "categoriaPasta": "footwear",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#78350f",
+      "direcao": "left",
+      "direcaoPt": "esquerda",
+      "animacao": "idle",
+      "quadroIndice": 1,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sprites/characters/clothing_sd_v1/footwear/sd_boots_adventurer/idle/left/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/footwear/sd_boots_adventurer/idle/left/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 38,
+        "y": 100,
+        "largura": 44,
+        "altura": 17
+      },
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 443,
+        "pixelsTransparentes": 15941,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "cd4be7a32cfc9291251786a76828aa787b81c8d37b793f951356a9dcf83150b9"
+    },
+    {
+      "id": "clothing_sd_v1_sd_boots_adventurer_walk_left_01",
+      "pecaId": "sd_boots_adventurer",
+      "nome": "Botas de Couro Dobradas",
+      "estilo": "aventureiro",
+      "categoria": "footwear",
+      "categoriaPasta": "footwear",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#78350f",
+      "direcao": "left",
+      "direcaoPt": "esquerda",
+      "animacao": "walk",
+      "quadroIndice": 1,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sprites/characters/clothing_sd_v1/footwear/sd_boots_adventurer/walk/left/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/footwear/sd_boots_adventurer/walk/left/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 36,
+        "y": 100,
+        "largura": 48,
+        "altura": 17
+      },
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 414,
+        "pixelsTransparentes": 15970,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "e8f4d372ea591ed39602c01c4d1499ba38bf4df78425a17c632474c35f7680ea"
+    },
+    {
+      "id": "clothing_sd_v1_sd_boots_adventurer_walk_left_02",
+      "pecaId": "sd_boots_adventurer",
+      "nome": "Botas de Couro Dobradas",
+      "estilo": "aventureiro",
+      "categoria": "footwear",
+      "categoriaPasta": "footwear",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#78350f",
+      "direcao": "left",
+      "direcaoPt": "esquerda",
+      "animacao": "walk",
+      "quadroIndice": 2,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sprites/characters/clothing_sd_v1/footwear/sd_boots_adventurer/walk/left/frame_02.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/footwear/sd_boots_adventurer/walk/left/frame_02.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 36,
+        "y": 100,
+        "largura": 54,
+        "altura": 17
+      },
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 397,
+        "pixelsTransparentes": 15987,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "0c16039fb4f87929f69dc7b3d36c6387105ef9e5d00074a386a91b8694934d7d"
+    },
+    {
+      "id": "clothing_sd_v1_sd_boots_sailor_idle_down_01",
+      "pecaId": "sd_boots_sailor",
+      "nome": "Botas Navais Pretas",
+      "estilo": "marinheiro",
+      "categoria": "footwear",
+      "categoriaPasta": "footwear",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#1e293b",
+      "direcao": "down",
+      "direcaoPt": "baixo",
+      "animacao": "idle",
+      "quadroIndice": 1,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sprites/characters/clothing_sd_v1/footwear/sd_boots_sailor/idle/down/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/footwear/sd_boots_sailor/idle/down/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 37,
+        "y": 100,
+        "largura": 53,
+        "altura": 17
+      },
+      "espelhamentoPermitido": false,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 399,
+        "pixelsTransparentes": 15985,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "c988adde005cb5ad6c5275c5077bfdae34f2e761bc28b8132dfd7d3a838c8f7a"
+    },
+    {
+      "id": "clothing_sd_v1_sd_boots_sailor_walk_down_01",
+      "pecaId": "sd_boots_sailor",
+      "nome": "Botas Navais Pretas",
+      "estilo": "marinheiro",
+      "categoria": "footwear",
+      "categoriaPasta": "footwear",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#1e293b",
+      "direcao": "down",
+      "direcaoPt": "baixo",
+      "animacao": "walk",
+      "quadroIndice": 1,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sprites/characters/clothing_sd_v1/footwear/sd_boots_sailor/walk/down/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/footwear/sd_boots_sailor/walk/down/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 48,
+        "y": 100,
+        "largura": 31,
+        "altura": 17
+      },
+      "espelhamentoPermitido": false,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 290,
+        "pixelsTransparentes": 16094,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "5159340f307c71d4e026338bd9b22ff0f7d8671c7aa21bfe43267906b7332acf"
+    },
+    {
+      "id": "clothing_sd_v1_sd_boots_sailor_walk_down_02",
+      "pecaId": "sd_boots_sailor",
+      "nome": "Botas Navais Pretas",
+      "estilo": "marinheiro",
+      "categoria": "footwear",
+      "categoriaPasta": "footwear",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#1e293b",
+      "direcao": "down",
+      "direcaoPt": "baixo",
+      "animacao": "walk",
+      "quadroIndice": 2,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sprites/characters/clothing_sd_v1/footwear/sd_boots_sailor/walk/down/frame_02.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/footwear/sd_boots_sailor/walk/down/frame_02.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 48,
+        "y": 100,
+        "largura": 31,
+        "altura": 17
+      },
+      "espelhamentoPermitido": false,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 286,
+        "pixelsTransparentes": 16098,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "31b25be7ebeba0b30827ea3c8ff8a2a35229b2c1d6f957c571f8a58969553b83"
+    },
+    {
+      "id": "clothing_sd_v1_sd_boots_sailor_fallen_down_01",
+      "pecaId": "sd_boots_sailor",
+      "nome": "Botas Navais Pretas",
+      "estilo": "marinheiro",
+      "categoria": "footwear",
+      "categoriaPasta": "footwear",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#1e293b",
+      "direcao": "down",
+      "direcaoPt": "baixo",
+      "animacao": "fallen",
+      "quadroIndice": 1,
+      "fallenUnificadoFrente": true,
+      "caminho": "assets/sprites/characters/clothing_sd_v1/footwear/sd_boots_sailor/fallen/down/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/footwear/sd_boots_sailor/fallen/down/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 97,
+        "y": 80,
+        "largura": 17,
+        "altura": 28
+      },
+      "espelhamentoPermitido": false,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 263,
+        "pixelsTransparentes": 16121,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "31c4b01ebf2163cf9cd5b6a697a676862adb67bcbbd266038d9e17af30510338"
+    },
+    {
+      "id": "clothing_sd_v1_sd_boots_sailor_idle_up_01",
+      "pecaId": "sd_boots_sailor",
+      "nome": "Botas Navais Pretas",
+      "estilo": "marinheiro",
+      "categoria": "footwear",
+      "categoriaPasta": "footwear",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#1e293b",
+      "direcao": "up",
+      "direcaoPt": "cima",
+      "animacao": "idle",
+      "quadroIndice": 1,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sprites/characters/clothing_sd_v1/footwear/sd_boots_sailor/idle/up/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/footwear/sd_boots_sailor/idle/up/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 37,
+        "y": 100,
+        "largura": 53,
+        "altura": 17
+      },
+      "espelhamentoPermitido": false,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 432,
+        "pixelsTransparentes": 15952,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "e2d601cddb92d37a07c93fe11eeaae7d13cee9f5cdfc2d469edfe72beee7d4f0"
+    },
+    {
+      "id": "clothing_sd_v1_sd_boots_sailor_walk_up_01",
+      "pecaId": "sd_boots_sailor",
+      "nome": "Botas Navais Pretas",
+      "estilo": "marinheiro",
+      "categoria": "footwear",
+      "categoriaPasta": "footwear",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#1e293b",
+      "direcao": "up",
+      "direcaoPt": "cima",
+      "animacao": "walk",
+      "quadroIndice": 1,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sprites/characters/clothing_sd_v1/footwear/sd_boots_sailor/walk/up/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/footwear/sd_boots_sailor/walk/up/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 52,
+        "y": 100,
+        "largura": 28,
+        "altura": 17
+      },
+      "espelhamentoPermitido": false,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 309,
+        "pixelsTransparentes": 16075,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "8e5c4ece2c14e2979b3ee5ebb10af4b7f17b9ae057346717cc92fe5be1d798c3"
+    },
+    {
+      "id": "clothing_sd_v1_sd_boots_sailor_walk_up_02",
+      "pecaId": "sd_boots_sailor",
+      "nome": "Botas Navais Pretas",
+      "estilo": "marinheiro",
+      "categoria": "footwear",
+      "categoriaPasta": "footwear",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#1e293b",
+      "direcao": "up",
+      "direcaoPt": "cima",
+      "animacao": "walk",
+      "quadroIndice": 2,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sprites/characters/clothing_sd_v1/footwear/sd_boots_sailor/walk/up/frame_02.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/footwear/sd_boots_sailor/walk/up/frame_02.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 48,
+        "y": 100,
+        "largura": 27,
+        "altura": 17
+      },
+      "espelhamentoPermitido": false,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 301,
+        "pixelsTransparentes": 16083,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "5625ee07d1d2e2102aa22d773ed261e43a59b3594d83a17cb2dc1d8ebc2441b5"
+    },
+    {
+      "id": "clothing_sd_v1_sd_boots_sailor_idle_left_01",
+      "pecaId": "sd_boots_sailor",
+      "nome": "Botas Navais Pretas",
+      "estilo": "marinheiro",
+      "categoria": "footwear",
+      "categoriaPasta": "footwear",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#1e293b",
+      "direcao": "left",
+      "direcaoPt": "esquerda",
+      "animacao": "idle",
+      "quadroIndice": 1,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sprites/characters/clothing_sd_v1/footwear/sd_boots_sailor/idle/left/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/footwear/sd_boots_sailor/idle/left/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 38,
+        "y": 100,
+        "largura": 44,
+        "altura": 17
+      },
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 456,
+        "pixelsTransparentes": 15928,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "2fd956540e06929674e7aed1ebf0c5cc801e9d666212fcb96c5202dd34941e49"
+    },
+    {
+      "id": "clothing_sd_v1_sd_boots_sailor_walk_left_01",
+      "pecaId": "sd_boots_sailor",
+      "nome": "Botas Navais Pretas",
+      "estilo": "marinheiro",
+      "categoria": "footwear",
+      "categoriaPasta": "footwear",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#1e293b",
+      "direcao": "left",
+      "direcaoPt": "esquerda",
+      "animacao": "walk",
+      "quadroIndice": 1,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sprites/characters/clothing_sd_v1/footwear/sd_boots_sailor/walk/left/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/footwear/sd_boots_sailor/walk/left/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 36,
+        "y": 100,
+        "largura": 48,
+        "altura": 17
+      },
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 387,
+        "pixelsTransparentes": 15997,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "0dce4d521c83b4d1c3d482d6c9ae2b47d627210df8b07fd48558094ae6492da1"
+    },
+    {
+      "id": "clothing_sd_v1_sd_boots_sailor_walk_left_02",
+      "pecaId": "sd_boots_sailor",
+      "nome": "Botas Navais Pretas",
+      "estilo": "marinheiro",
+      "categoria": "footwear",
+      "categoriaPasta": "footwear",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#1e293b",
+      "direcao": "left",
+      "direcaoPt": "esquerda",
+      "animacao": "walk",
+      "quadroIndice": 2,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sprites/characters/clothing_sd_v1/footwear/sd_boots_sailor/walk/left/frame_02.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/footwear/sd_boots_sailor/walk/left/frame_02.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 36,
+        "y": 100,
+        "largura": 54,
+        "altura": 17
+      },
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 382,
+        "pixelsTransparentes": 16002,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "3cfbdb05b4cb1b600456196caed6b91fb95a248fdf671ce9661fa28cdea72c23"
+    }
+  ]
+}

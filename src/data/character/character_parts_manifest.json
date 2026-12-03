@@ -1,0 +1,3138 @@
+{
+  "versao": 1,
+  "descricao": "Manifesto central de peças modulares de personagens HD Pixel Art (Etapa 24.1). Entradas com statusDisponibilidade 'planejado' possuem caminho: null e não são carregadas como PNGs obrigatórios até que sua arte seja produzida.",
+  "diretorioBase": "assets/sprites/characters/",
+  "statusPermitidos": [
+    "planejado",
+    "disponivel",
+    "ausente"
+  ],
+  "pecas": [
+    {
+      "id": "body_padrao",
+      "nome": "Corpo Base Padrão",
+      "categoria": "body",
+      "subcategoria": "body",
+      "camada": "body",
+      "caminho": null,
+      "caminhoPrevisto": "assets/sprites/characters/bodies/body_padrao_move.png",
+      "racasCompativeis": [
+        "*"
+      ],
+      "rigsCompativeis": [
+        "humanoide_padrao",
+        "humanoide_alado",
+        "humanoide_mink"
+      ],
+      "formatosCorpoCompativeis": [
+        "padrao"
+      ],
+      "direcoesDisponiveis": [
+        "baixo",
+        "cima",
+        "esquerda",
+        "direita"
+      ],
+      "estadosAnimacaoDisponiveis": [
+        "idle",
+        "walk",
+        "attack",
+        "hurt",
+        "cast",
+        "death"
+      ],
+      "dimensoes": {
+        "frameWidth": 64,
+        "frameHeight": 64
+      },
+      "ancoras": {
+        "origemX": 0.5,
+        "origemY": 0.875,
+        "pontoAncora": "pes"
+      },
+      "ordemComposicao": 3,
+      "recolorivel": true,
+      "paletaAplicavel": "skin_colors",
+      "permiteEspelhamento": true,
+      "restricoesCombinacao": {
+        "incompativelCom": [],
+        "socketsOcupados": [],
+        "requisitosAnatomicos": []
+      },
+      "statusDisponibilidade": "planejado"
+    },
+    {
+      "id": "body_robusto",
+      "nome": "Corpo Base Robusto",
+      "categoria": "body",
+      "subcategoria": "body",
+      "camada": "body",
+      "caminho": null,
+      "caminhoPrevisto": "assets/sprites/characters/bodies/body_robusto_move.png",
+      "racasCompativeis": [
+        "*"
+      ],
+      "rigsCompativeis": [
+        "humanoide_robusto",
+        "humanoide_ciborgue"
+      ],
+      "formatosCorpoCompativeis": [
+        "robusto"
+      ],
+      "direcoesDisponiveis": [
+        "baixo",
+        "cima",
+        "esquerda",
+        "direita"
+      ],
+      "estadosAnimacaoDisponiveis": [
+        "idle",
+        "walk",
+        "attack",
+        "hurt",
+        "cast",
+        "death"
+      ],
+      "dimensoes": {
+        "frameWidth": 64,
+        "frameHeight": 64
+      },
+      "ancoras": {
+        "origemX": 0.5,
+        "origemY": 0.875,
+        "pontoAncora": "pes"
+      },
+      "ordemComposicao": 3,
+      "recolorivel": true,
+      "paletaAplicavel": "skin_colors",
+      "permiteEspelhamento": true,
+      "restricoesCombinacao": {
+        "incompativelCom": [],
+        "socketsOcupados": [],
+        "requisitosAnatomicos": []
+      },
+      "statusDisponibilidade": "planejado"
+    },
+    {
+      "id": "body_esguio",
+      "nome": "Corpo Base Esguio",
+      "categoria": "body",
+      "subcategoria": "body",
+      "camada": "body",
+      "caminho": null,
+      "caminhoPrevisto": "assets/sprites/characters/bodies/body_esguio_move.png",
+      "racasCompativeis": [
+        "*"
+      ],
+      "rigsCompativeis": [
+        "aquatico_sereiano",
+        "humanoide_padrao"
+      ],
+      "formatosCorpoCompativeis": [
+        "esguio"
+      ],
+      "direcoesDisponiveis": [
+        "baixo",
+        "cima",
+        "esquerda",
+        "direita"
+      ],
+      "estadosAnimacaoDisponiveis": [
+        "idle",
+        "walk",
+        "attack",
+        "hurt",
+        "cast",
+        "death"
+      ],
+      "dimensoes": {
+        "frameWidth": 64,
+        "frameHeight": 64
+      },
+      "ancoras": {
+        "origemX": 0.5,
+        "origemY": 0.875,
+        "pontoAncora": "pes"
+      },
+      "ordemComposicao": 3,
+      "recolorivel": true,
+      "paletaAplicavel": "skin_colors",
+      "permiteEspelhamento": true,
+      "restricoesCombinacao": {
+        "incompativelCom": [],
+        "socketsOcupados": [],
+        "requisitosAnatomicos": []
+      },
+      "statusDisponibilidade": "planejado"
+    },
+    {
+      "id": "body_agil",
+      "nome": "Corpo Base Ágil",
+      "categoria": "body",
+      "subcategoria": "body",
+      "camada": "body",
+      "caminho": null,
+      "caminhoPrevisto": "assets/sprites/characters/bodies/body_agil_move.png",
+      "racasCompativeis": [
+        "*"
+      ],
+      "rigsCompativeis": [
+        "humanoide_mink",
+        "humanoide_padrao"
+      ],
+      "formatosCorpoCompativeis": [
+        "agil"
+      ],
+      "direcoesDisponiveis": [
+        "baixo",
+        "cima",
+        "esquerda",
+        "direita"
+      ],
+      "estadosAnimacaoDisponiveis": [
+        "idle",
+        "walk",
+        "attack",
+        "hurt",
+        "cast",
+        "death"
+      ],
+      "dimensoes": {
+        "frameWidth": 64,
+        "frameHeight": 64
+      },
+      "ancoras": {
+        "origemX": 0.5,
+        "origemY": 0.875,
+        "pontoAncora": "pes"
+      },
+      "ordemComposicao": 3,
+      "recolorivel": true,
+      "paletaAplicavel": "skin_colors",
+      "permiteEspelhamento": true,
+      "restricoesCombinacao": {
+        "incompativelCom": [],
+        "socketsOcupados": [],
+        "requisitosAnatomicos": []
+      },
+      "statusDisponibilidade": "planejado"
+    },
+    {
+      "id": "body_alongado",
+      "nome": "Corpo Base Alongado",
+      "categoria": "body",
+      "subcategoria": "body",
+      "camada": "body",
+      "caminho": null,
+      "caminhoPrevisto": "assets/sprites/characters/bodies/body_alongado_move.png",
+      "racasCompativeis": [
+        "*"
+      ],
+      "rigsCompativeis": [
+        "humanoide_alongado"
+      ],
+      "formatosCorpoCompativeis": [
+        "alongado"
+      ],
+      "direcoesDisponiveis": [
+        "baixo",
+        "cima",
+        "esquerda",
+        "direita"
+      ],
+      "estadosAnimacaoDisponiveis": [
+        "idle",
+        "walk",
+        "attack",
+        "hurt",
+        "cast",
+        "death"
+      ],
+      "dimensoes": {
+        "frameWidth": 64,
+        "frameHeight": 72
+      },
+      "ancoras": {
+        "origemX": 0.5,
+        "origemY": 0.8889,
+        "pontoAncora": "pes"
+      },
+      "ordemComposicao": 3,
+      "recolorivel": true,
+      "paletaAplicavel": "skin_colors",
+      "permiteEspelhamento": true,
+      "restricoesCombinacao": {
+        "incompativelCom": [],
+        "socketsOcupados": [],
+        "requisitosAnatomicos": []
+      },
+      "statusDisponibilidade": "planejado"
+    },
+    {
+      "id": "head_padrao",
+      "nome": "Cabeça Base Padrão",
+      "categoria": "head",
+      "subcategoria": "head",
+      "camada": "head",
+      "caminho": null,
+      "caminhoPrevisto": "assets/sprites/characters/bodies/head_padrao_move.png",
+      "racasCompativeis": [
+        "*"
+      ],
+      "rigsCompativeis": [
+        "*"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "direcoesDisponiveis": [
+        "baixo",
+        "cima",
+        "esquerda",
+        "direita"
+      ],
+      "estadosAnimacaoDisponiveis": [
+        "idle",
+        "walk",
+        "attack",
+        "hurt",
+        "cast",
+        "death"
+      ],
+      "dimensoes": {
+        "frameWidth": 64,
+        "frameHeight": 64
+      },
+      "ancoras": {
+        "origemX": 0.5,
+        "origemY": 0.875,
+        "pontoAncora": "pes"
+      },
+      "ordemComposicao": 9,
+      "recolorivel": true,
+      "paletaAplicavel": "skin_colors",
+      "permiteEspelhamento": true,
+      "restricoesCombinacao": {
+        "incompativelCom": [],
+        "socketsOcupados": [],
+        "requisitosAnatomicos": []
+      },
+      "statusDisponibilidade": "planejado"
+    },
+    {
+      "id": "head_robusta",
+      "nome": "Cabeça Base Robusta",
+      "categoria": "head",
+      "subcategoria": "head",
+      "camada": "head",
+      "caminho": null,
+      "caminhoPrevisto": "assets/sprites/characters/bodies/head_robusta_move.png",
+      "racasCompativeis": [
+        "*"
+      ],
+      "rigsCompativeis": [
+        "humanoide_robusto",
+        "humanoide_ciborgue"
+      ],
+      "formatosCorpoCompativeis": [
+        "robusto"
+      ],
+      "direcoesDisponiveis": [
+        "baixo",
+        "cima",
+        "esquerda",
+        "direita"
+      ],
+      "estadosAnimacaoDisponiveis": [
+        "idle",
+        "walk",
+        "attack",
+        "hurt",
+        "cast",
+        "death"
+      ],
+      "dimensoes": {
+        "frameWidth": 64,
+        "frameHeight": 64
+      },
+      "ancoras": {
+        "origemX": 0.5,
+        "origemY": 0.875,
+        "pontoAncora": "pes"
+      },
+      "ordemComposicao": 9,
+      "recolorivel": true,
+      "paletaAplicavel": "skin_colors",
+      "permiteEspelhamento": true,
+      "restricoesCombinacao": {
+        "incompativelCom": [],
+        "socketsOcupados": [],
+        "requisitosAnatomicos": []
+      },
+      "statusDisponibilidade": "planejado"
+    },
+    {
+      "id": "head_mink",
+      "nome": "Cabeça Zoomórfica Mink",
+      "categoria": "head",
+      "subcategoria": "head",
+      "camada": "head",
+      "caminho": null,
+      "caminhoPrevisto": "assets/sprites/characters/bodies/head_mink_move.png",
+      "racasCompativeis": [
+        "mink"
+      ],
+      "rigsCompativeis": [
+        "humanoide_mink"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "direcoesDisponiveis": [
+        "baixo",
+        "cima",
+        "esquerda",
+        "direita"
+      ],
+      "estadosAnimacaoDisponiveis": [
+        "idle",
+        "walk",
+        "attack",
+        "hurt",
+        "cast",
+        "death"
+      ],
+      "dimensoes": {
+        "frameWidth": 64,
+        "frameHeight": 64
+      },
+      "ancoras": {
+        "origemX": 0.5,
+        "origemY": 0.875,
+        "pontoAncora": "pes"
+      },
+      "ordemComposicao": 9,
+      "recolorivel": true,
+      "paletaAplicavel": "skin_colors",
+      "permiteEspelhamento": true,
+      "restricoesCombinacao": {
+        "incompativelCom": [],
+        "socketsOcupados": [],
+        "requisitosAnatomicos": []
+      },
+      "statusDisponibilidade": "planejado"
+    },
+    {
+      "id": "olhos_determinados",
+      "nome": "Olhos Determinados",
+      "categoria": "eyes",
+      "subcategoria": "eyes",
+      "camada": "eyes",
+      "caminho": null,
+      "caminhoPrevisto": "assets/sprites/characters/faces/olhos_determinados_4dir.png",
+      "racasCompativeis": [
+        "*"
+      ],
+      "rigsCompativeis": [
+        "*"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "direcoesDisponiveis": [
+        "baixo",
+        "cima",
+        "esquerda",
+        "direita"
+      ],
+      "estadosAnimacaoDisponiveis": [
+        "idle",
+        "walk",
+        "attack",
+        "hurt",
+        "cast"
+      ],
+      "dimensoes": {
+        "frameWidth": 64,
+        "frameHeight": 64
+      },
+      "ancoras": {
+        "origemX": 0.5,
+        "origemY": 0.875,
+        "pontoAncora": "pes"
+      },
+      "ordemComposicao": 10,
+      "recolorivel": true,
+      "paletaAplicavel": "olhos",
+      "permiteEspelhamento": true,
+      "restricoesCombinacao": {
+        "incompativelCom": [],
+        "socketsOcupados": [],
+        "requisitosAnatomicos": []
+      },
+      "statusDisponibilidade": "planejado"
+    },
+    {
+      "id": "olhos_serenos",
+      "nome": "Olhos Serenos",
+      "categoria": "eyes",
+      "subcategoria": "eyes",
+      "camada": "eyes",
+      "caminho": null,
+      "caminhoPrevisto": "assets/sprites/characters/faces/olhos_serenos_4dir.png",
+      "racasCompativeis": [
+        "*"
+      ],
+      "rigsCompativeis": [
+        "*"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "direcoesDisponiveis": [
+        "baixo",
+        "cima",
+        "esquerda",
+        "direita"
+      ],
+      "estadosAnimacaoDisponiveis": [
+        "idle",
+        "walk",
+        "attack",
+        "hurt",
+        "cast"
+      ],
+      "dimensoes": {
+        "frameWidth": 64,
+        "frameHeight": 64
+      },
+      "ancoras": {
+        "origemX": 0.5,
+        "origemY": 0.875,
+        "pontoAncora": "pes"
+      },
+      "ordemComposicao": 10,
+      "recolorivel": true,
+      "paletaAplicavel": "olhos",
+      "permiteEspelhamento": true,
+      "restricoesCombinacao": {
+        "incompativelCom": [],
+        "socketsOcupados": [],
+        "requisitosAnatomicos": []
+      },
+      "statusDisponibilidade": "planejado"
+    },
+    {
+      "id": "olhos_ferozes",
+      "nome": "Olhos Ferozes",
+      "categoria": "eyes",
+      "subcategoria": "eyes",
+      "camada": "eyes",
+      "caminho": null,
+      "caminhoPrevisto": "assets/sprites/characters/faces/olhos_ferozes_4dir.png",
+      "racasCompativeis": [
+        "homem_peixe",
+        "mink",
+        "humano"
+      ],
+      "rigsCompativeis": [
+        "*"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "direcoesDisponiveis": [
+        "baixo",
+        "cima",
+        "esquerda",
+        "direita"
+      ],
+      "estadosAnimacaoDisponiveis": [
+        "idle",
+        "walk",
+        "attack",
+        "hurt",
+        "cast"
+      ],
+      "dimensoes": {
+        "frameWidth": 64,
+        "frameHeight": 64
+      },
+      "ancoras": {
+        "origemX": 0.5,
+        "origemY": 0.875,
+        "pontoAncora": "pes"
+      },
+      "ordemComposicao": 10,
+      "recolorivel": true,
+      "paletaAplicavel": "olhos",
+      "permiteEspelhamento": true,
+      "restricoesCombinacao": {
+        "incompativelCom": [],
+        "socketsOcupados": [],
+        "requisitosAnatomicos": []
+      },
+      "statusDisponibilidade": "planejado"
+    },
+    {
+      "id": "olhos_visor",
+      "nome": "Visor Óptico Ciborgue",
+      "categoria": "eyes",
+      "subcategoria": "eyes",
+      "camada": "eyes",
+      "caminho": null,
+      "caminhoPrevisto": "assets/sprites/characters/faces/olhos_visor_4dir.png",
+      "racasCompativeis": [
+        "ciborgue"
+      ],
+      "rigsCompativeis": [
+        "humanoide_ciborgue"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "direcoesDisponiveis": [
+        "baixo",
+        "cima",
+        "esquerda",
+        "direita"
+      ],
+      "estadosAnimacaoDisponiveis": [
+        "idle",
+        "walk",
+        "attack",
+        "hurt",
+        "cast"
+      ],
+      "dimensoes": {
+        "frameWidth": 64,
+        "frameHeight": 64
+      },
+      "ancoras": {
+        "origemX": 0.5,
+        "origemY": 0.875,
+        "pontoAncora": "pes"
+      },
+      "ordemComposicao": 10,
+      "recolorivel": true,
+      "paletaAplicavel": "neon_ciborgue",
+      "permiteEspelhamento": true,
+      "restricoesCombinacao": {
+        "incompativelCom": [],
+        "socketsOcupados": [],
+        "requisitosAnatomicos": []
+      },
+      "statusDisponibilidade": "planejado"
+    },
+    {
+      "id": "expr_neutra",
+      "nome": "Expressão Neutra",
+      "categoria": "expression",
+      "subcategoria": "expression",
+      "camada": "expression",
+      "caminho": null,
+      "caminhoPrevisto": "assets/sprites/characters/faces/expr_neutra_4dir.png",
+      "racasCompativeis": [
+        "*"
+      ],
+      "rigsCompativeis": [
+        "*"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "direcoesDisponiveis": [
+        "baixo",
+        "cima",
+        "esquerda",
+        "direita"
+      ],
+      "estadosAnimacaoDisponiveis": [
+        "idle",
+        "walk",
+        "attack",
+        "hurt",
+        "cast",
+        "death"
+      ],
+      "dimensoes": {
+        "frameWidth": 64,
+        "frameHeight": 64
+      },
+      "ancoras": {
+        "origemX": 0.5,
+        "origemY": 0.875,
+        "pontoAncora": "pes"
+      },
+      "ordemComposicao": 11,
+      "recolorivel": false,
+      "paletaAplicavel": "nenhuma",
+      "permiteEspelhamento": true,
+      "restricoesCombinacao": {
+        "incompativelCom": [],
+        "socketsOcupados": [],
+        "requisitosAnatomicos": []
+      },
+      "statusDisponibilidade": "planejado"
+    },
+    {
+      "id": "expr_sorriso",
+      "nome": "Expressão Sorridente",
+      "categoria": "expression",
+      "subcategoria": "expression",
+      "camada": "expression",
+      "caminho": null,
+      "caminhoPrevisto": "assets/sprites/characters/faces/expr_sorriso_4dir.png",
+      "racasCompativeis": [
+        "*"
+      ],
+      "rigsCompativeis": [
+        "*"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "direcoesDisponiveis": [
+        "baixo",
+        "cima",
+        "esquerda",
+        "direita"
+      ],
+      "estadosAnimacaoDisponiveis": [
+        "idle",
+        "walk",
+        "attack",
+        "hurt",
+        "cast",
+        "death"
+      ],
+      "dimensoes": {
+        "frameWidth": 64,
+        "frameHeight": 64
+      },
+      "ancoras": {
+        "origemX": 0.5,
+        "origemY": 0.875,
+        "pontoAncora": "pes"
+      },
+      "ordemComposicao": 11,
+      "recolorivel": false,
+      "paletaAplicavel": "nenhuma",
+      "permiteEspelhamento": true,
+      "restricoesCombinacao": {
+        "incompativelCom": [],
+        "socketsOcupados": [],
+        "requisitosAnatomicos": []
+      },
+      "statusDisponibilidade": "planejado"
+    },
+    {
+      "id": "expr_seria",
+      "nome": "Expressão Séria",
+      "categoria": "expression",
+      "subcategoria": "expression",
+      "camada": "expression",
+      "caminho": null,
+      "caminhoPrevisto": "assets/sprites/characters/faces/expr_seria_4dir.png",
+      "racasCompativeis": [
+        "*"
+      ],
+      "rigsCompativeis": [
+        "*"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "direcoesDisponiveis": [
+        "baixo",
+        "cima",
+        "esquerda",
+        "direita"
+      ],
+      "estadosAnimacaoDisponiveis": [
+        "idle",
+        "walk",
+        "attack",
+        "hurt",
+        "cast",
+        "death"
+      ],
+      "dimensoes": {
+        "frameWidth": 64,
+        "frameHeight": 64
+      },
+      "ancoras": {
+        "origemX": 0.5,
+        "origemY": 0.875,
+        "pontoAncora": "pes"
+      },
+      "ordemComposicao": 11,
+      "recolorivel": false,
+      "paletaAplicavel": "nenhuma",
+      "permiteEspelhamento": true,
+      "restricoesCombinacao": {
+        "incompativelCom": [],
+        "socketsOcupados": [],
+        "requisitosAnatomicos": []
+      },
+      "statusDisponibilidade": "planejado"
+    },
+    {
+      "id": "expr_feroz",
+      "nome": "Expressão Feroz",
+      "categoria": "expression",
+      "subcategoria": "expression",
+      "camada": "expression",
+      "caminho": null,
+      "caminhoPrevisto": "assets/sprites/characters/faces/expr_feroz_4dir.png",
+      "racasCompativeis": [
+        "*"
+      ],
+      "rigsCompativeis": [
+        "*"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "direcoesDisponiveis": [
+        "baixo",
+        "cima",
+        "esquerda",
+        "direita"
+      ],
+      "estadosAnimacaoDisponiveis": [
+        "idle",
+        "walk",
+        "attack",
+        "hurt",
+        "cast",
+        "death"
+      ],
+      "dimensoes": {
+        "frameWidth": 64,
+        "frameHeight": 64
+      },
+      "ancoras": {
+        "origemX": 0.5,
+        "origemY": 0.875,
+        "pontoAncora": "pes"
+      },
+      "ordemComposicao": 11,
+      "recolorivel": false,
+      "paletaAplicavel": "nenhuma",
+      "permiteEspelhamento": true,
+      "restricoesCombinacao": {
+        "incompativelCom": [],
+        "socketsOcupados": [],
+        "requisitosAnatomicos": []
+      },
+      "statusDisponibilidade": "planejado"
+    },
+    {
+      "id": "barba_curta",
+      "nome": "Barba Curta",
+      "categoria": "facialHair",
+      "subcategoria": "facialHair",
+      "camada": "facialHair",
+      "caminho": null,
+      "caminhoPrevisto": "assets/sprites/characters/faces/barba_curta_4dir.png",
+      "racasCompativeis": [
+        "*"
+      ],
+      "rigsCompativeis": [
+        "*"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "direcoesDisponiveis": [
+        "baixo",
+        "cima",
+        "esquerda",
+        "direita"
+      ],
+      "estadosAnimacaoDisponiveis": [
+        "idle",
+        "walk",
+        "attack",
+        "hurt",
+        "cast",
+        "death"
+      ],
+      "dimensoes": {
+        "frameWidth": 64,
+        "frameHeight": 64
+      },
+      "ancoras": {
+        "origemX": 0.5,
+        "origemY": 0.875,
+        "pontoAncora": "pes"
+      },
+      "ordemComposicao": 12,
+      "recolorivel": true,
+      "paletaAplicavel": "cabelo",
+      "permiteEspelhamento": true,
+      "restricoesCombinacao": {
+        "incompativelCom": [],
+        "socketsOcupados": [],
+        "requisitosAnatomicos": []
+      },
+      "statusDisponibilidade": "planejado"
+    },
+    {
+      "id": "bigode_pirata",
+      "nome": "Bigode Pirata",
+      "categoria": "facialHair",
+      "subcategoria": "facialHair",
+      "camada": "facialHair",
+      "caminho": null,
+      "caminhoPrevisto": "assets/sprites/characters/faces/bigode_pirata_4dir.png",
+      "racasCompativeis": [
+        "*"
+      ],
+      "rigsCompativeis": [
+        "*"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "direcoesDisponiveis": [
+        "baixo",
+        "cima",
+        "esquerda",
+        "direita"
+      ],
+      "estadosAnimacaoDisponiveis": [
+        "idle",
+        "walk",
+        "attack",
+        "hurt",
+        "cast",
+        "death"
+      ],
+      "dimensoes": {
+        "frameWidth": 64,
+        "frameHeight": 64
+      },
+      "ancoras": {
+        "origemX": 0.5,
+        "origemY": 0.875,
+        "pontoAncora": "pes"
+      },
+      "ordemComposicao": 12,
+      "recolorivel": true,
+      "paletaAplicavel": "cabelo",
+      "permiteEspelhamento": true,
+      "restricoesCombinacao": {
+        "incompativelCom": [],
+        "socketsOcupados": [],
+        "requisitosAnatomicos": []
+      },
+      "statusDisponibilidade": "planejado"
+    },
+    {
+      "id": "cavanhaque",
+      "nome": "Cavanhaque",
+      "categoria": "facialHair",
+      "subcategoria": "facialHair",
+      "camada": "facialHair",
+      "caminho": null,
+      "caminhoPrevisto": "assets/sprites/characters/faces/cavanhaque_4dir.png",
+      "racasCompativeis": [
+        "*"
+      ],
+      "rigsCompativeis": [
+        "*"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "direcoesDisponiveis": [
+        "baixo",
+        "cima",
+        "esquerda",
+        "direita"
+      ],
+      "estadosAnimacaoDisponiveis": [
+        "idle",
+        "walk",
+        "attack",
+        "hurt",
+        "cast",
+        "death"
+      ],
+      "dimensoes": {
+        "frameWidth": 64,
+        "frameHeight": 64
+      },
+      "ancoras": {
+        "origemX": 0.5,
+        "origemY": 0.875,
+        "pontoAncora": "pes"
+      },
+      "ordemComposicao": 12,
+      "recolorivel": true,
+      "paletaAplicavel": "cabelo",
+      "permiteEspelhamento": true,
+      "restricoesCombinacao": {
+        "incompativelCom": [],
+        "socketsOcupados": [],
+        "requisitosAnatomicos": []
+      },
+      "statusDisponibilidade": "planejado"
+    },
+    {
+      "id": "marca_cicatriz_olho",
+      "nome": "Cicatriz no Olho",
+      "categoria": "faceMark",
+      "subcategoria": "faceMark",
+      "camada": "faceMark",
+      "caminho": null,
+      "caminhoPrevisto": "assets/sprites/characters/faces/marca_cicatriz_olho_4dir.png",
+      "racasCompativeis": [
+        "*"
+      ],
+      "rigsCompativeis": [
+        "*"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "direcoesDisponiveis": [
+        "baixo",
+        "cima",
+        "esquerda",
+        "direita"
+      ],
+      "estadosAnimacaoDisponiveis": [
+        "idle",
+        "walk",
+        "attack",
+        "hurt",
+        "cast",
+        "death"
+      ],
+      "dimensoes": {
+        "frameWidth": 64,
+        "frameHeight": 64
+      },
+      "ancoras": {
+        "origemX": 0.5,
+        "origemY": 0.875,
+        "pontoAncora": "pes"
+      },
+      "ordemComposicao": 13,
+      "recolorivel": false,
+      "paletaAplicavel": "nenhuma",
+      "permiteEspelhamento": false,
+      "restricoesCombinacao": {
+        "incompativelCom": [],
+        "socketsOcupados": [],
+        "requisitosAnatomicos": []
+      },
+      "statusDisponibilidade": "planejado"
+    },
+    {
+      "id": "marca_tribal_shandia",
+      "nome": "Marca Tribal Shandia",
+      "categoria": "faceMark",
+      "subcategoria": "faceMark",
+      "camada": "faceMark",
+      "caminho": null,
+      "caminhoPrevisto": "assets/sprites/characters/faces/marca_tribal_shandia_4dir.png",
+      "racasCompativeis": [
+        "habitante_do_ceu"
+      ],
+      "rigsCompativeis": [
+        "*"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "direcoesDisponiveis": [
+        "baixo",
+        "cima",
+        "esquerda",
+        "direita"
+      ],
+      "estadosAnimacaoDisponiveis": [
+        "idle",
+        "walk",
+        "attack",
+        "hurt",
+        "cast",
+        "death"
+      ],
+      "dimensoes": {
+        "frameWidth": 64,
+        "frameHeight": 64
+      },
+      "ancoras": {
+        "origemX": 0.5,
+        "origemY": 0.875,
+        "pontoAncora": "pes"
+      },
+      "ordemComposicao": 13,
+      "recolorivel": true,
+      "paletaAplicavel": "tatuagem",
+      "permiteEspelhamento": true,
+      "restricoesCombinacao": {
+        "incompativelCom": [],
+        "socketsOcupados": [],
+        "requisitosAnatomicos": []
+      },
+      "statusDisponibilidade": "planejado"
+    },
+    {
+      "id": "marca_visor_ciborgue",
+      "nome": "Junções Cibernéticas Faciais",
+      "categoria": "faceMark",
+      "subcategoria": "faceMark",
+      "camada": "faceMark",
+      "caminho": null,
+      "caminhoPrevisto": "assets/sprites/characters/faces/marca_visor_ciborgue_4dir.png",
+      "racasCompativeis": [
+        "ciborgue"
+      ],
+      "rigsCompativeis": [
+        "humanoide_ciborgue"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "direcoesDisponiveis": [
+        "baixo",
+        "cima",
+        "esquerda",
+        "direita"
+      ],
+      "estadosAnimacaoDisponiveis": [
+        "idle",
+        "walk",
+        "attack",
+        "hurt",
+        "cast",
+        "death"
+      ],
+      "dimensoes": {
+        "frameWidth": 64,
+        "frameHeight": 64
+      },
+      "ancoras": {
+        "origemX": 0.5,
+        "origemY": 0.875,
+        "pontoAncora": "pes"
+      },
+      "ordemComposicao": 13,
+      "recolorivel": true,
+      "paletaAplicavel": "neon_ciborgue",
+      "permiteEspelhamento": true,
+      "restricoesCombinacao": {
+        "incompativelCom": [],
+        "socketsOcupados": [],
+        "requisitosAnatomicos": []
+      },
+      "statusDisponibilidade": "planejado"
+    },
+    {
+      "id": "race_homem_peixe_barbatana",
+      "nome": "Barbatana Dorsal & Guelras",
+      "categoria": "racialFeatures",
+      "subcategoria": "racialFeatures",
+      "camada": "racialFeatures",
+      "caminho": null,
+      "caminhoPrevisto": "assets/sprites/characters/races/race_homem_peixe_barbatana_move.png",
+      "racasCompativeis": [
+        "homem_peixe"
+      ],
+      "rigsCompativeis": [
+        "humanoide_robusto"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "direcoesDisponiveis": [
+        "baixo",
+        "cima",
+        "esquerda",
+        "direita"
+      ],
+      "estadosAnimacaoDisponiveis": [
+        "idle",
+        "walk",
+        "attack",
+        "hurt",
+        "cast",
+        "death"
+      ],
+      "dimensoes": {
+        "frameWidth": 64,
+        "frameHeight": 64
+      },
+      "ancoras": {
+        "origemX": 0.5,
+        "origemY": 0.875,
+        "pontoAncora": "pes"
+      },
+      "ordemComposicao": 14,
+      "recolorivel": true,
+      "paletaAplicavel": "skin_colors",
+      "permiteEspelhamento": true,
+      "restricoesCombinacao": {
+        "incompativelCom": [],
+        "socketsOcupados": [],
+        "requisitosAnatomicos": []
+      },
+      "statusDisponibilidade": "planejado"
+    },
+    {
+      "id": "race_sereiano_orelhas",
+      "nome": "Orelhas em Leque Sereianas",
+      "categoria": "racialFeatures",
+      "subcategoria": "racialFeatures",
+      "camada": "racialFeatures",
+      "caminho": null,
+      "caminhoPrevisto": "assets/sprites/characters/races/race_sereiano_orelhas_move.png",
+      "racasCompativeis": [
+        "sereiano"
+      ],
+      "rigsCompativeis": [
+        "aquatico_sereiano"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "direcoesDisponiveis": [
+        "baixo",
+        "cima",
+        "esquerda",
+        "direita"
+      ],
+      "estadosAnimacaoDisponiveis": [
+        "idle",
+        "walk",
+        "attack",
+        "hurt",
+        "cast",
+        "death"
+      ],
+      "dimensoes": {
+        "frameWidth": 64,
+        "frameHeight": 64
+      },
+      "ancoras": {
+        "origemX": 0.5,
+        "origemY": 0.875,
+        "pontoAncora": "pes"
+      },
+      "ordemComposicao": 14,
+      "recolorivel": true,
+      "paletaAplicavel": "skin_colors",
+      "permiteEspelhamento": true,
+      "restricoesCombinacao": {
+        "incompativelCom": [],
+        "socketsOcupados": [],
+        "requisitosAnatomicos": []
+      },
+      "statusDisponibilidade": "planejado"
+    },
+    {
+      "id": "race_sereiano_cauda",
+      "nome": "Cauda Sereiana Aquática",
+      "categoria": "racialFeatures",
+      "subcategoria": "racialFeatures",
+      "camada": "bottom",
+      "caminho": null,
+      "caminhoPrevisto": "assets/sprites/characters/races/race_sereiano_cauda_move.png",
+      "racasCompativeis": [
+        "sereiano"
+      ],
+      "rigsCompativeis": [
+        "aquatico_sereiano"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "direcoesDisponiveis": [
+        "baixo",
+        "cima",
+        "esquerda",
+        "direita"
+      ],
+      "estadosAnimacaoDisponiveis": [
+        "idle",
+        "walk",
+        "attack",
+        "hurt",
+        "cast",
+        "death"
+      ],
+      "dimensoes": {
+        "frameWidth": 64,
+        "frameHeight": 72
+      },
+      "ancoras": {
+        "origemX": 0.5,
+        "origemY": 0.8889,
+        "pontoAncora": "pes"
+      },
+      "ordemComposicao": 6,
+      "recolorivel": true,
+      "paletaAplicavel": "skin_colors",
+      "permiteEspelhamento": true,
+      "restricoesCombinacao": {
+        "incompativelCom": [
+          "bottom_calca_aventureiro",
+          "bottom_bermuda_pirata"
+        ],
+        "socketsOcupados": [
+          "pernas",
+          "pes"
+        ],
+        "requisitosAnatomicos": [
+          "possuiCauda"
+        ]
+      },
+      "statusDisponibilidade": "planejado"
+    },
+    {
+      "id": "race_ceu_asas",
+      "nome": "Asas Celestiais",
+      "categoria": "racialFeatures",
+      "subcategoria": "racialFeatures",
+      "camada": "backGear",
+      "caminho": null,
+      "caminhoPrevisto": "assets/sprites/characters/races/race_ceu_asas_move.png",
+      "racasCompativeis": [
+        "habitante_do_ceu"
+      ],
+      "rigsCompativeis": [
+        "humanoide_alado"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "direcoesDisponiveis": [
+        "baixo",
+        "cima",
+        "esquerda",
+        "direita"
+      ],
+      "estadosAnimacaoDisponiveis": [
+        "idle",
+        "walk",
+        "attack",
+        "hurt",
+        "cast",
+        "death"
+      ],
+      "dimensoes": {
+        "frameWidth": 64,
+        "frameHeight": 64
+      },
+      "ancoras": {
+        "origemX": 0.5,
+        "origemY": 0.875,
+        "pontoAncora": "pes"
+      },
+      "ordemComposicao": 2,
+      "recolorivel": true,
+      "paletaAplicavel": "neutro_branco",
+      "permiteEspelhamento": true,
+      "restricoesCombinacao": {
+        "incompativelCom": [],
+        "socketsOcupados": [],
+        "requisitosAnatomicos": []
+      },
+      "statusDisponibilidade": "planejado"
+    },
+    {
+      "id": "race_mink_orelhas_cauda",
+      "nome": "Orelhas & Cauda Mink",
+      "categoria": "racialFeatures",
+      "subcategoria": "racialFeatures",
+      "camada": "racialFeatures",
+      "caminho": null,
+      "caminhoPrevisto": "assets/sprites/characters/races/race_mink_orelhas_cauda_move.png",
+      "racasCompativeis": [
+        "mink"
+      ],
+      "rigsCompativeis": [
+        "humanoide_mink"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "direcoesDisponiveis": [
+        "baixo",
+        "cima",
+        "esquerda",
+        "direita"
+      ],
+      "estadosAnimacaoDisponiveis": [
+        "idle",
+        "walk",
+        "attack",
+        "hurt",
+        "cast",
+        "death"
+      ],
+      "dimensoes": {
+        "frameWidth": 64,
+        "frameHeight": 64
+      },
+      "ancoras": {
+        "origemX": 0.5,
+        "origemY": 0.875,
+        "pontoAncora": "pes"
+      },
+      "ordemComposicao": 14,
+      "recolorivel": true,
+      "paletaAplicavel": "skin_colors",
+      "permiteEspelhamento": true,
+      "restricoesCombinacao": {
+        "incompativelCom": [],
+        "socketsOcupados": [],
+        "requisitosAnatomicos": []
+      },
+      "statusDisponibilidade": "planejado"
+    },
+    {
+      "id": "race_ciborgue_implantes",
+      "nome": "Implantes & Blindagem Ciborgue",
+      "categoria": "racialFeatures",
+      "subcategoria": "racialFeatures",
+      "camada": "racialFeatures",
+      "caminho": null,
+      "caminhoPrevisto": "assets/sprites/characters/races/race_ciborgue_implantes_move.png",
+      "racasCompativeis": [
+        "ciborgue"
+      ],
+      "rigsCompativeis": [
+        "humanoide_ciborgue"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "direcoesDisponiveis": [
+        "baixo",
+        "cima",
+        "esquerda",
+        "direita"
+      ],
+      "estadosAnimacaoDisponiveis": [
+        "idle",
+        "walk",
+        "attack",
+        "hurt",
+        "cast",
+        "death"
+      ],
+      "dimensoes": {
+        "frameWidth": 64,
+        "frameHeight": 64
+      },
+      "ancoras": {
+        "origemX": 0.5,
+        "origemY": 0.875,
+        "pontoAncora": "pes"
+      },
+      "ordemComposicao": 14,
+      "recolorivel": true,
+      "paletaAplicavel": "neon_ciborgue",
+      "permiteEspelhamento": true,
+      "restricoesCombinacao": {
+        "incompativelCom": [],
+        "socketsOcupados": [],
+        "requisitosAnatomicos": []
+      },
+      "statusDisponibilidade": "planejado"
+    },
+    {
+      "id": "race_yokai_articulacoes",
+      "nome": "Articulações Alongadas Yokai",
+      "categoria": "racialFeatures",
+      "subcategoria": "racialFeatures",
+      "camada": "racialFeatures",
+      "caminho": null,
+      "caminhoPrevisto": "assets/sprites/characters/races/race_yokai_articulacoes_move.png",
+      "racasCompativeis": [
+        "tribo_yokai"
+      ],
+      "rigsCompativeis": [
+        "humanoide_alongado"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "direcoesDisponiveis": [
+        "baixo",
+        "cima",
+        "esquerda",
+        "direita"
+      ],
+      "estadosAnimacaoDisponiveis": [
+        "idle",
+        "walk",
+        "attack",
+        "hurt",
+        "cast",
+        "death"
+      ],
+      "dimensoes": {
+        "frameWidth": 64,
+        "frameHeight": 72
+      },
+      "ancoras": {
+        "origemX": 0.5,
+        "origemY": 0.8889,
+        "pontoAncora": "pes"
+      },
+      "ordemComposicao": 14,
+      "recolorivel": true,
+      "paletaAplicavel": "skin_colors",
+      "permiteEspelhamento": true,
+      "restricoesCombinacao": {
+        "incompativelCom": [],
+        "socketsOcupados": [],
+        "requisitosAnatomicos": []
+      },
+      "statusDisponibilidade": "planejado"
+    },
+    {
+      "id": "cabelo_curto",
+      "nome": "Cabelo Curto Clássico",
+      "categoria": "hair",
+      "subcategoria": "hair",
+      "camada": "hair",
+      "caminho": null,
+      "caminhoPrevisto": "assets/sprites/characters/hair/cabelo_curto_4dir.png",
+      "racasCompativeis": [
+        "*"
+      ],
+      "rigsCompativeis": [
+        "*"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "direcoesDisponiveis": [
+        "baixo",
+        "cima",
+        "esquerda",
+        "direita"
+      ],
+      "estadosAnimacaoDisponiveis": [
+        "idle",
+        "walk",
+        "attack",
+        "hurt",
+        "cast",
+        "death"
+      ],
+      "dimensoes": {
+        "frameWidth": 64,
+        "frameHeight": 64
+      },
+      "ancoras": {
+        "origemX": 0.5,
+        "origemY": 0.875,
+        "pontoAncora": "pes"
+      },
+      "ordemComposicao": 15,
+      "recolorivel": true,
+      "paletaAplicavel": "cabelo",
+      "permiteEspelhamento": true,
+      "restricoesCombinacao": {
+        "incompativelCom": [],
+        "socketsOcupados": [],
+        "requisitosAnatomicos": []
+      },
+      "statusDisponibilidade": "planejado"
+    },
+    {
+      "id": "cabelo_espetado",
+      "nome": "Cabelo Espetado Rebelde",
+      "categoria": "hair",
+      "subcategoria": "hair",
+      "camada": "hair",
+      "caminho": null,
+      "caminhoPrevisto": "assets/sprites/characters/hair/cabelo_espetado_4dir.png",
+      "racasCompativeis": [
+        "*"
+      ],
+      "rigsCompativeis": [
+        "*"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "direcoesDisponiveis": [
+        "baixo",
+        "cima",
+        "esquerda",
+        "direita"
+      ],
+      "estadosAnimacaoDisponiveis": [
+        "idle",
+        "walk",
+        "attack",
+        "hurt",
+        "cast",
+        "death"
+      ],
+      "dimensoes": {
+        "frameWidth": 64,
+        "frameHeight": 64
+      },
+      "ancoras": {
+        "origemX": 0.5,
+        "origemY": 0.875,
+        "pontoAncora": "pes"
+      },
+      "ordemComposicao": 15,
+      "recolorivel": true,
+      "paletaAplicavel": "cabelo",
+      "permiteEspelhamento": true,
+      "restricoesCombinacao": {
+        "incompativelCom": [],
+        "socketsOcupados": [],
+        "requisitosAnatomicos": []
+      },
+      "statusDisponibilidade": "planejado"
+    },
+    {
+      "id": "cabelo_longo",
+      "nome": "Cabelo Longo Solto",
+      "categoria": "hair",
+      "subcategoria": "hair",
+      "camada": "hair",
+      "caminho": null,
+      "caminhoPrevisto": "assets/sprites/characters/hair/cabelo_longo_move.png",
+      "racasCompativeis": [
+        "*"
+      ],
+      "rigsCompativeis": [
+        "*"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "direcoesDisponiveis": [
+        "baixo",
+        "cima",
+        "esquerda",
+        "direita"
+      ],
+      "estadosAnimacaoDisponiveis": [
+        "idle",
+        "walk",
+        "attack",
+        "hurt",
+        "cast",
+        "death"
+      ],
+      "dimensoes": {
+        "frameWidth": 64,
+        "frameHeight": 64
+      },
+      "ancoras": {
+        "origemX": 0.5,
+        "origemY": 0.875,
+        "pontoAncora": "pes"
+      },
+      "ordemComposicao": 15,
+      "recolorivel": true,
+      "paletaAplicavel": "cabelo",
+      "permiteEspelhamento": true,
+      "restricoesCombinacao": {
+        "incompativelCom": [],
+        "socketsOcupados": [],
+        "requisitosAnatomicos": []
+      },
+      "statusDisponibilidade": "planejado"
+    },
+    {
+      "id": "cabelo_rabo",
+      "nome": "Rabo de Cavalo",
+      "categoria": "hair",
+      "subcategoria": "hair",
+      "camada": "hair",
+      "caminho": null,
+      "caminhoPrevisto": "assets/sprites/characters/hair/cabelo_rabo_move.png",
+      "racasCompativeis": [
+        "*"
+      ],
+      "rigsCompativeis": [
+        "*"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "direcoesDisponiveis": [
+        "baixo",
+        "cima",
+        "esquerda",
+        "direita"
+      ],
+      "estadosAnimacaoDisponiveis": [
+        "idle",
+        "walk",
+        "attack",
+        "hurt",
+        "cast",
+        "death"
+      ],
+      "dimensoes": {
+        "frameWidth": 64,
+        "frameHeight": 64
+      },
+      "ancoras": {
+        "origemX": 0.5,
+        "origemY": 0.875,
+        "pontoAncora": "pes"
+      },
+      "ordemComposicao": 15,
+      "recolorivel": true,
+      "paletaAplicavel": "cabelo",
+      "permiteEspelhamento": true,
+      "restricoesCombinacao": {
+        "incompativelCom": [],
+        "socketsOcupados": [],
+        "requisitosAnatomicos": []
+      },
+      "statusDisponibilidade": "planejado"
+    },
+    {
+      "id": "cabelo_antenas_ceu",
+      "nome": "Antenas Celestiais",
+      "categoria": "hair",
+      "subcategoria": "hair",
+      "camada": "hair",
+      "caminho": null,
+      "caminhoPrevisto": "assets/sprites/characters/hair/cabelo_antenas_ceu_4dir.png",
+      "racasCompativeis": [
+        "habitante_do_ceu"
+      ],
+      "rigsCompativeis": [
+        "*"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "direcoesDisponiveis": [
+        "baixo",
+        "cima",
+        "esquerda",
+        "direita"
+      ],
+      "estadosAnimacaoDisponiveis": [
+        "idle",
+        "walk",
+        "attack",
+        "hurt",
+        "cast",
+        "death"
+      ],
+      "dimensoes": {
+        "frameWidth": 64,
+        "frameHeight": 64
+      },
+      "ancoras": {
+        "origemX": 0.5,
+        "origemY": 0.875,
+        "pontoAncora": "pes"
+      },
+      "ordemComposicao": 15,
+      "recolorivel": true,
+      "paletaAplicavel": "cabelo",
+      "permiteEspelhamento": true,
+      "restricoesCombinacao": {
+        "incompativelCom": [],
+        "socketsOcupados": [],
+        "requisitosAnatomicos": []
+      },
+      "statusDisponibilidade": "planejado"
+    },
+    {
+      "id": "juba_mink",
+      "nome": "Juba Selvagem Mink",
+      "categoria": "hair",
+      "subcategoria": "hair",
+      "camada": "hair",
+      "caminho": null,
+      "caminhoPrevisto": "assets/sprites/characters/hair/juba_mink_move.png",
+      "racasCompativeis": [
+        "mink"
+      ],
+      "rigsCompativeis": [
+        "humanoide_mink"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "direcoesDisponiveis": [
+        "baixo",
+        "cima",
+        "esquerda",
+        "direita"
+      ],
+      "estadosAnimacaoDisponiveis": [
+        "idle",
+        "walk",
+        "attack",
+        "hurt",
+        "cast",
+        "death"
+      ],
+      "dimensoes": {
+        "frameWidth": 64,
+        "frameHeight": 64
+      },
+      "ancoras": {
+        "origemX": 0.5,
+        "origemY": 0.875,
+        "pontoAncora": "pes"
+      },
+      "ordemComposicao": 15,
+      "recolorivel": true,
+      "paletaAplicavel": "cabelo",
+      "permiteEspelhamento": true,
+      "restricoesCombinacao": {
+        "incompativelCom": [],
+        "socketsOcupados": [],
+        "requisitosAnatomicos": []
+      },
+      "statusDisponibilidade": "planejado"
+    },
+    {
+      "id": "cabelo_topete_aco",
+      "nome": "Topete Reforçado Ciborgue",
+      "categoria": "hair",
+      "subcategoria": "hair",
+      "camada": "hair",
+      "caminho": null,
+      "caminhoPrevisto": "assets/sprites/characters/hair/cabelo_topete_aco_4dir.png",
+      "racasCompativeis": [
+        "ciborgue"
+      ],
+      "rigsCompativeis": [
+        "humanoide_ciborgue"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "direcoesDisponiveis": [
+        "baixo",
+        "cima",
+        "esquerda",
+        "direita"
+      ],
+      "estadosAnimacaoDisponiveis": [
+        "idle",
+        "walk",
+        "attack",
+        "hurt",
+        "cast",
+        "death"
+      ],
+      "dimensoes": {
+        "frameWidth": 64,
+        "frameHeight": 64
+      },
+      "ancoras": {
+        "origemX": 0.5,
+        "origemY": 0.875,
+        "pontoAncora": "pes"
+      },
+      "ordemComposicao": 15,
+      "recolorivel": true,
+      "paletaAplicavel": "cabelo",
+      "permiteEspelhamento": true,
+      "restricoesCombinacao": {
+        "incompativelCom": [
+          "acc_chapeu_palha"
+        ],
+        "socketsOcupados": [
+          "cabeca_topo"
+        ],
+        "requisitosAnatomicos": []
+      },
+      "statusDisponibilidade": "planejado"
+    },
+    {
+      "id": "top_camisa_pirata",
+      "nome": "Camisa Aberta de Pirata",
+      "categoria": "top",
+      "subcategoria": "top",
+      "camada": "top",
+      "caminho": null,
+      "caminhoPrevisto": "assets/sprites/characters/clothing/tops/top_camisa_pirata_move.png",
+      "racasCompativeis": [
+        "*"
+      ],
+      "rigsCompativeis": [
+        "*"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "direcoesDisponiveis": [
+        "baixo",
+        "cima",
+        "esquerda",
+        "direita"
+      ],
+      "estadosAnimacaoDisponiveis": [
+        "idle",
+        "walk",
+        "attack",
+        "hurt",
+        "cast",
+        "death"
+      ],
+      "dimensoes": {
+        "frameWidth": 64,
+        "frameHeight": 64
+      },
+      "ancoras": {
+        "origemX": 0.5,
+        "origemY": 0.875,
+        "pontoAncora": "pes"
+      },
+      "ordemComposicao": 7,
+      "recolorivel": true,
+      "paletaAplicavel": "roupa",
+      "permiteEspelhamento": true,
+      "restricoesCombinacao": {
+        "incompativelCom": [],
+        "socketsOcupados": [],
+        "requisitosAnatomicos": []
+      },
+      "statusDisponibilidade": "planejado"
+    },
+    {
+      "id": "top_colete_marujo",
+      "nome": "Colete Reforçado de Marujo",
+      "categoria": "top",
+      "subcategoria": "top",
+      "camada": "top",
+      "caminho": null,
+      "caminhoPrevisto": "assets/sprites/characters/clothing/tops/top_colete_marujo_move.png",
+      "racasCompativeis": [
+        "*"
+      ],
+      "rigsCompativeis": [
+        "*"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "direcoesDisponiveis": [
+        "baixo",
+        "cima",
+        "esquerda",
+        "direita"
+      ],
+      "estadosAnimacaoDisponiveis": [
+        "idle",
+        "walk",
+        "attack",
+        "hurt",
+        "cast",
+        "death"
+      ],
+      "dimensoes": {
+        "frameWidth": 64,
+        "frameHeight": 64
+      },
+      "ancoras": {
+        "origemX": 0.5,
+        "origemY": 0.875,
+        "pontoAncora": "pes"
+      },
+      "ordemComposicao": 7,
+      "recolorivel": true,
+      "paletaAplicavel": "roupa",
+      "permiteEspelhamento": true,
+      "restricoesCombinacao": {
+        "incompativelCom": [],
+        "socketsOcupados": [],
+        "requisitosAnatomicos": []
+      },
+      "statusDisponibilidade": "planejado"
+    },
+    {
+      "id": "top_casaco_capitao",
+      "nome": "Casaco Longo de Capitão",
+      "categoria": "top",
+      "subcategoria": "top",
+      "camada": "top",
+      "caminho": null,
+      "caminhoPrevisto": "assets/sprites/characters/clothing/tops/top_casaco_capitao_move.png",
+      "racasCompativeis": [
+        "*"
+      ],
+      "rigsCompativeis": [
+        "*"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "direcoesDisponiveis": [
+        "baixo",
+        "cima",
+        "esquerda",
+        "direita"
+      ],
+      "estadosAnimacaoDisponiveis": [
+        "idle",
+        "walk",
+        "attack",
+        "hurt",
+        "cast",
+        "death"
+      ],
+      "dimensoes": {
+        "frameWidth": 64,
+        "frameHeight": 64
+      },
+      "ancoras": {
+        "origemX": 0.5,
+        "origemY": 0.875,
+        "pontoAncora": "pes"
+      },
+      "ordemComposicao": 7,
+      "recolorivel": true,
+      "paletaAplicavel": "roupa",
+      "permiteEspelhamento": true,
+      "restricoesCombinacao": {
+        "incompativelCom": [],
+        "socketsOcupados": [],
+        "requisitosAnatomicos": []
+      },
+      "statusDisponibilidade": "planejado"
+    },
+    {
+      "id": "top_tunica_celeste",
+      "nome": "Túnica Leve dos Mares",
+      "categoria": "top",
+      "subcategoria": "top",
+      "camada": "top",
+      "caminho": null,
+      "caminhoPrevisto": "assets/sprites/characters/clothing/tops/top_tunica_celeste_move.png",
+      "racasCompativeis": [
+        "*"
+      ],
+      "rigsCompativeis": [
+        "*"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "direcoesDisponiveis": [
+        "baixo",
+        "cima",
+        "esquerda",
+        "direita"
+      ],
+      "estadosAnimacaoDisponiveis": [
+        "idle",
+        "walk",
+        "attack",
+        "hurt",
+        "cast",
+        "death"
+      ],
+      "dimensoes": {
+        "frameWidth": 64,
+        "frameHeight": 64
+      },
+      "ancoras": {
+        "origemX": 0.5,
+        "origemY": 0.875,
+        "pontoAncora": "pes"
+      },
+      "ordemComposicao": 7,
+      "recolorivel": true,
+      "paletaAplicavel": "roupa",
+      "permiteEspelhamento": true,
+      "restricoesCombinacao": {
+        "incompativelCom": [],
+        "socketsOcupados": [],
+        "requisitosAnatomicos": []
+      },
+      "statusDisponibilidade": "planejado"
+    },
+    {
+      "id": "bottom_calca_aventureiro",
+      "nome": "Calça de Aventureiro",
+      "categoria": "bottom",
+      "subcategoria": "bottom",
+      "camada": "bottom",
+      "caminho": null,
+      "caminhoPrevisto": "assets/sprites/characters/clothing/bottoms/bottom_calca_aventureiro_move.png",
+      "racasCompativeis": [
+        "*"
+      ],
+      "rigsCompativeis": [
+        "*"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "direcoesDisponiveis": [
+        "baixo",
+        "cima",
+        "esquerda",
+        "direita"
+      ],
+      "estadosAnimacaoDisponiveis": [
+        "idle",
+        "walk",
+        "attack",
+        "hurt",
+        "cast",
+        "death"
+      ],
+      "dimensoes": {
+        "frameWidth": 64,
+        "frameHeight": 64
+      },
+      "ancoras": {
+        "origemX": 0.5,
+        "origemY": 0.875,
+        "pontoAncora": "pes"
+      },
+      "ordemComposicao": 6,
+      "recolorivel": true,
+      "paletaAplicavel": "roupa",
+      "permiteEspelhamento": true,
+      "restricoesCombinacao": {
+        "incompativelCom": [],
+        "socketsOcupados": [],
+        "requisitosAnatomicos": []
+      },
+      "statusDisponibilidade": "planejado"
+    },
+    {
+      "id": "bottom_bermuda_pirata",
+      "nome": "Bermuda Dobrada Pirata",
+      "categoria": "bottom",
+      "subcategoria": "bottom",
+      "camada": "bottom",
+      "caminho": null,
+      "caminhoPrevisto": "assets/sprites/characters/clothing/bottoms/bottom_bermuda_pirata_move.png",
+      "racasCompativeis": [
+        "*"
+      ],
+      "rigsCompativeis": [
+        "*"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "direcoesDisponiveis": [
+        "baixo",
+        "cima",
+        "esquerda",
+        "direita"
+      ],
+      "estadosAnimacaoDisponiveis": [
+        "idle",
+        "walk",
+        "attack",
+        "hurt",
+        "cast",
+        "death"
+      ],
+      "dimensoes": {
+        "frameWidth": 64,
+        "frameHeight": 64
+      },
+      "ancoras": {
+        "origemX": 0.5,
+        "origemY": 0.875,
+        "pontoAncora": "pes"
+      },
+      "ordemComposicao": 6,
+      "recolorivel": true,
+      "paletaAplicavel": "roupa",
+      "permiteEspelhamento": true,
+      "restricoesCombinacao": {
+        "incompativelCom": [],
+        "socketsOcupados": [],
+        "requisitosAnatomicos": []
+      },
+      "statusDisponibilidade": "planejado"
+    },
+    {
+      "id": "bottom_saia_corsaria",
+      "nome": "Saia Corsária com Faixa",
+      "categoria": "bottom",
+      "subcategoria": "bottom",
+      "camada": "bottom",
+      "caminho": null,
+      "caminhoPrevisto": "assets/sprites/characters/clothing/bottoms/bottom_saia_corsaria_move.png",
+      "racasCompativeis": [
+        "humano",
+        "sereiano",
+        "habitante_do_ceu",
+        "mink",
+        "tribo_yokai"
+      ],
+      "rigsCompativeis": [
+        "*"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "direcoesDisponiveis": [
+        "baixo",
+        "cima",
+        "esquerda",
+        "direita"
+      ],
+      "estadosAnimacaoDisponiveis": [
+        "idle",
+        "walk",
+        "attack",
+        "hurt",
+        "cast",
+        "death"
+      ],
+      "dimensoes": {
+        "frameWidth": 64,
+        "frameHeight": 64
+      },
+      "ancoras": {
+        "origemX": 0.5,
+        "origemY": 0.875,
+        "pontoAncora": "pes"
+      },
+      "ordemComposicao": 6,
+      "recolorivel": true,
+      "paletaAplicavel": "roupa",
+      "permiteEspelhamento": true,
+      "restricoesCombinacao": {
+        "incompativelCom": [],
+        "socketsOcupados": [],
+        "requisitosAnatomicos": []
+      },
+      "statusDisponibilidade": "planejado"
+    },
+    {
+      "id": "footwear_botas_couro",
+      "nome": "Botas de Couro Naval",
+      "categoria": "footwear",
+      "subcategoria": "footwear",
+      "camada": "footwear",
+      "caminho": null,
+      "caminhoPrevisto": "assets/sprites/characters/clothing/footwear/footwear_botas_couro_move.png",
+      "racasCompativeis": [
+        "*"
+      ],
+      "rigsCompativeis": [
+        "*"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "direcoesDisponiveis": [
+        "baixo",
+        "cima",
+        "esquerda",
+        "direita"
+      ],
+      "estadosAnimacaoDisponiveis": [
+        "idle",
+        "walk",
+        "attack",
+        "hurt",
+        "cast",
+        "death"
+      ],
+      "dimensoes": {
+        "frameWidth": 64,
+        "frameHeight": 64
+      },
+      "ancoras": {
+        "origemX": 0.5,
+        "origemY": 0.875,
+        "pontoAncora": "pes"
+      },
+      "ordemComposicao": 5,
+      "recolorivel": true,
+      "paletaAplicavel": "couro",
+      "permiteEspelhamento": true,
+      "restricoesCombinacao": {
+        "incompativelCom": [],
+        "socketsOcupados": [],
+        "requisitosAnatomicos": []
+      },
+      "statusDisponibilidade": "planejado"
+    },
+    {
+      "id": "footwear_sandalias_palha",
+      "nome": "Sandálias Leves de Viagem",
+      "categoria": "footwear",
+      "subcategoria": "footwear",
+      "camada": "footwear",
+      "caminho": null,
+      "caminhoPrevisto": "assets/sprites/characters/clothing/footwear/footwear_sandalias_palha_move.png",
+      "racasCompativeis": [
+        "*"
+      ],
+      "rigsCompativeis": [
+        "*"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "direcoesDisponiveis": [
+        "baixo",
+        "cima",
+        "esquerda",
+        "direita"
+      ],
+      "estadosAnimacaoDisponiveis": [
+        "idle",
+        "walk",
+        "attack",
+        "hurt",
+        "cast",
+        "death"
+      ],
+      "dimensoes": {
+        "frameWidth": 64,
+        "frameHeight": 64
+      },
+      "ancoras": {
+        "origemX": 0.5,
+        "origemY": 0.875,
+        "pontoAncora": "pes"
+      },
+      "ordemComposicao": 5,
+      "recolorivel": true,
+      "paletaAplicavel": "couro",
+      "permiteEspelhamento": true,
+      "restricoesCombinacao": {
+        "incompativelCom": [],
+        "socketsOcupados": [],
+        "requisitosAnatomicos": []
+      },
+      "statusDisponibilidade": "planejado"
+    },
+    {
+      "id": "outer_sobretudo_capitao",
+      "nome": "Sobretudo de Capitão nos Ombros",
+      "categoria": "outerwear",
+      "subcategoria": "outerwear",
+      "camada": "outerwear",
+      "caminho": null,
+      "caminhoPrevisto": "assets/sprites/characters/clothing/outerwear/outer_sobretudo_capitao_move.png",
+      "racasCompativeis": [
+        "*"
+      ],
+      "rigsCompativeis": [
+        "*"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "direcoesDisponiveis": [
+        "baixo",
+        "cima",
+        "esquerda",
+        "direita"
+      ],
+      "estadosAnimacaoDisponiveis": [
+        "idle",
+        "walk",
+        "attack",
+        "hurt",
+        "cast",
+        "death"
+      ],
+      "dimensoes": {
+        "frameWidth": 64,
+        "frameHeight": 64
+      },
+      "ancoras": {
+        "origemX": 0.5,
+        "origemY": 0.875,
+        "pontoAncora": "pes"
+      },
+      "ordemComposicao": 8,
+      "recolorivel": true,
+      "paletaAplicavel": "roupa",
+      "permiteEspelhamento": true,
+      "restricoesCombinacao": {
+        "incompativelCom": [],
+        "socketsOcupados": [],
+        "requisitosAnatomicos": []
+      },
+      "statusDisponibilidade": "planejado"
+    },
+    {
+      "id": "cape_manto_justica",
+      "nome": "Capa de Oficial / Corsário",
+      "categoria": "cape",
+      "subcategoria": "cape",
+      "camada": "backGear",
+      "caminho": null,
+      "caminhoPrevisto": "assets/sprites/characters/clothing/outerwear/cape_manto_justica_move.png",
+      "racasCompativeis": [
+        "*"
+      ],
+      "rigsCompativeis": [
+        "*"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "direcoesDisponiveis": [
+        "baixo",
+        "cima",
+        "esquerda",
+        "direita"
+      ],
+      "estadosAnimacaoDisponiveis": [
+        "idle",
+        "walk",
+        "attack",
+        "hurt",
+        "cast",
+        "death"
+      ],
+      "dimensoes": {
+        "frameWidth": 64,
+        "frameHeight": 64
+      },
+      "ancoras": {
+        "origemX": 0.5,
+        "origemY": 0.875,
+        "pontoAncora": "pes"
+      },
+      "ordemComposicao": 2,
+      "recolorivel": true,
+      "paletaAplicavel": "roupa",
+      "permiteEspelhamento": true,
+      "restricoesCombinacao": {
+        "incompativelCom": [],
+        "socketsOcupados": [],
+        "requisitosAnatomicos": []
+      },
+      "statusDisponibilidade": "planejado"
+    },
+    {
+      "id": "gloves_couro_marujo",
+      "nome": "Luvas de Couro de Marujo",
+      "categoria": "gloves",
+      "subcategoria": "gloves",
+      "camada": "top",
+      "caminho": null,
+      "caminhoPrevisto": "assets/sprites/characters/clothing/gloves/gloves_couro_marujo_move.png",
+      "racasCompativeis": [
+        "*"
+      ],
+      "rigsCompativeis": [
+        "*"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "direcoesDisponiveis": [
+        "baixo",
+        "cima",
+        "esquerda",
+        "direita"
+      ],
+      "estadosAnimacaoDisponiveis": [
+        "idle",
+        "walk",
+        "attack",
+        "hurt",
+        "cast",
+        "death"
+      ],
+      "dimensoes": {
+        "frameWidth": 64,
+        "frameHeight": 64
+      },
+      "ancoras": {
+        "origemX": 0.5,
+        "origemY": 0.875,
+        "pontoAncora": "pes"
+      },
+      "ordemComposicao": 7,
+      "recolorivel": true,
+      "paletaAplicavel": "couro",
+      "permiteEspelhamento": true,
+      "restricoesCombinacao": {
+        "incompativelCom": [],
+        "socketsOcupados": [],
+        "requisitosAnatomicos": []
+      },
+      "statusDisponibilidade": "planejado"
+    },
+    {
+      "id": "acc_chapeu_palha",
+      "nome": "Chapéu de Palha",
+      "categoria": "headgear",
+      "subcategoria": "headgear",
+      "camada": "headgear",
+      "caminho": null,
+      "caminhoPrevisto": "assets/sprites/characters/accessories/acc_chapeu_palha_4dir.png",
+      "racasCompativeis": [
+        "*"
+      ],
+      "rigsCompativeis": [
+        "*"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "direcoesDisponiveis": [
+        "baixo",
+        "cima",
+        "esquerda",
+        "direita"
+      ],
+      "estadosAnimacaoDisponiveis": [
+        "idle",
+        "walk",
+        "attack",
+        "hurt",
+        "cast",
+        "death"
+      ],
+      "dimensoes": {
+        "frameWidth": 64,
+        "frameHeight": 64
+      },
+      "ancoras": {
+        "origemX": 0.5,
+        "origemY": 0.875,
+        "pontoAncora": "pes"
+      },
+      "ordemComposicao": 16,
+      "recolorivel": true,
+      "paletaAplicavel": "acessorio",
+      "permiteEspelhamento": true,
+      "restricoesCombinacao": {
+        "incompativelCom": [
+          "cabelo_topete_aco"
+        ],
+        "socketsOcupados": [
+          "cabeca_topo"
+        ],
+        "requisitosAnatomicos": []
+      },
+      "statusDisponibilidade": "planejado"
+    },
+    {
+      "id": "acc_bandana_pirata",
+      "nome": "Bandana de Combate",
+      "categoria": "headgear",
+      "subcategoria": "headgear",
+      "camada": "headgear",
+      "caminho": null,
+      "caminhoPrevisto": "assets/sprites/characters/accessories/acc_bandana_pirata_4dir.png",
+      "racasCompativeis": [
+        "*"
+      ],
+      "rigsCompativeis": [
+        "*"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "direcoesDisponiveis": [
+        "baixo",
+        "cima",
+        "esquerda",
+        "direita"
+      ],
+      "estadosAnimacaoDisponiveis": [
+        "idle",
+        "walk",
+        "attack",
+        "hurt",
+        "cast",
+        "death"
+      ],
+      "dimensoes": {
+        "frameWidth": 64,
+        "frameHeight": 64
+      },
+      "ancoras": {
+        "origemX": 0.5,
+        "origemY": 0.875,
+        "pontoAncora": "pes"
+      },
+      "ordemComposicao": 16,
+      "recolorivel": true,
+      "paletaAplicavel": "acessorio",
+      "permiteEspelhamento": true,
+      "restricoesCombinacao": {
+        "incompativelCom": [],
+        "socketsOcupados": [
+          "cabeca_testa"
+        ],
+        "requisitosAnatomicos": []
+      },
+      "statusDisponibilidade": "planejado"
+    },
+    {
+      "id": "acc_cinto_fivela",
+      "nome": "Faixa & Cinto de Capitão",
+      "categoria": "accessories",
+      "subcategoria": "accessories",
+      "camada": "accessories",
+      "caminho": null,
+      "caminhoPrevisto": "assets/sprites/characters/accessories/acc_cinto_fivela_4dir.png",
+      "racasCompativeis": [
+        "*"
+      ],
+      "rigsCompativeis": [
+        "*"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "direcoesDisponiveis": [
+        "baixo",
+        "cima",
+        "esquerda",
+        "direita"
+      ],
+      "estadosAnimacaoDisponiveis": [
+        "idle",
+        "walk",
+        "attack",
+        "hurt",
+        "cast",
+        "death"
+      ],
+      "dimensoes": {
+        "frameWidth": 64,
+        "frameHeight": 64
+      },
+      "ancoras": {
+        "origemX": 0.5,
+        "origemY": 0.875,
+        "pontoAncora": "pes"
+      },
+      "ordemComposicao": 17,
+      "recolorivel": true,
+      "paletaAplicavel": "acessorio",
+      "permiteEspelhamento": true,
+      "restricoesCombinacao": {
+        "incompativelCom": [],
+        "socketsOcupados": [
+          "cintura"
+        ],
+        "requisitosAnatomicos": []
+      },
+      "statusDisponibilidade": "planejado"
+    },
+    {
+      "id": "eye_oculos_navegador",
+      "nome": "Óculos de Navegador",
+      "categoria": "eyewear",
+      "subcategoria": "eyewear",
+      "camada": "accessories",
+      "caminho": null,
+      "caminhoPrevisto": "assets/sprites/characters/accessories/eye_oculos_navegador_4dir.png",
+      "racasCompativeis": [
+        "*"
+      ],
+      "rigsCompativeis": [
+        "*"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "direcoesDisponiveis": [
+        "baixo",
+        "cima",
+        "esquerda",
+        "direita"
+      ],
+      "estadosAnimacaoDisponiveis": [
+        "idle",
+        "walk",
+        "attack",
+        "hurt",
+        "cast",
+        "death"
+      ],
+      "dimensoes": {
+        "frameWidth": 64,
+        "frameHeight": 64
+      },
+      "ancoras": {
+        "origemX": 0.5,
+        "origemY": 0.875,
+        "pontoAncora": "pes"
+      },
+      "ordemComposicao": 17,
+      "recolorivel": true,
+      "paletaAplicavel": "acessorio",
+      "permiteEspelhamento": true,
+      "restricoesCombinacao": {
+        "incompativelCom": [
+          "rosto_visor_ciborgue"
+        ],
+        "socketsOcupados": [
+          "olhos_acessorio"
+        ],
+        "requisitosAnatomicos": []
+      },
+      "statusDisponibilidade": "planejado"
+    },
+    {
+      "id": "eye_tapa_olho",
+      "nome": "Tapa-Olho de Corsário",
+      "categoria": "eyewear",
+      "subcategoria": "eyewear",
+      "camada": "accessories",
+      "caminho": null,
+      "caminhoPrevisto": "assets/sprites/characters/accessories/eye_tapa_olho_4dir.png",
+      "racasCompativeis": [
+        "*"
+      ],
+      "rigsCompativeis": [
+        "*"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "direcoesDisponiveis": [
+        "baixo",
+        "cima",
+        "esquerda",
+        "direita"
+      ],
+      "estadosAnimacaoDisponiveis": [
+        "idle",
+        "walk",
+        "attack",
+        "hurt",
+        "cast",
+        "death"
+      ],
+      "dimensoes": {
+        "frameWidth": 64,
+        "frameHeight": 64
+      },
+      "ancoras": {
+        "origemX": 0.5,
+        "origemY": 0.875,
+        "pontoAncora": "pes"
+      },
+      "ordemComposicao": 17,
+      "recolorivel": true,
+      "paletaAplicavel": "acessorio",
+      "permiteEspelhamento": false,
+      "restricoesCombinacao": {
+        "incompativelCom": [
+          "rosto_visor_ciborgue"
+        ],
+        "socketsOcupados": [
+          "olhos_acessorio"
+        ],
+        "requisitosAnatomicos": []
+      },
+      "statusDisponibilidade": "planejado"
+    },
+    {
+      "id": "mask_lenco_bandido",
+      "nome": "Lenço Facial de Bandido",
+      "categoria": "mask",
+      "subcategoria": "mask",
+      "camada": "accessories",
+      "caminho": null,
+      "caminhoPrevisto": "assets/sprites/characters/accessories/mask_lenco_bandido_4dir.png",
+      "racasCompativeis": [
+        "*"
+      ],
+      "rigsCompativeis": [
+        "*"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "direcoesDisponiveis": [
+        "baixo",
+        "cima",
+        "esquerda",
+        "direita"
+      ],
+      "estadosAnimacaoDisponiveis": [
+        "idle",
+        "walk",
+        "attack",
+        "hurt",
+        "cast",
+        "death"
+      ],
+      "dimensoes": {
+        "frameWidth": 64,
+        "frameHeight": 64
+      },
+      "ancoras": {
+        "origemX": 0.5,
+        "origemY": 0.875,
+        "pontoAncora": "pes"
+      },
+      "ordemComposicao": 17,
+      "recolorivel": true,
+      "paletaAplicavel": "acessorio",
+      "permiteEspelhamento": true,
+      "restricoesCombinacao": {
+        "incompativelCom": [
+          "rosto_focinho_mink"
+        ],
+        "socketsOcupados": [
+          "boca_mascara"
+        ],
+        "requisitosAnatomicos": []
+      },
+      "statusDisponibilidade": "planejado"
+    },
+    {
+      "id": "back_mochila_explorador",
+      "nome": "Mochila de Explorador",
+      "categoria": "backpack",
+      "subcategoria": "backpack",
+      "camada": "backGear",
+      "caminho": null,
+      "caminhoPrevisto": "assets/sprites/characters/accessories/back_mochila_explorador_4dir.png",
+      "racasCompativeis": [
+        "*"
+      ],
+      "rigsCompativeis": [
+        "*"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "direcoesDisponiveis": [
+        "baixo",
+        "cima",
+        "esquerda",
+        "direita"
+      ],
+      "estadosAnimacaoDisponiveis": [
+        "idle",
+        "walk",
+        "attack",
+        "hurt",
+        "cast",
+        "death"
+      ],
+      "dimensoes": {
+        "frameWidth": 64,
+        "frameHeight": 64
+      },
+      "ancoras": {
+        "origemX": 0.5,
+        "origemY": 0.875,
+        "pontoAncora": "pes"
+      },
+      "ordemComposicao": 2,
+      "recolorivel": true,
+      "paletaAplicavel": "couro",
+      "permiteEspelhamento": true,
+      "restricoesCombinacao": {
+        "incompativelCom": [
+          "cape_manto_justica",
+          "outer_sobretudo_capitao"
+        ],
+        "socketsOcupados": [
+          "costas"
+        ],
+        "requisitosAnatomicos": []
+      },
+      "statusDisponibilidade": "planejado"
+    },
+    {
+      "id": "wpn_espada_cutelo",
+      "nome": "Espada Cutelo Pirata",
+      "categoria": "weapon",
+      "subcategoria": "weapon",
+      "camada": "weaponFront",
+      "caminho": null,
+      "caminhoPrevisto": "assets/sprites/characters/weapons/wpn_espada_cutelo_action.png",
+      "racasCompativeis": [
+        "*"
+      ],
+      "rigsCompativeis": [
+        "*"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "direcoesDisponiveis": [
+        "baixo",
+        "cima",
+        "esquerda",
+        "direita"
+      ],
+      "estadosAnimacaoDisponiveis": [
+        "idle",
+        "walk",
+        "attack",
+        "hurt",
+        "cast",
+        "death"
+      ],
+      "dimensoes": {
+        "frameWidth": 64,
+        "frameHeight": 64
+      },
+      "ancoras": {
+        "origemX": 0.5,
+        "origemY": 0.875,
+        "pontoAncora": "pes"
+      },
+      "ordemComposicao": 18,
+      "recolorivel": false,
+      "paletaAplicavel": "metal",
+      "permiteEspelhamento": true,
+      "restricoesCombinacao": {
+        "incompativelCom": [],
+        "socketsOcupados": [
+          "mao_principal"
+        ],
+        "requisitosAnatomicos": [
+          "maos_livres"
+        ]
+      },
+      "statusDisponibilidade": "planejado"
+    },
+    {
+      "id": "wpn_katana_meito",
+      "nome": "Katana / Meito",
+      "categoria": "weapon",
+      "subcategoria": "weapon",
+      "camada": "weaponFront",
+      "caminho": null,
+      "caminhoPrevisto": "assets/sprites/characters/weapons/wpn_katana_meito_action.png",
+      "racasCompativeis": [
+        "*"
+      ],
+      "rigsCompativeis": [
+        "*"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "direcoesDisponiveis": [
+        "baixo",
+        "cima",
+        "esquerda",
+        "direita"
+      ],
+      "estadosAnimacaoDisponiveis": [
+        "idle",
+        "walk",
+        "attack",
+        "hurt",
+        "cast",
+        "death"
+      ],
+      "dimensoes": {
+        "frameWidth": 64,
+        "frameHeight": 64
+      },
+      "ancoras": {
+        "origemX": 0.5,
+        "origemY": 0.875,
+        "pontoAncora": "pes"
+      },
+      "ordemComposicao": 18,
+      "recolorivel": true,
+      "paletaAplicavel": "lamina_meito",
+      "permiteEspelhamento": true,
+      "restricoesCombinacao": {
+        "incompativelCom": [],
+        "socketsOcupados": [
+          "mao_principal"
+        ],
+        "requisitosAnatomicos": [
+          "maos_livres"
+        ]
+      },
+      "statusDisponibilidade": "planejado"
+    },
+    {
+      "id": "wpn_pistola_pederneira",
+      "nome": "Pistola de Pederneira",
+      "categoria": "weapon",
+      "subcategoria": "weapon",
+      "camada": "weaponFront",
+      "caminho": null,
+      "caminhoPrevisto": "assets/sprites/characters/weapons/wpn_pistola_pederneira_action.png",
+      "racasCompativeis": [
+        "*"
+      ],
+      "rigsCompativeis": [
+        "*"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "direcoesDisponiveis": [
+        "baixo",
+        "cima",
+        "esquerda",
+        "direita"
+      ],
+      "estadosAnimacaoDisponiveis": [
+        "idle",
+        "walk",
+        "attack",
+        "hurt",
+        "cast",
+        "death"
+      ],
+      "dimensoes": {
+        "frameWidth": 64,
+        "frameHeight": 64
+      },
+      "ancoras": {
+        "origemX": 0.5,
+        "origemY": 0.875,
+        "pontoAncora": "pes"
+      },
+      "ordemComposicao": 18,
+      "recolorivel": false,
+      "paletaAplicavel": "metal",
+      "permiteEspelhamento": true,
+      "restricoesCombinacao": {
+        "incompativelCom": [],
+        "socketsOcupados": [
+          "mao_principal"
+        ],
+        "requisitosAnatomicos": [
+          "maos_livres"
+        ]
+      },
+      "statusDisponibilidade": "planejado"
+    },
+    {
+      "id": "wpn_bastao_kairoseki",
+      "nome": "Bastão com Ponta de Kairoseki (2 Mãos)",
+      "categoria": "weapon",
+      "subcategoria": "weapon",
+      "camada": "weaponFront",
+      "caminho": null,
+      "caminhoPrevisto": "assets/sprites/characters/weapons/wpn_bastao_kairoseki_action.png",
+      "racasCompativeis": [
+        "*"
+      ],
+      "rigsCompativeis": [
+        "*"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "direcoesDisponiveis": [
+        "baixo",
+        "cima",
+        "esquerda",
+        "direita"
+      ],
+      "estadosAnimacaoDisponiveis": [
+        "idle",
+        "walk",
+        "attack",
+        "hurt",
+        "cast",
+        "death"
+      ],
+      "dimensoes": {
+        "frameWidth": 64,
+        "frameHeight": 64
+      },
+      "ancoras": {
+        "origemX": 0.5,
+        "origemY": 0.875,
+        "pontoAncora": "pes"
+      },
+      "ordemComposicao": 18,
+      "recolorivel": false,
+      "paletaAplicavel": "kairoseki",
+      "permiteEspelhamento": true,
+      "restricoesCombinacao": {
+        "incompativelCom": [],
+        "socketsOcupados": [
+          "mao_principal",
+          "mao_secundaria"
+        ],
+        "requisitosAnatomicos": [
+          "duas_maos_livres"
+        ]
+      },
+      "statusDisponibilidade": "planejado"
+    },
+    {
+      "id": "wpn_escudo_kairoseki",
+      "nome": "Broquel de Kairoseki",
+      "categoria": "weapon",
+      "subcategoria": "weapon",
+      "camada": "weaponBack",
+      "caminho": null,
+      "caminhoPrevisto": "assets/sprites/characters/weapons/wpn_escudo_kairoseki_4dir.png",
+      "racasCompativeis": [
+        "*"
+      ],
+      "rigsCompativeis": [
+        "*"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "direcoesDisponiveis": [
+        "baixo",
+        "cima",
+        "esquerda",
+        "direita"
+      ],
+      "estadosAnimacaoDisponiveis": [
+        "idle",
+        "walk",
+        "attack",
+        "hurt",
+        "cast",
+        "death"
+      ],
+      "dimensoes": {
+        "frameWidth": 64,
+        "frameHeight": 64
+      },
+      "ancoras": {
+        "origemX": 0.5,
+        "origemY": 0.875,
+        "pontoAncora": "pes"
+      },
+      "ordemComposicao": 3,
+      "recolorivel": false,
+      "paletaAplicavel": "kairoseki",
+      "permiteEspelhamento": true,
+      "restricoesCombinacao": {
+        "incompativelCom": [],
+        "socketsOcupados": [
+          "mao_secundaria"
+        ],
+        "requisitosAnatomicos": [
+          "maos_livres"
+        ]
+      },
+      "statusDisponibilidade": "planejado"
+    }
+  ]
+}

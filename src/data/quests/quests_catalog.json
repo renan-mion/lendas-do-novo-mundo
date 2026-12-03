@@ -1,0 +1,377 @@
+{
+  "missoes": [
+    {
+      "id": "mq_consiga_um_barco",
+      "tipo": "principal",
+      "titulo": "Consiga um barco",
+      "descricao": "Para iniciar sua jornada pelos mares, você precisa de uma embarcação. Visite o Estaleiro no Porto de Vila Foosha para adquirir seu primeiro barco e prepare-se para deixar a ilha.",
+      "objetivos": [
+        {
+          "id": "obj_adquirir_primeiro_barco",
+          "tipo": "adquirir_navio",
+          "alvo": "qualquer",
+          "descricao": "Adquirir sua primeira embarcação no Estaleiro / Porto"
+        }
+      ],
+      "recompensas": {
+        "xp": 120,
+        "berries": 800,
+        "fama": 20
+      },
+      "consequencias": {}
+    },
+    {
+      "id": "mq_recrute_companheiros",
+      "tipo": "principal",
+      "titulo": "Recrute companheiros",
+      "descricao": "Uma grande jornada não pode ser realizada sozinho. Encontre pessoas com habilidades diferentes nas tavernas e ilhas para formar uma tripulação completa capaz de enfrentar os perigos da Grand Line.",
+      "objetivos": [
+        {
+          "id": "obj_recrutar_navegador",
+          "tipo": "recrutar_funcao",
+          "alvo": "navegador",
+          "descricao": "Recrutar um Navegador"
+        },
+        {
+          "id": "obj_recrutar_cozinheiro",
+          "tipo": "recrutar_funcao",
+          "alvo": "cozinheiro",
+          "descricao": "Recrutar um Cozinheiro"
+        },
+        {
+          "id": "obj_recrutar_medico",
+          "tipo": "recrutar_funcao",
+          "alvo": "medico",
+          "descricao": "Recrutar um Médico"
+        },
+        {
+          "id": "obj_recrutar_combatente",
+          "tipo": "recrutar_funcao",
+          "alvo": "combatente",
+          "descricao": "Recrutar um Combatente"
+        },
+        {
+          "id": "obj_recrutar_atirador",
+          "tipo": "recrutar_funcao",
+          "alvo": "atirador",
+          "descricao": "Recrutar um Atirador"
+        },
+        {
+          "id": "obj_recrutar_carpinteiro",
+          "tipo": "recrutar_funcao",
+          "alvo": "carpinteiro",
+          "descricao": "Recrutar um Carpinteiro"
+        }
+      ],
+      "recompensas": {
+        "xp": 350,
+        "berries": 3000,
+        "fama": 50
+      },
+      "consequencias": {}
+    },
+    {
+      "id": "mq_01_primeira_jornada",
+      "tipo": "principal",
+      "titulo": "Forjando a Própria Bandeira",
+      "descricao": "Prepare-se em Vila Foosha treinando no Dojo, abastecendo o navio no Porto e zarpando para o oceano.",
+      "objetivos": [
+        {
+          "id": "obj_treino_dojo",
+          "tipo": "atividade",
+          "alvo": "foosha_village:dojo_treino",
+          "descricao": "Concluir o treinamento no Dojo da Vila Foosha"
+        },
+        {
+          "id": "obj_zarpar",
+          "tipo": "cena",
+          "alvo": "NavigationScene",
+          "descricao": "Zarpar pelo Porto rumo ao Mapa-Múndi"
+        }
+      ],
+      "recompensas": {
+        "xp": 100,
+        "berries": 2000,
+        "fama": 15,
+        "itemId": "bussola_log_pose"
+      },
+      "consequencias": {
+        "desbloqueiaMissao": "mq_02_rumo_grand_line"
+      }
+    },
+    {
+      "id": "mq_02_rumo_grand_line",
+      "tipo": "principal",
+      "titulo": "Rumo à Reverse Mountain",
+      "descricao": "Fortaleça sua tripulação nos Quatro Blues e alcance a entrada da Grand Line.",
+      "objetivos": [
+        {
+          "id": "obj_nivel_2",
+          "tipo": "nivel",
+          "alvo": 2,
+          "descricao": "Alcançar o Nível 2 de combatente"
+        }
+      ],
+      "recompensas": {
+        "xp": 200,
+        "berries": 5000,
+        "fama": 40
+      },
+      "consequencias": {}
+    },
+    {
+      "id": "sq_01_rumores_taverna",
+      "tipo": "secundaria",
+      "titulo": "Histórias do Partys Bar",
+      "descricao": "Converse com os frequentadores da Taverna de Makino em Vila Foosha para obter informações sobre rotas seguras.",
+      "objetivos": [
+        {
+          "id": "obj_rumores",
+          "tipo": "atividade",
+          "alvo": "foosha_village:taverna_rumores",
+          "descricao": "Ouvir rumores de navegação na Taverna"
+        }
+      ],
+      "recompensas": {
+        "xp": 50,
+        "berries": 800,
+        "fama": 5
+      },
+      "consequencias": {}
+    },
+    {
+      "id": "sq_02_patrulha_costeira",
+      "tipo": "secundaria",
+      "titulo": "Confronto na Guarnição",
+      "descricao": "Enfrente uma batalha tática na costa de Vila Foosha e saia vitorioso.",
+      "objetivos": [
+        {
+          "id": "obj_vitoria_combate",
+          "tipo": "vitoria_combate",
+          "alvo": 1,
+          "descricao": "Vencer 1 combate tático"
+        }
+      ],
+      "recompensas": {
+        "xp": 90,
+        "berries": 1500,
+        "fama": 20,
+        "itemId": "espada_cutelo"
+      },
+      "consequencias": {}
+    },
+    {
+      "id": "sq_foosha_suprimentos_cais",
+      "tipo": "secundaria",
+      "titulo": "Carga Retida no Porto",
+      "descricao": "Ajude o Velho Tomás coletando o baú de reservas da taverna ou comprando provisões para os pescadores.",
+      "npcOfertanteId": "npc_foosha_pescador_tomas",
+      "objetivos": [
+        {
+          "id": "obj_coletar_bau_taverna",
+          "tipo": "poi_coletado",
+          "alvo": "foosha_int_taverna:obj_bau_taverna",
+          "descricao": "Abrir o Baú de Reservas da Taverna"
+        }
+      ],
+      "recompensas": {
+        "xp": 85,
+        "berries": 1200,
+        "fama": 12
+      },
+      "consequencias": {}
+    },
+    {
+      "id": "sq_foosha_mapa_caverna",
+      "tipo": "secundaria",
+      "titulo": "Segredos da Caverna Costeira",
+      "descricao": "Explore a Caverna Costeira e recupere o Baú Antigo dos Piratas para Lina Cartógrafa.",
+      "npcOfertanteId": "npc_foosha_exploradora_lina",
+      "objetivos": [
+        {
+          "id": "obj_coletar_bau_caverna",
+          "tipo": "poi_coletado",
+          "alvo": "foosha_int_caverna:obj_bau_caverna",
+          "descricao": "Recuperar o Baú Antigo na Caverna Costeira"
+        }
+      ],
+      "recompensas": {
+        "xp": 120,
+        "berries": 2000,
+        "fama": 20
+      },
+      "consequencias": {}
+    },
+    {
+      "id": "sq_foosha_nova_rota",
+      "tipo": "secundaria",
+      "titulo": "Suprimentos da Ilha Libertada",
+      "descricao": "Após libertar Vila Foosha, celebre no Partys Bar ouvindo os navegadores.",
+      "npcOfertanteId": "npc_foosha_rebelde_kaio",
+      "requisitos": {
+        "ilhaConquistada": "foosha_village"
+      },
+      "objetivos": [
+        {
+          "id": "obj_rumor_pos_conquista",
+          "tipo": "atividade",
+          "alvo": "foosha_village:taverna_rumores",
+          "descricao": "Ouvir os navegadores no Partys Bar"
+        }
+      ],
+      "recompensas": {
+        "xp": 140,
+        "berries": 2500,
+        "fama": 25
+      },
+      "consequencias": {}
+    },
+    {
+      "id": "sq_naval_interceptacao_east",
+      "tipo": "secundaria",
+      "titulo": "Interceptação na Rota Costeira",
+      "descricao": "Localize e derrote uma embarcação de patrulha da Marinha no East Blue e sobreviva ao encontro.",
+      "objetivos": [
+        {
+          "id": "obj_derrotar_patrulheiro",
+          "tipo": "derrotar_navio",
+          "alvo": "barco_patrulha_marinha",
+          "quantidade": 1,
+          "descricao": "Afundar ou derrotar 1 Barco de Patrulha da Marinha"
+        },
+        {
+          "id": "obj_sobreviver_naval",
+          "tipo": "sobreviver_encontro",
+          "alvo": "vitoria_naval",
+          "quantidade": 1,
+          "descricao": "Concluir o confronto naval em segurança"
+        }
+      ],
+      "recompensas": {
+        "xp": 130,
+        "berries": 2200,
+        "fama": 25
+      },
+      "consequencias": {
+        "desbloqueiaMissao": "sq_naval_abordagem_corveta"
+      }
+    },
+    {
+      "id": "sq_naval_abordagem_corveta",
+      "tipo": "secundaria",
+      "titulo": "Abordagem à Corveta Interceptadora",
+      "descricao": "Aproxime seu navio, lance os ganchos de abordagem e derrote o comandante inimigo no convés para recuperar documentos secretos.",
+      "objetivos": [
+        {
+          "id": "obj_abordar_navio",
+          "tipo": "abordar_navio",
+          "alvo": "qualquer",
+          "quantidade": 1,
+          "descricao": "Abordar e conquistar 1 embarcação inimiga"
+        }
+      ],
+      "recompensas": {
+        "xp": 180,
+        "berries": 3400,
+        "fama": 35,
+        "itemId": "vivre_card_mestre"
+      },
+      "consequencias": {}
+    },
+    {
+      "id": "sq_coleta_pesca_praia",
+      "tipo": "secundaria",
+      "titulo": "Pescaria para o Bando",
+      "descricao": "Pesque 2 Sardinhas Azuis na Praia Sul de Vila Foosha para abastecer a despensa.",
+      "npcOfertanteId": "npc_foosha_pescador_tomas",
+      "objetivos": [
+        {
+          "id": "obj_pescar_sardinhas",
+          "tipo": "pescar_peixe",
+          "alvo": "peixe_sardinha_azul",
+          "quantidade": 2,
+          "descricao": "Pescar 2 Sardinhas Azuis"
+        }
+      ],
+      "recompensas": {
+        "xp": 75,
+        "berries": 950,
+        "fama": 10
+      },
+      "consequencias": {
+        "desbloqueiaMissao": "sq_coleta_banquete_conves"
+      }
+    },
+    {
+      "id": "sq_coleta_caca_foosha",
+      "tipo": "secundaria",
+      "titulo": "Caçada na Mata Costeira",
+      "descricao": "Rastreie e cace um Javali da Mata Costeira para obter carne fresca.",
+      "objetivos": [
+        {
+          "id": "obj_cacar_javali",
+          "tipo": "cacar_animal",
+          "alvo": "animal_javali_costeiro",
+          "quantidade": 1,
+          "descricao": "Caçar 1 Javali da Mata Costeira"
+        },
+        {
+          "id": "obj_coletar_carne",
+          "tipo": "coletar_recurso",
+          "alvo": "carne_javali_costeiro",
+          "quantidade": 1,
+          "descricao": "Coletar Costela de Javali Costeiro"
+        }
+      ],
+      "recompensas": {
+        "xp": 85,
+        "berries": 1100,
+        "fama": 12
+      },
+      "consequencias": {}
+    },
+    {
+      "id": "sq_coleta_banquete_conves",
+      "tipo": "secundaria",
+      "titulo": "Cozinha de Bordo & Reabastecimento",
+      "descricao": "Prepare um Espetinho de Sardinha Grelhada e entregue 1 porção de suprimentos no Porto de Vila Foosha.",
+      "objetivos": [
+        {
+          "id": "obj_preparar_espetinho",
+          "tipo": "coletar_recurso",
+          "alvo": "prato_peixe_grelhado",
+          "quantidade": 1,
+          "descricao": "Preparar 1 Espetinho de Sardinha Grelhada"
+        },
+        {
+          "id": "obj_entregar_porto",
+          "tipo": "entregar_suprimentos",
+          "alvo": "poi_porto_foosha",
+          "quantidade": 1,
+          "descricao": "Entregar 1 Espetinho de Sardinha Grelhada no Porto"
+        }
+      ],
+      "recompensas": {
+        "xp": 110,
+        "berries": 1600,
+        "fama": 18
+      },
+      "consequencias": {}
+    }
+  ],
+  "eventosAleatorios": [
+    {
+      "id": "rnd_mercador_ambulante",
+      "titulo": "🎒 Mercador Errante dos Mares",
+      "texto": "Um comerciante itinerante oferece suprimentos frescos por um preço camarada.",
+      "custoBerries": 200,
+      "recompensaSuprimentos": 20
+    },
+    {
+      "id": "rnd_mapa_garrafa",
+      "titulo": "🍾 Garrafa à Deriva",
+      "texto": "Você encontrou uma carta náutica antiga contendo anotações de navegação.",
+      "recompensaXp": 25
+    }
+  ]
+}

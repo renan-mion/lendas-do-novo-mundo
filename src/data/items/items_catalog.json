@@ -1,0 +1,818 @@
+{
+  "itens": [
+    {
+      "id": "espada_cutelo",
+      "nome": "Cutelo de Ferro Pirata",
+      "categoria": "arma",
+      "slot": "arma",
+      "preco": 900,
+      "bonus": {
+        "dano": 4,
+        "forca": 1
+      },
+      "descricao": "Lâmina curva equilibrada para combates no convés.",
+      "visual": {
+        "camada": "weaponFront",
+        "camadaRepouso": "weaponBack",
+        "camadaCombate": "weaponFront",
+        "partId": "wpn_espada_cutelo",
+        "cor": "#cbd5e1",
+        "duasMaos": false
+      }
+    },
+    {
+      "id": "pistola_pederneira",
+      "nome": "Pistola de Pederneira",
+      "categoria": "arma",
+      "slot": "arma",
+      "preco": 1100,
+      "bonus": {
+        "dano": 3,
+        "destreza": 2
+      },
+      "descricao": "Arma de fogo clássica de disparo rápido.",
+      "visual": {
+        "camada": "weaponFront",
+        "camadaRepouso": "weaponFront",
+        "camadaCombate": "weaponFront",
+        "partId": "wpn_pistola_pederneira",
+        "cor": "#94a3b8",
+        "duasMaos": false
+      }
+    },
+    {
+      "id": "sobretudo_capitao",
+      "nome": "Sobretudo Reforçado",
+      "categoria": "armadura",
+      "slot": "armadura",
+      "preco": 1200,
+      "bonus": {
+        "defesa": 2,
+        "hpMax": 6
+      },
+      "descricao": "Casaco pesado com placas internas de proteção.",
+      "visual": {
+        "camada": "outerwear",
+        "partId": "outer_sobretudo_capitao",
+        "cor": "#7f1d1d"
+      }
+    },
+    {
+      "id": "colete_marinha",
+      "nome": "Uniforme Blindado da Marinha",
+      "categoria": "armadura",
+      "slot": "armadura",
+      "preco": 1250,
+      "bonus": {
+        "defesa": 2,
+        "constituicao": 1
+      },
+      "descricao": "Traje oficial resistente a impactos.",
+      "visual": {
+        "camada": "top",
+        "partId": "top_colete_marujo",
+        "cor": "#f8fafc"
+      }
+    },
+    {
+      "id": "bussola_log_pose",
+      "nome": "Log Pose de Precisão",
+      "categoria": "acessorio",
+      "slot": "acessorio",
+      "preco": 1500,
+      "bonus": {
+        "sabedoria": 2,
+        "energiaMax": 10
+      },
+      "descricao": "Bússola magnética essencial para navegar na Grand Line.",
+      "visual": {
+        "camada": "accessories",
+        "partId": "acc_cinto_fivela",
+        "cor": "#38bdf8"
+      }
+    },
+    {
+      "id": "amuleto_vontade",
+      "nome": "Bracelete da Determinação",
+      "categoria": "acessorio",
+      "slot": "acessorio",
+      "preco": 1400,
+      "bonus": {
+        "carisma": 1,
+        "forca": 1
+      },
+      "descricao": "Amplifica a presença espiritual em combate.",
+      "visual": {
+        "camada": "accessories",
+        "partId": "acc_cinto_fivela",
+        "cor": "#f59e0b"
+      }
+    },
+    {
+      "id": "carne_assada",
+      "nome": "Pedaço de Carne Suculenta",
+      "categoria": "consumivel",
+      "preco": 300,
+      "efeito": {
+        "hp": 18
+      },
+      "descricao": "Recupera +18 HP imediatamente."
+    },
+    {
+      "id": "agua_pura",
+      "nome": "Cantil de Água Pura",
+      "categoria": "consumivel",
+      "preco": 250,
+      "efeito": {
+        "energia": 25
+      },
+      "descricao": "Recupera +25 Energia imediatamente."
+    },
+    {
+      "id": "kit_suprimentos",
+      "nome": "Caixa de Provisões Navais",
+      "categoria": "consumivel",
+      "preco": 500,
+      "efeito": {
+        "suprimentos": 30
+      },
+      "descricao": "Adiciona +30% de suprimentos ao navio."
+    },
+    {
+      "id": "madeira_adam",
+      "nome": "Lasca de Madeira Reforçada",
+      "categoria": "material",
+      "preco": 600,
+      "descricao": "Material naval usado para reparar e melhorar o casco."
+    },
+    {
+      "id": "polvora_refinada",
+      "nome": "Barril de Pólvora Refinada",
+      "categoria": "material",
+      "preco": 550,
+      "descricao": "Insumo para munições e melhorias de artilharia."
+    },
+    {
+      "id": "vivre_card_mestre",
+      "nome": "Vivre Card Misterioso",
+      "categoria": "especial",
+      "preco": 0,
+      "descricao": "Papel especial que aponta para um aliado distante no Novo Mundo."
+    },
+    {
+      "id": "peixe_sardinha_azul",
+      "nome": "Sardinha Azul do East Blue",
+      "categoria": "ingrediente",
+      "subcategoria": "peixe",
+      "raridade": "comum",
+      "valorNutricional": 12,
+      "peso": 1,
+      "validadeTurnos": 25,
+      "preco": 90,
+      "descricao": "Peixe costeiro leve, ótimo para grelhados rápidos."
+    },
+    {
+      "id": "peixe_atum_elefante",
+      "nome": "Atum-Elefante da Grand Line",
+      "categoria": "ingrediente",
+      "subcategoria": "peixe",
+      "raridade": "raro",
+      "valorNutricional": 35,
+      "peso": 3,
+      "validadeTurnos": 30,
+      "preco": 450,
+      "descricao": "Corte nobre de peixe gigante, rico em energia."
+    },
+    {
+      "id": "peixe_rei_mar_juvenil",
+      "nome": "Filé de Rei dos Mares Jovem",
+      "categoria": "ingrediente",
+      "subcategoria": "peixe",
+      "raridade": "epico",
+      "valorNutricional": 55,
+      "peso": 4,
+      "validadeTurnos": 35,
+      "preco": 950,
+      "descricao": "Carne marinha lendária que revigora toda a tripulação."
+    },
+    {
+      "id": "carne_javali_costeiro",
+      "nome": "Costela de Javali Costeiro",
+      "categoria": "ingrediente",
+      "subcategoria": "carne",
+      "raridade": "comum",
+      "valorNutricional": 24,
+      "peso": 2,
+      "validadeTurnos": 20,
+      "preco": 180,
+      "descricao": "Carne suculenta obtida em caçadas nas florestas costeiras."
+    },
+    {
+      "id": "carne_fera_colina",
+      "nome": "Lombo de Fera das Colinas",
+      "categoria": "ingrediente",
+      "subcategoria": "carne",
+      "raridade": "raro",
+      "valorNutricional": 40,
+      "peso": 3,
+      "validadeTurnos": 25,
+      "preco": 420,
+      "descricao": "Corte denso e nutritivo de predadores das ilhas."
+    },
+    {
+      "id": "ervas_aromaticas",
+      "nome": "Ervas Aromáticas Silvestres",
+      "categoria": "ingrediente",
+      "subcategoria": "tempero",
+      "raridade": "comum",
+      "valorNutricional": 8,
+      "peso": 0.5,
+      "validadeTurnos": 50,
+      "preco": 75,
+      "descricao": "Folhas e especiarias usadas para realçar refeições e curar fadiga."
+    },
+    {
+      "id": "frutas_tropicais",
+      "nome": "Frutas Tropicais Frescas",
+      "categoria": "ingrediente",
+      "subcategoria": "fruta",
+      "raridade": "comum",
+      "valorNutricional": 14,
+      "peso": 1,
+      "validadeTurnos": 18,
+      "preco": 110,
+      "descricao": "Frutas doces colhidas nas ilhas, evitam escorbuto em viagens longas."
+    },
+    {
+      "id": "sal_marinho_puro",
+      "nome": "Sal Marinho Cristalizado",
+      "categoria": "ingrediente",
+      "subcategoria": "tempero",
+      "raridade": "incomum",
+      "valorNutricional": 5,
+      "peso": 0.5,
+      "validadeTurnos": 999,
+      "preco": 130,
+      "descricao": "Conserva alimentos por mais tempo e intensifica o sabor."
+    },
+    {
+      "id": "prato_peixe_grelhado",
+      "nome": "Espetinho de Sardinha Grelhada",
+      "categoria": "alimento_preparado",
+      "valorNutricional": 28,
+      "validadeTurnos": 20,
+      "recuperacao": {
+        "hp": 14,
+        "energia": 12,
+        "suprimentosTripulacao": 15,
+        "moralTripulacao": 3
+      },
+      "efeitoTemporario": {
+        "id": "buff_agilidade_maritima",
+        "nome": "Reflexos Leves",
+        "atributo": "destreza",
+        "bonus": 1,
+        "duracaoTurnos": 3
+      },
+      "descricao": "Peixe grelhado na brasa com ervas. Recupera energia e aumenta levemente a destreza."
+    },
+    {
+      "id": "prato_ensopado_pirata",
+      "nome": "Ensopado Farto do Convés",
+      "categoria": "alimento_preparado",
+      "valorNutricional": 52,
+      "validadeTurnos": 25,
+      "recuperacao": {
+        "hp": 25,
+        "energia": 20,
+        "suprimentosTripulacao": 30,
+        "moralTripulacao": 6
+      },
+      "efeitoTemporario": {
+        "id": "buff_vigor_pirata",
+        "nome": "Estômago Cheio",
+        "atributo": "forca",
+        "bonus": 2,
+        "duracaoTurnos": 4
+      },
+      "descricao": "Caldeirão quente de carne e ervas que fortalece o corpo e alimenta todo o bando."
+    },
+    {
+      "id": "prato_sashimi_atum_gigante",
+      "nome": "Sashimi Real de Atum-Elefante",
+      "categoria": "alimento_preparado",
+      "valorNutricional": 68,
+      "validadeTurnos": 18,
+      "recuperacao": {
+        "hp": 30,
+        "energia": 35,
+        "suprimentosTripulacao": 40,
+        "moralTripulacao": 10
+      },
+      "efeitoTemporario": {
+        "id": "buff_foco_sensorial",
+        "nome": "Mente Cristalina",
+        "atributo": "sabedoria",
+        "bonus": 2,
+        "duracaoTurnos": 4
+      },
+      "descricao": "Cortes frescos selecionados que restauram grande quantidade de energia espiritual."
+    },
+    {
+      "id": "prato_banquete_rei_mares",
+      "nome": "Banquete Imperial de Rei dos Mares",
+      "categoria": "alimento_preparado",
+      "valorNutricional": 100,
+      "validadeTurnos": 30,
+      "recuperacao": {
+        "hp": 50,
+        "energia": 50,
+        "suprimentosTripulacao": 65,
+        "moralTripulacao": 15
+      },
+      "efeitoTemporario": {
+        "id": "buff_determinacao_suprema",
+        "nome": "Vontade Indomável",
+        "atributo": "constituicao",
+        "bonus": 3,
+        "duracaoTurnos": 5
+      },
+      "descricao": "O banquete definitivo dos mares. Sustenta a tripulação por longas travessias."
+    },
+    {
+      "id": "prato_salada_tropical_revigorante",
+      "nome": "Mix Tropical Refrescante",
+      "categoria": "alimento_preparado",
+      "valorNutricional": 24,
+      "validadeTurnos": 15,
+      "recuperacao": {
+        "hp": 10,
+        "energia": 22,
+        "suprimentosTripulacao": 14,
+        "moralTripulacao": 4
+      },
+      "efeitoTemporario": {
+        "id": "buff_recuperacao_fadiga",
+        "nome": "Revigorado",
+        "atributo": "carisma",
+        "bonus": 1,
+        "duracaoTurnos": 3
+      },
+      "descricao": "Combinação refrescante de frutas tropicais e ervas que elimina a fadiga."
+    },
+    {
+      "id": "dial_breath",
+      "nome": "Breath Dial",
+      "categoria": "especial",
+      "subcategoria": "dial",
+      "raridade": "incomum",
+      "preco": 1400,
+      "cargasMax": 5,
+      "alcance": 3,
+      "tipoEfeito": "empurrao",
+      "danoBase": 8,
+      "empurrao": 2,
+      "icone": "💨",
+      "descricao": "Concha de Skypiea que libera uma rajada intensa de vento, causando 8 de dano e empurrando o alvo 2 tiles."
+    },
+    {
+      "id": "dial_flash",
+      "nome": "Flash Dial",
+      "categoria": "especial",
+      "subcategoria": "dial",
+      "raridade": "incomum",
+      "preco": 1600,
+      "cargasMax": 5,
+      "alcance": 4,
+      "tipoEfeito": "atordoar",
+      "danoBase": 6,
+      "atordoa": true,
+      "icone": "⚡",
+      "descricao": "Dispara um clarão cegante de luz que fere levemente e atordoa o inimigo por 1 turno."
+    },
+    {
+      "id": "dial_flame",
+      "nome": "Flame Dial",
+      "categoria": "especial",
+      "subcategoria": "dial",
+      "raridade": "raro",
+      "preco": 2400,
+      "cargasMax": 6,
+      "alcance": 4,
+      "tipoEfeito": "dano_fogo",
+      "danoBase": 18,
+      "empurrao": 0,
+      "icone": "🔥",
+      "descricao": "Expulsa uma labareda concentrada a até 4 tiles, causando 18 de dano flamejante."
+    },
+    {
+      "id": "dial_jet",
+      "nome": "Jet Dial",
+      "categoria": "especial",
+      "subcategoria": "dial",
+      "raridade": "raro",
+      "preco": 2600,
+      "cargasMax": 4,
+      "alcance": 0,
+      "tipoEfeito": "impulso_movimento",
+      "bonusMovimento": 3,
+      "icone": "🚀",
+      "descricao": "Libera jato de ar supersônico que concede +3 quadrados de movimento imediato no turno atual."
+    },
+    {
+      "id": "dial_impact",
+      "nome": "Impact Dial",
+      "categoria": "especial",
+      "subcategoria": "dial",
+      "raridade": "raro",
+      "preco": 3200,
+      "cargasMax": 5,
+      "alcance": 1,
+      "tipoEfeito": "absorver_e_descarregar",
+      "capacidadeAbsorcao": 30,
+      "danoBase": 14,
+      "empurrao": 2,
+      "recuoUsuario": 0,
+      "icone": "💥",
+      "descricao": "Absorve até 30 de dano de ataques recebidos e libera uma onda de choque devastadora corpo a corpo!"
+    },
+    {
+      "id": "dial_reject",
+      "nome": "Reject Dial",
+      "categoria": "especial",
+      "subcategoria": "dial",
+      "raridade": "lendario",
+      "preco": 6500,
+      "cargasMax": 3,
+      "alcance": 1,
+      "tipoEfeito": "absorver_e_descarregar",
+      "capacidadeAbsorcao": 60,
+      "multiplicadorDescarga": 1.6,
+      "danoBase": 24,
+      "empurrao": 3,
+      "recuoUsuario": 10,
+      "icone": "☠️",
+      "descricao": "Dial proibido 10x mais potente: absorve até 60 de dano e libera impacto brutal (causa 10 de recuo ao usuário)."
+    },
+    {
+      "id": "dial_storm",
+      "nome": "Storm Dial",
+      "categoria": "especial",
+      "subcategoria": "dial",
+      "raridade": "muito_raro",
+      "preco": 4800,
+      "cargasMax": 3,
+      "alcance": 4,
+      "tipoEfeito": "area_tempestade",
+      "danoBase": 20,
+      "empurrao": 1,
+      "icone": "🌪️",
+      "descricao": "Invoca um vórtice de raios e vendaval que atinge o alvo e inimigos adjacentes."
+    },
+    {
+      "id": "meito_shigure",
+      "nome": "Shigure (Wazamono)",
+      "categoria": "arma",
+      "slot": "arma",
+      "grau": "wazamono",
+      "meito": true,
+      "preco": 3200,
+      "bonus": {
+        "dano": 7,
+        "destreza": 1
+      },
+      "descricao": "Katana equilibrada de Grau Wazamono, admirada por espadachins velozes.",
+      "visual": {
+        "camada": "weaponFront",
+        "camadaRepouso": "weaponBack",
+        "camadaCombate": "weaponFront",
+        "partId": "wpn_katana_meito",
+        "cor": "#e2e8f0",
+        "duasMaos": false
+      }
+    },
+    {
+      "id": "meito_kashu",
+      "nome": "Kashu (Ryo Wazamono)",
+      "categoria": "arma",
+      "slot": "arma",
+      "grau": "ryo_wazamono",
+      "meito": true,
+      "preco": 6500,
+      "bonus": {
+        "dano": 10,
+        "destreza": 2,
+        "forca": 1
+      },
+      "descricao": "Uma das 50 Lâminas Habilidosas do mundo, com fio espelhado de precisão cirúrgica.",
+      "visual": {
+        "camada": "weaponFront",
+        "camadaRepouso": "weaponBack",
+        "camadaCombate": "weaponFront",
+        "partId": "wpn_katana_meito",
+        "cor": "#f8fafc",
+        "duasMaos": false
+      }
+    },
+    {
+      "id": "meito_wado_ichimonji",
+      "nome": "Wado Ichimonji (O Wazamono)",
+      "categoria": "arma",
+      "slot": "arma",
+      "grau": "o_wazamono",
+      "meito": true,
+      "preco": 14000,
+      "bonus": {
+        "dano": 14,
+        "forca": 2,
+        "destreza": 2,
+        "sabedoria": 1
+      },
+      "descricao": "Uma das 21 Grandes Lâminas forjada em Wano, símbolo de promessa inabalável.",
+      "visual": {
+        "camada": "weaponFront",
+        "camadaRepouso": "weaponBack",
+        "camadaCombate": "weaponFront",
+        "partId": "wpn_katana_meito",
+        "cor": "#ffffff",
+        "duasMaos": false
+      }
+    },
+    {
+      "id": "meito_enma",
+      "nome": "Enma (O Wazamono)",
+      "categoria": "arma",
+      "slot": "arma",
+      "grau": "o_wazamono",
+      "meito": true,
+      "ignoraDefesa": 3,
+      "preco": 18000,
+      "bonus": {
+        "dano": 16,
+        "forca": 3,
+        "carisma": 1
+      },
+      "descricao": "Lâmina lendária que drena o Haki do portador para desferir cortes capazes de ferir imperadores.",
+      "visual": {
+        "camada": "weaponFront",
+        "camadaRepouso": "weaponBack",
+        "camadaCombate": "weaponFront",
+        "partId": "wpn_katana_meito",
+        "cor": "#a855f7",
+        "duasMaos": false
+      }
+    },
+    {
+      "id": "meito_ace",
+      "nome": "Ace (Saijo O Wazamono)",
+      "categoria": "arma",
+      "slot": "arma",
+      "grau": "saijo_o_wazamono",
+      "meito": true,
+      "ignoraDefesa": 4,
+      "preco": 35000,
+      "bonus": {
+        "dano": 22,
+        "forca": 3,
+        "carisma": 3
+      },
+      "descricao": "Uma das 12 Lâminas de Grau Supremo da história — cutelo digno do Rei dos Piratas.",
+      "visual": {
+        "camada": "weaponFront",
+        "camadaRepouso": "weaponBack",
+        "camadaCombate": "weaponFront",
+        "partId": "wpn_espada_cutelo",
+        "cor": "#facc15",
+        "duasMaos": false
+      }
+    },
+    {
+      "id": "meito_yoru",
+      "nome": "Yoru — Lâmina Negra (Saijo O Wazamono)",
+      "categoria": "arma",
+      "slot": "arma",
+      "grau": "saijo_o_wazamono",
+      "meito": true,
+      "laminaNegra": true,
+      "ignoraDefesa": 5,
+      "preco": 45000,
+      "bonus": {
+        "dano": 26,
+        "forca": 4,
+        "destreza": 3
+      },
+      "descricao": "A lendária Grande Espada Negra de Grau Supremo, temida em todos os mares.",
+      "visual": {
+        "camada": "weaponFront",
+        "camadaRepouso": "weaponBack",
+        "camadaCombate": "weaponFront",
+        "partId": "wpn_katana_meito",
+        "cor": "#0f172a",
+        "duasMaos": true
+      }
+    },
+    {
+      "id": "jitte_kairoseki",
+      "nome": "Jitte com Ponta de Kairoseki",
+      "categoria": "arma",
+      "slot": "arma",
+      "grau": "wazamono",
+      "kairoseki": true,
+      "pontaApenas": true,
+      "preco": 4200,
+      "bonus": {
+        "dano": 8,
+        "forca": 1,
+        "defesa": 1
+      },
+      "descricao": "Arma tática com ponta de Pedra do Mar: anula intangibilidade Logia e suprime poderes de Akuma no Mi sem ferir o portador.",
+      "visual": {
+        "camada": "weaponFront",
+        "camadaRepouso": "weaponBack",
+        "camadaCombate": "weaponFront",
+        "partId": "wpn_bastao_kairoseki",
+        "cor": "#38bdf8",
+        "duasMaos": false
+      }
+    },
+    {
+      "id": "bastao_kairoseki",
+      "nome": "Bastão Pesado de Kairoseki",
+      "categoria": "arma",
+      "slot": "arma",
+      "grau": "ryo_wazamono",
+      "kairoseki": true,
+      "pontaApenas": false,
+      "preco": 5600,
+      "bonus": {
+        "dano": 11,
+        "forca": 2
+      },
+      "descricao": "Bastão maciço de Pedra do Mar (+5 dano extra e supressão contra usuários de Akuma no Mi).",
+      "visual": {
+        "camada": "weaponFront",
+        "camadaRepouso": "weaponBack",
+        "camadaCombate": "weaponFront",
+        "partId": "wpn_bastao_kairoseki",
+        "cor": "#0284c7",
+        "duasMaos": true
+      }
+    },
+    {
+      "id": "algemas_kairoseki",
+      "nome": "Algemas de Kairoseki",
+      "categoria": "especial",
+      "subcategoria": "kairoseki_tatico",
+      "kairoseki": true,
+      "preco": 2000,
+      "descricao": "Dispositivo de Pedra do Mar usado em combate para suprimir poderes de Akuma no Mi por 2 turnos."
+    },
+    {
+      "id": "escudo_kairoseki",
+      "nome": "Broquel Reforçado de Kairoseki",
+      "categoria": "acessorio",
+      "slot": "acessorio",
+      "kairoseki": true,
+      "pontaApenas": true,
+      "preco": 4800,
+      "bonus": {
+        "defesa": 3,
+        "hpMax": 8
+      },
+      "descricao": "Acessório defensivo com incrustações de Pedra do Mar que reduz dano de poderes de Akuma no Mi.",
+      "visual": {
+        "camada": "weaponBack",
+        "partId": "wpn_escudo_kairoseki",
+        "cor": "#38bdf8",
+        "duasMaos": false
+      }
+    },
+    {
+      "id": "minerio_kairoseki",
+      "nome": "Minério de Kairoseki (Pedra do Mar)",
+      "categoria": "material",
+      "preco": 1600,
+      "descricao": "Minério raríssimo extraído de Wano capaz de anular poderes de Akuma no Mi."
+    },
+    {
+      "id": "aco_wano",
+      "nome": "Lingote de Aço Wano (Tamahagane)",
+      "categoria": "material",
+      "preco": 900,
+      "descricao": "Aço dobrado de altíssima pureza usado para aprimorar armas e armaduras na forja."
+    },
+    {
+      "id": "pedra_amolar_lendaria",
+      "nome": "Pedra de Amolar do Novo Mundo",
+      "categoria": "material",
+      "preco": 1400,
+      "descricao": "Catalisador de forja usado para temperar lâminas de alto grau e despertar Lâminas Negras."
+    },
+    {
+      "id": "tonico_citrico",
+      "nome": "Tônico Cítrico Antiescorbuto",
+      "categoria": "consumivel",
+      "subcategoria": "medicamento",
+      "raridade": "comum",
+      "preco": 350,
+      "efeito": {
+        "hp": 10
+      },
+      "curaDoencas": [
+        "scurvy",
+        "sea_sickness"
+      ],
+      "descricao": "Elixir rico em vitamina C: recupera +10 HP e cura Escorbuto e Enjoo Severo."
+    },
+    {
+      "id": "soro_antibiotico",
+      "nome": "Soro Antibiótico da Grand Line",
+      "categoria": "consumivel",
+      "subcategoria": "medicamento",
+      "raridade": "incomum",
+      "preco": 850,
+      "efeito": {
+        "hp": 12
+      },
+      "curaDoencas": [
+        "blue_disease",
+        "shivering_disease",
+        "tree_fever",
+        "sea_sickness"
+      ],
+      "descricao": "Medicamento de amplo espectro: cura Doença Azul, Febre dos Calafrios e Febre da Árvore."
+    },
+    {
+      "id": "antidoto_kestia",
+      "nome": "Antídoto Kestia Especial",
+      "categoria": "consumivel",
+      "subcategoria": "medicamento",
+      "raridade": "raro",
+      "preco": 1600,
+      "efeito": {
+        "hp": 15
+      },
+      "curaDoencas": [
+        "five_day_disease",
+        "emperor_fever"
+      ],
+      "descricao": "Soro raro formulado para combater a Doença dos Cinco Dias (Kestia) e a Febre do Imperador."
+    },
+    {
+      "id": "chopperphage_cure",
+      "nome": "Anticorpo Chopperphage",
+      "categoria": "consumivel",
+      "subcategoria": "medicamento",
+      "raridade": "muito_raro",
+      "preco": 3200,
+      "efeito": {
+        "hp": 20
+      },
+      "curaDoencas": [
+        "ice_oni_plague",
+        "mummy_plague"
+      ],
+      "descricao": "Anticorpo milagroso capaz de erradicar instantaneamente a Praga Ice Oni e a Praga da Múmia."
+    },
+    {
+      "id": "panaceia_medica",
+      "nome": "Panaceia da Ilha de Drum",
+      "categoria": "consumivel",
+      "subcategoria": "medicamento",
+      "raridade": "lendario",
+      "preco": 4500,
+      "efeito": {
+        "hp": 25,
+        "energia": 15
+      },
+      "curaTodasDoencas": true,
+      "descricao": "Remédio supremo desenvolvido em Drum: cura TODAS as doenças ativas e restaura +25 HP e +15 Energia."
+    },
+    {
+      "id": "bandagem_cirurgica",
+      "nome": "Kit Cirúrgico de Convés",
+      "categoria": "consumivel",
+      "subcategoria": "medicamento",
+      "raridade": "incomum",
+      "preco": 700,
+      "efeito": {
+        "hp": 30
+      },
+      "curaDoencas": [],
+      "descricao": "Bandagens estéreis e pomadas medicinais que restauram +30 HP imediatamente."
+    },
+    {
+      "id": "estimulante_adrenalina",
+      "nome": "Estimulante Marinho",
+      "categoria": "consumivel",
+      "subcategoria": "medicamento",
+      "raridade": "incomum",
+      "preco": 650,
+      "efeito": {
+        "energia": 35
+      },
+      "curaDoencas": [],
+      "descricao": "Restaura +35 de Energia instantaneamente em expedições e batalhas intensas."
+    }
+  ]
+}

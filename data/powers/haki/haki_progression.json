@@ -1,0 +1,144 @@
+{
+  "nivelMaximoDominio": 5,
+  "xpPorNivel": {
+    "1": 100,
+    "2": 180,
+    "3": 280,
+    "4": 420,
+    "5": 0
+  },
+  "evolucaoPorTipo": {
+    "haki_observacao": {
+      "niveis": {
+        "1": {
+          "titulo": "Percepção Latente",
+          "raioPercepcao": 3,
+          "identificaAmeacas": true,
+          "bonusEsquiva": 0.1,
+          "bonusPrecisao": 1,
+          "cargasEsquivaAtiva": 1
+        },
+        "2": {
+          "titulo": "Leitura de Intenção",
+          "raioPercepcao": 5,
+          "identificaAmeacas": true,
+          "bonusEsquiva": 0.16,
+          "bonusPrecisao": 2,
+          "cargasEsquivaAtiva": 1
+        },
+        "3": {
+          "titulo": "Antecipação Tática",
+          "raioPercepcao": 7,
+          "identificaAmeacas": true,
+          "bonusEsquiva": 0.22,
+          "bonusPrecisao": 3,
+          "cargasEsquivaAtiva": 1
+        },
+        "4": {
+          "titulo": "Sexto Sentido Aguçado",
+          "raioPercepcao": 9,
+          "identificaAmeacas": true,
+          "bonusEsquiva": 0.3,
+          "bonusPrecisao": 4,
+          "cargasEsquivaAtiva": 2
+        },
+        "5": {
+          "titulo": "Visão Futura Breve",
+          "raioPercepcao": 12,
+          "identificaAmeacas": true,
+          "bonusEsquiva": 0.38,
+          "bonusPrecisao": 5,
+          "cargasEsquivaAtiva": 2
+        }
+      }
+    },
+    "haki_armamento": {
+      "niveis": {
+        "1": {
+          "titulo": "Revestimento Invisível",
+          "bonusAtaque": 3,
+          "bonusDefesa": 1,
+          "reducaoDano": 1,
+          "anulaIntangibilidadeLogia": true,
+          "penetracaoArmadura": 0
+        },
+        "2": {
+          "titulo": "Endurecimento (Koka)",
+          "bonusAtaque": 6,
+          "bonusDefesa": 2,
+          "reducaoDano": 2,
+          "anulaIntangibilidadeLogia": true,
+          "penetracaoArmadura": 1
+        },
+        "3": {
+          "titulo": "Fluxo Espiritual",
+          "bonusAtaque": 9,
+          "bonusDefesa": 3,
+          "reducaoDano": 3,
+          "anulaIntangibilidadeLogia": true,
+          "penetracaoArmadura": 2
+        },
+        "4": {
+          "titulo": "Emissão Concentrada",
+          "bonusAtaque": 12,
+          "bonusDefesa": 4,
+          "reducaoDano": 4,
+          "anulaIntangibilidadeLogia": true,
+          "penetracaoArmadura": 3
+        },
+        "5": {
+          "titulo": "Destruição Interna (Ryuo)",
+          "bonusAtaque": 16,
+          "bonusDefesa": 5,
+          "reducaoDano": 5,
+          "anulaIntangibilidadeLogia": true,
+          "penetracaoArmadura": 4
+        }
+      }
+    },
+    "haki_rei": {
+      "niveis": {
+        "1": {
+          "titulo": "Pulso Incontrolável",
+          "raioPressao": 3,
+          "fatorNocauteFracos": 0.4,
+          "chanceAtordoarVeteranos": 0.45,
+          "reducaoAtributosIntimidacao": 1,
+          "bonusDanoChoque": 10
+        },
+        "2": {
+          "titulo": "Vontade Dominante",
+          "raioPressao": 4,
+          "fatorNocauteFracos": 0.55,
+          "chanceAtordoarVeteranos": 0.6,
+          "reducaoAtributosIntimidacao": 2,
+          "bonusDanoChoque": 16
+        },
+        "3": {
+          "titulo": "Pressão do Soberano",
+          "raioPressao": 5,
+          "fatorNocauteFracos": 0.7,
+          "chanceAtordoarVeteranos": 0.75,
+          "reducaoAtributosIntimidacao": 3,
+          "bonusDanoChoque": 22
+        },
+        "4": {
+          "titulo": "Aura Avassaladora",
+          "raioPressao": 6,
+          "fatorNocauteFracos": 0.85,
+          "chanceAtordoarVeteranos": 0.85,
+          "reducaoAtributosIntimidacao": 4,
+          "bonusDanoChoque": 28
+        },
+        "5": {
+          "titulo": "Revestimento do Conquistador",
+          "raioPressao": 7,
+          "fatorNocauteFracos": 1.0,
+          "chanceAtordoarVeteranos": 0.95,
+          "reducaoAtributosIntimidacao": 5,
+          "bonusDanoChoque": 36
+        }
+      }
+    }
+  }
+}

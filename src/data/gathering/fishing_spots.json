@@ -1,0 +1,182 @@
+{
+  "especies": [
+    {
+      "id": "especie_sardinha_azul",
+      "itemId": "peixe_sardinha_azul",
+      "nome": "Sardinha Azul",
+      "raridade": "comum",
+      "tamanhoMinCm": 22,
+      "tamanhoMaxCm": 45,
+      "valorNutricional": 12,
+      "dificuldade": 1,
+      "xp": 15
+    },
+    {
+      "id": "especie_robalo_prateado",
+      "itemId": "peixe_sardinha_azul",
+      "nome": "Robalo Costeiro",
+      "raridade": "incomum",
+      "tamanhoMinCm": 45,
+      "tamanhoMaxCm": 85,
+      "valorNutricional": 18,
+      "dificuldade": 2,
+      "xp": 25
+    },
+    {
+      "id": "especie_atum_elefante",
+      "itemId": "peixe_atum_elefante",
+      "nome": "Atum-Elefante",
+      "raridade": "raro",
+      "tamanhoMinCm": 140,
+      "tamanhoMaxCm": 290,
+      "valorNutricional": 35,
+      "dificuldade": 3,
+      "xp": 50
+    },
+    {
+      "id": "especie_rei_mar_juvenil",
+      "itemId": "peixe_rei_mar_juvenil",
+      "nome": "Rei dos Mares Jovem",
+      "raridade": "epico",
+      "tamanhoMinCm": 420,
+      "tamanhoMaxCm": 780,
+      "valorNutricional": 55,
+      "dificuldade": 4,
+      "xp": 95
+    }
+  ],
+  "pontos": [
+    {
+      "id": "spot_foosha_praia_sul",
+      "nome": "Praia Sul de Vila Foosha",
+      "ilhaId": "foosha_village",
+      "tipoLocal": "praia",
+      "coordenadas": {
+        "x": 60,
+        "y": 103
+      },
+      "frequencia": 0.9,
+      "dificuldade": 1,
+      "custoEnergia": 6,
+      "itensNecessarios": [],
+      "climasPermitidos": [
+        "ceu_limpo",
+        "vento_favoravel",
+        "nevoeiro_denso"
+      ],
+      "especiesDisponiveis": [
+        {
+          "especieId": "especie_sardinha_azul",
+          "peso": 70
+        },
+        {
+          "especieId": "especie_robalo_prateado",
+          "peso": 30
+        }
+      ],
+      "recompensasExtras": {
+        "berriesChance": 0.2,
+        "berries": 120
+      }
+    },
+    {
+      "id": "spot_foosha_enseada_rochosa",
+      "nome": "Enseada das Rochas (Costa Leste)",
+      "ilhaId": "foosha_village",
+      "tipoLocal": "costa",
+      "coordenadas": {
+        "x": 96,
+        "y": 60
+      },
+      "frequencia": 0.85,
+      "dificuldade": 2,
+      "custoEnergia": 8,
+      "itensNecessarios": [],
+      "climasPermitidos": [
+        "ceu_limpo",
+        "vento_favoravel",
+        "tempestade"
+      ],
+      "especiesDisponiveis": [
+        {
+          "especieId": "especie_robalo_prateado",
+          "peso": 65
+        },
+        {
+          "especieId": "especie_atum_elefante",
+          "peso": 35
+        }
+      ],
+      "recompensasExtras": {
+        "berriesChance": 0.25,
+        "berries": 220
+      }
+    },
+    {
+      "id": "spot_shells_pier_naval",
+      "nome": "Cais Norte de Shells Town",
+      "ilhaId": "shells_town",
+      "tipoLocal": "porto",
+      "coordenadas": {
+        "x": 80,
+        "y": 120
+      },
+      "frequencia": 0.85,
+      "dificuldade": 2,
+      "custoEnergia": 8,
+      "itensNecessarios": [],
+      "climasPermitidos": [
+        "ceu_limpo",
+        "vento_favoravel"
+      ],
+      "especiesDisponiveis": [
+        {
+          "especieId": "especie_robalo_prateado",
+          "peso": 55
+        },
+        {
+          "especieId": "especie_atum_elefante",
+          "peso": 45
+        }
+      ],
+      "recompensasExtras": {
+        "berriesChance": 0.3,
+        "berries": 300
+      }
+    },
+    {
+      "id": "spot_alto_mar_grand_line",
+      "nome": "Cardume Profundo de Alto-Mar",
+      "ilhaId": "alto_mar",
+      "tipoLocal": "mar_aberto",
+      "coordenadas": {
+        "x": 25,
+        "y": 12
+      },
+      "frequencia": 0.8,
+      "dificuldade": 3,
+      "custoEnergia": 10,
+      "itensNecessarios": [],
+      "climasPermitidos": [
+        "ceu_limpo",
+        "vento_favoravel",
+        "tempestade",
+        "nevoeiro_denso"
+      ],
+      "especiesDisponiveis": [
+        {
+          "especieId": "especie_atum_elefante",
+          "peso": 65
+        },
+        {
+          "especieId": "especie_rei_mar_juvenil",
+          "peso": 35
+        }
+      ],
+      "recompensasExtras": {
+        "berriesChance": 0.35,
+        "berries": 500
+      }
+    }
+  ]
+}

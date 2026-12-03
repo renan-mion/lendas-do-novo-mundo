@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Inspetor Etapa 24.10 — Corpos Humanos V2 &amp; Roupas Modulares</title>
+  <style>
+    :root { --bg:#0f172a; --card:#1e293b; --border:#334155; --gold:#f59e0b; --text:#f8fafc; --muted:#94a3b8; }
+    * { box-sizing: border-box; }
+    body { margin:0; padding:16px; background:var(--bg); color:var(--text); font-family:system-ui,-apple-system,sans-serif; }
+    h1 { margin:0 0 6px; font-size:1.15rem; color:#fde68a; }
+    .sub { color:var(--muted); font-size:0.82rem; margin:0 0 14px; }
+    .bar { display:flex; flex-wrap:wrap; gap:10px; background:var(--card); border:1px solid var(--border); border-radius:8px; padding:10px; margin-bottom:14px; align-items:center; }
+    label { display:flex; flex-direction:column; font-size:0.74rem; color:var(--muted); gap:3px; }
+    select, button { background:#0f172a; color:var(--text); border:1px solid #475569; border-radius:6px; padding:6px 10px; font-size:0.8rem; cursor:pointer; }
+    button:hover { border-color:var(--gold); }
+    .chk { flex-direction:row; align-items:center; gap:5px; color:var(--text); font-size:0.8rem; }
+    .grid { display:grid; grid-template-columns: 320px 1fr; gap:14px; align-items:start; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:8px; padding:12px; }
+    canvas { image-rendering:pixelated; border:2px solid var(--gold); border-radius:6px; background-color:#0b1220;
+      background-image: linear-gradient(45deg,#1e293b 25%,transparent 25%),linear-gradient(-45deg,#1e293b 25%,transparent 25%),
+      linear-gradient(45deg,transparent 75%,#1e293b 75%),linear-gradient(-45deg,transparent 75%,#1e293b 75%);
+      background-size:16px 16px; background-position:0 0,0 8px,8px -8px,-8px 0; }
+    .compare-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(122px,1fr)); gap:8px; margin-top:10px; }
+    .tile { background:#0f172a; border:1px solid #334155; border-radius:6px; padding:6px; text-align:center; font-size:0.72rem; }
+    .tile canvas { width:96px; height:96px; border:1px solid #475569; }
+    .sheets { display:flex; flex-wrap:wrap; gap:8px; margin-top:10px; }
+    .sheets a { color:#38bdf8; font-size:0.78rem; }
+    pre { background:#0b1220; padding:8px; border-radius:6px; font-size:0.72rem; overflow:auto; max-height:220px; color:#cbd5e1; }
+    @media (max-width:760px) { .grid { grid-template-columns:1fr; } }
+  </style>
+</head>
+<body>
+  <h1>🔍 Inspetor Independente — Etapa 24.10 (Corpos Humanos V2 &amp; Roupas Modulares)</h1>
+  <p class="sub">Abra via Vite (<code>npm run dev</code> → <code>/tools/inspector_etapa24_10.html</code>) ou servidor HTTP local na raiz do projeto. Ferramenta isolada de desenvolvimento.</p>
+
+  <div class="bar">
+    <label>Versão dos Corpos
+      <select id="sel-versao">
+        <option value="v3" selected>V3 Corrigido (Etapa 24.10.1)</option>
+        <option value="v2">V2 Referência (Etapa 24.10)</option>
+      </select>
+    </label>
+    <label>Gênero
+      <select id="sel-genero"><option value="male">Masculino</option><option value="female">Feminino</option></select>
+    </label>
+    <label>Formato Corporal
+      <select id="sel-formato">
+        <option value="slim">Slim (Magro/Magra)</option>
+        <option value="normal" selected>Normal</option>
+        <option value="athletic">Athletic (Atlético/Atlética)</option>
+        <option value="robust">Robust (Robusto/Robusta)</option>
+        <option value="giant">Giant (Gigante)</option>
+      </select>
+    </label>
+    <label>Animação
+      <select id="sel-anim">
+        <option value="idle">Idle (2f)</option>
+        <option value="walk">Walk (4f)</option>
+        <option value="run">Run (4f)</option>
+        <option value="attack">Attack (3f)</option>
+        <option value="damage">Damage (2f)</option>
+        <option value="death">Death (2f)</option>
+      </select>
+    </label>
+    <label>Direção
+      <select id="sel-dir">
+        <option value="down">Baixo (Down)</option>
+        <option value="up">Cima (Up)</option>
+        <option value="left">Esquerda (Left)</option>
+        <option value="right">Direita (Right)</option>
+      </select>
+    </label>
+    <label>Quadro
+      <select id="sel-frame"><option value="1">1</option></select>
+    </label>
+    <button type="button" id="btn-play">▶ Reproduzir</button>
+    <label class="chk"><input type="checkbox" id="chk-anchors" checked /> Âncoras (16)</label>
+    <label class="chk"><input type="checkbox" id="chk-feet" checked /> Linha dos Pés (y=88)</label>
+  </div>
+
+  <div class="grid">
+    <div class="card" style="text-align:center;">
+      <canvas id="main-canvas" width="288" height="288"></canvas>
+      <div id="info-status" style="margin-top:8px; font-size:0.78rem; color:#86efac;">Carregando manifesto...</div>
+      <pre id="meta-box"></pre>
+    </div>
+    <div class="card">
+      <strong>Comparação Simultânea dos 10 Modelos (Animação &amp; Direção Atuais)</strong>
+      <div id="compare-grid" class="compare-grid"></div>
+      <div class="sheets">
+        <strong style="width:100%; font-size:0.8rem; color:#fde68a;">Folhas Comparativas Geradas (Etapa 24.10):</strong>
+        <a href="../docs/visual_previews_etapa24_10/escala_humanos_vs_zoro.png" target="_blank">📏 Escala Humanos vs Zoro</a>
+        <a href="../docs/visual_previews_etapa24_10/corpos_padronizados_v2_inspecao.png" target="_blank">🧍 Corpos V2 (10 Modelos)</a>
+        <a href="../docs/visual_previews_etapa24_10/prototipo_real_segmentos_explodidos.png" target="_blank">🧩 Segmentos PNG Explodidos</a>
+        <a href="../docs/visual_previews_etapa24_10/prototipo_real_10_modelos_4dir.png" target="_blank">👕 Roupas Reais (10 Modelos × 4 Dir)</a>
+        <a href="../docs/visual_previews_etapa24_10/prototipo_real_animacoes_idle_walk_attack.png" target="_blank">🎞️ Roupas em Animações (24.10)</a>
+        <a href="../docs/visual_previews_etapa24_10_1/corpos_corrigidos_v3_inspecao.png" target="_blank">✅ Corpos V3 Corrigidos (24.10.1)</a>
+        <a href="../docs/visual_previews_etapa24_10_1/inspecao_ampliada_2x_corpo_roupa_composicao.png" target="_blank">🔎 Inspeção Ampliada 2× (24.10.1)</a>
+      </div>
+    </div>
+  </div>
+
+  <script type="module">
+    let manifest = null;
+    const byKey = new Map();
+    async function carregarVersao(ver) {
+      const url = ver === 'v2'
+        ? '../src/data/character/human_bases_v2_manifest.json'
+        : '../src/data/character/human_bases_v3_manifest.json';
+      const res = await fetch(url);
+      manifest = await res.json();
+      byKey.clear();
+      for (const a of manifest.assets) {
+        byKey.set(`${a.genero}|${a.formatoCorpo}|${a.animacao}|${a.direcao}|${a.quadroIndice}`, a);
+      }
+    }
+    await carregarVersao('v3');
+    const imgCache = new Map();
+    const loadImg = (caminhoFisico) => {
+      if (imgCache.has(caminhoFisico)) return imgCache.get(caminhoFisico);
+      const p = new Promise((resolve, reject) => {
+        const im = new Image();
+        im.onload = () => resolve(im);
+        im.onerror = reject;
+        im.src = `../${caminhoFisico}`;
+      });
+      imgCache.set(caminhoFisico, p);
+      return p;
+    };
+
+    const $ = (id) => document.getElementById(id);
+    let playTimer = null;
+
+    function syncFrames() {
+      const anim = $('sel-anim').value;
+      const n = manifest.ciclosPorAnimacao[anim] || 1;
+      const cur = Number($('sel-frame').value) || 1;
+      $('sel-frame').innerHTML = Array.from({ length: n }, (_, i) => `<option value="${i + 1}">${i + 1}/${n}</option>`).join('');
+      $('sel-frame').value = String(Math.min(cur, n));
+    }
+
+    async function renderAll() {
+      const g = $('sel-genero').value;
+      const f = $('sel-formato').value;
+      const anim = $('sel-anim').value;
+      const dir = $('sel-dir').value;
+      const fr = Number($('sel-frame').value) || 1;
+      const item = byKey.get(`${g}|${f}|${anim}|${dir}|${fr}`);
+      if (!item) return;
+
+      const im = await loadImg(item.caminhoFisico);
+      const c = $('main-canvas');
+      const ctx = c.getContext('2d');
+      ctx.clearRect(0, 0, c.width, c.height);
+      ctx.imageSmoothingEnabled = false;
+      ctx.drawImage(im, 0, 0, 96, 96, 0, 0, 288, 288);
+
+      if ($('chk-feet').checked) {
+        ctx.strokeStyle = 'rgba(34,197,94,0.85)';
+        ctx.beginPath(); ctx.moveTo(0, 88 * 3); ctx.lineTo(288, 88 * 3); ctx.stroke();
+      }
+      if ($('chk-anchors').checked) {
+        for (const [name, pt] of Object.entries(item.ancorasAnatomicas || {})) {
+          ctx.fillStyle = name === 'pes' ? '#22c55e' : (name.includes('ombro') ? '#38bdf8' : '#f59e0b');
+          ctx.fillRect(pt.x * 3 - 3, pt.y * 3 - 3, 6, 6);
+        }
+      }
+
+      $('info-status').textContent = `${item.id} | ${item.areaOcupada.largura}×${item.areaOcupada.altura}px (canvas 96×96)`;
+      $('meta-box').textContent = JSON.stringify({
+        rig: item.rigCompativel,
+        areaOcupada: item.areaOcupada,
+        ancoraFisica: item.ancoraFisica,
+        cabecaLisa: item.cabecaLisaSemTracosFaciais,
+        costasSemRosto: item.costasSemRosto,
+        ancorasAnatomicas: item.ancorasAnatomicas
+      }, null, 2);
+
+      const grid = $('compare-grid');
+      grid.innerHTML = '';
+      for (const gg of ['male', 'female']) {
+        for (const ff of ['slim', 'normal', 'athletic', 'robust', 'giant']) {
+          const it = byKey.get(`${gg}|${ff}|${anim}|${dir}|${fr}`);
+          if (!it) continue;
+          const div = document.createElement('div');
+          div.className = 'tile';
+          const cv = document.createElement('canvas');
+          cv.width = 96; cv.height = 96;
+          div.appendChild(cv);
+          const lbl = document.createElement('div');
+          lbl.textContent = `${gg === 'male' ? 'M' : 'F'}-${ff} (h=${it.areaOcupada.altura})`;
+          div.appendChild(lbl);
+          grid.appendChild(div);
+          const spr = await loadImg(it.caminhoFisico);
+          const sctx = cv.getContext('2d');
+          sctx.imageSmoothingEnabled = false;
+          sctx.drawImage(spr, 0, 0);
+        }
+      }
+    }
+
+    $('sel-versao').addEventListener('change', async () => {
+      await carregarVersao($('sel-versao').value);
+      syncFrames();
+      renderAll();
+    });
+    ['sel-genero', 'sel-formato', 'sel-dir', 'sel-frame', 'chk-anchors', 'chk-feet'].forEach((id) => {
+      $(id).addEventListener('change', renderAll);
+    });
+    $('sel-anim').addEventListener('change', () => { syncFrames(); renderAll(); });
+    $('btn-play').addEventListener('click', () => {
+      if (playTimer) {
+        clearInterval(playTimer); playTimer = null; $('btn-play').textContent = '▶ Reproduzir';
+      } else {
+        $('btn-play').textContent = '⏸ Pausar';
+        playTimer = setInterval(() => {
+          const n = manifest.ciclosPorAnimacao[$('sel-anim').value] || 1;
+          const nxt = (Number($('sel-frame').value) % n) + 1;
+          $('sel-frame').value = String(nxt);
+          renderAll();
+        }, 260);
+      }
+    });
+
+    syncFrames();
+    renderAll();
+  </script>
+</body>
+</html>

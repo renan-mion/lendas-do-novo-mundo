@@ -1,0 +1,87 @@
+{
+  "npcs": [
+    {
+      "id": "npc_foosha_pescador_tomas",
+      "nome": "Velho Tomás",
+      "ocupacao": "Pescador do Cais",
+      "faccao": "neutra",
+      "ilhaId": "foosha_village",
+      "regiaoId": "reg_foosha_porto",
+      "x": 58,
+      "y": 66,
+      "direcao": "direita",
+      "relacaoInicial": 10,
+      "missoesAssociadas": [
+        "sq_foosha_suprimentos_cais"
+      ],
+      "condicoesDisponibilidade": {},
+      "aparencia": {
+        "corPele": "#e0ac69",
+        "corCabelo": "#cbd5e1",
+        "corRoupa": "#0284c7",
+        "corCalca": "#334155",
+        "acessorio": "bandana"
+      },
+      "dialogos": {
+        "padrao": "As correntes perto do porto estão agitadas e os soldados do Tenente Bren estão cobrando taxas abusivas.",
+        "posConquista": "Com o porto livre, os barcos pesqueiros voltaram a trabalhar em paz! Obrigado, capitão!"
+      }
+    },
+    {
+      "id": "npc_foosha_exploradora_lina",
+      "nome": "Lina Cartógrafa",
+      "ocupacao": "Exploradora Costeira",
+      "faccao": "neutra",
+      "ilhaId": "foosha_village",
+      "regiaoId": "reg_foosha_caverna",
+      "x": 65,
+      "y": 57,
+      "direcao": "baixo",
+      "relacaoInicial": 15,
+      "missoesAssociadas": [
+        "sq_foosha_mapa_caverna"
+      ],
+      "condicoesDisponibilidade": {},
+      "aparencia": {
+        "corPele": "#f1c27d",
+        "corCabelo": "#d97706",
+        "corRoupa": "#15803d",
+        "corCalca": "#78350f",
+        "acessorio": "chapeu_pirata"
+      },
+      "dialogos": {
+        "padrao": "Bandidos esconderam cartas náuticas antigas dentro da Caverna Costeira. Se você recuperá-las, dividimos o lucro!",
+        "posConquista": "Agora que a ilha está sob sua bandeira, posso mapear toda a costa sem medo de emboscadas!"
+      }
+    },
+    {
+      "id": "npc_foosha_rebelde_kaio",
+      "nome": "Kaio Vigia",
+      "ocupacao": "Informante da Vila",
+      "faccao": "pirata",
+      "ilhaId": "foosha_village",
+      "regiaoId": "reg_foosha_vila",
+      "x": 59,
+      "y": 61,
+      "direcao": "baixo",
+      "relacaoInicial": 20,
+      "missoesAssociadas": [
+        "sq_foosha_nova_rota"
+      ],
+      "condicoesDisponibilidade": {
+        "requerIlhaConquistada": true
+      },
+      "aparencia": {
+        "corPele": "#c68642",
+        "corCabelo": "#0f172a",
+        "corRoupa": "#dc2626",
+        "corCalca": "#1e293b",
+        "acessorio": "bandana"
+      },
+      "dialogos": {
+        "padrao": "Agora que você libertou Vila Foosha, descobrimos uma rota secreta de suprimentos para o seu bando!",
+        "posConquista": "Agora que você libertou Vila Foosha, descobrimos uma rota secreta de suprimentos para o seu bando!"
+      }
+    }
+  ]
+}

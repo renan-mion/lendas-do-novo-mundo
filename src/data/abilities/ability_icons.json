@@ -1,0 +1,763 @@
+{
+  "versao": "1.0.0",
+  "tamanhoPadraoPx": 32,
+  "diretorioPngOpcional": "public/assets/icons/abilities/",
+  "fallback": {
+    "silhueta": "emblema_pirata",
+    "cores": [
+      "#f59e0b",
+      "#fef3c7",
+      "#78350f"
+    ],
+    "provisorio": true
+  },
+  "icones": {
+    "acao_mover": {
+      "silhueta": "botas_passo",
+      "cores": [
+        "#38bdf8",
+        "#bae6fd",
+        "#0369a1"
+      ],
+      "provisorio": true
+    },
+    "acao_atacar": {
+      "silhueta": "punho_impacto",
+      "cores": [
+        "#f97316",
+        "#fed7aa",
+        "#9a3412"
+      ],
+      "provisorio": true
+    },
+    "golpe_reforcado": {
+      "silhueta": "punho_impacto",
+      "cores": [
+        "#ef4444",
+        "#fecaca",
+        "#7f1d1d"
+      ],
+      "provisorio": true
+    },
+    "arremesso_improvisado": {
+      "silhueta": "barril_projetil",
+      "cores": [
+        "#d97706",
+        "#fde68a",
+        "#78350f"
+      ],
+      "provisorio": true
+    },
+    "investida_selvagem": {
+      "silhueta": "onda_choque",
+      "cores": [
+        "#dc2626",
+        "#fca5a5",
+        "#450a0a"
+      ],
+      "provisorio": true
+    },
+    "tiro_de_cobertura": {
+      "silhueta": "mira_disparo",
+      "cores": [
+        "#38bdf8",
+        "#e0f2fe",
+        "#075985"
+      ],
+      "provisorio": true
+    },
+    "golpe_decisivo": {
+      "silhueta": "espada_corte",
+      "cores": [
+        "#facc15",
+        "#fef08a",
+        "#854d0e"
+      ],
+      "provisorio": true
+    },
+    "determinacao_humana": {
+      "silhueta": "coroa_vontade",
+      "cores": [
+        "#f59e0b",
+        "#fef3c7",
+        "#92400e"
+      ],
+      "provisorio": true
+    },
+    "esforco_extra": {
+      "silhueta": "chama_aura",
+      "cores": [
+        "#fb923c",
+        "#ffedd5",
+        "#9a3412"
+      ],
+      "provisorio": true
+    },
+    "anfibio_adaptado": {
+      "silhueta": "onda_agua",
+      "cores": [
+        "#06b6d4",
+        "#cffafe",
+        "#155e75"
+      ],
+      "provisorio": true
+    },
+    "mordida_predador": {
+      "silhueta": "presas_fera",
+      "cores": [
+        "#e11d48",
+        "#ffe4e6",
+        "#881337"
+      ],
+      "provisorio": true
+    },
+    "combate_tritao": {
+      "silhueta": "tridente_mar",
+      "cores": [
+        "#0284c7",
+        "#bae6fd",
+        "#0c4a6e"
+      ],
+      "provisorio": true
+    },
+    "dominio_correntes": {
+      "silhueta": "onda_agua",
+      "cores": [
+        "#38bdf8",
+        "#ffffff",
+        "#0369a1"
+      ],
+      "provisorio": true
+    },
+    "protecao_nuvens": {
+      "silhueta": "nuvem_asa",
+      "cores": [
+        "#f8fafc",
+        "#cbd5e1",
+        "#475569"
+      ],
+      "provisorio": true
+    },
+    "dial_impacto": {
+      "silhueta": "concha_dial",
+      "cores": [
+        "#a855f7",
+        "#f3e8ff",
+        "#581c87"
+      ],
+      "provisorio": true
+    },
+    "electro": {
+      "silhueta": "raio_relampago",
+      "cores": [
+        "#38bdf8",
+        "#fef08a",
+        "#0369a1"
+      ],
+      "provisorio": true
+    },
+    "instinto_animal": {
+      "silhueta": "garra_fera",
+      "cores": [
+        "#f59e0b",
+        "#fef3c7",
+        "#78350f"
+      ],
+      "provisorio": true
+    },
+    "chassi_aco": {
+      "silhueta": "escudo_aco",
+      "cores": [
+        "#94a3b8",
+        "#f1f5f9",
+        "#334155"
+      ],
+      "provisorio": true
+    },
+    "rajada_ar": {
+      "silhueta": "canhao_vento",
+      "cores": [
+        "#22d3ee",
+        "#ecfeff",
+        "#164e63"
+      ],
+      "provisorio": true
+    },
+    "membros_alongados": {
+      "silhueta": "espiral_elastica",
+      "cores": [
+        "#f43f5e",
+        "#ffe4e6",
+        "#881337"
+      ],
+      "provisorio": true
+    },
+    "golpe_giratorio": {
+      "silhueta": "redemoinho_corte",
+      "cores": [
+        "#10b981",
+        "#d1fae5",
+        "#065f46"
+      ],
+      "provisorio": true
+    },
+    "golpes_metralhadora": {
+      "silhueta": "multi_punhos",
+      "cores": [
+        "#ef4444",
+        "#fde047",
+        "#7f1d1d"
+      ],
+      "provisorio": true
+    },
+    "forca_bruta": {
+      "silhueta": "punho_impacto",
+      "cores": [
+        "#dc2626",
+        "#fed7aa",
+        "#450a0a"
+      ],
+      "provisorio": true
+    },
+    "chute_tempestade": {
+      "silhueta": "corte_vento",
+      "cores": [
+        "#38bdf8",
+        "#f0f9ff",
+        "#0369a1"
+      ],
+      "provisorio": true
+    },
+    "dedo_pistola": {
+      "silhueta": "perfuracao_feixe",
+      "cores": [
+        "#f59e0b",
+        "#fef9c3",
+        "#78350f"
+      ],
+      "provisorio": true
+    },
+    "corte_demoniaco": {
+      "silhueta": "espada_corte",
+      "cores": [
+        "#a855f7",
+        "#f3e8ff",
+        "#3b0764"
+      ],
+      "provisorio": true
+    },
+    "retomar_folego": {
+      "silhueta": "coracao_cura",
+      "cores": [
+        "#22c55e",
+        "#dcfce7",
+        "#14532d"
+      ],
+      "provisorio": true
+    },
+    "mira_travada": {
+      "silhueta": "mira_disparo",
+      "cores": [
+        "#facc15",
+        "#fef9c3",
+        "#713f12"
+      ],
+      "provisorio": true
+    },
+    "tiro_incapacitante": {
+      "silhueta": "mira_disparo",
+      "cores": [
+        "#f97316",
+        "#ffedd5",
+        "#7c2d12"
+      ],
+      "provisorio": true
+    },
+    "golpe_traicoeiro": {
+      "silhueta": "adaga_sombra",
+      "cores": [
+        "#8b5cf6",
+        "#ede9fe",
+        "#2e1065"
+      ],
+      "provisorio": true
+    },
+    "acao_ardilosa": {
+      "silhueta": "botas_passo",
+      "cores": [
+        "#a78bfa",
+        "#f5f3ff",
+        "#4c1d95"
+      ],
+      "provisorio": true
+    },
+    "balsamo_curativo": {
+      "silhueta": "coracao_cura",
+      "cores": [
+        "#10b981",
+        "#ecfdf5",
+        "#064e3b"
+      ],
+      "provisorio": true
+    },
+    "mutacao_quimica": {
+      "silhueta": "frasco_quimico",
+      "cores": [
+        "#84cc16",
+        "#ecfccb",
+        "#365314"
+      ],
+      "provisorio": true
+    },
+    "nuvem_trovao": {
+      "silhueta": "raio_relampago",
+      "cores": [
+        "#facc15",
+        "#38bdf8",
+        "#1e3a8a"
+      ],
+      "provisorio": true
+    },
+    "escudo_defletor": {
+      "silhueta": "escudo_aco",
+      "cores": [
+        "#06b6d4",
+        "#cffafe",
+        "#164e63"
+      ],
+      "provisorio": true
+    },
+    "cantico_guerra": {
+      "silhueta": "nota_musical",
+      "cores": [
+        "#f59e0b",
+        "#fef3c7",
+        "#78350f"
+      ],
+      "provisorio": true
+    },
+    "acorde_hipnotico": {
+      "silhueta": "nota_musical",
+      "cores": [
+        "#ec4899",
+        "#fce7f3",
+        "#831843"
+      ],
+      "provisorio": true
+    },
+    "haki_observacao": {
+      "silhueta": "olho_haki",
+      "cores": [
+        "#00ffcc",
+        "#ffffff",
+        "#0f766e"
+      ],
+      "provisorio": true
+    },
+    "kenbun_leitura_presenca": {
+      "silhueta": "olho_haki",
+      "cores": [
+        "#00ffcc",
+        "#ccfbf1",
+        "#115e59"
+      ],
+      "provisorio": true
+    },
+    "kenbun_visao_futura": {
+      "silhueta": "olho_haki",
+      "cores": [
+        "#38bdf8",
+        "#00ffcc",
+        "#1e3a8a"
+      ],
+      "provisorio": true
+    },
+    "haki_armamento": {
+      "silhueta": "punho_koka",
+      "cores": [
+        "#4b0082",
+        "#ff0055",
+        "#090d16"
+      ],
+      "provisorio": true
+    },
+    "buso_revestimento_koka": {
+      "silhueta": "punho_koka",
+      "cores": [
+        "#311042",
+        "#f43f5e",
+        "#020617"
+      ],
+      "provisorio": true
+    },
+    "buso_emissao_ryuo": {
+      "silhueta": "onda_choque",
+      "cores": [
+        "#ec4899",
+        "#fda4af",
+        "#1e1b4b"
+      ],
+      "provisorio": true
+    },
+    "haki_rei": {
+      "silhueta": "coroa_haoshoku",
+      "cores": [
+        "#dc2626",
+        "#facc15",
+        "#090d16"
+      ],
+      "provisorio": true
+    },
+    "haoshoku_pulso_conquistador": {
+      "silhueta": "coroa_haoshoku",
+      "cores": [
+        "#ef4444",
+        "#fef08a",
+        "#000000"
+      ],
+      "provisorio": true
+    },
+    "haoshoku_intimidacao_soberana": {
+      "silhueta": "coroa_haoshoku",
+      "cores": [
+        "#b91c1c",
+        "#fca5a5",
+        "#090d16"
+      ],
+      "provisorio": true
+    },
+    "haoshoku_choque_supremo": {
+      "silhueta": "raio_relampago",
+      "cores": [
+        "#ef4444",
+        "#facc15",
+        "#000000"
+      ],
+      "provisorio": true
+    },
+    "mera_mera": {
+      "silhueta": "chama_aura",
+      "cores": [
+        "#f97316",
+        "#fde047",
+        "#9a3412"
+      ],
+      "provisorio": true
+    },
+    "mera_mera_base": {
+      "silhueta": "chama_aura",
+      "cores": [
+        "#fb923c",
+        "#fef08a",
+        "#7c2d12"
+      ],
+      "provisorio": true
+    },
+    "mera_mera_avancada": {
+      "silhueta": "chama_aura",
+      "cores": [
+        "#ef4444",
+        "#fde047",
+        "#450a0a"
+      ],
+      "provisorio": true
+    },
+    "hie_hie": {
+      "silhueta": "cristal_gelo",
+      "cores": [
+        "#38bdf8",
+        "#e0f2fe",
+        "#0369a1"
+      ],
+      "provisorio": true
+    },
+    "hie_hie_base": {
+      "silhueta": "cristal_gelo",
+      "cores": [
+        "#7dd3fc",
+        "#f0f9ff",
+        "#075985"
+      ],
+      "provisorio": true
+    },
+    "hie_hie_avancada": {
+      "silhueta": "cristal_gelo",
+      "cores": [
+        "#0284c7",
+        "#bae6fd",
+        "#0c4a6e"
+      ],
+      "provisorio": true
+    },
+    "goro_goro": {
+      "silhueta": "raio_relampago",
+      "cores": [
+        "#facc15",
+        "#38bdf8",
+        "#1e3a8a"
+      ],
+      "provisorio": true
+    },
+    "goro_goro_base": {
+      "silhueta": "raio_relampago",
+      "cores": [
+        "#fde047",
+        "#e0f2fe",
+        "#1d4ed8"
+      ],
+      "provisorio": true
+    },
+    "goro_goro_avancada": {
+      "silhueta": "raio_relampago",
+      "cores": [
+        "#f59e0b",
+        "#7dd3fc",
+        "#172554"
+      ],
+      "provisorio": true
+    },
+    "moku_moku": {
+      "silhueta": "nuvem_asa",
+      "cores": [
+        "#cbd5e1",
+        "#f8fafc",
+        "#475569"
+      ],
+      "provisorio": true
+    },
+    "moku_moku_base": {
+      "silhueta": "nuvem_asa",
+      "cores": [
+        "#e2e8f0",
+        "#ffffff",
+        "#64748b"
+      ],
+      "provisorio": true
+    },
+    "moku_moku_avancada": {
+      "silhueta": "nuvem_asa",
+      "cores": [
+        "#94a3b8",
+        "#f1f5f9",
+        "#334155"
+      ],
+      "provisorio": true
+    },
+    "gomu_gomu": {
+      "silhueta": "espiral_elastica",
+      "cores": [
+        "#f43f5e",
+        "#fecdd3",
+        "#881337"
+      ],
+      "provisorio": true
+    },
+    "gomu_gomu_base": {
+      "silhueta": "espiral_elastica",
+      "cores": [
+        "#fb7185",
+        "#ffe4e6",
+        "#9f1239"
+      ],
+      "provisorio": true
+    },
+    "gomu_gomu_avancada": {
+      "silhueta": "multi_punhos",
+      "cores": [
+        "#e11d48",
+        "#fde047",
+        "#4c0519"
+      ],
+      "provisorio": true
+    },
+    "gura_gura": {
+      "silhueta": "onda_choque",
+      "cores": [
+        "#e2e8f0",
+        "#38bdf8",
+        "#0f172a"
+      ],
+      "provisorio": true
+    },
+    "gura_gura_base": {
+      "silhueta": "onda_choque",
+      "cores": [
+        "#f8fafc",
+        "#7dd3fc",
+        "#1e293b"
+      ],
+      "provisorio": true
+    },
+    "gura_gura_avancada": {
+      "silhueta": "onda_choque",
+      "cores": [
+        "#ffffff",
+        "#0284c7",
+        "#020617"
+      ],
+      "provisorio": true
+    },
+    "ope_ope": {
+      "silhueta": "sala_cirurgica",
+      "cores": [
+        "#22d3ee",
+        "#cffafe",
+        "#155e75"
+      ],
+      "provisorio": true
+    },
+    "ope_ope_base": {
+      "silhueta": "sala_cirurgica",
+      "cores": [
+        "#67e8f9",
+        "#ecfeff",
+        "#0e7490"
+      ],
+      "provisorio": true
+    },
+    "ope_ope_avancada": {
+      "silhueta": "espada_corte",
+      "cores": [
+        "#06b6d4",
+        "#f0f9ff",
+        "#164e63"
+      ],
+      "provisorio": true
+    },
+    "doku_doku": {
+      "silhueta": "frasco_quimico",
+      "cores": [
+        "#a855f7",
+        "#f3e8ff",
+        "#4c1d95"
+      ],
+      "provisorio": true
+    },
+    "doku_doku_base": {
+      "silhueta": "frasco_quimico",
+      "cores": [
+        "#c084fc",
+        "#faf5ff",
+        "#581c87"
+      ],
+      "provisorio": true
+    },
+    "doku_doku_avancada": {
+      "silhueta": "frasco_quimico",
+      "cores": [
+        "#9333ea",
+        "#e9d5ff",
+        "#3b0764"
+      ],
+      "provisorio": true
+    },
+    "neko_neko_leopardo": {
+      "silhueta": "garra_fera",
+      "cores": [
+        "#f59e0b",
+        "#fef3c7",
+        "#78350f"
+      ],
+      "provisorio": true
+    },
+    "neko_neko_leopardo_base": {
+      "silhueta": "garra_fera",
+      "cores": [
+        "#fbbf24",
+        "#fffbeb",
+        "#92400e"
+      ],
+      "provisorio": true
+    },
+    "neko_neko_leopardo_avancada": {
+      "silhueta": "presas_fera",
+      "cores": [
+        "#d97706",
+        "#fde68a",
+        "#451a03"
+      ],
+      "provisorio": true
+    },
+    "tori_tori_fenix": {
+      "silhueta": "nuvem_asa",
+      "cores": [
+        "#38bdf8",
+        "#fde047",
+        "#0369a1"
+      ],
+      "provisorio": true
+    },
+    "tori_tori_fenix_base": {
+      "silhueta": "chama_aura",
+      "cores": [
+        "#0ea5e9",
+        "#bae6fd",
+        "#0c4a6e"
+      ],
+      "provisorio": true
+    },
+    "tori_tori_fenix_avancada": {
+      "silhueta": "coracao_cura",
+      "cores": [
+        "#38bdf8",
+        "#fef08a",
+        "#075985"
+      ],
+      "provisorio": true
+    },
+    "ryu_ryu_alossauro": {
+      "silhueta": "presas_fera",
+      "cores": [
+        "#16a34a",
+        "#bbf7d0",
+        "#14532d"
+      ],
+      "provisorio": true
+    },
+    "ryu_ryu_alossauro_base": {
+      "silhueta": "presas_fera",
+      "cores": [
+        "#22c55e",
+        "#dcfce7",
+        "#166534"
+      ],
+      "provisorio": true
+    },
+    "ryu_ryu_alossauro_avancada": {
+      "silhueta": "garra_fera",
+      "cores": [
+        "#15803d",
+        "#86efac",
+        "#052e16"
+      ],
+      "provisorio": true
+    },
+    "ushi_ushi_bisao": {
+      "silhueta": "escudo_aco",
+      "cores": [
+        "#b45309",
+        "#fde68a",
+        "#451a03"
+      ],
+      "provisorio": true
+    },
+    "ushi_ushi_bisao_base": {
+      "silhueta": "punho_impacto",
+      "cores": [
+        "#d97706",
+        "#fef3c7",
+        "#78350f"
+      ],
+      "provisorio": true
+    },
+    "ushi_ushi_bisao_avancada": {
+      "silhueta": "onda_choque",
+      "cores": [
+        "#92400e",
+        "#fcd34d",
+        "#292524"
+      ],
+      "provisorio": true
+    }
+  }
+}

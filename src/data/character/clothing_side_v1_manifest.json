@@ -1,0 +1,3256 @@
+{
+  "versao": 1,
+  "etapa": "24.10.5.2",
+  "descricao": "Primeira biblioteca de roupas modulares independentes em perspectiva lateral 3/4 (128x128 RGBA) alinhadas aos corpos humanoid_side_v1: 3 camisas, 3 calças e 2 calçados para masculino e feminino (64 sprites).",
+  "perspectiva": "lateral_3_4",
+  "orientacaoNativa": "esquerda",
+  "espelhamentoDireita": "flipX",
+  "rigCompativel": "humanoide_side_hd_128",
+  "ordemCamadas": [
+    "body",
+    "bottom",
+    "footwear",
+    "top"
+  ],
+  "racasCompativeis": [
+    "humano",
+    "homem_peixe",
+    "habitante_do_ceu",
+    "mink",
+    "ciborgue"
+  ],
+  "totalPecasUnicasPorGenero": {
+    "male": 8,
+    "female": 8,
+    "totalCombinavel": 16
+  },
+  "totalSprites": 64,
+  "pecas": [
+    {
+      "id": "side_top_adventurer",
+      "nome": "Camisa de Aventureiro",
+      "categoria": "top",
+      "estilo": "aventureiro",
+      "generos": [
+        "masculino",
+        "feminino"
+      ],
+      "corPadrao": "#d6c5a3"
+    },
+    {
+      "id": "side_top_pirate",
+      "nome": "Camisa Aberta Pirata",
+      "categoria": "top",
+      "estilo": "pirata",
+      "generos": [
+        "masculino",
+        "feminino"
+      ],
+      "corPadrao": "#b91c1c"
+    },
+    {
+      "id": "side_top_sailor",
+      "nome": "Túnica Naval",
+      "categoria": "top",
+      "estilo": "marinheiro",
+      "generos": [
+        "masculino",
+        "feminino"
+      ],
+      "corPadrao": "#f8fafc"
+    },
+    {
+      "id": "side_bottom_adventurer",
+      "nome": "Calça de Aventureiro",
+      "categoria": "bottom",
+      "estilo": "aventureiro",
+      "generos": [
+        "masculino",
+        "feminino"
+      ],
+      "corPadrao": "#78350f"
+    },
+    {
+      "id": "side_bottom_pirate",
+      "nome": "Calça Larga Pirata",
+      "categoria": "bottom",
+      "estilo": "pirata",
+      "generos": [
+        "masculino",
+        "feminino"
+      ],
+      "corPadrao": "#1e293b"
+    },
+    {
+      "id": "side_bottom_sailor",
+      "nome": "Calça Naval",
+      "categoria": "bottom",
+      "estilo": "marinheiro",
+      "generos": [
+        "masculino",
+        "feminino"
+      ],
+      "corPadrao": "#1e3a8a"
+    },
+    {
+      "id": "side_boots_adventurer",
+      "nome": "Botas de Couro Dobradas",
+      "categoria": "footwear",
+      "estilo": "aventureiro",
+      "generos": [
+        "masculino",
+        "feminino"
+      ],
+      "corPadrao": "#78350f"
+    },
+    {
+      "id": "side_boots_sailor",
+      "nome": "Botas Navais Pretas",
+      "categoria": "footwear",
+      "estilo": "marinheiro",
+      "generos": [
+        "masculino",
+        "feminino"
+      ],
+      "corPadrao": "#1e293b"
+    }
+  ],
+  "assets": [
+    {
+      "id": "clothing_side_v1_male_side_top_adventurer_idle_left_01",
+      "pecaId": "side_top_adventurer",
+      "nome": "Camisa de Aventureiro",
+      "estilo": "aventureiro",
+      "categoria": "top",
+      "categoriaPasta": "tops",
+      "genero": "masculino",
+      "generoPasta": "male",
+      "corReferencia": "#d6c5a3",
+      "perspectiva": "lateral_3_4",
+      "orientacaoNativa": "esquerda",
+      "espelhamentoDireita": "flipX",
+      "rigCompativel": "humanoide_side_hd_128",
+      "racasCompativeis": [
+        "humano",
+        "homem_peixe",
+        "habitante_do_ceu",
+        "mink",
+        "ciborgue"
+      ],
+      "animacao": "idle",
+      "quadroIndice": 1,
+      "caminho": "assets/sprites/characters/clothing_side_v1/tops/male/side_top_adventurer/idle/left/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_side_v1/tops/male/side_top_adventurer/idle/left/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 46,
+        "y": 43,
+        "largura": 36,
+        "altura": 38
+      },
+      "coberturaCorpo": 1.0,
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 936,
+        "pixelsTransparentes": 15448,
+        "pixelsSemiTransparentesHaze": 0,
+        "pixelsVerdeResidual": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "6b1d8cf1c7deae8e04fe0ace37bc7e4663610e828a646aada1be8631646f6254"
+    },
+    {
+      "id": "clothing_side_v1_male_side_top_adventurer_walk_left_01",
+      "pecaId": "side_top_adventurer",
+      "nome": "Camisa de Aventureiro",
+      "estilo": "aventureiro",
+      "categoria": "top",
+      "categoriaPasta": "tops",
+      "genero": "masculino",
+      "generoPasta": "male",
+      "corReferencia": "#d6c5a3",
+      "perspectiva": "lateral_3_4",
+      "orientacaoNativa": "esquerda",
+      "espelhamentoDireita": "flipX",
+      "rigCompativel": "humanoide_side_hd_128",
+      "racasCompativeis": [
+        "humano",
+        "homem_peixe",
+        "habitante_do_ceu",
+        "mink",
+        "ciborgue"
+      ],
+      "animacao": "walk",
+      "quadroIndice": 1,
+      "caminho": "assets/sprites/characters/clothing_side_v1/tops/male/side_top_adventurer/walk/left/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_side_v1/tops/male/side_top_adventurer/walk/left/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 43,
+        "y": 43,
+        "largura": 44,
+        "altura": 38
+      },
+      "coberturaCorpo": 0.983,
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 1048,
+        "pixelsTransparentes": 15336,
+        "pixelsSemiTransparentesHaze": 0,
+        "pixelsVerdeResidual": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "13144cdbbeadad6123b523651a766ac4adbb1ebda8effb447aa841b7d1073e2d"
+    },
+    {
+      "id": "clothing_side_v1_male_side_top_adventurer_walk_left_02",
+      "pecaId": "side_top_adventurer",
+      "nome": "Camisa de Aventureiro",
+      "estilo": "aventureiro",
+      "categoria": "top",
+      "categoriaPasta": "tops",
+      "genero": "masculino",
+      "generoPasta": "male",
+      "corReferencia": "#d6c5a3",
+      "perspectiva": "lateral_3_4",
+      "orientacaoNativa": "esquerda",
+      "espelhamentoDireita": "flipX",
+      "rigCompativel": "humanoide_side_hd_128",
+      "racasCompativeis": [
+        "humano",
+        "homem_peixe",
+        "habitante_do_ceu",
+        "mink",
+        "ciborgue"
+      ],
+      "animacao": "walk",
+      "quadroIndice": 2,
+      "caminho": "assets/sprites/characters/clothing_side_v1/tops/male/side_top_adventurer/walk/left/frame_02.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_side_v1/tops/male/side_top_adventurer/walk/left/frame_02.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 44,
+        "y": 43,
+        "largura": 44,
+        "altura": 38
+      },
+      "coberturaCorpo": 0.985,
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 1055,
+        "pixelsTransparentes": 15329,
+        "pixelsSemiTransparentesHaze": 0,
+        "pixelsVerdeResidual": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "243d94d2f03724dd4b6c37a9ed5c8a71ba545ea8db0d9a8d202a323bf40b30ed"
+    },
+    {
+      "id": "clothing_side_v1_male_side_top_adventurer_fallen_left_01",
+      "pecaId": "side_top_adventurer",
+      "nome": "Camisa de Aventureiro",
+      "estilo": "aventureiro",
+      "categoria": "top",
+      "categoriaPasta": "tops",
+      "genero": "masculino",
+      "generoPasta": "male",
+      "corReferencia": "#d6c5a3",
+      "perspectiva": "lateral_3_4",
+      "orientacaoNativa": "esquerda",
+      "espelhamentoDireita": "flipX",
+      "rigCompativel": "humanoide_side_hd_128",
+      "racasCompativeis": [
+        "humano",
+        "homem_peixe",
+        "habitante_do_ceu",
+        "mink",
+        "ciborgue"
+      ],
+      "animacao": "fallen",
+      "quadroIndice": 1,
+      "caminho": "assets/sprites/characters/clothing_side_v1/tops/male/side_top_adventurer/fallen/left/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_side_v1/tops/male/side_top_adventurer/fallen/left/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 34,
+        "y": 97,
+        "largura": 39,
+        "altura": 20
+      },
+      "coberturaCorpo": 1.0,
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 627,
+        "pixelsTransparentes": 15757,
+        "pixelsSemiTransparentesHaze": 0,
+        "pixelsVerdeResidual": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "eba02204a5bb85dafc858ce26a79ae4f6396800d6b9433d05f87b13167d75d9d"
+    },
+    {
+      "id": "clothing_side_v1_male_side_top_pirate_idle_left_01",
+      "pecaId": "side_top_pirate",
+      "nome": "Camisa Aberta Pirata",
+      "estilo": "pirata",
+      "categoria": "top",
+      "categoriaPasta": "tops",
+      "genero": "masculino",
+      "generoPasta": "male",
+      "corReferencia": "#b91c1c",
+      "perspectiva": "lateral_3_4",
+      "orientacaoNativa": "esquerda",
+      "espelhamentoDireita": "flipX",
+      "rigCompativel": "humanoide_side_hd_128",
+      "racasCompativeis": [
+        "humano",
+        "homem_peixe",
+        "habitante_do_ceu",
+        "mink",
+        "ciborgue"
+      ],
+      "animacao": "idle",
+      "quadroIndice": 1,
+      "caminho": "assets/sprites/characters/clothing_side_v1/tops/male/side_top_pirate/idle/left/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_side_v1/tops/male/side_top_pirate/idle/left/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 47,
+        "y": 43,
+        "largura": 36,
+        "altura": 38
+      },
+      "coberturaCorpo": 1.0,
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 907,
+        "pixelsTransparentes": 15477,
+        "pixelsSemiTransparentesHaze": 0,
+        "pixelsVerdeResidual": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "e9d10841d6dc414cdc933a01466cfd2d1cdf911c9ff77239f1c923f51882bb36"
+    },
+    {
+      "id": "clothing_side_v1_male_side_top_pirate_walk_left_01",
+      "pecaId": "side_top_pirate",
+      "nome": "Camisa Aberta Pirata",
+      "estilo": "pirata",
+      "categoria": "top",
+      "categoriaPasta": "tops",
+      "genero": "masculino",
+      "generoPasta": "male",
+      "corReferencia": "#b91c1c",
+      "perspectiva": "lateral_3_4",
+      "orientacaoNativa": "esquerda",
+      "espelhamentoDireita": "flipX",
+      "rigCompativel": "humanoide_side_hd_128",
+      "racasCompativeis": [
+        "humano",
+        "homem_peixe",
+        "habitante_do_ceu",
+        "mink",
+        "ciborgue"
+      ],
+      "animacao": "walk",
+      "quadroIndice": 1,
+      "caminho": "assets/sprites/characters/clothing_side_v1/tops/male/side_top_pirate/walk/left/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_side_v1/tops/male/side_top_pirate/walk/left/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 42,
+        "y": 43,
+        "largura": 44,
+        "altura": 38
+      },
+      "coberturaCorpo": 0.974,
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 980,
+        "pixelsTransparentes": 15404,
+        "pixelsSemiTransparentesHaze": 0,
+        "pixelsVerdeResidual": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "5ef959b803fcb9564b4604913f3c7d0fdbfd858499338a5ee313fc5554ca96f0"
+    },
+    {
+      "id": "clothing_side_v1_male_side_top_pirate_walk_left_02",
+      "pecaId": "side_top_pirate",
+      "nome": "Camisa Aberta Pirata",
+      "estilo": "pirata",
+      "categoria": "top",
+      "categoriaPasta": "tops",
+      "genero": "masculino",
+      "generoPasta": "male",
+      "corReferencia": "#b91c1c",
+      "perspectiva": "lateral_3_4",
+      "orientacaoNativa": "esquerda",
+      "espelhamentoDireita": "flipX",
+      "rigCompativel": "humanoide_side_hd_128",
+      "racasCompativeis": [
+        "humano",
+        "homem_peixe",
+        "habitante_do_ceu",
+        "mink",
+        "ciborgue"
+      ],
+      "animacao": "walk",
+      "quadroIndice": 2,
+      "caminho": "assets/sprites/characters/clothing_side_v1/tops/male/side_top_pirate/walk/left/frame_02.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_side_v1/tops/male/side_top_pirate/walk/left/frame_02.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 43,
+        "y": 43,
+        "largura": 44,
+        "altura": 38
+      },
+      "coberturaCorpo": 0.983,
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 990,
+        "pixelsTransparentes": 15394,
+        "pixelsSemiTransparentesHaze": 0,
+        "pixelsVerdeResidual": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "51b4fde2748bd812d90daaceecd9f7d3d7c09bd3e9a87250bb73d808125b4565"
+    },
+    {
+      "id": "clothing_side_v1_male_side_top_pirate_fallen_left_01",
+      "pecaId": "side_top_pirate",
+      "nome": "Camisa Aberta Pirata",
+      "estilo": "pirata",
+      "categoria": "top",
+      "categoriaPasta": "tops",
+      "genero": "masculino",
+      "generoPasta": "male",
+      "corReferencia": "#b91c1c",
+      "perspectiva": "lateral_3_4",
+      "orientacaoNativa": "esquerda",
+      "espelhamentoDireita": "flipX",
+      "rigCompativel": "humanoide_side_hd_128",
+      "racasCompativeis": [
+        "humano",
+        "homem_peixe",
+        "habitante_do_ceu",
+        "mink",
+        "ciborgue"
+      ],
+      "animacao": "fallen",
+      "quadroIndice": 1,
+      "caminho": "assets/sprites/characters/clothing_side_v1/tops/male/side_top_pirate/fallen/left/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_side_v1/tops/male/side_top_pirate/fallen/left/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 32,
+        "y": 97,
+        "largura": 39,
+        "altura": 20
+      },
+      "coberturaCorpo": 1.0,
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 652,
+        "pixelsTransparentes": 15732,
+        "pixelsSemiTransparentesHaze": 0,
+        "pixelsVerdeResidual": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "5c34004266960740272a46ab2f86af3b2e7b6c4af44dc94b616905754888f06d"
+    },
+    {
+      "id": "clothing_side_v1_male_side_top_sailor_idle_left_01",
+      "pecaId": "side_top_sailor",
+      "nome": "Túnica Naval",
+      "estilo": "marinheiro",
+      "categoria": "top",
+      "categoriaPasta": "tops",
+      "genero": "masculino",
+      "generoPasta": "male",
+      "corReferencia": "#f8fafc",
+      "perspectiva": "lateral_3_4",
+      "orientacaoNativa": "esquerda",
+      "espelhamentoDireita": "flipX",
+      "rigCompativel": "humanoide_side_hd_128",
+      "racasCompativeis": [
+        "humano",
+        "homem_peixe",
+        "habitante_do_ceu",
+        "mink",
+        "ciborgue"
+      ],
+      "animacao": "idle",
+      "quadroIndice": 1,
+      "caminho": "assets/sprites/characters/clothing_side_v1/tops/male/side_top_sailor/idle/left/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_side_v1/tops/male/side_top_sailor/idle/left/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 46,
+        "y": 43,
+        "largura": 36,
+        "altura": 38
+      },
+      "coberturaCorpo": 1.0,
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 1086,
+        "pixelsTransparentes": 15298,
+        "pixelsSemiTransparentesHaze": 0,
+        "pixelsVerdeResidual": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "834d8e3eee410b814505caedae5a375316bbdf14eeb2a610465557f1762bf3b5"
+    },
+    {
+      "id": "clothing_side_v1_male_side_top_sailor_walk_left_01",
+      "pecaId": "side_top_sailor",
+      "nome": "Túnica Naval",
+      "estilo": "marinheiro",
+      "categoria": "top",
+      "categoriaPasta": "tops",
+      "genero": "masculino",
+      "generoPasta": "male",
+      "corReferencia": "#f8fafc",
+      "perspectiva": "lateral_3_4",
+      "orientacaoNativa": "esquerda",
+      "espelhamentoDireita": "flipX",
+      "rigCompativel": "humanoide_side_hd_128",
+      "racasCompativeis": [
+        "humano",
+        "homem_peixe",
+        "habitante_do_ceu",
+        "mink",
+        "ciborgue"
+      ],
+      "animacao": "walk",
+      "quadroIndice": 1,
+      "caminho": "assets/sprites/characters/clothing_side_v1/tops/male/side_top_sailor/walk/left/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_side_v1/tops/male/side_top_sailor/walk/left/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 42,
+        "y": 43,
+        "largura": 44,
+        "altura": 38
+      },
+      "coberturaCorpo": 0.975,
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 1105,
+        "pixelsTransparentes": 15279,
+        "pixelsSemiTransparentesHaze": 0,
+        "pixelsVerdeResidual": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "71915aaac079f40196250f8196ac1f4612c0f7e8f10eb556b86a609796a5c4d9"
+    },
+    {
+      "id": "clothing_side_v1_male_side_top_sailor_walk_left_02",
+      "pecaId": "side_top_sailor",
+      "nome": "Túnica Naval",
+      "estilo": "marinheiro",
+      "categoria": "top",
+      "categoriaPasta": "tops",
+      "genero": "masculino",
+      "generoPasta": "male",
+      "corReferencia": "#f8fafc",
+      "perspectiva": "lateral_3_4",
+      "orientacaoNativa": "esquerda",
+      "espelhamentoDireita": "flipX",
+      "rigCompativel": "humanoide_side_hd_128",
+      "racasCompativeis": [
+        "humano",
+        "homem_peixe",
+        "habitante_do_ceu",
+        "mink",
+        "ciborgue"
+      ],
+      "animacao": "walk",
+      "quadroIndice": 2,
+      "caminho": "assets/sprites/characters/clothing_side_v1/tops/male/side_top_sailor/walk/left/frame_02.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_side_v1/tops/male/side_top_sailor/walk/left/frame_02.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 42,
+        "y": 43,
+        "largura": 44,
+        "altura": 38
+      },
+      "coberturaCorpo": 0.98,
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 1122,
+        "pixelsTransparentes": 15262,
+        "pixelsSemiTransparentesHaze": 0,
+        "pixelsVerdeResidual": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "9c57f669e91d4f4bab87521e762e2b3ca85fad0e2d5e851aede6872bc08e3984"
+    },
+    {
+      "id": "clothing_side_v1_male_side_top_sailor_fallen_left_01",
+      "pecaId": "side_top_sailor",
+      "nome": "Túnica Naval",
+      "estilo": "marinheiro",
+      "categoria": "top",
+      "categoriaPasta": "tops",
+      "genero": "masculino",
+      "generoPasta": "male",
+      "corReferencia": "#f8fafc",
+      "perspectiva": "lateral_3_4",
+      "orientacaoNativa": "esquerda",
+      "espelhamentoDireita": "flipX",
+      "rigCompativel": "humanoide_side_hd_128",
+      "racasCompativeis": [
+        "humano",
+        "homem_peixe",
+        "habitante_do_ceu",
+        "mink",
+        "ciborgue"
+      ],
+      "animacao": "fallen",
+      "quadroIndice": 1,
+      "caminho": "assets/sprites/characters/clothing_side_v1/tops/male/side_top_sailor/fallen/left/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_side_v1/tops/male/side_top_sailor/fallen/left/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 32,
+        "y": 97,
+        "largura": 39,
+        "altura": 20
+      },
+      "coberturaCorpo": 1.0,
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 653,
+        "pixelsTransparentes": 15731,
+        "pixelsSemiTransparentesHaze": 0,
+        "pixelsVerdeResidual": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "2f196da8f51678ad23f006b346b35be6f055d7976777d69f4a82118b10d44768"
+    },
+    {
+      "id": "clothing_side_v1_female_side_top_adventurer_idle_left_01",
+      "pecaId": "side_top_adventurer",
+      "nome": "Camisa de Aventureiro",
+      "estilo": "aventureiro",
+      "categoria": "top",
+      "categoriaPasta": "tops",
+      "genero": "feminino",
+      "generoPasta": "female",
+      "corReferencia": "#d6c5a3",
+      "perspectiva": "lateral_3_4",
+      "orientacaoNativa": "esquerda",
+      "espelhamentoDireita": "flipX",
+      "rigCompativel": "humanoide_side_hd_128",
+      "racasCompativeis": [
+        "humano",
+        "homem_peixe",
+        "habitante_do_ceu",
+        "mink",
+        "ciborgue"
+      ],
+      "animacao": "idle",
+      "quadroIndice": 1,
+      "caminho": "assets/sprites/characters/clothing_side_v1/tops/female/side_top_adventurer/idle/left/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_side_v1/tops/female/side_top_adventurer/idle/left/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 48,
+        "y": 44,
+        "largura": 33,
+        "altura": 37
+      },
+      "coberturaCorpo": 0.998,
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 829,
+        "pixelsTransparentes": 15555,
+        "pixelsSemiTransparentesHaze": 0,
+        "pixelsVerdeResidual": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "110d90918aa8bedd3b82f9d43e742ffe40fa2c99a571728969439cb49b050d43"
+    },
+    {
+      "id": "clothing_side_v1_female_side_top_adventurer_walk_left_01",
+      "pecaId": "side_top_adventurer",
+      "nome": "Camisa de Aventureiro",
+      "estilo": "aventureiro",
+      "categoria": "top",
+      "categoriaPasta": "tops",
+      "genero": "feminino",
+      "generoPasta": "female",
+      "corReferencia": "#d6c5a3",
+      "perspectiva": "lateral_3_4",
+      "orientacaoNativa": "esquerda",
+      "espelhamentoDireita": "flipX",
+      "rigCompativel": "humanoide_side_hd_128",
+      "racasCompativeis": [
+        "humano",
+        "homem_peixe",
+        "habitante_do_ceu",
+        "mink",
+        "ciborgue"
+      ],
+      "animacao": "walk",
+      "quadroIndice": 1,
+      "caminho": "assets/sprites/characters/clothing_side_v1/tops/female/side_top_adventurer/walk/left/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_side_v1/tops/female/side_top_adventurer/walk/left/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 45,
+        "y": 44,
+        "largura": 40,
+        "altura": 37
+      },
+      "coberturaCorpo": 0.977,
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 921,
+        "pixelsTransparentes": 15463,
+        "pixelsSemiTransparentesHaze": 0,
+        "pixelsVerdeResidual": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "d076dd10e0c91dd097d4d14bb01d33ced29419f07e753459378666556f7c477f"
+    },
+    {
+      "id": "clothing_side_v1_female_side_top_adventurer_walk_left_02",
+      "pecaId": "side_top_adventurer",
+      "nome": "Camisa de Aventureiro",
+      "estilo": "aventureiro",
+      "categoria": "top",
+      "categoriaPasta": "tops",
+      "genero": "feminino",
+      "generoPasta": "female",
+      "corReferencia": "#d6c5a3",
+      "perspectiva": "lateral_3_4",
+      "orientacaoNativa": "esquerda",
+      "espelhamentoDireita": "flipX",
+      "rigCompativel": "humanoide_side_hd_128",
+      "racasCompativeis": [
+        "humano",
+        "homem_peixe",
+        "habitante_do_ceu",
+        "mink",
+        "ciborgue"
+      ],
+      "animacao": "walk",
+      "quadroIndice": 2,
+      "caminho": "assets/sprites/characters/clothing_side_v1/tops/female/side_top_adventurer/walk/left/frame_02.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_side_v1/tops/female/side_top_adventurer/walk/left/frame_02.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 46,
+        "y": 44,
+        "largura": 40,
+        "altura": 37
+      },
+      "coberturaCorpo": 0.976,
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 916,
+        "pixelsTransparentes": 15468,
+        "pixelsSemiTransparentesHaze": 0,
+        "pixelsVerdeResidual": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "3e607ea1da2335f6e410829812a11cdeb450b3fbc4e0ca7d66b8697b5cbe98a2"
+    },
+    {
+      "id": "clothing_side_v1_female_side_top_adventurer_fallen_left_01",
+      "pecaId": "side_top_adventurer",
+      "nome": "Camisa de Aventureiro",
+      "estilo": "aventureiro",
+      "categoria": "top",
+      "categoriaPasta": "tops",
+      "genero": "feminino",
+      "generoPasta": "female",
+      "corReferencia": "#d6c5a3",
+      "perspectiva": "lateral_3_4",
+      "orientacaoNativa": "esquerda",
+      "espelhamentoDireita": "flipX",
+      "rigCompativel": "humanoide_side_hd_128",
+      "racasCompativeis": [
+        "humano",
+        "homem_peixe",
+        "habitante_do_ceu",
+        "mink",
+        "ciborgue"
+      ],
+      "animacao": "fallen",
+      "quadroIndice": 1,
+      "caminho": "assets/sprites/characters/clothing_side_v1/tops/female/side_top_adventurer/fallen/left/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_side_v1/tops/female/side_top_adventurer/fallen/left/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 34,
+        "y": 98,
+        "largura": 37,
+        "altura": 19
+      },
+      "coberturaCorpo": 1.0,
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 563,
+        "pixelsTransparentes": 15821,
+        "pixelsSemiTransparentesHaze": 0,
+        "pixelsVerdeResidual": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "85d9cac17ec38a9089fee1c8804c61f8f932bcba6540ff833e50e333b94bf067"
+    },
+    {
+      "id": "clothing_side_v1_female_side_top_pirate_idle_left_01",
+      "pecaId": "side_top_pirate",
+      "nome": "Blusa Aberta Pirata",
+      "estilo": "pirata",
+      "categoria": "top",
+      "categoriaPasta": "tops",
+      "genero": "feminino",
+      "generoPasta": "female",
+      "corReferencia": "#b91c1c",
+      "perspectiva": "lateral_3_4",
+      "orientacaoNativa": "esquerda",
+      "espelhamentoDireita": "flipX",
+      "rigCompativel": "humanoide_side_hd_128",
+      "racasCompativeis": [
+        "humano",
+        "homem_peixe",
+        "habitante_do_ceu",
+        "mink",
+        "ciborgue"
+      ],
+      "animacao": "idle",
+      "quadroIndice": 1,
+      "caminho": "assets/sprites/characters/clothing_side_v1/tops/female/side_top_pirate/idle/left/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_side_v1/tops/female/side_top_pirate/idle/left/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 48,
+        "y": 44,
+        "largura": 33,
+        "altura": 37
+      },
+      "coberturaCorpo": 1.0,
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 779,
+        "pixelsTransparentes": 15605,
+        "pixelsSemiTransparentesHaze": 0,
+        "pixelsVerdeResidual": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "79847415f2eb3e79f6677df300528d8f6f87af51c1314168a457f1f4bafd5d59"
+    },
+    {
+      "id": "clothing_side_v1_female_side_top_pirate_walk_left_01",
+      "pecaId": "side_top_pirate",
+      "nome": "Blusa Aberta Pirata",
+      "estilo": "pirata",
+      "categoria": "top",
+      "categoriaPasta": "tops",
+      "genero": "feminino",
+      "generoPasta": "female",
+      "corReferencia": "#b91c1c",
+      "perspectiva": "lateral_3_4",
+      "orientacaoNativa": "esquerda",
+      "espelhamentoDireita": "flipX",
+      "rigCompativel": "humanoide_side_hd_128",
+      "racasCompativeis": [
+        "humano",
+        "homem_peixe",
+        "habitante_do_ceu",
+        "mink",
+        "ciborgue"
+      ],
+      "animacao": "walk",
+      "quadroIndice": 1,
+      "caminho": "assets/sprites/characters/clothing_side_v1/tops/female/side_top_pirate/walk/left/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_side_v1/tops/female/side_top_pirate/walk/left/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 45,
+        "y": 44,
+        "largura": 40,
+        "altura": 37
+      },
+      "coberturaCorpo": 0.981,
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 832,
+        "pixelsTransparentes": 15552,
+        "pixelsSemiTransparentesHaze": 0,
+        "pixelsVerdeResidual": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "852a83e2766e614de6580830366e579dbc8e09a5e84868911998725d22f0edd1"
+    },
+    {
+      "id": "clothing_side_v1_female_side_top_pirate_walk_left_02",
+      "pecaId": "side_top_pirate",
+      "nome": "Blusa Aberta Pirata",
+      "estilo": "pirata",
+      "categoria": "top",
+      "categoriaPasta": "tops",
+      "genero": "feminino",
+      "generoPasta": "female",
+      "corReferencia": "#b91c1c",
+      "perspectiva": "lateral_3_4",
+      "orientacaoNativa": "esquerda",
+      "espelhamentoDireita": "flipX",
+      "rigCompativel": "humanoide_side_hd_128",
+      "racasCompativeis": [
+        "humano",
+        "homem_peixe",
+        "habitante_do_ceu",
+        "mink",
+        "ciborgue"
+      ],
+      "animacao": "walk",
+      "quadroIndice": 2,
+      "caminho": "assets/sprites/characters/clothing_side_v1/tops/female/side_top_pirate/walk/left/frame_02.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_side_v1/tops/female/side_top_pirate/walk/left/frame_02.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 45,
+        "y": 44,
+        "largura": 40,
+        "altura": 37
+      },
+      "coberturaCorpo": 0.986,
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 846,
+        "pixelsTransparentes": 15538,
+        "pixelsSemiTransparentesHaze": 0,
+        "pixelsVerdeResidual": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "b56fbe52e5dda5e2667b705a6b9b107be063c0daeb66acfd90a83df3773369bc"
+    },
+    {
+      "id": "clothing_side_v1_female_side_top_pirate_fallen_left_01",
+      "pecaId": "side_top_pirate",
+      "nome": "Blusa Aberta Pirata",
+      "estilo": "pirata",
+      "categoria": "top",
+      "categoriaPasta": "tops",
+      "genero": "feminino",
+      "generoPasta": "female",
+      "corReferencia": "#b91c1c",
+      "perspectiva": "lateral_3_4",
+      "orientacaoNativa": "esquerda",
+      "espelhamentoDireita": "flipX",
+      "rigCompativel": "humanoide_side_hd_128",
+      "racasCompativeis": [
+        "humano",
+        "homem_peixe",
+        "habitante_do_ceu",
+        "mink",
+        "ciborgue"
+      ],
+      "animacao": "fallen",
+      "quadroIndice": 1,
+      "caminho": "assets/sprites/characters/clothing_side_v1/tops/female/side_top_pirate/fallen/left/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_side_v1/tops/female/side_top_pirate/fallen/left/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 32,
+        "y": 98,
+        "largura": 37,
+        "altura": 19
+      },
+      "coberturaCorpo": 1.0,
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 520,
+        "pixelsTransparentes": 15864,
+        "pixelsSemiTransparentesHaze": 0,
+        "pixelsVerdeResidual": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "ad8d3c6ea32250fd0d129607a6a8a67ac1a49bcc5eb11f61d9beb9e489f853b4"
+    },
+    {
+      "id": "clothing_side_v1_female_side_top_sailor_idle_left_01",
+      "pecaId": "side_top_sailor",
+      "nome": "Túnica Naval",
+      "estilo": "marinheiro",
+      "categoria": "top",
+      "categoriaPasta": "tops",
+      "genero": "feminino",
+      "generoPasta": "female",
+      "corReferencia": "#f8fafc",
+      "perspectiva": "lateral_3_4",
+      "orientacaoNativa": "esquerda",
+      "espelhamentoDireita": "flipX",
+      "rigCompativel": "humanoide_side_hd_128",
+      "racasCompativeis": [
+        "humano",
+        "homem_peixe",
+        "habitante_do_ceu",
+        "mink",
+        "ciborgue"
+      ],
+      "animacao": "idle",
+      "quadroIndice": 1,
+      "caminho": "assets/sprites/characters/clothing_side_v1/tops/female/side_top_sailor/idle/left/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_side_v1/tops/female/side_top_sailor/idle/left/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 48,
+        "y": 44,
+        "largura": 33,
+        "altura": 37
+      },
+      "coberturaCorpo": 0.998,
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 922,
+        "pixelsTransparentes": 15462,
+        "pixelsSemiTransparentesHaze": 0,
+        "pixelsVerdeResidual": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "a6ec64ffd4aee3877bf4585e19d54ae5c0369b781049d0abacacd8f9311703df"
+    },
+    {
+      "id": "clothing_side_v1_female_side_top_sailor_walk_left_01",
+      "pecaId": "side_top_sailor",
+      "nome": "Túnica Naval",
+      "estilo": "marinheiro",
+      "categoria": "top",
+      "categoriaPasta": "tops",
+      "genero": "feminino",
+      "generoPasta": "female",
+      "corReferencia": "#f8fafc",
+      "perspectiva": "lateral_3_4",
+      "orientacaoNativa": "esquerda",
+      "espelhamentoDireita": "flipX",
+      "rigCompativel": "humanoide_side_hd_128",
+      "racasCompativeis": [
+        "humano",
+        "homem_peixe",
+        "habitante_do_ceu",
+        "mink",
+        "ciborgue"
+      ],
+      "animacao": "walk",
+      "quadroIndice": 1,
+      "caminho": "assets/sprites/characters/clothing_side_v1/tops/female/side_top_sailor/walk/left/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_side_v1/tops/female/side_top_sailor/walk/left/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 44,
+        "y": 44,
+        "largura": 40,
+        "altura": 37
+      },
+      "coberturaCorpo": 0.982,
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 941,
+        "pixelsTransparentes": 15443,
+        "pixelsSemiTransparentesHaze": 0,
+        "pixelsVerdeResidual": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "95347c15662e7db090dbfee526b35a2517624d9aea947e9a7f30c78ac882e69f"
+    },
+    {
+      "id": "clothing_side_v1_female_side_top_sailor_walk_left_02",
+      "pecaId": "side_top_sailor",
+      "nome": "Túnica Naval",
+      "estilo": "marinheiro",
+      "categoria": "top",
+      "categoriaPasta": "tops",
+      "genero": "feminino",
+      "generoPasta": "female",
+      "corReferencia": "#f8fafc",
+      "perspectiva": "lateral_3_4",
+      "orientacaoNativa": "esquerda",
+      "espelhamentoDireita": "flipX",
+      "rigCompativel": "humanoide_side_hd_128",
+      "racasCompativeis": [
+        "humano",
+        "homem_peixe",
+        "habitante_do_ceu",
+        "mink",
+        "ciborgue"
+      ],
+      "animacao": "walk",
+      "quadroIndice": 2,
+      "caminho": "assets/sprites/characters/clothing_side_v1/tops/female/side_top_sailor/walk/left/frame_02.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_side_v1/tops/female/side_top_sailor/walk/left/frame_02.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 45,
+        "y": 44,
+        "largura": 40,
+        "altura": 37
+      },
+      "coberturaCorpo": 0.979,
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 947,
+        "pixelsTransparentes": 15437,
+        "pixelsSemiTransparentesHaze": 0,
+        "pixelsVerdeResidual": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "1c685e47268e2abea1a4bad75d47609946c6dbed4fc22339abf24cb27bb79602"
+    },
+    {
+      "id": "clothing_side_v1_female_side_top_sailor_fallen_left_01",
+      "pecaId": "side_top_sailor",
+      "nome": "Túnica Naval",
+      "estilo": "marinheiro",
+      "categoria": "top",
+      "categoriaPasta": "tops",
+      "genero": "feminino",
+      "generoPasta": "female",
+      "corReferencia": "#f8fafc",
+      "perspectiva": "lateral_3_4",
+      "orientacaoNativa": "esquerda",
+      "espelhamentoDireita": "flipX",
+      "rigCompativel": "humanoide_side_hd_128",
+      "racasCompativeis": [
+        "humano",
+        "homem_peixe",
+        "habitante_do_ceu",
+        "mink",
+        "ciborgue"
+      ],
+      "animacao": "fallen",
+      "quadroIndice": 1,
+      "caminho": "assets/sprites/characters/clothing_side_v1/tops/female/side_top_sailor/fallen/left/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_side_v1/tops/female/side_top_sailor/fallen/left/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 32,
+        "y": 98,
+        "largura": 37,
+        "altura": 19
+      },
+      "coberturaCorpo": 1.0,
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 579,
+        "pixelsTransparentes": 15805,
+        "pixelsSemiTransparentesHaze": 0,
+        "pixelsVerdeResidual": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "c6bea4b66b89e1d108eca0fd3d6e287d7a7416ea59ef1c214fa288cc8b0de573"
+    },
+    {
+      "id": "clothing_side_v1_male_side_bottom_adventurer_idle_left_01",
+      "pecaId": "side_bottom_adventurer",
+      "nome": "Calça de Aventureiro",
+      "estilo": "aventureiro",
+      "categoria": "bottom",
+      "categoriaPasta": "bottoms",
+      "genero": "masculino",
+      "generoPasta": "male",
+      "corReferencia": "#78350f",
+      "perspectiva": "lateral_3_4",
+      "orientacaoNativa": "esquerda",
+      "espelhamentoDireita": "flipX",
+      "rigCompativel": "humanoide_side_hd_128",
+      "racasCompativeis": [
+        "humano",
+        "homem_peixe",
+        "habitante_do_ceu",
+        "mink",
+        "ciborgue"
+      ],
+      "animacao": "idle",
+      "quadroIndice": 1,
+      "caminho": "assets/sprites/characters/clothing_side_v1/bottoms/male/side_bottom_adventurer/idle/left/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_side_v1/bottoms/male/side_bottom_adventurer/idle/left/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 52,
+        "y": 71,
+        "largura": 25,
+        "altura": 40
+      },
+      "coberturaCorpo": 0.992,
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 759,
+        "pixelsTransparentes": 15625,
+        "pixelsSemiTransparentesHaze": 0,
+        "pixelsVerdeResidual": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "73592dd4c8a71b626d1ed124167a531593cbcd762270f6e85340e767dc76d776"
+    },
+    {
+      "id": "clothing_side_v1_male_side_bottom_adventurer_walk_left_01",
+      "pecaId": "side_bottom_adventurer",
+      "nome": "Calça de Aventureiro",
+      "estilo": "aventureiro",
+      "categoria": "bottom",
+      "categoriaPasta": "bottoms",
+      "genero": "masculino",
+      "generoPasta": "male",
+      "corReferencia": "#78350f",
+      "perspectiva": "lateral_3_4",
+      "orientacaoNativa": "esquerda",
+      "espelhamentoDireita": "flipX",
+      "rigCompativel": "humanoide_side_hd_128",
+      "racasCompativeis": [
+        "humano",
+        "homem_peixe",
+        "habitante_do_ceu",
+        "mink",
+        "ciborgue"
+      ],
+      "animacao": "walk",
+      "quadroIndice": 1,
+      "caminho": "assets/sprites/characters/clothing_side_v1/bottoms/male/side_bottom_adventurer/walk/left/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_side_v1/bottoms/male/side_bottom_adventurer/walk/left/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 47,
+        "y": 71,
+        "largura": 34,
+        "altura": 41
+      },
+      "coberturaCorpo": 0.891,
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 822,
+        "pixelsTransparentes": 15562,
+        "pixelsSemiTransparentesHaze": 0,
+        "pixelsVerdeResidual": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "8b255e1d3b0a64553701b9f23702087d6220dba8a8deedde6a538c796b68524c"
+    },
+    {
+      "id": "clothing_side_v1_male_side_bottom_adventurer_walk_left_02",
+      "pecaId": "side_bottom_adventurer",
+      "nome": "Calça de Aventureiro",
+      "estilo": "aventureiro",
+      "categoria": "bottom",
+      "categoriaPasta": "bottoms",
+      "genero": "masculino",
+      "generoPasta": "male",
+      "corReferencia": "#78350f",
+      "perspectiva": "lateral_3_4",
+      "orientacaoNativa": "esquerda",
+      "espelhamentoDireita": "flipX",
+      "rigCompativel": "humanoide_side_hd_128",
+      "racasCompativeis": [
+        "humano",
+        "homem_peixe",
+        "habitante_do_ceu",
+        "mink",
+        "ciborgue"
+      ],
+      "animacao": "walk",
+      "quadroIndice": 2,
+      "caminho": "assets/sprites/characters/clothing_side_v1/bottoms/male/side_bottom_adventurer/walk/left/frame_02.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_side_v1/bottoms/male/side_bottom_adventurer/walk/left/frame_02.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 48,
+        "y": 71,
+        "largura": 34,
+        "altura": 41
+      },
+      "coberturaCorpo": 0.869,
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 801,
+        "pixelsTransparentes": 15583,
+        "pixelsSemiTransparentesHaze": 0,
+        "pixelsVerdeResidual": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "5ad3fb7ae3ea9447c670d1cffbe1fd019a2fee2d2da00f1b0f9e1ff693ba1211"
+    },
+    {
+      "id": "clothing_side_v1_male_side_bottom_adventurer_fallen_left_01",
+      "pecaId": "side_bottom_adventurer",
+      "nome": "Calça de Aventureiro",
+      "estilo": "aventureiro",
+      "categoria": "bottom",
+      "categoriaPasta": "bottoms",
+      "genero": "masculino",
+      "generoPasta": "male",
+      "corReferencia": "#78350f",
+      "perspectiva": "lateral_3_4",
+      "orientacaoNativa": "esquerda",
+      "espelhamentoDireita": "flipX",
+      "rigCompativel": "humanoide_side_hd_128",
+      "racasCompativeis": [
+        "humano",
+        "homem_peixe",
+        "habitante_do_ceu",
+        "mink",
+        "ciborgue"
+      ],
+      "animacao": "fallen",
+      "quadroIndice": 1,
+      "caminho": "assets/sprites/characters/clothing_side_v1/bottoms/male/side_bottom_adventurer/fallen/left/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_side_v1/bottoms/male/side_bottom_adventurer/fallen/left/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 62,
+        "y": 100,
+        "largura": 44,
+        "altura": 17
+      },
+      "coberturaCorpo": 1.0,
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 557,
+        "pixelsTransparentes": 15827,
+        "pixelsSemiTransparentesHaze": 0,
+        "pixelsVerdeResidual": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "20c0e3c9edbc21cabe0efe7ceee06dab2ce14c67d4dcea1555c5deda2b056c4d"
+    },
+    {
+      "id": "clothing_side_v1_male_side_bottom_pirate_idle_left_01",
+      "pecaId": "side_bottom_pirate",
+      "nome": "Calça Larga Pirata",
+      "estilo": "pirata",
+      "categoria": "bottom",
+      "categoriaPasta": "bottoms",
+      "genero": "masculino",
+      "generoPasta": "male",
+      "corReferencia": "#1e293b",
+      "perspectiva": "lateral_3_4",
+      "orientacaoNativa": "esquerda",
+      "espelhamentoDireita": "flipX",
+      "rigCompativel": "humanoide_side_hd_128",
+      "racasCompativeis": [
+        "humano",
+        "homem_peixe",
+        "habitante_do_ceu",
+        "mink",
+        "ciborgue"
+      ],
+      "animacao": "idle",
+      "quadroIndice": 1,
+      "caminho": "assets/sprites/characters/clothing_side_v1/bottoms/male/side_bottom_pirate/idle/left/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_side_v1/bottoms/male/side_bottom_pirate/idle/left/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 54,
+        "y": 71,
+        "largura": 25,
+        "altura": 40
+      },
+      "coberturaCorpo": 0.934,
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 768,
+        "pixelsTransparentes": 15616,
+        "pixelsSemiTransparentesHaze": 0,
+        "pixelsVerdeResidual": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "320126bc5c7304e56b0fe9fe8cef94f7db476fd5cab2191ce87c6f9a89b9f5c5"
+    },
+    {
+      "id": "clothing_side_v1_male_side_bottom_pirate_walk_left_01",
+      "pecaId": "side_bottom_pirate",
+      "nome": "Calça Larga Pirata",
+      "estilo": "pirata",
+      "categoria": "bottom",
+      "categoriaPasta": "bottoms",
+      "genero": "masculino",
+      "generoPasta": "male",
+      "corReferencia": "#1e293b",
+      "perspectiva": "lateral_3_4",
+      "orientacaoNativa": "esquerda",
+      "espelhamentoDireita": "flipX",
+      "rigCompativel": "humanoide_side_hd_128",
+      "racasCompativeis": [
+        "humano",
+        "homem_peixe",
+        "habitante_do_ceu",
+        "mink",
+        "ciborgue"
+      ],
+      "animacao": "walk",
+      "quadroIndice": 1,
+      "caminho": "assets/sprites/characters/clothing_side_v1/bottoms/male/side_bottom_pirate/walk/left/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_side_v1/bottoms/male/side_bottom_pirate/walk/left/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 47,
+        "y": 71,
+        "largura": 34,
+        "altura": 41
+      },
+      "coberturaCorpo": 0.82,
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 1001,
+        "pixelsTransparentes": 15383,
+        "pixelsSemiTransparentesHaze": 0,
+        "pixelsVerdeResidual": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "26a45c09aff59f0a32b489f7ba4430aa17847dbc81c78bcd80f66223c7cbf599"
+    },
+    {
+      "id": "clothing_side_v1_male_side_bottom_pirate_walk_left_02",
+      "pecaId": "side_bottom_pirate",
+      "nome": "Calça Larga Pirata",
+      "estilo": "pirata",
+      "categoria": "bottom",
+      "categoriaPasta": "bottoms",
+      "genero": "masculino",
+      "generoPasta": "male",
+      "corReferencia": "#1e293b",
+      "perspectiva": "lateral_3_4",
+      "orientacaoNativa": "esquerda",
+      "espelhamentoDireita": "flipX",
+      "rigCompativel": "humanoide_side_hd_128",
+      "racasCompativeis": [
+        "humano",
+        "homem_peixe",
+        "habitante_do_ceu",
+        "mink",
+        "ciborgue"
+      ],
+      "animacao": "walk",
+      "quadroIndice": 2,
+      "caminho": "assets/sprites/characters/clothing_side_v1/bottoms/male/side_bottom_pirate/walk/left/frame_02.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_side_v1/bottoms/male/side_bottom_pirate/walk/left/frame_02.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 50,
+        "y": 71,
+        "largura": 34,
+        "altura": 41
+      },
+      "coberturaCorpo": 0.818,
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 975,
+        "pixelsTransparentes": 15409,
+        "pixelsSemiTransparentesHaze": 0,
+        "pixelsVerdeResidual": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "2b4780e3497590df80836aced0451739ce00ab24adfb78ce045e9e92fb7c5c33"
+    },
+    {
+      "id": "clothing_side_v1_male_side_bottom_pirate_fallen_left_01",
+      "pecaId": "side_bottom_pirate",
+      "nome": "Calça Larga Pirata",
+      "estilo": "pirata",
+      "categoria": "bottom",
+      "categoriaPasta": "bottoms",
+      "genero": "masculino",
+      "generoPasta": "male",
+      "corReferencia": "#1e293b",
+      "perspectiva": "lateral_3_4",
+      "orientacaoNativa": "esquerda",
+      "espelhamentoDireita": "flipX",
+      "rigCompativel": "humanoide_side_hd_128",
+      "racasCompativeis": [
+        "humano",
+        "homem_peixe",
+        "habitante_do_ceu",
+        "mink",
+        "ciborgue"
+      ],
+      "animacao": "fallen",
+      "quadroIndice": 1,
+      "caminho": "assets/sprites/characters/clothing_side_v1/bottoms/male/side_bottom_pirate/fallen/left/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_side_v1/bottoms/male/side_bottom_pirate/fallen/left/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 62,
+        "y": 100,
+        "largura": 44,
+        "altura": 17
+      },
+      "coberturaCorpo": 1.0,
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 610,
+        "pixelsTransparentes": 15774,
+        "pixelsSemiTransparentesHaze": 0,
+        "pixelsVerdeResidual": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "06054b5e43c5a5ece373211636fecdc8ed9a78b65f5fb90f7109e94418bcc625"
+    },
+    {
+      "id": "clothing_side_v1_male_side_bottom_sailor_idle_left_01",
+      "pecaId": "side_bottom_sailor",
+      "nome": "Calça Naval",
+      "estilo": "marinheiro",
+      "categoria": "bottom",
+      "categoriaPasta": "bottoms",
+      "genero": "masculino",
+      "generoPasta": "male",
+      "corReferencia": "#1e3a8a",
+      "perspectiva": "lateral_3_4",
+      "orientacaoNativa": "esquerda",
+      "espelhamentoDireita": "flipX",
+      "rigCompativel": "humanoide_side_hd_128",
+      "racasCompativeis": [
+        "humano",
+        "homem_peixe",
+        "habitante_do_ceu",
+        "mink",
+        "ciborgue"
+      ],
+      "animacao": "idle",
+      "quadroIndice": 1,
+      "caminho": "assets/sprites/characters/clothing_side_v1/bottoms/male/side_bottom_sailor/idle/left/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_side_v1/bottoms/male/side_bottom_sailor/idle/left/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 52,
+        "y": 71,
+        "largura": 25,
+        "altura": 40
+      },
+      "coberturaCorpo": 0.99,
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 773,
+        "pixelsTransparentes": 15611,
+        "pixelsSemiTransparentesHaze": 0,
+        "pixelsVerdeResidual": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "fe79b4ebf940cb258679890b9b65a263cf799ead43f65d6e9aa14ec1d5bd19ad"
+    },
+    {
+      "id": "clothing_side_v1_male_side_bottom_sailor_walk_left_01",
+      "pecaId": "side_bottom_sailor",
+      "nome": "Calça Naval",
+      "estilo": "marinheiro",
+      "categoria": "bottom",
+      "categoriaPasta": "bottoms",
+      "genero": "masculino",
+      "generoPasta": "male",
+      "corReferencia": "#1e3a8a",
+      "perspectiva": "lateral_3_4",
+      "orientacaoNativa": "esquerda",
+      "espelhamentoDireita": "flipX",
+      "rigCompativel": "humanoide_side_hd_128",
+      "racasCompativeis": [
+        "humano",
+        "homem_peixe",
+        "habitante_do_ceu",
+        "mink",
+        "ciborgue"
+      ],
+      "animacao": "walk",
+      "quadroIndice": 1,
+      "caminho": "assets/sprites/characters/clothing_side_v1/bottoms/male/side_bottom_sailor/walk/left/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_side_v1/bottoms/male/side_bottom_sailor/walk/left/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 47,
+        "y": 71,
+        "largura": 34,
+        "altura": 41
+      },
+      "coberturaCorpo": 0.881,
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 830,
+        "pixelsTransparentes": 15554,
+        "pixelsSemiTransparentesHaze": 0,
+        "pixelsVerdeResidual": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "9b91df99a26bf58ef735bbaa23763c2e1b4993a8444aebfbb8cc25e56d3358fe"
+    },
+    {
+      "id": "clothing_side_v1_male_side_bottom_sailor_walk_left_02",
+      "pecaId": "side_bottom_sailor",
+      "nome": "Calça Naval",
+      "estilo": "marinheiro",
+      "categoria": "bottom",
+      "categoriaPasta": "bottoms",
+      "genero": "masculino",
+      "generoPasta": "male",
+      "corReferencia": "#1e3a8a",
+      "perspectiva": "lateral_3_4",
+      "orientacaoNativa": "esquerda",
+      "espelhamentoDireita": "flipX",
+      "rigCompativel": "humanoide_side_hd_128",
+      "racasCompativeis": [
+        "humano",
+        "homem_peixe",
+        "habitante_do_ceu",
+        "mink",
+        "ciborgue"
+      ],
+      "animacao": "walk",
+      "quadroIndice": 2,
+      "caminho": "assets/sprites/characters/clothing_side_v1/bottoms/male/side_bottom_sailor/walk/left/frame_02.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_side_v1/bottoms/male/side_bottom_sailor/walk/left/frame_02.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 49,
+        "y": 71,
+        "largura": 34,
+        "altura": 41
+      },
+      "coberturaCorpo": 0.875,
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 806,
+        "pixelsTransparentes": 15578,
+        "pixelsSemiTransparentesHaze": 0,
+        "pixelsVerdeResidual": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "9e5234e6dd2ca7079e180d12c06da796f0792604d37abc41173c2a1b0612b854"
+    },
+    {
+      "id": "clothing_side_v1_male_side_bottom_sailor_fallen_left_01",
+      "pecaId": "side_bottom_sailor",
+      "nome": "Calça Naval",
+      "estilo": "marinheiro",
+      "categoria": "bottom",
+      "categoriaPasta": "bottoms",
+      "genero": "masculino",
+      "generoPasta": "male",
+      "corReferencia": "#1e3a8a",
+      "perspectiva": "lateral_3_4",
+      "orientacaoNativa": "esquerda",
+      "espelhamentoDireita": "flipX",
+      "rigCompativel": "humanoide_side_hd_128",
+      "racasCompativeis": [
+        "humano",
+        "homem_peixe",
+        "habitante_do_ceu",
+        "mink",
+        "ciborgue"
+      ],
+      "animacao": "fallen",
+      "quadroIndice": 1,
+      "caminho": "assets/sprites/characters/clothing_side_v1/bottoms/male/side_bottom_sailor/fallen/left/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_side_v1/bottoms/male/side_bottom_sailor/fallen/left/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 62,
+        "y": 100,
+        "largura": 44,
+        "altura": 17
+      },
+      "coberturaCorpo": 1.0,
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 571,
+        "pixelsTransparentes": 15813,
+        "pixelsSemiTransparentesHaze": 0,
+        "pixelsVerdeResidual": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "c928a281fc88ffd6db2862d46b21b5441a7855a8ac74292c4c7228361c3b837d"
+    },
+    {
+      "id": "clothing_side_v1_female_side_bottom_adventurer_idle_left_01",
+      "pecaId": "side_bottom_adventurer",
+      "nome": "Calça de Aventureiro",
+      "estilo": "aventureiro",
+      "categoria": "bottom",
+      "categoriaPasta": "bottoms",
+      "genero": "feminino",
+      "generoPasta": "female",
+      "corReferencia": "#78350f",
+      "perspectiva": "lateral_3_4",
+      "orientacaoNativa": "esquerda",
+      "espelhamentoDireita": "flipX",
+      "rigCompativel": "humanoide_side_hd_128",
+      "racasCompativeis": [
+        "humano",
+        "homem_peixe",
+        "habitante_do_ceu",
+        "mink",
+        "ciborgue"
+      ],
+      "animacao": "idle",
+      "quadroIndice": 1,
+      "caminho": "assets/sprites/characters/clothing_side_v1/bottoms/female/side_bottom_adventurer/idle/left/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_side_v1/bottoms/female/side_bottom_adventurer/idle/left/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 52,
+        "y": 71,
+        "largura": 23,
+        "altura": 40
+      },
+      "coberturaCorpo": 0.996,
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 675,
+        "pixelsTransparentes": 15709,
+        "pixelsSemiTransparentesHaze": 0,
+        "pixelsVerdeResidual": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "de8ace0ebb413a64b250a26e0d1b14b479527b800905a7fe35ba944683a28f61"
+    },
+    {
+      "id": "clothing_side_v1_female_side_bottom_adventurer_walk_left_01",
+      "pecaId": "side_bottom_adventurer",
+      "nome": "Calça de Aventureiro",
+      "estilo": "aventureiro",
+      "categoria": "bottom",
+      "categoriaPasta": "bottoms",
+      "genero": "feminino",
+      "generoPasta": "female",
+      "corReferencia": "#78350f",
+      "perspectiva": "lateral_3_4",
+      "orientacaoNativa": "esquerda",
+      "espelhamentoDireita": "flipX",
+      "rigCompativel": "humanoide_side_hd_128",
+      "racasCompativeis": [
+        "humano",
+        "homem_peixe",
+        "habitante_do_ceu",
+        "mink",
+        "ciborgue"
+      ],
+      "animacao": "walk",
+      "quadroIndice": 1,
+      "caminho": "assets/sprites/characters/clothing_side_v1/bottoms/female/side_bottom_adventurer/walk/left/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_side_v1/bottoms/female/side_bottom_adventurer/walk/left/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 50,
+        "y": 71,
+        "largura": 31,
+        "altura": 41
+      },
+      "coberturaCorpo": 0.873,
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 756,
+        "pixelsTransparentes": 15628,
+        "pixelsSemiTransparentesHaze": 0,
+        "pixelsVerdeResidual": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "ca94113fb93c3b83ce8bccd4513ee8746bb17f3caf06a8e023f6a1eb69d71b97"
+    },
+    {
+      "id": "clothing_side_v1_female_side_bottom_adventurer_walk_left_02",
+      "pecaId": "side_bottom_adventurer",
+      "nome": "Calça de Aventureiro",
+      "estilo": "aventureiro",
+      "categoria": "bottom",
+      "categoriaPasta": "bottoms",
+      "genero": "feminino",
+      "generoPasta": "female",
+      "corReferencia": "#78350f",
+      "perspectiva": "lateral_3_4",
+      "orientacaoNativa": "esquerda",
+      "espelhamentoDireita": "flipX",
+      "rigCompativel": "humanoide_side_hd_128",
+      "racasCompativeis": [
+        "humano",
+        "homem_peixe",
+        "habitante_do_ceu",
+        "mink",
+        "ciborgue"
+      ],
+      "animacao": "walk",
+      "quadroIndice": 2,
+      "caminho": "assets/sprites/characters/clothing_side_v1/bottoms/female/side_bottom_adventurer/walk/left/frame_02.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_side_v1/bottoms/female/side_bottom_adventurer/walk/left/frame_02.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 50,
+        "y": 71,
+        "largura": 31,
+        "altura": 41
+      },
+      "coberturaCorpo": 0.868,
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 744,
+        "pixelsTransparentes": 15640,
+        "pixelsSemiTransparentesHaze": 0,
+        "pixelsVerdeResidual": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "443e46eb23cef9671732ce3a78274670e555c8e57479f93e9514d67298311119"
+    },
+    {
+      "id": "clothing_side_v1_female_side_bottom_adventurer_fallen_left_01",
+      "pecaId": "side_bottom_adventurer",
+      "nome": "Calça de Aventureiro",
+      "estilo": "aventureiro",
+      "categoria": "bottom",
+      "categoriaPasta": "bottoms",
+      "genero": "feminino",
+      "generoPasta": "female",
+      "corReferencia": "#78350f",
+      "perspectiva": "lateral_3_4",
+      "orientacaoNativa": "esquerda",
+      "espelhamentoDireita": "flipX",
+      "rigCompativel": "humanoide_side_hd_128",
+      "racasCompativeis": [
+        "humano",
+        "homem_peixe",
+        "habitante_do_ceu",
+        "mink",
+        "ciborgue"
+      ],
+      "animacao": "fallen",
+      "quadroIndice": 1,
+      "caminho": "assets/sprites/characters/clothing_side_v1/bottoms/female/side_bottom_adventurer/fallen/left/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_side_v1/bottoms/female/side_bottom_adventurer/fallen/left/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 62,
+        "y": 100,
+        "largura": 43,
+        "altura": 16
+      },
+      "coberturaCorpo": 1.0,
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 502,
+        "pixelsTransparentes": 15882,
+        "pixelsSemiTransparentesHaze": 0,
+        "pixelsVerdeResidual": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "308c2442ee2bd2590fd559db4f3056889a6bbd22fa76a74971d42b5f81a3d74e"
+    },
+    {
+      "id": "clothing_side_v1_female_side_bottom_pirate_idle_left_01",
+      "pecaId": "side_bottom_pirate",
+      "nome": "Calça Larga Pirata",
+      "estilo": "pirata",
+      "categoria": "bottom",
+      "categoriaPasta": "bottoms",
+      "genero": "feminino",
+      "generoPasta": "female",
+      "corReferencia": "#1e293b",
+      "perspectiva": "lateral_3_4",
+      "orientacaoNativa": "esquerda",
+      "espelhamentoDireita": "flipX",
+      "rigCompativel": "humanoide_side_hd_128",
+      "racasCompativeis": [
+        "humano",
+        "homem_peixe",
+        "habitante_do_ceu",
+        "mink",
+        "ciborgue"
+      ],
+      "animacao": "idle",
+      "quadroIndice": 1,
+      "caminho": "assets/sprites/characters/clothing_side_v1/bottoms/female/side_bottom_pirate/idle/left/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_side_v1/bottoms/female/side_bottom_pirate/idle/left/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 54,
+        "y": 71,
+        "largura": 23,
+        "altura": 40
+      },
+      "coberturaCorpo": 0.939,
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 720,
+        "pixelsTransparentes": 15664,
+        "pixelsSemiTransparentesHaze": 0,
+        "pixelsVerdeResidual": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "5eda77721742e459e87d0e533c7052642fc432e821f21dcd0f32d2f98f6ee4f4"
+    },
+    {
+      "id": "clothing_side_v1_female_side_bottom_pirate_walk_left_01",
+      "pecaId": "side_bottom_pirate",
+      "nome": "Calça Larga Pirata",
+      "estilo": "pirata",
+      "categoria": "bottom",
+      "categoriaPasta": "bottoms",
+      "genero": "feminino",
+      "generoPasta": "female",
+      "corReferencia": "#1e293b",
+      "perspectiva": "lateral_3_4",
+      "orientacaoNativa": "esquerda",
+      "espelhamentoDireita": "flipX",
+      "rigCompativel": "humanoide_side_hd_128",
+      "racasCompativeis": [
+        "humano",
+        "homem_peixe",
+        "habitante_do_ceu",
+        "mink",
+        "ciborgue"
+      ],
+      "animacao": "walk",
+      "quadroIndice": 1,
+      "caminho": "assets/sprites/characters/clothing_side_v1/bottoms/female/side_bottom_pirate/walk/left/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_side_v1/bottoms/female/side_bottom_pirate/walk/left/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 50,
+        "y": 71,
+        "largura": 31,
+        "altura": 41
+      },
+      "coberturaCorpo": 0.805,
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 922,
+        "pixelsTransparentes": 15462,
+        "pixelsSemiTransparentesHaze": 0,
+        "pixelsVerdeResidual": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "ca94806839b97e6146d26c546f4df6d5e1961b415ae7795742214c5a04ddb228"
+    },
+    {
+      "id": "clothing_side_v1_female_side_bottom_pirate_walk_left_02",
+      "pecaId": "side_bottom_pirate",
+      "nome": "Calça Larga Pirata",
+      "estilo": "pirata",
+      "categoria": "bottom",
+      "categoriaPasta": "bottoms",
+      "genero": "feminino",
+      "generoPasta": "female",
+      "corReferencia": "#1e293b",
+      "perspectiva": "lateral_3_4",
+      "orientacaoNativa": "esquerda",
+      "espelhamentoDireita": "flipX",
+      "rigCompativel": "humanoide_side_hd_128",
+      "racasCompativeis": [
+        "humano",
+        "homem_peixe",
+        "habitante_do_ceu",
+        "mink",
+        "ciborgue"
+      ],
+      "animacao": "walk",
+      "quadroIndice": 2,
+      "caminho": "assets/sprites/characters/clothing_side_v1/bottoms/female/side_bottom_pirate/walk/left/frame_02.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_side_v1/bottoms/female/side_bottom_pirate/walk/left/frame_02.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 50,
+        "y": 71,
+        "largura": 31,
+        "altura": 41
+      },
+      "coberturaCorpo": 0.816,
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 899,
+        "pixelsTransparentes": 15485,
+        "pixelsSemiTransparentesHaze": 0,
+        "pixelsVerdeResidual": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "9484dfd4550c16d38e29a0dbf266a6c02ea3e02bd9ed15be883bbe88264036cf"
+    },
+    {
+      "id": "clothing_side_v1_female_side_bottom_pirate_fallen_left_01",
+      "pecaId": "side_bottom_pirate",
+      "nome": "Calça Larga Pirata",
+      "estilo": "pirata",
+      "categoria": "bottom",
+      "categoriaPasta": "bottoms",
+      "genero": "feminino",
+      "generoPasta": "female",
+      "corReferencia": "#1e293b",
+      "perspectiva": "lateral_3_4",
+      "orientacaoNativa": "esquerda",
+      "espelhamentoDireita": "flipX",
+      "rigCompativel": "humanoide_side_hd_128",
+      "racasCompativeis": [
+        "humano",
+        "homem_peixe",
+        "habitante_do_ceu",
+        "mink",
+        "ciborgue"
+      ],
+      "animacao": "fallen",
+      "quadroIndice": 1,
+      "caminho": "assets/sprites/characters/clothing_side_v1/bottoms/female/side_bottom_pirate/fallen/left/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_side_v1/bottoms/female/side_bottom_pirate/fallen/left/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 62,
+        "y": 100,
+        "largura": 43,
+        "altura": 16
+      },
+      "coberturaCorpo": 1.0,
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 545,
+        "pixelsTransparentes": 15839,
+        "pixelsSemiTransparentesHaze": 0,
+        "pixelsVerdeResidual": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "af4fa9aeba6c3410f903647d1b9157bd0220f69dd063d951bb412d4a122c7956"
+    },
+    {
+      "id": "clothing_side_v1_female_side_bottom_sailor_idle_left_01",
+      "pecaId": "side_bottom_sailor",
+      "nome": "Calça Naval",
+      "estilo": "marinheiro",
+      "categoria": "bottom",
+      "categoriaPasta": "bottoms",
+      "genero": "feminino",
+      "generoPasta": "female",
+      "corReferencia": "#1e3a8a",
+      "perspectiva": "lateral_3_4",
+      "orientacaoNativa": "esquerda",
+      "espelhamentoDireita": "flipX",
+      "rigCompativel": "humanoide_side_hd_128",
+      "racasCompativeis": [
+        "humano",
+        "homem_peixe",
+        "habitante_do_ceu",
+        "mink",
+        "ciborgue"
+      ],
+      "animacao": "idle",
+      "quadroIndice": 1,
+      "caminho": "assets/sprites/characters/clothing_side_v1/bottoms/female/side_bottom_sailor/idle/left/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_side_v1/bottoms/female/side_bottom_sailor/idle/left/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 54,
+        "y": 71,
+        "largura": 23,
+        "altura": 40
+      },
+      "coberturaCorpo": 0.983,
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 700,
+        "pixelsTransparentes": 15684,
+        "pixelsSemiTransparentesHaze": 0,
+        "pixelsVerdeResidual": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "931c3f0e8adf8a20125685a2f33d8ade817b1f4012c1a262f4cf7d163d5cd867"
+    },
+    {
+      "id": "clothing_side_v1_female_side_bottom_sailor_walk_left_01",
+      "pecaId": "side_bottom_sailor",
+      "nome": "Calça Naval",
+      "estilo": "marinheiro",
+      "categoria": "bottom",
+      "categoriaPasta": "bottoms",
+      "genero": "feminino",
+      "generoPasta": "female",
+      "corReferencia": "#1e3a8a",
+      "perspectiva": "lateral_3_4",
+      "orientacaoNativa": "esquerda",
+      "espelhamentoDireita": "flipX",
+      "rigCompativel": "humanoide_side_hd_128",
+      "racasCompativeis": [
+        "humano",
+        "homem_peixe",
+        "habitante_do_ceu",
+        "mink",
+        "ciborgue"
+      ],
+      "animacao": "walk",
+      "quadroIndice": 1,
+      "caminho": "assets/sprites/characters/clothing_side_v1/bottoms/female/side_bottom_sailor/walk/left/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_side_v1/bottoms/female/side_bottom_sailor/walk/left/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 48,
+        "y": 71,
+        "largura": 31,
+        "altura": 41
+      },
+      "coberturaCorpo": 0.883,
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 738,
+        "pixelsTransparentes": 15646,
+        "pixelsSemiTransparentesHaze": 0,
+        "pixelsVerdeResidual": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "f32721ac6c563cf023269d6101a5865f34efc8e832eaf1f00c7328df6e2b3105"
+    },
+    {
+      "id": "clothing_side_v1_female_side_bottom_sailor_walk_left_02",
+      "pecaId": "side_bottom_sailor",
+      "nome": "Calça Naval",
+      "estilo": "marinheiro",
+      "categoria": "bottom",
+      "categoriaPasta": "bottoms",
+      "genero": "feminino",
+      "generoPasta": "female",
+      "corReferencia": "#1e3a8a",
+      "perspectiva": "lateral_3_4",
+      "orientacaoNativa": "esquerda",
+      "espelhamentoDireita": "flipX",
+      "rigCompativel": "humanoide_side_hd_128",
+      "racasCompativeis": [
+        "humano",
+        "homem_peixe",
+        "habitante_do_ceu",
+        "mink",
+        "ciborgue"
+      ],
+      "animacao": "walk",
+      "quadroIndice": 2,
+      "caminho": "assets/sprites/characters/clothing_side_v1/bottoms/female/side_bottom_sailor/walk/left/frame_02.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_side_v1/bottoms/female/side_bottom_sailor/walk/left/frame_02.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 50,
+        "y": 71,
+        "largura": 31,
+        "altura": 41
+      },
+      "coberturaCorpo": 0.877,
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 734,
+        "pixelsTransparentes": 15650,
+        "pixelsSemiTransparentesHaze": 0,
+        "pixelsVerdeResidual": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "31f637a9934bb89eb7fa48a6dc9a5e442378c89061ea9d330ea1dc27315b0cd2"
+    },
+    {
+      "id": "clothing_side_v1_female_side_bottom_sailor_fallen_left_01",
+      "pecaId": "side_bottom_sailor",
+      "nome": "Calça Naval",
+      "estilo": "marinheiro",
+      "categoria": "bottom",
+      "categoriaPasta": "bottoms",
+      "genero": "feminino",
+      "generoPasta": "female",
+      "corReferencia": "#1e3a8a",
+      "perspectiva": "lateral_3_4",
+      "orientacaoNativa": "esquerda",
+      "espelhamentoDireita": "flipX",
+      "rigCompativel": "humanoide_side_hd_128",
+      "racasCompativeis": [
+        "humano",
+        "homem_peixe",
+        "habitante_do_ceu",
+        "mink",
+        "ciborgue"
+      ],
+      "animacao": "fallen",
+      "quadroIndice": 1,
+      "caminho": "assets/sprites/characters/clothing_side_v1/bottoms/female/side_bottom_sailor/fallen/left/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_side_v1/bottoms/female/side_bottom_sailor/fallen/left/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 62,
+        "y": 100,
+        "largura": 43,
+        "altura": 16
+      },
+      "coberturaCorpo": 1.0,
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 505,
+        "pixelsTransparentes": 15879,
+        "pixelsSemiTransparentesHaze": 0,
+        "pixelsVerdeResidual": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "0ccadae90d0b99ea49c74af078b1357c1bf534336860e55041b3e2c4d823fc0a"
+    },
+    {
+      "id": "clothing_side_v1_male_side_boots_adventurer_idle_left_01",
+      "pecaId": "side_boots_adventurer",
+      "nome": "Botas de Couro Dobradas",
+      "estilo": "aventureiro",
+      "categoria": "footwear",
+      "categoriaPasta": "footwear",
+      "genero": "masculino",
+      "generoPasta": "male",
+      "corReferencia": "#78350f",
+      "perspectiva": "lateral_3_4",
+      "orientacaoNativa": "esquerda",
+      "espelhamentoDireita": "flipX",
+      "rigCompativel": "humanoide_side_hd_128",
+      "racasCompativeis": [
+        "humano",
+        "homem_peixe",
+        "habitante_do_ceu",
+        "mink",
+        "ciborgue"
+      ],
+      "animacao": "idle",
+      "quadroIndice": 1,
+      "caminho": "assets/sprites/characters/clothing_side_v1/footwear/male/side_boots_adventurer/idle/left/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_side_v1/footwear/male/side_boots_adventurer/idle/left/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 48,
+        "y": 96,
+        "largura": 29,
+        "altura": 21
+      },
+      "coberturaCorpo": 0.972,
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 355,
+        "pixelsTransparentes": 16029,
+        "pixelsSemiTransparentesHaze": 0,
+        "pixelsVerdeResidual": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "4b19474c1afb8815284aa056df9418f04e1d944dec4f37832a1042ec5866339d"
+    },
+    {
+      "id": "clothing_side_v1_male_side_boots_adventurer_walk_left_01",
+      "pecaId": "side_boots_adventurer",
+      "nome": "Botas de Couro Dobradas",
+      "estilo": "aventureiro",
+      "categoria": "footwear",
+      "categoriaPasta": "footwear",
+      "genero": "masculino",
+      "generoPasta": "male",
+      "corReferencia": "#78350f",
+      "perspectiva": "lateral_3_4",
+      "orientacaoNativa": "esquerda",
+      "espelhamentoDireita": "flipX",
+      "rigCompativel": "humanoide_side_hd_128",
+      "racasCompativeis": [
+        "humano",
+        "homem_peixe",
+        "habitante_do_ceu",
+        "mink",
+        "ciborgue"
+      ],
+      "animacao": "walk",
+      "quadroIndice": 1,
+      "caminho": "assets/sprites/characters/clothing_side_v1/footwear/male/side_boots_adventurer/walk/left/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_side_v1/footwear/male/side_boots_adventurer/walk/left/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 42,
+        "y": 95,
+        "largura": 42,
+        "altura": 22
+      },
+      "coberturaCorpo": 0.718,
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 436,
+        "pixelsTransparentes": 15948,
+        "pixelsSemiTransparentesHaze": 0,
+        "pixelsVerdeResidual": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "3518dea50cafaaef27df14ea135f00a24c7010be45fe00d6336c7ecfc061d5f2"
+    },
+    {
+      "id": "clothing_side_v1_male_side_boots_adventurer_walk_left_02",
+      "pecaId": "side_boots_adventurer",
+      "nome": "Botas de Couro Dobradas",
+      "estilo": "aventureiro",
+      "categoria": "footwear",
+      "categoriaPasta": "footwear",
+      "genero": "masculino",
+      "generoPasta": "male",
+      "corReferencia": "#78350f",
+      "perspectiva": "lateral_3_4",
+      "orientacaoNativa": "esquerda",
+      "espelhamentoDireita": "flipX",
+      "rigCompativel": "humanoide_side_hd_128",
+      "racasCompativeis": [
+        "humano",
+        "homem_peixe",
+        "habitante_do_ceu",
+        "mink",
+        "ciborgue"
+      ],
+      "animacao": "walk",
+      "quadroIndice": 2,
+      "caminho": "assets/sprites/characters/clothing_side_v1/footwear/male/side_boots_adventurer/walk/left/frame_02.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_side_v1/footwear/male/side_boots_adventurer/walk/left/frame_02.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 45,
+        "y": 95,
+        "largura": 42,
+        "altura": 22
+      },
+      "coberturaCorpo": 0.786,
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 439,
+        "pixelsTransparentes": 15945,
+        "pixelsSemiTransparentesHaze": 0,
+        "pixelsVerdeResidual": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "8282274916eb5e0bb343d6247b1dad1a72678d0bfd85d69ed6b593615b8f709f"
+    },
+    {
+      "id": "clothing_side_v1_male_side_boots_adventurer_fallen_left_01",
+      "pecaId": "side_boots_adventurer",
+      "nome": "Botas de Couro Dobradas",
+      "estilo": "aventureiro",
+      "categoria": "footwear",
+      "categoriaPasta": "footwear",
+      "genero": "masculino",
+      "generoPasta": "male",
+      "corReferencia": "#78350f",
+      "perspectiva": "lateral_3_4",
+      "orientacaoNativa": "esquerda",
+      "espelhamentoDireita": "flipX",
+      "rigCompativel": "humanoide_side_hd_128",
+      "racasCompativeis": [
+        "humano",
+        "homem_peixe",
+        "habitante_do_ceu",
+        "mink",
+        "ciborgue"
+      ],
+      "animacao": "fallen",
+      "quadroIndice": 1,
+      "caminho": "assets/sprites/characters/clothing_side_v1/footwear/male/side_boots_adventurer/fallen/left/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_side_v1/footwear/male/side_boots_adventurer/fallen/left/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 94,
+        "y": 104,
+        "largura": 24,
+        "altura": 13
+      },
+      "coberturaCorpo": 0.995,
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 213,
+        "pixelsTransparentes": 16171,
+        "pixelsSemiTransparentesHaze": 0,
+        "pixelsVerdeResidual": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "b77659d400c52867d099606844a97b9147e56d2f35f3884eb6c2debd92499105"
+    },
+    {
+      "id": "clothing_side_v1_male_side_boots_sailor_idle_left_01",
+      "pecaId": "side_boots_sailor",
+      "nome": "Botas Navais Pretas",
+      "estilo": "marinheiro",
+      "categoria": "footwear",
+      "categoriaPasta": "footwear",
+      "genero": "masculino",
+      "generoPasta": "male",
+      "corReferencia": "#1e293b",
+      "perspectiva": "lateral_3_4",
+      "orientacaoNativa": "esquerda",
+      "espelhamentoDireita": "flipX",
+      "rigCompativel": "humanoide_side_hd_128",
+      "racasCompativeis": [
+        "humano",
+        "homem_peixe",
+        "habitante_do_ceu",
+        "mink",
+        "ciborgue"
+      ],
+      "animacao": "idle",
+      "quadroIndice": 1,
+      "caminho": "assets/sprites/characters/clothing_side_v1/footwear/male/side_boots_sailor/idle/left/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_side_v1/footwear/male/side_boots_sailor/idle/left/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 48,
+        "y": 96,
+        "largura": 29,
+        "altura": 21
+      },
+      "coberturaCorpo": 0.997,
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 338,
+        "pixelsTransparentes": 16046,
+        "pixelsSemiTransparentesHaze": 0,
+        "pixelsVerdeResidual": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "f2bf8291a493620a11152cba3083c18ea623acd8a3fbb12a9990f27f9e2e5e9b"
+    },
+    {
+      "id": "clothing_side_v1_male_side_boots_sailor_walk_left_01",
+      "pecaId": "side_boots_sailor",
+      "nome": "Botas Navais Pretas",
+      "estilo": "marinheiro",
+      "categoria": "footwear",
+      "categoriaPasta": "footwear",
+      "genero": "masculino",
+      "generoPasta": "male",
+      "corReferencia": "#1e293b",
+      "perspectiva": "lateral_3_4",
+      "orientacaoNativa": "esquerda",
+      "espelhamentoDireita": "flipX",
+      "rigCompativel": "humanoide_side_hd_128",
+      "racasCompativeis": [
+        "humano",
+        "homem_peixe",
+        "habitante_do_ceu",
+        "mink",
+        "ciborgue"
+      ],
+      "animacao": "walk",
+      "quadroIndice": 1,
+      "caminho": "assets/sprites/characters/clothing_side_v1/footwear/male/side_boots_sailor/walk/left/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_side_v1/footwear/male/side_boots_sailor/walk/left/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 43,
+        "y": 95,
+        "largura": 42,
+        "altura": 22
+      },
+      "coberturaCorpo": 0.737,
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 403,
+        "pixelsTransparentes": 15981,
+        "pixelsSemiTransparentesHaze": 0,
+        "pixelsVerdeResidual": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "eb8754e83e6d6285ce6e29a41f64ae9be1519970e90c33d71373b0c7a8b9921a"
+    },
+    {
+      "id": "clothing_side_v1_male_side_boots_sailor_walk_left_02",
+      "pecaId": "side_boots_sailor",
+      "nome": "Botas Navais Pretas",
+      "estilo": "marinheiro",
+      "categoria": "footwear",
+      "categoriaPasta": "footwear",
+      "genero": "masculino",
+      "generoPasta": "male",
+      "corReferencia": "#1e293b",
+      "perspectiva": "lateral_3_4",
+      "orientacaoNativa": "esquerda",
+      "espelhamentoDireita": "flipX",
+      "rigCompativel": "humanoide_side_hd_128",
+      "racasCompativeis": [
+        "humano",
+        "homem_peixe",
+        "habitante_do_ceu",
+        "mink",
+        "ciborgue"
+      ],
+      "animacao": "walk",
+      "quadroIndice": 2,
+      "caminho": "assets/sprites/characters/clothing_side_v1/footwear/male/side_boots_sailor/walk/left/frame_02.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_side_v1/footwear/male/side_boots_sailor/walk/left/frame_02.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 45,
+        "y": 95,
+        "largura": 42,
+        "altura": 22
+      },
+      "coberturaCorpo": 0.817,
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 405,
+        "pixelsTransparentes": 15979,
+        "pixelsSemiTransparentesHaze": 0,
+        "pixelsVerdeResidual": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "af1db0dc6417d4f5289248f29bd38582b83f357aeb6e4f65f3e63781155e0ca5"
+    },
+    {
+      "id": "clothing_side_v1_male_side_boots_sailor_fallen_left_01",
+      "pecaId": "side_boots_sailor",
+      "nome": "Botas Navais Pretas",
+      "estilo": "marinheiro",
+      "categoria": "footwear",
+      "categoriaPasta": "footwear",
+      "genero": "masculino",
+      "generoPasta": "male",
+      "corReferencia": "#1e293b",
+      "perspectiva": "lateral_3_4",
+      "orientacaoNativa": "esquerda",
+      "espelhamentoDireita": "flipX",
+      "rigCompativel": "humanoide_side_hd_128",
+      "racasCompativeis": [
+        "humano",
+        "homem_peixe",
+        "habitante_do_ceu",
+        "mink",
+        "ciborgue"
+      ],
+      "animacao": "fallen",
+      "quadroIndice": 1,
+      "caminho": "assets/sprites/characters/clothing_side_v1/footwear/male/side_boots_sailor/fallen/left/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_side_v1/footwear/male/side_boots_sailor/fallen/left/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 94,
+        "y": 104,
+        "largura": 24,
+        "altura": 13
+      },
+      "coberturaCorpo": 0.995,
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 206,
+        "pixelsTransparentes": 16178,
+        "pixelsSemiTransparentesHaze": 0,
+        "pixelsVerdeResidual": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "9c101e21969ed716bb9653be81f2afacecc42e15c4bcbcd3813a4d6c7e0acaa0"
+    },
+    {
+      "id": "clothing_side_v1_female_side_boots_adventurer_idle_left_01",
+      "pecaId": "side_boots_adventurer",
+      "nome": "Botas de Couro Dobradas",
+      "estilo": "aventureiro",
+      "categoria": "footwear",
+      "categoriaPasta": "footwear",
+      "genero": "feminino",
+      "generoPasta": "female",
+      "corReferencia": "#78350f",
+      "perspectiva": "lateral_3_4",
+      "orientacaoNativa": "esquerda",
+      "espelhamentoDireita": "flipX",
+      "rigCompativel": "humanoide_side_hd_128",
+      "racasCompativeis": [
+        "humano",
+        "homem_peixe",
+        "habitante_do_ceu",
+        "mink",
+        "ciborgue"
+      ],
+      "animacao": "idle",
+      "quadroIndice": 1,
+      "caminho": "assets/sprites/characters/clothing_side_v1/footwear/female/side_boots_adventurer/idle/left/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_side_v1/footwear/female/side_boots_adventurer/idle/left/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 50,
+        "y": 97,
+        "largura": 27,
+        "altura": 20
+      },
+      "coberturaCorpo": 0.958,
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 310,
+        "pixelsTransparentes": 16074,
+        "pixelsSemiTransparentesHaze": 0,
+        "pixelsVerdeResidual": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "f35824394d66dbffba829b30459b187234b5779ae2d5f061df934f22323bf8ab"
+    },
+    {
+      "id": "clothing_side_v1_female_side_boots_adventurer_walk_left_01",
+      "pecaId": "side_boots_adventurer",
+      "nome": "Botas de Couro Dobradas",
+      "estilo": "aventureiro",
+      "categoria": "footwear",
+      "categoriaPasta": "footwear",
+      "genero": "feminino",
+      "generoPasta": "female",
+      "corReferencia": "#78350f",
+      "perspectiva": "lateral_3_4",
+      "orientacaoNativa": "esquerda",
+      "espelhamentoDireita": "flipX",
+      "rigCompativel": "humanoide_side_hd_128",
+      "racasCompativeis": [
+        "humano",
+        "homem_peixe",
+        "habitante_do_ceu",
+        "mink",
+        "ciborgue"
+      ],
+      "animacao": "walk",
+      "quadroIndice": 1,
+      "caminho": "assets/sprites/characters/clothing_side_v1/footwear/female/side_boots_adventurer/walk/left/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_side_v1/footwear/female/side_boots_adventurer/walk/left/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 44,
+        "y": 96,
+        "largura": 39,
+        "altura": 21
+      },
+      "coberturaCorpo": 0.691,
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 363,
+        "pixelsTransparentes": 16021,
+        "pixelsSemiTransparentesHaze": 0,
+        "pixelsVerdeResidual": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "68c3cea636f5cfb69cf429e7c63d26087aeb02975cce701a64e05c4488c351f3"
+    },
+    {
+      "id": "clothing_side_v1_female_side_boots_adventurer_walk_left_02",
+      "pecaId": "side_boots_adventurer",
+      "nome": "Botas de Couro Dobradas",
+      "estilo": "aventureiro",
+      "categoria": "footwear",
+      "categoriaPasta": "footwear",
+      "genero": "feminino",
+      "generoPasta": "female",
+      "corReferencia": "#78350f",
+      "perspectiva": "lateral_3_4",
+      "orientacaoNativa": "esquerda",
+      "espelhamentoDireita": "flipX",
+      "rigCompativel": "humanoide_side_hd_128",
+      "racasCompativeis": [
+        "humano",
+        "homem_peixe",
+        "habitante_do_ceu",
+        "mink",
+        "ciborgue"
+      ],
+      "animacao": "walk",
+      "quadroIndice": 2,
+      "caminho": "assets/sprites/characters/clothing_side_v1/footwear/female/side_boots_adventurer/walk/left/frame_02.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_side_v1/footwear/female/side_boots_adventurer/walk/left/frame_02.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 46,
+        "y": 96,
+        "largura": 39,
+        "altura": 21
+      },
+      "coberturaCorpo": 0.784,
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 371,
+        "pixelsTransparentes": 16013,
+        "pixelsSemiTransparentesHaze": 0,
+        "pixelsVerdeResidual": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "d2ae891d30e7673ec7dc99060ead517a75e91b8bd335d413ef7f4188d7e15d2d"
+    },
+    {
+      "id": "clothing_side_v1_female_side_boots_adventurer_fallen_left_01",
+      "pecaId": "side_boots_adventurer",
+      "nome": "Botas de Couro Dobradas",
+      "estilo": "aventureiro",
+      "categoria": "footwear",
+      "categoriaPasta": "footwear",
+      "genero": "feminino",
+      "generoPasta": "female",
+      "corReferencia": "#78350f",
+      "perspectiva": "lateral_3_4",
+      "orientacaoNativa": "esquerda",
+      "espelhamentoDireita": "flipX",
+      "rigCompativel": "humanoide_side_hd_128",
+      "racasCompativeis": [
+        "humano",
+        "homem_peixe",
+        "habitante_do_ceu",
+        "mink",
+        "ciborgue"
+      ],
+      "animacao": "fallen",
+      "quadroIndice": 1,
+      "caminho": "assets/sprites/characters/clothing_side_v1/footwear/female/side_boots_adventurer/fallen/left/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_side_v1/footwear/female/side_boots_adventurer/fallen/left/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 94,
+        "y": 105,
+        "largura": 23,
+        "altura": 12
+      },
+      "coberturaCorpo": 1.0,
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 189,
+        "pixelsTransparentes": 16195,
+        "pixelsSemiTransparentesHaze": 0,
+        "pixelsVerdeResidual": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "05cbeb6e78539f1371a84c26a36e363ea0ab11722f8680b93a416cba9c5adea4"
+    },
+    {
+      "id": "clothing_side_v1_female_side_boots_sailor_idle_left_01",
+      "pecaId": "side_boots_sailor",
+      "nome": "Botas Navais Pretas",
+      "estilo": "marinheiro",
+      "categoria": "footwear",
+      "categoriaPasta": "footwear",
+      "genero": "feminino",
+      "generoPasta": "female",
+      "corReferencia": "#1e293b",
+      "perspectiva": "lateral_3_4",
+      "orientacaoNativa": "esquerda",
+      "espelhamentoDireita": "flipX",
+      "rigCompativel": "humanoide_side_hd_128",
+      "racasCompativeis": [
+        "humano",
+        "homem_peixe",
+        "habitante_do_ceu",
+        "mink",
+        "ciborgue"
+      ],
+      "animacao": "idle",
+      "quadroIndice": 1,
+      "caminho": "assets/sprites/characters/clothing_side_v1/footwear/female/side_boots_sailor/idle/left/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_side_v1/footwear/female/side_boots_sailor/idle/left/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 48,
+        "y": 97,
+        "largura": 27,
+        "altura": 20
+      },
+      "coberturaCorpo": 0.959,
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 293,
+        "pixelsTransparentes": 16091,
+        "pixelsSemiTransparentesHaze": 0,
+        "pixelsVerdeResidual": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "75e6c353ca8bd6868c98547529c6c22acc9f7db3c30dc3d8d4dd09259c153796"
+    },
+    {
+      "id": "clothing_side_v1_female_side_boots_sailor_walk_left_01",
+      "pecaId": "side_boots_sailor",
+      "nome": "Botas Navais Pretas",
+      "estilo": "marinheiro",
+      "categoria": "footwear",
+      "categoriaPasta": "footwear",
+      "genero": "feminino",
+      "generoPasta": "female",
+      "corReferencia": "#1e293b",
+      "perspectiva": "lateral_3_4",
+      "orientacaoNativa": "esquerda",
+      "espelhamentoDireita": "flipX",
+      "rigCompativel": "humanoide_side_hd_128",
+      "racasCompativeis": [
+        "humano",
+        "homem_peixe",
+        "habitante_do_ceu",
+        "mink",
+        "ciborgue"
+      ],
+      "animacao": "walk",
+      "quadroIndice": 1,
+      "caminho": "assets/sprites/characters/clothing_side_v1/footwear/female/side_boots_sailor/walk/left/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_side_v1/footwear/female/side_boots_sailor/walk/left/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 44,
+        "y": 96,
+        "largura": 39,
+        "altura": 21
+      },
+      "coberturaCorpo": 0.702,
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 352,
+        "pixelsTransparentes": 16032,
+        "pixelsSemiTransparentesHaze": 0,
+        "pixelsVerdeResidual": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "a3dcd18e26d4b442c44b6c2e76de40ba33bc645f936e184898ae713ab614d28c"
+    },
+    {
+      "id": "clothing_side_v1_female_side_boots_sailor_walk_left_02",
+      "pecaId": "side_boots_sailor",
+      "nome": "Botas Navais Pretas",
+      "estilo": "marinheiro",
+      "categoria": "footwear",
+      "categoriaPasta": "footwear",
+      "genero": "feminino",
+      "generoPasta": "female",
+      "corReferencia": "#1e293b",
+      "perspectiva": "lateral_3_4",
+      "orientacaoNativa": "esquerda",
+      "espelhamentoDireita": "flipX",
+      "rigCompativel": "humanoide_side_hd_128",
+      "racasCompativeis": [
+        "humano",
+        "homem_peixe",
+        "habitante_do_ceu",
+        "mink",
+        "ciborgue"
+      ],
+      "animacao": "walk",
+      "quadroIndice": 2,
+      "caminho": "assets/sprites/characters/clothing_side_v1/footwear/female/side_boots_sailor/walk/left/frame_02.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_side_v1/footwear/female/side_boots_sailor/walk/left/frame_02.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 46,
+        "y": 96,
+        "largura": 39,
+        "altura": 21
+      },
+      "coberturaCorpo": 0.791,
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 345,
+        "pixelsTransparentes": 16039,
+        "pixelsSemiTransparentesHaze": 0,
+        "pixelsVerdeResidual": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "5d17674f62a2d86ae8554c2a0c9175c078b449addc0afd5ee77d118d08b90f1f"
+    },
+    {
+      "id": "clothing_side_v1_female_side_boots_sailor_fallen_left_01",
+      "pecaId": "side_boots_sailor",
+      "nome": "Botas Navais Pretas",
+      "estilo": "marinheiro",
+      "categoria": "footwear",
+      "categoriaPasta": "footwear",
+      "genero": "feminino",
+      "generoPasta": "female",
+      "corReferencia": "#1e293b",
+      "perspectiva": "lateral_3_4",
+      "orientacaoNativa": "esquerda",
+      "espelhamentoDireita": "flipX",
+      "rigCompativel": "humanoide_side_hd_128",
+      "racasCompativeis": [
+        "humano",
+        "homem_peixe",
+        "habitante_do_ceu",
+        "mink",
+        "ciborgue"
+      ],
+      "animacao": "fallen",
+      "quadroIndice": 1,
+      "caminho": "assets/sprites/characters/clothing_side_v1/footwear/female/side_boots_sailor/fallen/left/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_side_v1/footwear/female/side_boots_sailor/fallen/left/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 94,
+        "y": 105,
+        "largura": 23,
+        "altura": 12
+      },
+      "coberturaCorpo": 1.0,
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 184,
+        "pixelsTransparentes": 16200,
+        "pixelsSemiTransparentesHaze": 0,
+        "pixelsVerdeResidual": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "e329bf5b7006f8bce67bf2dae76fc1c051f9054f80f03147499057c5ef206144"
+    }
+  ]
+}

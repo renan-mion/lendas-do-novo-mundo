@@ -1,0 +1,350 @@
+{
+  "id": "foosha_village",
+  "nome": "Vila Foosha (Ilha Dawn)",
+  "mar": "east_blue",
+  "bioma": "tropical",
+  "categoriaTamanho": "ilhota",
+  "faccaoDominante": "marinheiro",
+  "nivelChefe": 6,
+  "multiplicadorDificuldade": 1.0,
+  "mapaId": "foosha_village",
+  "areaConfrontoFinal": {
+    "regiaoId": "reg_foosha_guarnicao",
+    "poiId": "poi_base_marinha",
+    "coordenadas": {
+      "x": 60,
+      "y": 54
+    }
+  },
+  "pontosInteresse": [
+    "poi_taverna_partys",
+    "poi_dojo_foosha",
+    "poi_base_marinha",
+    "poi_porto_foosha",
+    "poi_loja_geral",
+    "poi_caverna_foosha"
+  ],
+  "locaisImportantes": [
+    {
+      "id": "local_partys_bar",
+      "nome": "Partys Bar",
+      "regiaoId": "reg_foosha_vila"
+    },
+    {
+      "id": "local_porto_dawn",
+      "nome": "Cais de Embarque",
+      "regiaoId": "reg_foosha_porto"
+    },
+    {
+      "id": "local_guarnicao",
+      "nome": "Posto Avançado da Marinha",
+      "regiaoId": "reg_foosha_guarnicao"
+    }
+  ],
+  "regioes": [
+    {
+      "id": "reg_foosha_vila",
+      "nome": "Praça dos Moinhos de Foosha",
+      "tipo": "vila",
+      "areaTiles": {
+        "xMin": 53,
+        "yMin": 57,
+        "xMax": 65,
+        "yMax": 64
+      },
+      "faccaoControladora": "neutra",
+      "miniChefeId": null,
+      "gruposInimigos": [],
+      "npcs": [
+        "npc_makino",
+        "npc_woop_slap",
+        "npc_mestre_dojo"
+      ],
+      "missoes": [
+        "mq_01_primeira_jornada",
+        "sq_01_rumores_taverna"
+      ],
+      "pontosInteresse": [
+        "poi_taverna_partys",
+        "poi_dojo_foosha",
+        "poi_loja_geral"
+      ],
+      "estruturasControladas": [
+        "bld_taverna",
+        "bld_dojo",
+        "bld_loja_casa"
+      ]
+    },
+    {
+      "id": "reg_foosha_porto",
+      "nome": "Cais dos Ventos (Sul de Dawn)",
+      "tipo": "porto",
+      "areaTiles": {
+        "xMin": 57,
+        "yMin": 65,
+        "xMax": 63,
+        "yMax": 70
+      },
+      "faccaoControladora": "marinheiro",
+      "miniChefeId": "mb_foosha_tenente_bren",
+      "gruposInimigos": [
+        "patrulha_docas"
+      ],
+      "npcs": [],
+      "missoes": [],
+      "pontosInteresse": [
+        "poi_porto_foosha"
+      ],
+      "estruturasControladas": [
+        "bld_porto"
+      ]
+    },
+    {
+      "id": "reg_foosha_caverna",
+      "nome": "Penhascos da Maré Oculta",
+      "tipo": "caverna",
+      "areaTiles": {
+        "xMin": 64,
+        "yMin": 54,
+        "xMax": 69,
+        "yMax": 58
+      },
+      "faccaoControladora": "pirata",
+      "miniChefeId": "mb_foosha_bandido_higuma",
+      "gruposInimigos": [
+        "bandidos_montanha"
+      ],
+      "npcs": [],
+      "missoes": [],
+      "pontosInteresse": [
+        "poi_caverna_foosha"
+      ],
+      "estruturasControladas": []
+    },
+    {
+      "id": "reg_foosha_guarnicao",
+      "nome": "Forte Costeiro da Marinha",
+      "tipo": "base_militar",
+      "areaTiles": {
+        "xMin": 57,
+        "yMin": 52,
+        "xMax": 63,
+        "yMax": 56
+      },
+      "faccaoControladora": "marinheiro",
+      "miniChefeId": null,
+      "gruposInimigos": [
+        "guarnicao_norte"
+      ],
+      "npcs": [],
+      "missoes": [
+        "sq_02_patrulha_costeira"
+      ],
+      "pontosInteresse": [
+        "poi_base_marinha"
+      ],
+      "estruturasControladas": [
+        "bld_marinha"
+      ]
+    },
+    {
+      "id": "reg_foosha_bosque_norte",
+      "nome": "Mata Fechada do Monte Colubo",
+      "tipo": "floresta",
+      "areaTiles": {
+        "xMin": 30,
+        "yMin": 15,
+        "xMax": 90,
+        "yMax": 45
+      },
+      "faccaoControladora": "pirata",
+      "miniChefeId": null,
+      "gruposInimigos": [
+        "bandidos_montanha"
+      ],
+      "npcs": [
+        "npc_foosha_cacador_bren"
+      ],
+      "missoes": [],
+      "pontosInteresse": [
+        "poi_mirante_colina_norte"
+      ],
+      "estruturasControladas": [
+        "bld_cabana_bosque"
+      ]
+    },
+    {
+      "id": "reg_foosha_praia_leste",
+      "nome": "Enseada das Areias Douradas",
+      "tipo": "praia",
+      "areaTiles": {
+        "xMin": 75,
+        "yMin": 45,
+        "xMax": 108,
+        "yMax": 85
+      },
+      "faccaoControladora": "neutra",
+      "miniChefeId": null,
+      "gruposInimigos": [],
+      "npcs": [],
+      "missoes": [
+        "sq_coleta_pesca_praia"
+      ],
+      "pontosInteresse": [
+        "poi_naufragio_praia_leste"
+      ],
+      "estruturasControladas": []
+    }
+  ],
+  "miniChefes": [
+    {
+      "id": "mb_foosha_tenente_bren",
+      "nome": "Tenente Bren (Fiscal do Cais)",
+      "titulo": "Comandante das Docas",
+      "regiaoId": "reg_foosha_porto",
+      "faccao": "marinheiro",
+      "nivel": 4,
+      "relacaoChefe": "oficial_subordinado",
+      "atributos": {
+        "forca": 13,
+        "destreza": 12,
+        "constituicao": 13,
+        "inteligencia": 10,
+        "sabedoria": 11,
+        "carisma": 11
+      },
+      "hpMax": 28,
+      "defesa": 12,
+      "movimento": 5,
+      "danoBase": 7,
+      "habilidades": [
+        "tiro_incapacitante"
+      ],
+      "aparencia": {
+        "corPele": "#f1c27d",
+        "corCabelo": "#334155",
+        "corRoupa": "#f8fafc",
+        "corCalca": "#1e3a8a",
+        "acessorio": "bone_marinha"
+      },
+      "suporteAoChefe": {
+        "tipo": "reforco",
+        "descricao": "Envia fuzileiros de reforço do porto para o confronto final.",
+        "reforcoUnidade": {
+          "id": "reforco_docas_bren",
+          "nome": "Fuzileiro das Docas",
+          "hpMax": 18,
+          "defesa": 10,
+          "danoBase": 5
+        }
+      },
+      "recompensas": {
+        "xp": 75,
+        "berries": 1200,
+        "fama": 12,
+        "itemId": "pistola_pederneira"
+      }
+    },
+    {
+      "id": "mb_foosha_bandido_higuma",
+      "nome": "Higuma (Líder dos Bandidos)",
+      "titulo": "Bandido da Costa",
+      "regiaoId": "reg_foosha_caverna",
+      "faccao": "pirata",
+      "nivel": 5,
+      "relacaoChefe": "mercenario_contratado",
+      "atributos": {
+        "forca": 14,
+        "destreza": 12,
+        "constituicao": 14,
+        "inteligencia": 9,
+        "sabedoria": 10,
+        "carisma": 12
+      },
+      "hpMax": 32,
+      "defesa": 11,
+      "movimento": 5,
+      "danoBase": 8,
+      "habilidades": [
+        "forca_bruta"
+      ],
+      "aparencia": {
+        "corPele": "#e0ac69",
+        "corCabelo": "#0f172a",
+        "corRoupa": "#7f1d1d",
+        "corCalca": "#1e293b",
+        "acessorio": "bandana"
+      },
+      "suporteAoChefe": {
+        "tipo": "aumento_atributos",
+        "descricao": "Fornece suprimentos bélicos aumentando +8 HP Máximo e +3 Dano Base do chefe principal.",
+        "bonusAtributos": {
+          "hpMax": 8,
+          "danoBase": 3,
+          "defesa": 1
+        }
+      },
+      "recompensas": {
+        "xp": 90,
+        "berries": 1800,
+        "fama": 15,
+        "itemId": "espada_cutelo"
+      }
+    }
+  ],
+  "chefePrincipal": {
+    "id": "boss_foosha_capitao_garrick",
+    "nome": "Capitão Garrick (Guarnição Dawn)",
+    "titulo": "Governador Militar de Foosha",
+    "faccao": "marinheiro",
+    "nivel": 6,
+    "areaDominio": "reg_foosha_guarnicao",
+    "atributos": {
+      "forca": 15,
+      "destreza": 13,
+      "constituicao": 15,
+      "inteligencia": 11,
+      "sabedoria": 12,
+      "carisma": 13
+    },
+    "hpMax": 46,
+    "defesa": 13,
+    "movimento": 5,
+    "danoBase": 9,
+    "usuarioAkuma": false,
+    "habilidades": [
+      "corte_demoniaco",
+      "retomar_folego"
+    ],
+    "aparencia": {
+      "corPele": "#e0ac69",
+      "corCabelo": "#1e293b",
+      "corRoupa": "#f8fafc",
+      "corCalca": "#1d4ed8",
+      "acessorio": "bone_marinha"
+    },
+    "recompensas": {
+      "xp": 220,
+      "berries": 4500,
+      "fama": 35,
+      "itemId": "sobretudo_capitao"
+    }
+  },
+  "recompensasConquista": {
+    "xp": 250,
+    "berries": 5000,
+    "fama": 40,
+    "desbloqueiaMissoes": [
+      "mq_02_rumo_grand_line"
+    ]
+  },
+  "reacoesNpcs": {
+    "npc_makino": {
+      "apoiador": "Vila Foosha finalmente respira livre! O Partys Bar sempre terá uma mesa reservada para sua tripulação.",
+      "cauteloso": "Esperamos que a paz continue na vila sob sua bandeira."
+    },
+    "npc_woop_slap": {
+      "cauteloso": "Hmph! Você expulsou a guarnição antiga, mas lembre-se: liberdade traz responsabilidade sobre os moradores!"
+    }
+  }
+}

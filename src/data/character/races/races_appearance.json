@@ -1,0 +1,968 @@
+{
+  "racas": {
+    "humano": {
+      "id": "humano",
+      "nome": "Humano",
+      "descricao": "Proporções humanas equilibradas com ampla variedade de estilos de cabelo e vestuário.",
+      "formatoCorpo": "padrao",
+      "caracteristicasCorporais": [
+        "Proporção equilibrada",
+        "Postura versátil"
+      ],
+      "caracteristicasFaciais": [
+        "Traços humanos clássicos"
+      ],
+      "elementosRaciais": [],
+      "coresPelePermitidas": [
+        "pele_clara_porcelana",
+        "pele_clara_pessego",
+        "pele_bronzeada",
+        "pele_oliva",
+        "pele_retinta"
+      ],
+      "corPelePadrao": "pele_clara_pessego",
+      "cabelosPermitidos": [
+        "cabelo_curto",
+        "cabelo_espetado",
+        "cabelo_longo",
+        "cabelo_rabo",
+        "careca"
+      ],
+      "rostosPermitidos": [
+        "rosto_determinado",
+        "rosto_sereno",
+        "rosto_cicatriz"
+      ],
+      "categoriasRoupasCompatíveis": [
+        "top",
+        "bottom",
+        "footwear",
+        "accessory"
+      ],
+      "variacoesVisuais": [
+        "padrao"
+      ],
+      "rigId": "humanoide_padrao",
+      "rigsAlternativos": [
+        "humanoide_robusto",
+        "humanoide_alongado"
+      ],
+      "anatomia": {
+        "tipo": "humanoide",
+        "possuiCauda": false,
+        "possuiNadadeiras": false,
+        "possuiAsas": false,
+        "possuiPelagem": false,
+        "possuiComponentesMecanicos": false,
+        "maosLivresBase": 2,
+        "socketsExtras": [],
+        "formatosCorpoPermitidos": [
+          "padrao",
+          "robusto",
+          "esguio",
+          "agil",
+          "alongado"
+        ]
+      },
+      "proporcoes": {
+        "larguraCorpo": 1.0,
+        "alturaCorpo": 1.0,
+        "escalaCabeca": 1.0,
+        "comprimentoMembros": 1.0
+      },
+      "partesCorporaisAdicionais": [],
+      "restricoesAnatomicas": {
+        "exigeAberturaCostas": false,
+        "incompativelComCategorias": [],
+        "tagsBloqueadas": []
+      },
+      "formatosCabecaPermitidos": [
+        "cabeca_padrao",
+        "cabeca_angular",
+        "cabeca_arredondada"
+      ],
+      "olhosPermitidos": [
+        "olhos_determinados",
+        "olhos_serenos",
+        "olhos_estreitos",
+        "olhos_grandes"
+      ],
+      "expressoesPermitidas": [
+        "expr_neutra",
+        "expr_sorriso",
+        "expr_seria",
+        "expr_confiante"
+      ],
+      "barbasPermitidas": [
+        "barba_nenhuma",
+        "barba_curta",
+        "bigode_pirata",
+        "cavanhaque"
+      ],
+      "marcasFaciaisPermitidas": [
+        "marca_nenhuma",
+        "marca_cicatriz_olho",
+        "marca_cicatriz_bochecha",
+        "marca_sardas"
+      ],
+      "categoriasModularesCompativeis": [
+        "footwear",
+        "bottom",
+        "top",
+        "outerwear",
+        "cape",
+        "gloves",
+        "belt",
+        "specialOutfit",
+        "headgear",
+        "eyewear",
+        "mask",
+        "headAccessory",
+        "backGear",
+        "backpack",
+        "accessory"
+      ]
+    },
+    "homem_peixe": {
+      "id": "homem_peixe",
+      "nome": "Homem-Peixe",
+      "descricao": "Constituição robusta com guelras no pescoço, barbatanas nos braços e crista dorsal.",
+      "formatoCorpo": "robusto",
+      "caracteristicasCorporais": [
+        "Musculatura ampliada",
+        "Barbatanas nos antebraços",
+        "Guelras laterais"
+      ],
+      "caracteristicasFaciais": [
+        "Olhos de predador marinho",
+        "Presas aparentes"
+      ],
+      "elementosRaciais": [
+        {
+          "id": "barbatana_dorsal",
+          "nome": "Barbatana Dorsal & Guelras",
+          "camada": "racialFeatures",
+          "corHex": "#0ea5e9"
+        }
+      ],
+      "coresPelePermitidas": [
+        "pele_azul_marinho",
+        "pele_azul_turquesa",
+        "pele_roxo_profundo",
+        "pele_vermelho_coral",
+        "pele_verde_alga",
+        "pele_cinza_tubarao"
+      ],
+      "corPelePadrao": "pele_azul_marinho",
+      "cabelosPermitidos": [
+        "cabelo_espetado",
+        "cabelo_longo",
+        "careca"
+      ],
+      "rostosPermitidos": [
+        "rosto_determinado",
+        "rosto_feroz"
+      ],
+      "categoriasRoupasCompatíveis": [
+        "top",
+        "bottom",
+        "footwear",
+        "accessory"
+      ],
+      "variacoesVisuais": [
+        "tubarao",
+        "arraia",
+        "polvo"
+      ],
+      "rigId": "humanoide_robusto",
+      "rigsAlternativos": [
+        "aquatico_anfibio"
+      ],
+      "anatomia": {
+        "tipo": "anfibio_robusto",
+        "possuiCauda": false,
+        "possuiNadadeiras": true,
+        "possuiAsas": false,
+        "possuiPelagem": false,
+        "possuiComponentesMecanicos": false,
+        "maosLivresBase": 2,
+        "socketsExtras": [
+          "barbatana_dorsal",
+          "barbatanas_antebraco",
+          "guelras"
+        ],
+        "formatosCorpoPermitidos": [
+          "robusto",
+          "padrao",
+          "alongado"
+        ]
+      },
+      "proporcoes": {
+        "larguraCorpo": 1.2,
+        "alturaCorpo": 1.08,
+        "escalaCabeca": 1.02,
+        "comprimentoMembros": 1.06
+      },
+      "partesCorporaisAdicionais": [
+        {
+          "id": "barbatana_dorsal",
+          "nome": "Barbatana Dorsal",
+          "camada": "backGear",
+          "opcional": false,
+          "sobrescreveSlots": []
+        },
+        {
+          "id": "guelras_laterais",
+          "nome": "Guelras Laterais",
+          "camada": "racialFeatures",
+          "opcional": false,
+          "sobrescreveSlots": []
+        },
+        {
+          "id": "barbatanas_antebraco",
+          "nome": "Barbatanas nos Antebraços",
+          "camada": "racialFeatures",
+          "opcional": true,
+          "sobrescreveSlots": []
+        }
+      ],
+      "restricoesAnatomicas": {
+        "exigeAberturaCostas": true,
+        "incompativelComCategorias": [],
+        "tagsBloqueadas": [
+          "costas_fechadas_rigidas"
+        ]
+      },
+      "formatosCabecaPermitidos": [
+        "cabeca_robusta",
+        "cabeca_angular"
+      ],
+      "olhosPermitidos": [
+        "olhos_ferozes",
+        "olhos_determinados"
+      ],
+      "expressoesPermitidas": [
+        "expr_seria",
+        "expr_feroz",
+        "expr_confiante"
+      ],
+      "barbasPermitidas": [
+        "barba_nenhuma",
+        "barba_curta",
+        "barba_barbatanas"
+      ],
+      "marcasFaciaisPermitidas": [
+        "marca_nenhuma",
+        "marca_cicatriz_olho",
+        "marca_escamas_face"
+      ],
+      "categoriasModularesCompativeis": [
+        "footwear",
+        "bottom",
+        "top",
+        "outerwear",
+        "cape",
+        "gloves",
+        "belt",
+        "specialOutfit",
+        "headgear",
+        "eyewear",
+        "mask",
+        "headAccessory",
+        "backGear",
+        "backpack",
+        "accessory"
+      ]
+    },
+    "sereiano": {
+      "id": "sereiano",
+      "nome": "Sereiano (Tritão ou Sereia)",
+      "descricao": "Habitantes aquáticos ágeis com orelhas em leque e escamas iridescentes.",
+      "formatoCorpo": "esguio",
+      "caracteristicasCorporais": [
+        "Silhueta hidrodinâmica",
+        "Escamas nos ombros"
+      ],
+      "caracteristicasFaciais": [
+        "Orelhas em formato de barbatana",
+        "Traços suaves"
+      ],
+      "elementosRaciais": [
+        {
+          "id": "orelhas_barbatana",
+          "nome": "Orelhas de Barbatana",
+          "camada": "racialFeatures",
+          "corHex": "#38bdf8"
+        }
+      ],
+      "coresPelePermitidas": [
+        "pele_clara_porcelana",
+        "pele_clara_pessego",
+        "pele_bronzeada",
+        "pele_azul_turquesa",
+        "pele_vermelho_coral"
+      ],
+      "corPelePadrao": "pele_azul_turquesa",
+      "cabelosPermitidos": [
+        "cabelo_longo",
+        "cabelo_rabo",
+        "cabelo_curto"
+      ],
+      "rostosPermitidos": [
+        "rosto_sereno",
+        "rosto_determinado"
+      ],
+      "categoriasRoupasCompatíveis": [
+        "top",
+        "bottom",
+        "footwear",
+        "accessory"
+      ],
+      "variacoesVisuais": [
+        "tritao",
+        "sereia"
+      ],
+      "rigId": "aquatico_sereiano",
+      "rigsAlternativos": [
+        "humanoide_padrao"
+      ],
+      "anatomia": {
+        "tipo": "sereiano_cauda_opcional",
+        "possuiCauda": true,
+        "caudaAtivaPorPadrao": false,
+        "possuiNadadeiras": true,
+        "possuiAsas": false,
+        "possuiPelagem": false,
+        "possuiComponentesMecanicos": false,
+        "maosLivresBase": 2,
+        "socketsExtras": [
+          "orelhas_barbatana",
+          "cauda_aquatica"
+        ],
+        "formatosCorpoPermitidos": [
+          "esguio",
+          "padrao",
+          "agil"
+        ]
+      },
+      "proporcoes": {
+        "larguraCorpo": 0.9,
+        "alturaCorpo": 1.02,
+        "escalaCabeca": 0.98,
+        "comprimentoMembros": 1.04
+      },
+      "partesCorporaisAdicionais": [
+        {
+          "id": "orelhas_barbatana",
+          "nome": "Orelhas em Leque",
+          "camada": "racialFeatures",
+          "opcional": false,
+          "sobrescreveSlots": []
+        },
+        {
+          "id": "cauda_sereiana",
+          "nome": "Cauda Sereiana (Modo Aquático)",
+          "camada": "bottom",
+          "opcional": true,
+          "sobrescreveSlots": [
+            "bottom",
+            "footwear"
+          ]
+        }
+      ],
+      "restricoesAnatomicas": {
+        "exigeAberturaCostas": false,
+        "incompativelComCategorias": [],
+        "tagsBloqueadas": [
+          "bloqueia_cauda_ativa"
+        ]
+      },
+      "formatosCabecaPermitidos": [
+        "cabeca_esguia",
+        "cabeca_padrao"
+      ],
+      "olhosPermitidos": [
+        "olhos_serenos",
+        "olhos_determinados",
+        "olhos_grandes"
+      ],
+      "expressoesPermitidas": [
+        "expr_neutra",
+        "expr_sorriso",
+        "expr_seria"
+      ],
+      "barbasPermitidas": [
+        "barba_nenhuma",
+        "cavanhaque"
+      ],
+      "marcasFaciaisPermitidas": [
+        "marca_nenhuma",
+        "marca_escamas_face"
+      ],
+      "categoriasModularesCompativeis": [
+        "footwear",
+        "bottom",
+        "top",
+        "outerwear",
+        "cape",
+        "gloves",
+        "belt",
+        "specialOutfit",
+        "headgear",
+        "eyewear",
+        "mask",
+        "headAccessory",
+        "backGear",
+        "backpack",
+        "accessory"
+      ]
+    },
+    "habitante_do_ceu": {
+      "id": "habitante_do_ceu",
+      "nome": "Habitante do Céu (Skypiean / Shandian)",
+      "descricao": "Nativos das ilhas celestiais com pequenas asas brancas nas costas e antenas de cabelo.",
+      "formatoCorpo": "padrao",
+      "caracteristicasCorporais": [
+        "Pequenas asas emplumadas nas costas"
+      ],
+      "caracteristicasFaciais": [
+        "Antenas capilares características"
+      ],
+      "elementosRaciais": [
+        {
+          "id": "asas_celestiais",
+          "nome": "Asas das Nuvens",
+          "camada": "racialFeatures",
+          "corHex": "#f8fafc"
+        }
+      ],
+      "coresPelePermitidas": [
+        "pele_clara_porcelana",
+        "pele_clara_pessego",
+        "pele_bronzeada",
+        "pele_perola_celeste"
+      ],
+      "corPelePadrao": "pele_clara_porcelana",
+      "cabelosPermitidos": [
+        "cabelo_antenas_ceu",
+        "cabelo_curto",
+        "cabelo_rabo"
+      ],
+      "rostosPermitidos": [
+        "rosto_sereno",
+        "rosto_determinado",
+        "rosto_tatuagem_shandia"
+      ],
+      "categoriasRoupasCompatíveis": [
+        "top",
+        "bottom",
+        "footwear",
+        "accessory"
+      ],
+      "variacoesVisuais": [
+        "skypiean",
+        "shandian"
+      ],
+      "rigId": "humanoide_alado",
+      "rigsAlternativos": [
+        "humanoide_padrao"
+      ],
+      "anatomia": {
+        "tipo": "alado",
+        "possuiCauda": false,
+        "possuiNadadeiras": false,
+        "possuiAsas": true,
+        "possuiPelagem": false,
+        "possuiComponentesMecanicos": false,
+        "maosLivresBase": 2,
+        "socketsExtras": [
+          "asas_costas",
+          "antenas_cabelo"
+        ],
+        "formatosCorpoPermitidos": [
+          "padrao",
+          "esguio",
+          "agil"
+        ]
+      },
+      "proporcoes": {
+        "larguraCorpo": 1.0,
+        "alturaCorpo": 1.0,
+        "escalaCabeca": 1.0,
+        "comprimentoMembros": 1.0
+      },
+      "partesCorporaisAdicionais": [
+        {
+          "id": "asas_celestiais",
+          "nome": "Asas das Nuvens",
+          "camada": "backGear",
+          "opcional": false,
+          "sobrescreveSlots": []
+        }
+      ],
+      "restricoesAnatomicas": {
+        "exigeAberturaCostas": true,
+        "incompativelComCategorias": [],
+        "tagsBloqueadas": [
+          "costas_fechadas_rigidas"
+        ]
+      },
+      "formatosCabecaPermitidos": [
+        "cabeca_padrao",
+        "cabeca_arredondada"
+      ],
+      "olhosPermitidos": [
+        "olhos_serenos",
+        "olhos_determinados",
+        "olhos_grandes"
+      ],
+      "expressoesPermitidas": [
+        "expr_neutra",
+        "expr_sorriso",
+        "expr_seria",
+        "expr_confiante"
+      ],
+      "barbasPermitidas": [
+        "barba_nenhuma",
+        "barba_curta",
+        "cavanhaque"
+      ],
+      "marcasFaciaisPermitidas": [
+        "marca_nenhuma",
+        "marca_tribal_shandia",
+        "marca_cicatriz_olho"
+      ],
+      "categoriasModularesCompativeis": [
+        "footwear",
+        "bottom",
+        "top",
+        "outerwear",
+        "cape",
+        "gloves",
+        "belt",
+        "specialOutfit",
+        "headgear",
+        "eyewear",
+        "mask",
+        "headAccessory",
+        "backGear",
+        "backpack",
+        "accessory"
+      ]
+    },
+    "mink": {
+      "id": "mink",
+      "nome": "Mink",
+      "descricao": "Guerreiros da Tribo Mink cobertos por pelagem natural, orelhas animais e cauda espessa.",
+      "formatoCorpo": "agil",
+      "caracteristicasCorporais": [
+        "Pelagem corporal",
+        "Orelhas animais no topo",
+        "Cauda felpuda"
+      ],
+      "caracteristicasFaciais": [
+        "Focinho animal",
+        "Bigodes sensitivos"
+      ],
+      "elementosRaciais": [
+        {
+          "id": "orelhas_cauda_mink",
+          "nome": "Orelhas & Cauda Mink",
+          "camada": "racialFeatures",
+          "corHex": "#f97316"
+        }
+      ],
+      "coresPelePermitidas": [
+        "pelagem_laranja_tigre",
+        "pelagem_marrom_urso",
+        "pelagem_branca_coelho",
+        "pelagem_preta_pantera",
+        "pelagem_dourada_leao"
+      ],
+      "corPelePadrao": "pelagem_laranja_tigre",
+      "cabelosPermitidos": [
+        "juba_mink",
+        "cabelo_espetado",
+        "cabelo_curto"
+      ],
+      "rostosPermitidos": [
+        "rosto_focinho_mink",
+        "rosto_feroz"
+      ],
+      "categoriasRoupasCompatíveis": [
+        "top",
+        "bottom",
+        "footwear",
+        "accessory"
+      ],
+      "variacoesVisuais": [
+        "felino",
+        "canino",
+        "ursideo"
+      ],
+      "rigId": "humanoide_mink",
+      "rigsAlternativos": [
+        "humanoide_padrao"
+      ],
+      "anatomia": {
+        "tipo": "zoomorfico_mink",
+        "possuiCauda": true,
+        "caudaAtivaPorPadrao": true,
+        "possuiNadadeiras": false,
+        "possuiAsas": false,
+        "possuiPelagem": true,
+        "possuiComponentesMecanicos": false,
+        "maosLivresBase": 2,
+        "socketsExtras": [
+          "orelhas_animais",
+          "cauda_felpuda",
+          "focinho"
+        ],
+        "formatosCorpoPermitidos": [
+          "agil",
+          "padrao",
+          "robusto",
+          "esguio"
+        ]
+      },
+      "proporcoes": {
+        "larguraCorpo": 0.96,
+        "alturaCorpo": 0.98,
+        "escalaCabeca": 1.02,
+        "comprimentoMembros": 1.0
+      },
+      "partesCorporaisAdicionais": [
+        {
+          "id": "orelhas_mink",
+          "nome": "Orelhas Animais Mink",
+          "camada": "racialFeatures",
+          "opcional": false,
+          "sobrescreveSlots": []
+        },
+        {
+          "id": "cauda_mink",
+          "nome": "Cauda Felpuda",
+          "camada": "backGear",
+          "opcional": false,
+          "sobrescreveSlots": []
+        }
+      ],
+      "restricoesAnatomicas": {
+        "exigeAberturaCostas": false,
+        "incompativelComCategorias": [],
+        "tagsBloqueadas": [
+          "capacete_fechado_orelhas"
+        ]
+      },
+      "formatosCabecaPermitidos": [
+        "cabeca_mink"
+      ],
+      "olhosPermitidos": [
+        "olhos_ferozes",
+        "olhos_determinados",
+        "olhos_grandes"
+      ],
+      "expressoesPermitidas": [
+        "expr_confiante",
+        "expr_feroz",
+        "expr_sorriso",
+        "expr_seria"
+      ],
+      "barbasPermitidas": [
+        "barba_nenhuma",
+        "bigodes_sensitivos",
+        "juba_facial"
+      ],
+      "marcasFaciaisPermitidas": [
+        "marca_nenhuma",
+        "marca_listras_pelagem",
+        "marca_cicatriz_olho"
+      ],
+      "categoriasModularesCompativeis": [
+        "footwear",
+        "bottom",
+        "top",
+        "outerwear",
+        "cape",
+        "gloves",
+        "belt",
+        "specialOutfit",
+        "headgear",
+        "eyewear",
+        "mask",
+        "headAccessory",
+        "backGear",
+        "backpack",
+        "accessory"
+      ]
+    },
+    "ciborgue": {
+      "id": "ciborgue",
+      "nome": "Ciborgue",
+      "descricao": "Combatentes modificados com placas metálicas aparentes, ombros reforçados e visor cibernético.",
+      "formatoCorpo": "robusto",
+      "caracteristicasCorporais": [
+        "Antebraços blindados",
+        "Placas metálicas no tronco"
+      ],
+      "caracteristicasFaciais": [
+        "Visor óptico ciano",
+        "Linhas de junção metálica"
+      ],
+      "elementosRaciais": [
+        {
+          "id": "implantes_ciborgue",
+          "nome": "Blindagem & Visor Cibernético",
+          "camada": "racialFeatures",
+          "corHex": "#06b6d4"
+        }
+      ],
+      "coresPelePermitidas": [
+        "pele_clara_pessego",
+        "pele_bronzeada",
+        "pele_oliva",
+        "pele_retinta",
+        "chassi_aco_cromado",
+        "chassi_titanio_escuro"
+      ],
+      "corPelePadrao": "pele_bronzeada",
+      "cabelosPermitidos": [
+        "cabelo_topete_aco",
+        "cabelo_espetado",
+        "cabelo_curto",
+        "careca"
+      ],
+      "rostosPermitidos": [
+        "rosto_visor_ciborgue",
+        "rosto_determinado"
+      ],
+      "categoriasRoupasCompatíveis": [
+        "top",
+        "bottom",
+        "footwear",
+        "accessory"
+      ],
+      "variacoesVisuais": [
+        "modelo_bf",
+        "blindado"
+      ],
+      "rigId": "humanoide_ciborgue",
+      "rigsAlternativos": [
+        "humanoide_robusto"
+      ],
+      "anatomia": {
+        "tipo": "cibernetico",
+        "possuiCauda": false,
+        "possuiNadadeiras": false,
+        "possuiAsas": false,
+        "possuiPelagem": false,
+        "possuiComponentesMecanicos": true,
+        "maosLivresBase": 2,
+        "socketsExtras": [
+          "implantes_ombro",
+          "antebracos_blindados",
+          "visor_optico"
+        ],
+        "formatosCorpoPermitidos": [
+          "robusto",
+          "padrao",
+          "alongado"
+        ]
+      },
+      "proporcoes": {
+        "larguraCorpo": 1.24,
+        "alturaCorpo": 1.06,
+        "escalaCabeca": 1.0,
+        "comprimentoMembros": 1.05
+      },
+      "partesCorporaisAdicionais": [
+        {
+          "id": "implantes_ciborgue",
+          "nome": "Placas & Ombros Blindados",
+          "camada": "racialFeatures",
+          "opcional": false,
+          "sobrescreveSlots": []
+        }
+      ],
+      "restricoesAnatomicas": {
+        "exigeAberturaCostas": false,
+        "incompativelComCategorias": [],
+        "tagsBloqueadas": [
+          "manga_justa_organica"
+        ]
+      },
+      "formatosCabecaPermitidos": [
+        "cabeca_robusta",
+        "cabeca_angular"
+      ],
+      "olhosPermitidos": [
+        "olhos_visor",
+        "olhos_determinados"
+      ],
+      "expressoesPermitidas": [
+        "expr_confiante",
+        "expr_seria",
+        "expr_neutra"
+      ],
+      "barbasPermitidas": [
+        "barba_nenhuma",
+        "cavanhaque",
+        "queixo_metalico"
+      ],
+      "marcasFaciaisPermitidas": [
+        "marca_nenhuma",
+        "marca_visor_ciborgue",
+        "marca_juntas_metalicas"
+      ],
+      "categoriasModularesCompativeis": [
+        "footwear",
+        "bottom",
+        "top",
+        "outerwear",
+        "cape",
+        "gloves",
+        "belt",
+        "specialOutfit",
+        "headgear",
+        "eyewear",
+        "mask",
+        "headAccessory",
+        "backGear",
+        "backpack",
+        "accessory"
+      ]
+    },
+    "tribo_yokai": {
+      "id": "tribo_yokai",
+      "nome": "Tribo Yokai (Pernas-Longas / Braços-Longas)",
+      "descricao": "Tribos humanas de proporções alongadas com articulações extras nos membros.",
+      "formatoCorpo": "alongado",
+      "caracteristicasCorporais": [
+        "Membros alongados com duas articulações"
+      ],
+      "caracteristicasFaciais": [
+        "Traços marcantes e expressivos"
+      ],
+      "elementosRaciais": [
+        {
+          "id": "articulacoes_alongadas",
+          "nome": "Membros Alongados",
+          "camada": "racialFeatures",
+          "corHex": "#f59e0b"
+        }
+      ],
+      "coresPelePermitidas": [
+        "pele_clara_porcelana",
+        "pele_clara_pessego",
+        "pele_bronzeada",
+        "pele_oliva",
+        "pele_retinta"
+      ],
+      "corPelePadrao": "pele_oliva",
+      "cabelosPermitidos": [
+        "cabelo_rabo",
+        "cabelo_longo",
+        "cabelo_curto",
+        "cabelo_espetado"
+      ],
+      "rostosPermitidos": [
+        "rosto_determinado",
+        "rosto_sereno"
+      ],
+      "categoriasRoupasCompatíveis": [
+        "top",
+        "bottom",
+        "footwear",
+        "accessory"
+      ],
+      "variacoesVisuais": [
+        "pernas_longas",
+        "bracos_longos"
+      ],
+      "rigId": "humanoide_alongado",
+      "rigsAlternativos": [
+        "humanoide_padrao"
+      ],
+      "anatomia": {
+        "tipo": "membros_alongados",
+        "possuiCauda": false,
+        "possuiNadadeiras": false,
+        "possuiAsas": false,
+        "possuiPelagem": false,
+        "possuiComponentesMecanicos": false,
+        "maosLivresBase": 2,
+        "socketsExtras": [
+          "articulacoes_extras"
+        ],
+        "formatosCorpoPermitidos": [
+          "alongado",
+          "esguio",
+          "padrao"
+        ]
+      },
+      "proporcoes": {
+        "larguraCorpo": 0.94,
+        "alturaCorpo": 1.15,
+        "escalaCabeca": 0.96,
+        "comprimentoMembros": 1.24
+      },
+      "partesCorporaisAdicionais": [
+        {
+          "id": "articulacoes_alongadas",
+          "nome": "Articulações Duplas",
+          "camada": "racialFeatures",
+          "opcional": false,
+          "sobrescreveSlots": []
+        }
+      ],
+      "restricoesAnatomicas": {
+        "exigeAberturaCostas": false,
+        "incompativelComCategorias": [],
+        "tagsBloqueadas": []
+      },
+      "formatosCabecaPermitidos": [
+        "cabeca_padrao",
+        "cabeca_esguia"
+      ],
+      "olhosPermitidos": [
+        "olhos_determinados",
+        "olhos_serenos",
+        "olhos_estreitos"
+      ],
+      "expressoesPermitidas": [
+        "expr_neutra",
+        "expr_seria",
+        "expr_confiante",
+        "expr_sorriso"
+      ],
+      "barbasPermitidas": [
+        "barba_nenhuma",
+        "barba_curta",
+        "cavanhaque",
+        "bigode_pirata"
+      ],
+      "marcasFaciaisPermitidas": [
+        "marca_nenhuma",
+        "marca_cicatriz_olho",
+        "marca_tatuagem_tribo"
+      ],
+      "categoriasModularesCompativeis": [
+        "footwear",
+        "bottom",
+        "top",
+        "outerwear",
+        "cape",
+        "gloves",
+        "belt",
+        "specialOutfit",
+        "headgear",
+        "eyewear",
+        "mask",
+        "headAccessory",
+        "backGear",
+        "backpack",
+        "accessory"
+      ]
+    }
+  }
+}

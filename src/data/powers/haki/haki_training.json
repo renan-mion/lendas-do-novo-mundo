@@ -1,0 +1,146 @@
+{
+  "treinadores": [
+    {
+      "id": "trainer_koushi_foosha",
+      "npcId": "npc_mestre_dojo",
+      "nome": "Mestre Koushi",
+      "titulo": "Instrutor do Dojo de Foosha",
+      "ilhaId": "foosha_village",
+      "localId": "poi_dojo_foosha",
+      "tiposEnsinados": [
+        "haki_observacao",
+        "haki_armamento"
+      ],
+      "nivelDominioMaximoEnsinado": 3,
+      "disponivelPorPadrao": true,
+      "requisitosDisponibilidade": {
+        "nivelMinimo": 2,
+        "missoesConcluidas": []
+      },
+      "dialogoTreinamento": "Para sobreviver na Grand Line, sua vontade precisa ser mais afiada que o aço e seus sentidos mais rápidos que o vento."
+    },
+    {
+      "id": "trainer_veterano_shells",
+      "npcId": "npc_instrutor_shells",
+      "nome": "Instrutor Veterano Garrick",
+      "titulo": "Mestre de Combate Naval",
+      "ilhaId": "shells_town",
+      "localId": "poi_dojo_padrao",
+      "tiposEnsinados": [
+        "haki_armamento",
+        "haki_observacao"
+      ],
+      "nivelDominioMaximoEnsinado": 5,
+      "disponivelPorPadrao": true,
+      "requisitosDisponibilidade": {
+        "nivelMinimo": 4,
+        "missoesConcluidas": []
+      },
+      "dialogoTreinamento": "Aqui endurecemos o espírito sob pressão real. Traga disciplina e Berries para custear os equipamentos de treino."
+    },
+    {
+      "id": "trainer_eremita_grand_line",
+      "npcId": "npc_eremita_haki",
+      "nome": "Eremita das Marés Silenciosas",
+      "titulo": "Sábio do Espírito Supremo",
+      "ilhaId": "qualquer",
+      "localId": "qualquer",
+      "tiposEnsinados": [
+        "haki_observacao",
+        "haki_armamento",
+        "haki_rei"
+      ],
+      "nivelDominioMaximoEnsinado": 5,
+      "disponivelPorPadrao": true,
+      "requisitosDisponibilidade": {
+        "nivelMinimo": 5,
+        "missoesConcluidas": []
+      },
+      "dialogoTreinamento": "Apenas aqueles que já despertaram a centelha do Rei podem aprender a domar sua tempestade interior."
+    }
+  ],
+  "sessoes": [
+    {
+      "id": "treino_obs_despertar",
+      "titulo": "Despertar: Venda nos Olhos (Kenbunshoku)",
+      "hakiId": "haki_observacao",
+      "tipoSessao": "desbloqueio",
+      "treinadorId": "trainer_koushi_foosha",
+      "localId": "poi_dojo_foosha",
+      "nivelMinimo": 2,
+      "custoBerries": 800,
+      "custoEnergia": 20,
+      "missoesExigidas": [],
+      "eventosExigidos": [],
+      "xpDominioConcedido": 0,
+      "xpPersonagemConcedido": 35,
+      "descricao": "Desvie de ataques vendado até sentir a presença e intenção do oponente."
+    },
+    {
+      "id": "treino_obs_aperfeicoamento",
+      "titulo": "Meditação Sensorial Avançada (Kenbunshoku)",
+      "hakiId": "haki_observacao",
+      "tipoSessao": "evolucao",
+      "treinadorId": "trainer_koushi_foosha",
+      "localId": "poi_dojo_foosha",
+      "nivelMinimo": 2,
+      "custoBerries": 600,
+      "custoEnergia": 15,
+      "missoesExigidas": [],
+      "eventosExigidos": [],
+      "xpDominioConcedido": 65,
+      "xpPersonagemConcedido": 25,
+      "descricao": "Aprimora o alcance de percepção e a precisão da leitura de movimentos."
+    },
+    {
+      "id": "treino_arm_despertar",
+      "titulo": "Despertar: Armadura Espiritual (Busoshoku)",
+      "hakiId": "haki_armamento",
+      "tipoSessao": "desbloqueio",
+      "treinadorId": "trainer_koushi_foosha",
+      "localId": "poi_dojo_foosha",
+      "nivelMinimo": 2,
+      "custoBerries": 1000,
+      "custoEnergia": 25,
+      "missoesExigidas": [],
+      "eventosExigidos": [],
+      "xpDominioConcedido": 0,
+      "xpPersonagemConcedido": 40,
+      "descricao": "Concentre sua aura nos punhos até formar uma barreira invisível capaz de tocar usuários de Logia."
+    },
+    {
+      "id": "treino_arm_aperfeicoamento",
+      "titulo": "Forja de Endurecimento Koka (Busoshoku)",
+      "hakiId": "haki_armamento",
+      "tipoSessao": "evolucao",
+      "treinadorId": "trainer_koushi_foosha",
+      "localId": "poi_dojo_foosha",
+      "nivelMinimo": 2,
+      "custoBerries": 750,
+      "custoEnergia": 20,
+      "missoesExigidas": [],
+      "eventosExigidos": [],
+      "xpDominioConcedido": 65,
+      "xpPersonagemConcedido": 30,
+      "descricao": "Aumenta a densidade da armadura espiritual para elevar ataque e resistência."
+    },
+    {
+      "id": "treino_rei_controle",
+      "titulo": "Controle da Vontade Soberana (Haoshoku)",
+      "hakiId": "haki_rei",
+      "tipoSessao": "evolucao",
+      "treinadorId": "trainer_eremita_grand_line",
+      "localId": "qualquer",
+      "nivelMinimo": 5,
+      "custoBerries": 1500,
+      "custoEnergia": 30,
+      "missoesExigidas": [],
+      "eventosExigidos": [
+        "haki_rei_despertado"
+      ],
+      "xpDominioConcedido": 75,
+      "xpPersonagemConcedido": 50,
+      "descricao": "Canaliza o Haki do Rei já despertado para direcionar sua pressão sem gastar energia desnecessária."
+    }
+  ]
+}

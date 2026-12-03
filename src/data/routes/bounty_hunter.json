@@ -1,0 +1,23 @@
+{
+  "id": "bounty_hunter",
+  "nome": "Caçador de Recompensas",
+  "descricao": "Rota futura. Estrutura reservada, sem conteúdo jogável nesta versão.",
+  "status": "futura",
+  "faccaoLegada": "cacador_de_recompensas",
+  "aparencia": {
+    "acessorioPadrao": null,
+    "emblema": "cacador_de_recompensas"
+  },
+  "regras": {
+    "equipamentos": {
+      "categoriasBloqueadas": [],
+      "itensBloqueados": []
+    },
+    "atividades": {
+      "bloqueadas": []
+    }
+  },
+  "missoesEspecificas": [],
+  "recompensasEspecificas": [],
+  "interacoesNpcExclusivas": []
+}

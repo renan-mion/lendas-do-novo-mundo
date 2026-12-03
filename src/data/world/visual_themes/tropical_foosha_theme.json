@@ -1,0 +1,569 @@
+{
+  "id": "tropical_foosha",
+  "nome": "Tema Visual Tropical HD — Vila Foosha (Piloto Etapa 23)",
+  "bioma": "tropical",
+  "ilhaPiloto": "foosha_village",
+  "bibliotecaBase": "lendas-assets-v1",
+  "versao": 1,
+  "escalaGridBase32": 0.286,
+  "compensarPaddingTerreno": true,
+  "terrenos": {
+    "grama": [
+      {
+        "assetId": "grass_plain_01",
+        "peso": 52
+      },
+      {
+        "assetId": "grass_plain_02",
+        "peso": 48
+      }
+    ],
+    "grama_variacao": [
+      {
+        "assetId": "grass_plain_02",
+        "peso": 55
+      },
+      {
+        "assetId": "grass_plain_01",
+        "peso": 30
+      },
+      {
+        "assetId": "grass_flowers_white_01",
+        "peso": 10
+      },
+      {
+        "assetId": "grass_flowers_red_01",
+        "peso": 5
+      }
+    ],
+    "flores": [
+      {
+        "assetId": "grass_flowers_white_01",
+        "peso": 55
+      },
+      {
+        "assetId": "grass_flowers_red_01",
+        "peso": 45
+      }
+    ],
+    "terra": [
+      {
+        "assetId": "dirt_plain_01",
+        "peso": 100
+      }
+    ],
+    "estrada": [
+      {
+        "assetId": "stone_cobble_01",
+        "peso": 65
+      },
+      {
+        "assetId": "dirt_plain_01",
+        "peso": 35
+      }
+    ],
+    "areia": [
+      {
+        "assetId": "sand_pebbles_01",
+        "peso": 55
+      },
+      {
+        "assetId": "sand_cracked_01",
+        "peso": 45
+      }
+    ],
+    "praia": [
+      {
+        "assetId": "sand_pebbles_01",
+        "peso": 70
+      },
+      {
+        "assetId": "sand_cracked_01",
+        "peso": 30
+      }
+    ],
+    "agua_rasa": [
+      {
+        "assetId": "water_plain_01",
+        "peso": 40
+      },
+      {
+        "assetId": "water_plain_02",
+        "peso": 35
+      },
+      {
+        "assetId": "water_wave_foam_01",
+        "peso": 25
+      }
+    ],
+    "agua_profunda": [
+      {
+        "assetId": "water_plain_03",
+        "peso": 50
+      },
+      {
+        "assetId": "water_plain_04",
+        "peso": 30
+      },
+      {
+        "assetId": "water_plain_01",
+        "peso": 20
+      }
+    ]
+  },
+  "transicoes": {
+    "grama_para_terra": [
+      {
+        "assetId": "transition_dirt_grass_01",
+        "peso": 40
+      },
+      {
+        "assetId": "transition_grass_dirt_edge_01",
+        "peso": 30
+      },
+      {
+        "assetId": "transition_grass_dirt_edge_02",
+        "peso": 30
+      }
+    ],
+    "grama_para_areia": [
+      {
+        "assetId": "transition_grass_sand_edge_01",
+        "peso": 35
+      },
+      {
+        "assetId": "transition_grass_sand_corner_01",
+        "peso": 25
+      },
+      {
+        "assetId": "transition_grass_sand_patch_01",
+        "peso": 20
+      },
+      {
+        "assetId": "transition_grass_sand_path_01",
+        "peso": 20
+      }
+    ],
+    "areia_para_agua": [
+      {
+        "assetId": "transition_sand_water_shore_01",
+        "peso": 40
+      },
+      {
+        "assetId": "water_wave_edge_01",
+        "peso": 30
+      },
+      {
+        "assetId": "water_shore_strip_01",
+        "peso": 10
+      },
+      {
+        "assetId": "water_shore_strip_02",
+        "peso": 10
+      },
+      {
+        "assetId": "water_shore_strip_03",
+        "peso": 10
+      }
+    ]
+  },
+  "vegetacao": {
+    "arvores_floresta": [
+      {
+        "assetId": "tree_broadleaf_01",
+        "peso": 28,
+        "variacaoEscala": [
+          0.92,
+          1.08
+        ],
+        "permiteEspelhar": true
+      },
+      {
+        "assetId": "tree_broadleaf_02",
+        "peso": 26,
+        "variacaoEscala": [
+          0.94,
+          1.1
+        ],
+        "permiteEspelhar": true
+      },
+      {
+        "assetId": "tree_broadleaf_03",
+        "peso": 24,
+        "variacaoEscala": [
+          0.92,
+          1.06
+        ],
+        "permiteEspelhar": true
+      },
+      {
+        "assetId": "tree_round_medium_01",
+        "peso": 12,
+        "variacaoEscala": [
+          0.95,
+          1.08
+        ],
+        "permiteEspelhar": true
+      },
+      {
+        "assetId": "tree_round_small_01",
+        "peso": 8,
+        "variacaoEscala": [
+          0.95,
+          1.05
+        ],
+        "permiteEspelhar": true
+      },
+      {
+        "assetId": "tree_dead_01",
+        "peso": 2,
+        "variacaoEscala": [
+          0.95,
+          1.05
+        ],
+        "permiteEspelhar": true
+      }
+    ],
+    "palmeiras_costa": [
+      {
+        "assetId": "palm_tree_01",
+        "peso": 100,
+        "variacaoEscala": [
+          0.92,
+          1.1
+        ],
+        "permiteEspelhar": true
+      }
+    ],
+    "arbustos": [
+      {
+        "assetId": "bush_round_01",
+        "peso": 10,
+        "permiteEspelhar": true
+      },
+      {
+        "assetId": "bush_round_02",
+        "peso": 10,
+        "permiteEspelhar": true
+      },
+      {
+        "assetId": "bush_round_03",
+        "peso": 8,
+        "permiteEspelhar": true
+      },
+      {
+        "assetId": "bush_round_04",
+        "peso": 8,
+        "permiteEspelhar": true
+      },
+      {
+        "assetId": "bush_leafy_01",
+        "peso": 8,
+        "permiteEspelhar": true
+      },
+      {
+        "assetId": "bush_leafy_02",
+        "peso": 8,
+        "permiteEspelhar": true
+      },
+      {
+        "assetId": "bush_leafy_03",
+        "peso": 7,
+        "permiteEspelhar": true
+      },
+      {
+        "assetId": "bush_leafy_04",
+        "peso": 7,
+        "permiteEspelhar": true
+      },
+      {
+        "assetId": "bush_leafy_05",
+        "peso": 7,
+        "permiteEspelhar": true
+      },
+      {
+        "assetId": "bush_leafy_large_01",
+        "peso": 6,
+        "permiteEspelhar": true
+      },
+      {
+        "assetId": "bush_dark_round_01",
+        "peso": 6,
+        "permiteEspelhar": true
+      },
+      {
+        "assetId": "bush_large_01",
+        "peso": 5,
+        "permiteEspelhar": true
+      },
+      {
+        "assetId": "bush_wide_01",
+        "peso": 4,
+        "permiteEspelhar": true
+      },
+      {
+        "assetId": "bush_small_01",
+        "peso": 3,
+        "permiteEspelhar": true
+      },
+      {
+        "assetId": "bush_small_02",
+        "peso": 3,
+        "permiteEspelhar": true
+      }
+    ],
+    "plantas_rasteiras": [
+      {
+        "assetId": "grass_tuft_01",
+        "peso": 12,
+        "permiteEspelhar": true
+      },
+      {
+        "assetId": "grass_tuft_02",
+        "peso": 10,
+        "permiteEspelhar": true
+      },
+      {
+        "assetId": "grass_tuft_03",
+        "peso": 10,
+        "permiteEspelhar": true
+      },
+      {
+        "assetId": "grass_tuft_04",
+        "peso": 10,
+        "permiteEspelhar": true
+      },
+      {
+        "assetId": "grass_tuft_pair_01",
+        "peso": 8,
+        "permiteEspelhar": true
+      },
+      {
+        "assetId": "grass_tuft_small_01",
+        "peso": 8,
+        "permiteEspelhar": true
+      },
+      {
+        "assetId": "grass_tall_01",
+        "peso": 7,
+        "permiteEspelhar": true
+      },
+      {
+        "assetId": "grass_tall_02",
+        "peso": 7,
+        "permiteEspelhar": true
+      },
+      {
+        "assetId": "plant_leafy_01",
+        "peso": 7,
+        "permiteEspelhar": true
+      },
+      {
+        "assetId": "plant_leafy_02",
+        "peso": 6,
+        "permiteEspelhar": true
+      },
+      {
+        "assetId": "plant_leafy_03",
+        "peso": 6,
+        "permiteEspelhar": true
+      },
+      {
+        "assetId": "plant_tall_grass_01",
+        "peso": 5,
+        "permiteEspelhar": true
+      },
+      {
+        "assetId": "sapling_01",
+        "peso": 4,
+        "permiteEspelhar": true
+      }
+    ],
+    "flores_soltas": [
+      {
+        "assetId": "flower_cream_yellow_01",
+        "peso": 14,
+        "permiteEspelhar": true
+      },
+      {
+        "assetId": "flower_orange_bush_01",
+        "peso": 12,
+        "permiteEspelhar": true
+      },
+      {
+        "assetId": "flower_orange_pair_01",
+        "peso": 12,
+        "permiteEspelhar": true
+      },
+      {
+        "assetId": "flower_pink_01",
+        "peso": 11,
+        "permiteEspelhar": true
+      },
+      {
+        "assetId": "flower_pink_cluster_01",
+        "peso": 11,
+        "permiteEspelhar": true
+      },
+      {
+        "assetId": "flower_pink_small_01",
+        "peso": 10,
+        "permiteEspelhar": true
+      },
+      {
+        "assetId": "flower_red_01",
+        "peso": 10,
+        "permiteEspelhar": true
+      },
+      {
+        "assetId": "flower_red_02",
+        "peso": 10,
+        "permiteEspelhar": true
+      },
+      {
+        "assetId": "flower_white_orange_01",
+        "peso": 10,
+        "permiteEspelhar": true
+      }
+    ]
+  },
+  "rochas": [
+    {
+      "assetId": "rock_large_01",
+      "peso": 18,
+      "solido": true,
+      "permiteEspelhar": true
+    },
+    {
+      "assetId": "rock_large_02",
+      "peso": 18,
+      "solido": true,
+      "permiteEspelhar": true
+    },
+    {
+      "assetId": "rock_medium_mossy_01",
+      "peso": 16,
+      "solido": true,
+      "permiteEspelhar": true
+    },
+    {
+      "assetId": "rock_with_bush_01",
+      "peso": 10,
+      "solido": true,
+      "permiteEspelhar": true
+    },
+    {
+      "assetId": "rock_small_01",
+      "peso": 10,
+      "solido": true,
+      "permiteEspelhar": true
+    },
+    {
+      "assetId": "rock_small_02",
+      "peso": 10,
+      "solido": true,
+      "permiteEspelhar": true
+    },
+    {
+      "assetId": "rock_small_03",
+      "peso": 8,
+      "solido": true,
+      "permiteEspelhar": true
+    },
+    {
+      "assetId": "rock_small_mossy_01",
+      "peso": 6,
+      "solido": true,
+      "permiteEspelhar": true
+    },
+    {
+      "assetId": "rock_flat_01",
+      "peso": 4,
+      "solido": false,
+      "permiteEspelhar": true
+    }
+  ],
+  "construcoes": {
+    "casa_telhado_vermelho": {
+      "assetId": "house_red_roof_01",
+      "usoSugerido": "Taverna / Hospedaria / Casa de Vila"
+    },
+    "casa_telhado_azul": {
+      "assetId": "house_blue_roof_01",
+      "usoSugerido": "Casas residenciais / Posto costeiro"
+    },
+    "loja_toldo": {
+      "assetId": "shop_awning_01",
+      "usoSugerido": "Empório / Loja da Vila"
+    },
+    "moinho_foosha": {
+      "assetId": "windmill_01",
+      "usoSugerido": "Marco icônico da Vila Foosha (Moinho de Vento)"
+    }
+  },
+  "nautico": {
+    "doca": "dock_wood_01",
+    "barco": "boat_rowboat_01",
+    "ancora": "anchor_01",
+    "bandeira_pirata": "flag_pirate_banner_01",
+    "boia": "life_buoy_01",
+    "estatua": "statue_stone_01"
+  },
+  "objetosVila": {
+    "estruturas": [
+      "well_stone_red_roof_01",
+      "cart_market_stall_01",
+      "gate_wood_arch_01",
+      "shed_wood_small_01"
+    ],
+    "iluminacao": [
+      "lamp_post_wood_01",
+      "lamp_post_wood_02",
+      "lamp_post_iron_01"
+    ],
+    "mobiliario": [
+      "bench_wood_01",
+      "bench_wood_small_01",
+      "table_wood_01"
+    ],
+    "cercasEMuros": [
+      "fence_wood_long_01",
+      "fence_wood_long_02",
+      "fence_wood_short_01",
+      "wall_stone_long_01",
+      "wall_stone_block_01",
+      "wooden_post_01",
+      "wooden_post_02",
+      "wooden_post_03",
+      "wooden_post_04"
+    ],
+    "containers": [
+      "barrel_wood_01",
+      "barrel_wood_02",
+      "barrel_wood_03",
+      "barrel_large_01",
+      "barrel_open_01",
+      "bucket_wood_01",
+      "crate_slatted_01",
+      "crate_x_01",
+      "crate_x_02"
+    ],
+    "decoracoes": [
+      "planter_box_flowers_01",
+      "sign_wood_directional_01",
+      "wood_plank_pile_01",
+      "hay_bale_01",
+      "hay_bale_with_wall_composite_01"
+    ]
+  },
+  "lacunasIdentificadasParaProducaoFutura": [
+    "edificio_taverna_partys_bar_dedicado (fachada exclusiva do Partys Bar em estilo Foosha)",
+    "edificio_dojo_tradicional_pixelart (fachada de dojo oriental coerente com a paleta do atlas)",
+    "edificio_base_marinha_pixelart (quartel com bandeira da Marinha em pixel art HD)",
+    "ponte_madeira_horizontal_vertical (para travessias de riacho/lagoa)",
+    "escadaria_pedra_topdown (para desníveis do Monte Colubo)",
+    "entrada_caverna_rochosa (abertura orgânica de caverna costeira)",
+    "interiores_tileset_e_moveis (assoalho, paredes internas, balcão de taverna, camas, prateleiras e baús no mesmo estilo HD)",
+    "biomas_nao_tropicais (deserto/Alabasta, inverno/Drum, vulcânico/Punk Hazard, outonal/Wano, sombrio/Thriller Bark, céu/Skypiea)"
+  ]
+}

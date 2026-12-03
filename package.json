@@ -1,0 +1,69 @@
+{
+  "name": "lendas-do-novo-mundo",
+  "private": true,
+  "version": "1.0.0",
+  "description": "RPG tático 2D de mundo aberto inspirado em One Piece — Versão Web e Desktop (Windows)",
+  "main": "electron/main.js",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "desktop": "electron .",
+    "desktop:dev": "electron .",
+    "desktop:build": "vite build && electron-builder --config electron-builder.yml --win --x64",
+    "desktop:pack": "vite build && electron-builder --config electron-builder.yml --dir",
+    "mobile:sync": "vite build && npx cap sync android",
+    "mobile:android": "npx cap open android",
+    "mobile:build": "vite build && npx cap sync android && npx cap build android",
+    "mobile:gradle": "vite build && npx cap sync android && node scripts/run-gradle.js assembleDebug bundleRelease",
+    "mobile:apk": "vite build && npx cap sync android && node scripts/run-gradle.js assembleDebug",
+    "mobile:aab": "vite build && npx cap sync android && node scripts/run-gradle.js bundleRelease"
+  },
+  "dependencies": {
+    "phaser": "^3.87.0",
+    "@capacitor/core": "^6.1.2",
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/app": "^6.0.1",
+    "@capacitor/filesystem": "^6.0.1",
+    "@capacitor/preferences": "^6.0.2",
+    "@capacitor/splash-screen": "^6.0.2",
+    "@capacitor/status-bar": "^6.0.1"
+  },
+  "devDependencies": {
+    "electron": "^33.2.0",
+    "electron-builder": "^25.1.8",
+    "jsdom": "^25.0.1",
+    "vite": "^6.0.7",
+    "vitest": "^2.1.8",
+    "@capacitor/cli": "^6.1.2"
+  },
+  "build": {
+    "appId": "com.lendasdonovomundo.rpg",
+    "productName": "Lendas do Novo Mundo",
+    "directories": {
+      "output": "release",
+      "buildResources": "build"
+    },
+    "files": [
+      "dist/**/*",
+      "electron/**/*",
+      "package.json"
+    ],
+    "win": {
+      "target": [
+        "nsis",
+        "portable"
+      ],
+      "icon": "build/icon.png",
+      "artifactName": "${productName}-${version}-${arch}.${ext}"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true
+    }
+  }
+}

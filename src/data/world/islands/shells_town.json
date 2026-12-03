@@ -1,0 +1,226 @@
+{
+  "id": "shells_town",
+  "nome": "Shells Town (Base 153)",
+  "mar": "east_blue",
+  "bioma": "tropical",
+  "categoriaTamanho": "ilha_pequena",
+  "faccaoDominante": "marinheiro",
+  "nivelChefe": 15,
+  "multiplicadorDificuldade": 1.2,
+  "mapaId": "shells_town",
+  "areaConfrontoFinal": {
+    "regiaoId": "reg_shells_fortaleza",
+    "poiId": "poi_base_marinha_padrao",
+    "coordenadas": {
+      "x": 80,
+      "y": 44
+    }
+  },
+  "regioes": [
+    {
+      "id": "reg_shells_cidade",
+      "nome": "Alameda das Conchas (Shells Town)",
+      "tipo": "vila",
+      "areaTiles": {
+        "xMin": 64,
+        "yMin": 68,
+        "xMax": 96,
+        "yMax": 92
+      },
+      "faccaoControladora": "marinheiro",
+      "miniChefeId": "mb_shells_helmeppo",
+      "gruposInimigos": [
+        "guardas_cidade"
+      ],
+      "npcs": [],
+      "missoes": [],
+      "pontosInteresse": [
+        "poi_taverna_padrao"
+      ],
+      "estruturasControladas": []
+    },
+    {
+      "id": "reg_shells_porto",
+      "nome": "Docas Militares da 153ª Divisão",
+      "tipo": "porto",
+      "areaTiles": {
+        "xMin": 68,
+        "yMin": 93,
+        "xMax": 92,
+        "yMax": 122
+      },
+      "faccaoControladora": "marinheiro",
+      "miniChefeId": "mb_shells_sargento_rippa",
+      "gruposInimigos": [
+        "patrulha_naval"
+      ],
+      "npcs": [],
+      "missoes": [],
+      "pontosInteresse": [
+        "poi_porto_padrao"
+      ],
+      "estruturasControladas": []
+    },
+    {
+      "id": "reg_shells_fortaleza",
+      "nome": "Cidadela do Machado (Base 153)",
+      "tipo": "base_militar",
+      "areaTiles": {
+        "xMin": 68,
+        "yMin": 36,
+        "xMax": 92,
+        "yMax": 66
+      },
+      "faccaoControladora": "marinheiro",
+      "miniChefeId": null,
+      "gruposInimigos": [
+        "elite_153"
+      ],
+      "npcs": [],
+      "missoes": [],
+      "pontosInteresse": [
+        "poi_base_marinha_padrao"
+      ],
+      "estruturasControladas": []
+    }
+  ],
+  "miniChefes": [
+    {
+      "id": "mb_shells_helmeppo",
+      "nome": "Helmeppo (Filho do Comandante)",
+      "titulo": "Supervisor Urbano",
+      "regiaoId": "reg_shells_cidade",
+      "faccao": "marinheiro",
+      "nivel": 12,
+      "relacaoChefe": "herdeiro_protegido",
+      "atributos": {
+        "forca": 12,
+        "destreza": 14,
+        "constituicao": 12,
+        "inteligencia": 11,
+        "sabedoria": 10,
+        "carisma": 13
+      },
+      "hpMax": 36,
+      "defesa": 13,
+      "movimento": 6,
+      "danoBase": 9,
+      "habilidades": [
+        "acao_ardilosa"
+      ],
+      "aparencia": {
+        "corPele": "#f1c27d",
+        "corCabelo": "#facc15",
+        "corRoupa": "#a855f7",
+        "corCalca": "#1e293b",
+        "acessorio": ""
+      },
+      "suporteAoChefe": {
+        "tipo": "protecao_suporte",
+        "descricao": "Coordena a guarda pessoal concedendo +3 Defesa e +12 HP Máximo ao chefe.",
+        "bonusAtributos": {
+          "defesa": 3,
+          "hpMax": 12
+        }
+      },
+      "recompensas": {
+        "xp": 140,
+        "berries": 2500,
+        "fama": 20
+      }
+    },
+    {
+      "id": "mb_shells_sargento_rippa",
+      "nome": "Sargento Rippa",
+      "titulo": "Guardião do Porto 153",
+      "regiaoId": "reg_shells_porto",
+      "faccao": "marinheiro",
+      "nivel": 13,
+      "relacaoChefe": "subordinado_leal",
+      "atributos": {
+        "forca": 15,
+        "destreza": 13,
+        "constituicao": 14,
+        "inteligencia": 11,
+        "sabedoria": 12,
+        "carisma": 12
+      },
+      "hpMax": 42,
+      "defesa": 13,
+      "movimento": 5,
+      "danoBase": 10,
+      "habilidades": [
+        "corte_demoniaco"
+      ],
+      "aparencia": {
+        "corPele": "#e0ac69",
+        "corCabelo": "#0f172a",
+        "corRoupa": "#f8fafc",
+        "corCalca": "#1e3a8a",
+        "acessorio": "bone_marinha"
+      },
+      "suporteAoChefe": {
+        "tipo": "habilidade_adicional",
+        "descricao": "Habilita o ataque coordenado 'Chute Tempestade' no arsenal do chefe principal.",
+        "habilidadeExtra": {
+          "id": "chute_tempestade",
+          "nome": "Rankyaku (Suporte 153)",
+          "tipo": "ativa",
+          "custo_energia": 15,
+          "alcance": 5,
+          "dano_base": 14
+        }
+      },
+      "recompensas": {
+        "xp": 160,
+        "berries": 3000,
+        "fama": 25
+      }
+    }
+  ],
+  "chefePrincipal": {
+    "id": "boss_shells_capitao_morgan",
+    "nome": "Capitão Morgan (Mão de Machado)",
+    "titulo": "Tirano da Base 153",
+    "faccao": "marinheiro",
+    "nivel": 15,
+    "areaDominio": "reg_shells_fortaleza",
+    "atributos": {
+      "forca": 18,
+      "destreza": 13,
+      "constituicao": 17,
+      "inteligencia": 11,
+      "sabedoria": 11,
+      "carisma": 14
+    },
+    "hpMax": 68,
+    "defesa": 15,
+    "movimento": 5,
+    "danoBase": 13,
+    "usuarioAkuma": false,
+    "habilidades": [
+      "forca_bruta",
+      "golpes_metralhadora"
+    ],
+    "aparencia": {
+      "corPele": "#e0ac69",
+      "corCabelo": "#facc15",
+      "corRoupa": "#f8fafc",
+      "corCalca": "#1e3a8a",
+      "acessorio": "bone_marinha"
+    },
+    "recompensas": {
+      "xp": 420,
+      "berries": 9500,
+      "fama": 60,
+      "itemId": "colete_marinha"
+    }
+  },
+  "recompensasConquista": {
+    "xp": 450,
+    "berries": 10000,
+    "fama": 65,
+    "desbloqueiaMissoes": []
+  },
+  "reacoesNpcs": {}
+}

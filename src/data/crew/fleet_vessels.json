@@ -1,0 +1,79 @@
+{
+  "prestigioMinimoFrota": 2,
+  "modelosFrota": [
+    {
+      "id": "escuna_corsaria_aliada",
+      "nome": "Escuna Corsária Aliada",
+      "classe": "Escolta Rápida",
+      "custoRecrutamento": 4500,
+      "manutencaoSemanal": 600,
+      "poderBarragem": 18,
+      "escudoApoio": 6,
+      "bonusSuprimentosMissao": 20,
+      "bonusBerriesMissao": 1800,
+      "descricao": "Navio ágil de reconhecimento e apoio rápido em salvas de artilharia."
+    },
+    {
+      "id": "brigantina_assalto_aliada",
+      "nome": "Brigantina de Assalto",
+      "classe": "Linha de Frente",
+      "custoRecrutamento": 8500,
+      "manutencaoSemanal": 1100,
+      "poderBarragem": 30,
+      "escudoApoio": 10,
+      "bonusSuprimentosMissao": 15,
+      "bonusBerriesMissao": 3200,
+      "descricao": "Embarcação fortemente armada ideal para romper bloqueios da Marinha."
+    },
+    {
+      "id": "navio_medico_apoio",
+      "nome": "Navio-Hospital da Frota",
+      "classe": "Suporte & Reparo",
+      "custoRecrutamento": 7000,
+      "manutencaoSemanal": 900,
+      "poderBarragem": 12,
+      "escudoApoio": 18,
+      "bonusSuprimentosMissao": 35,
+      "bonusBerriesMissao": 2000,
+      "descricao": "Fornece reparos de emergência ao casco do capitão e grandes remessas de provisões."
+    },
+    {
+      "id": "galeao_divisao_grande_frota",
+      "nome": "Galeão de Divisão da Grande Frota",
+      "classe": "Navio-Capitânia Aliado",
+      "custoRecrutamento": 16000,
+      "manutencaoSemanal": 2000,
+      "poderBarragem": 48,
+      "escudoApoio": 15,
+      "bonusSuprimentosMissao": 25,
+      "bonusBerriesMissao": 5500,
+      "descricao": "Colosso de guerra digno de um comandante de divisão de Yonkou."
+    }
+  ],
+  "missoesFrota": [
+    {
+      "id": "patrulha_comercial",
+      "nome": "Patrulha de Rotas Comerciais",
+      "descricao": "Protege ou saqueia rotas mercantes para arrecadar Berries para a frota.",
+      "multiplicadorBerries": 1.0,
+      "multiplicadorSuprimentos": 0.4,
+      "prestigioGanho": 1
+    },
+    {
+      "id": "coleta_suprimentos",
+      "nome": "Comboio de Suprimentos",
+      "descricao": "Abastece o bando com água potável, madeira de reparo e alimentos frescos.",
+      "multiplicadorBerries": 0.35,
+      "multiplicadorSuprimentos": 1.2,
+      "prestigioGanho": 0
+    },
+    {
+      "id": "escolta_territorial",
+      "nome": "Demonstração de Força Territorial",
+      "descricao": "Navega sob sua bandeira pelos mares, elevando fama e prestígio pirata.",
+      "multiplicadorBerries": 0.65,
+      "multiplicadorSuprimentos": 0.5,
+      "prestigioGanho": 2
+    }
+  ]
+}

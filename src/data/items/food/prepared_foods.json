@@ -1,0 +1,107 @@
+[
+  {
+    "id": "prato_peixe_grelhado",
+    "nome": "Espetinho de Sardinha Grelhada",
+    "categoria": "alimento_preparado",
+    "valorNutricional": 28,
+    "validadeTurnos": 20,
+    "recuperacao": {
+      "hp": 14,
+      "energia": 12,
+      "suprimentosTripulacao": 15,
+      "moralTripulacao": 3
+    },
+    "efeitoTemporario": {
+      "id": "buff_agilidade_maritima",
+      "nome": "Reflexos Leves",
+      "atributo": "destreza",
+      "bonus": 1,
+      "duracaoTurnos": 3
+    },
+    "descricao": "Peixe grelhado na brasa com ervas. Recupera energia e aumenta levemente a destreza."
+  },
+  {
+    "id": "prato_ensopado_pirata",
+    "nome": "Ensopado Farto do Convés",
+    "categoria": "alimento_preparado",
+    "valorNutricional": 52,
+    "validadeTurnos": 25,
+    "recuperacao": {
+      "hp": 25,
+      "energia": 20,
+      "suprimentosTripulacao": 30,
+      "moralTripulacao": 6
+    },
+    "efeitoTemporario": {
+      "id": "buff_vigor_pirata",
+      "nome": "Estômago Cheio",
+      "atributo": "forca",
+      "bonus": 2,
+      "duracaoTurnos": 4
+    },
+    "descricao": "Caldeirão quente de carne e ervas que fortalece o corpo e alimenta todo o bando."
+  },
+  {
+    "id": "prato_sashimi_atum_gigante",
+    "nome": "Sashimi Real de Atum-Elefante",
+    "categoria": "alimento_preparado",
+    "valorNutricional": 68,
+    "validadeTurnos": 18,
+    "recuperacao": {
+      "hp": 30,
+      "energia": 35,
+      "suprimentosTripulacao": 40,
+      "moralTripulacao": 10
+    },
+    "efeitoTemporario": {
+      "id": "buff_foco_sensorial",
+      "nome": "Mente Cristalina",
+      "atributo": "sabedoria",
+      "bonus": 2,
+      "duracaoTurnos": 4
+    },
+    "descricao": "Cortes frescos selecionados que restauram grande quantidade de energia espiritual."
+  },
+  {
+    "id": "prato_banquete_rei_mares",
+    "nome": "Banquete Imperial de Rei dos Mares",
+    "categoria": "alimento_preparado",
+    "valorNutricional": 100,
+    "validadeTurnos": 30,
+    "recuperacao": {
+      "hp": 50,
+      "energia": 50,
+      "suprimentosTripulacao": 65,
+      "moralTripulacao": 15
+    },
+    "efeitoTemporario": {
+      "id": "buff_determinacao_suprema",
+      "nome": "Vontade Indomável",
+      "atributo": "constituicao",
+      "bonus": 3,
+      "duracaoTurnos": 5
+    },
+    "descricao": "O banquete definitivo dos mares. Sustenta a tripulação por longas travessias."
+  },
+  {
+    "id": "prato_salada_tropical_revigorante",
+    "nome": "Mix Tropical Refrescante",
+    "categoria": "alimento_preparado",
+    "valorNutricional": 24,
+    "validadeTurnos": 15,
+    "recuperacao": {
+      "hp": 10,
+      "energia": 22,
+      "suprimentosTripulacao": 14,
+      "moralTripulacao": 4
+    },
+    "efeitoTemporario": {
+      "id": "buff_recuperacao_fadiga",
+      "nome": "Revigorado",
+      "atributo": "carisma",
+      "bonus": 1,
+      "duracaoTurnos": 3
+    },
+    "descricao": "Combinação refrescante de frutas tropicais e ervas que elimina a fadiga."
+  }
+]

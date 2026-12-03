@@ -1,0 +1,210 @@
+{
+  "subracasPorRaca": {
+    "humano": [
+      {
+        "id": "humano_padrao",
+        "nome": "Humano Padrão",
+        "descricao": "Versatilidade clássica dos Quatro Blues.",
+        "bonusAtributos": {},
+        "talentoInicialBonus": false
+      },
+      {
+        "id": "humano_variante",
+        "nome": "Humano Variante",
+        "descricao": "Treinamento especializado desde jovem: recebe +1 Ponto de Talento Livre inicial!",
+        "bonusAtributos": {},
+        "talentoInicialBonus": true
+      },
+      {
+        "id": "humano_gigante",
+        "nome": "Humano Gigante (7–12 ft.)",
+        "descricao": "Estatura descomunal: +4 HP Máximo e +1 Força.",
+        "bonusAtributos": {
+          "forca": 1
+        },
+        "bonusHpMax": 4
+      },
+      {
+        "id": "humano_kuja",
+        "nome": "Guerreira Kuja",
+        "descricao": "Criada em Amazon Lily: +1 Destreza e +10 Energia Máxima.",
+        "bonusAtributos": {
+          "destreza": 1
+        },
+        "bonusEnergiaMax": 10
+      }
+    ],
+    "homem_peixe": [
+      {
+        "id": "hp_tubarao",
+        "nome": "Tubarão",
+        "descricao": "Predador de presas afiadas: +1 Força e +1 dano em ataques corpo a corpo.",
+        "bonusAtributos": {
+          "forca": 1
+        },
+        "bonusDanoFisico": 1
+      },
+      {
+        "id": "hp_peixe_lutador",
+        "nome": "Peixe-Lutador",
+        "descricao": "Pele espessa de combate: +1 Defesa permanente.",
+        "bonusAtributos": {},
+        "bonusDefesa": 1
+      },
+      {
+        "id": "hp_arraia",
+        "nome": "Arraia-Manta",
+        "descricao": "Deslize veloz: +1 Movimento permanente.",
+        "bonusAtributos": {},
+        "bonusMovimento": 1
+      },
+      {
+        "id": "hp_polvo",
+        "nome": "Polvo (Seis Braços)",
+        "descricao": "Múltiplos membros ágeis: +1 Destreza e +1 Carisma.",
+        "bonusAtributos": {
+          "destreza": 1,
+          "carisma": 1
+        }
+      }
+    ],
+    "sereiano": [
+      {
+        "id": "sereiano_escamas",
+        "nome": "Peixe de Escamas",
+        "descricao": "Sintonia com correntes oceânicas: +1 Carisma e +5 Energia Máx.",
+        "bonusAtributos": {
+          "carisma": 1
+        },
+        "bonusEnergiaMax": 5
+      },
+      {
+        "id": "sereiano_tubarao",
+        "nome": "Sereiano Tubarão",
+        "descricao": "Visão mística das profundezas: +1 Sabedoria e +1 Defesa.",
+        "bonusAtributos": {
+          "sabedoria": 1
+        },
+        "bonusDefesa": 1
+      },
+      {
+        "id": "sereiano_enguia",
+        "nome": "Enguia",
+        "descricao": "Corpo escorregadio: +1 Movimento.",
+        "bonusAtributos": {},
+        "bonusMovimento": 1
+      }
+    ],
+    "habitante_do_ceu": [
+      {
+        "id": "ceu_skypiean",
+        "nome": "Skypiean",
+        "descricao": "Conhecimento avançado de Dials: +10 Energia Máxima.",
+        "bonusAtributos": {},
+        "bonusEnergiaMax": 10
+      },
+      {
+        "id": "ceu_shandian",
+        "nome": "Shandian",
+        "descricao": "Herança guerreira de Shandora: +1 Força e +2 HP Máximo.",
+        "bonusAtributos": {
+          "forca": 1
+        },
+        "bonusHpMax": 2
+      },
+      {
+        "id": "ceu_birkan",
+        "nome": "Birkan (Mantra)",
+        "descricao": "Intuição aguçada de Mantra: +1 Sabedoria e +1 Defesa.",
+        "bonusAtributos": {
+          "sabedoria": 1
+        },
+        "bonusDefesa": 1
+      }
+    ],
+    "mink": [
+      {
+        "id": "mink_felino",
+        "nome": "Linhagem Felina (Garras & Sulong)",
+        "descricao": "Agilidade felina (+1 Destreza) e acesso à Forma Sulong a partir do Nível 3.",
+        "bonusAtributos": {
+          "destreza": 1
+        },
+        "possuiSulong": true
+      },
+      {
+        "id": "mink_canino",
+        "nome": "Linhagem Canina (Sentidos & Sulong)",
+        "descricao": "Faro implacável (+1 Sabedoria) e acesso à Forma Sulong a partir do Nível 3.",
+        "bonusAtributos": {
+          "sabedoria": 1
+        },
+        "possuiSulong": true
+      },
+      {
+        "id": "mink_ursideo",
+        "nome": "Linhagem Ursídea (Vigor & Sulong)",
+        "descricao": "Força brutal (+1 Força, +2 HP Máx) e acesso à Forma Sulong a partir do Nível 3.",
+        "bonusAtributos": {
+          "forca": 1
+        },
+        "bonusHpMax": 2,
+        "possuiSulong": true
+      }
+    ],
+    "ciborgue": [
+      {
+        "id": "ciborgue_flail",
+        "nome": "Upgrade: Braço Extensível",
+        "descricao": "+1 Força e +2 dano em ataques básicos.",
+        "bonusAtributos": {
+          "forca": 1
+        },
+        "bonusDanoFisico": 2
+      },
+      {
+        "id": "ciborgue_general",
+        "nome": "Upgrade: Blindagem General",
+        "descricao": "+1 Defesa extra e +4 HP Máximo.",
+        "bonusAtributos": {},
+        "bonusDefesa": 1,
+        "bonusHpMax": 4
+      },
+      {
+        "id": "ciborgue_propulsor",
+        "nome": "Upgrade: Propulsor a Cola",
+        "descricao": "+1 Movimento e +10 Energia Máxima.",
+        "bonusAtributos": {},
+        "bonusMovimento": 1,
+        "bonusEnergiaMax": 10
+      }
+    ],
+    "tribo_yokai": [
+      {
+        "id": "yokai_pernas_longas",
+        "nome": "Tribo Pernas-Longas",
+        "descricao": "Passadas imensas: +1 Movimento permanente.",
+        "bonusAtributos": {},
+        "bonusMovimento": 1
+      },
+      {
+        "id": "yokai_bracos_longos",
+        "nome": "Tribo Braços-Longos",
+        "descricao": "Alcance físico ampliado: +1 Força e +1 dano corpo a corpo.",
+        "bonusAtributos": {
+          "forca": 1
+        },
+        "bonusDanoFisico": 1
+      },
+      {
+        "id": "yokai_tres_olhos",
+        "nome": "Tribo dos Três Olhos",
+        "descricao": "Terceiro olho místico: +1 Sabedoria e +10 Energia Máxima.",
+        "bonusAtributos": {
+          "sabedoria": 1
+        },
+        "bonusEnergiaMax": 10
+      }
+    ]
+  }
+}

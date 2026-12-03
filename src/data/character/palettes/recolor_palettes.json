@@ -1,0 +1,442 @@
+{
+  "versao": 1,
+  "algoritmoPadrao": "luminance_ramp_hsl_v1",
+  "politicaPorCategoria": {
+    "hair": {
+      "recolorivel": true,
+      "modo": "livre_e_paleta",
+      "permitirCorPersonalizada": true,
+      "paletaGrupo": "cabelo",
+      "descricao": "Cabelos: recoloração livre com paletas predefinidas e cor personalizada."
+    },
+    "top": {
+      "recolorivel": true,
+      "modo": "livre_e_paleta",
+      "permitirCorPersonalizada": true,
+      "paletaGrupo": "roupa",
+      "descricao": "Camisas: recoloração com preservação de sombras e iluminação."
+    },
+    "outerwear": {
+      "recolorivel": true,
+      "modo": "por_regiao",
+      "permitirCorPersonalizada": true,
+      "paletaGrupo": "roupa",
+      "descricao": "Casacos: recoloração independente por região (tecido principal, forro/detalhes, metais)."
+    },
+    "bottom": {
+      "recolorivel": true,
+      "modo": "por_regiao",
+      "permitirCorPersonalizada": true,
+      "paletaGrupo": "roupa",
+      "descricao": "Calças e peças inferiores: recoloração principal e faixas/detalhes."
+    },
+    "headgear": {
+      "recolorivel": true,
+      "modo": "livre_e_paleta",
+      "permitirCorPersonalizada": true,
+      "paletaGrupo": "bandana",
+      "descricao": "Bandanas e chapéus: recoloração com preservação de dobras e contornos."
+    },
+    "footwear": {
+      "recolorivel": true,
+      "modo": "conforme_materiais",
+      "permitirCorPersonalizada": true,
+      "paletaGrupo": "calcado",
+      "descricao": "Calçados: recoloração por material (couro, tiras, sola)."
+    },
+    "accessories": {
+      "recolorivel": true,
+      "modo": "por_regiao",
+      "permitirCorPersonalizada": true,
+      "paletaGrupo": "acessorio",
+      "descricao": "Acessórios: recoloração por região (tecido, metais, joias)."
+    },
+    "eyes": {
+      "recolorivel": true,
+      "modo": "por_regiao",
+      "permitirCorPersonalizada": true,
+      "paletaGrupo": "olhos",
+      "descricao": "Olhos: recoloração restrita à íris mantendo esclera branca e pupila fixas."
+    },
+    "face": {
+      "recolorivel": true,
+      "modo": "paleta_controlada",
+      "permitirCorPersonalizada": false,
+      "paletaGrupo": "pele",
+      "descricao": "Pele/Rosto: somente paletas controladas compatíveis com a raça (skin_colors.json), preservando cicatriz e olhos."
+    },
+    "skin": {
+      "recolorivel": true,
+      "modo": "paleta_controlada",
+      "permitirCorPersonalizada": false,
+      "paletaGrupo": "pele",
+      "descricao": "Pele/Pelagem: paletas controladas por raça."
+    },
+    "weapons": {
+      "recolorivel": true,
+      "modo": "por_material",
+      "permitirCorPersonalizada": true,
+      "paletaGrupo": "arma",
+      "descricao": "Armas: recoloração por material (bainha/punho e guarnição metálica; lâmina neutra fixa)."
+    },
+    "faceMark": {
+      "recolorivel": false,
+      "modo": "cor_fixa",
+      "permitirCorPersonalizada": false,
+      "paletaGrupo": null,
+      "descricao": "Cicatrizes e marcas fixas: cor fixa por padrão (sem recoloração automática)."
+    },
+    "effects": {
+      "recolorivel": false,
+      "modo": "cor_fixa",
+      "permitirCorPersonalizada": false,
+      "paletaGrupo": null,
+      "descricao": "Efeitos visuais: mantêm paleta própria do efeito."
+    },
+    "reference": {
+      "recolorivel": false,
+      "modo": "cor_fixa",
+      "permitirCorPersonalizada": false,
+      "paletaGrupo": null,
+      "descricao": "Sprites de referência não são recoloridos."
+    }
+  },
+  "paletas": {
+    "cabelo": [
+      {
+        "id": "cabelo_preto",
+        "nome": "Preto",
+        "corPrincipal": "#1e293b",
+        "sombra": "#090d16",
+        "iluminacao": "#475569"
+      },
+      {
+        "id": "cabelo_castanho",
+        "nome": "Castanho",
+        "corPrincipal": "#78350f",
+        "sombra": "#451a03",
+        "iluminacao": "#b45309"
+      },
+      {
+        "id": "cabelo_loiro",
+        "nome": "Loiro",
+        "corPrincipal": "#eab308",
+        "sombra": "#a16207",
+        "iluminacao": "#fef08a"
+      },
+      {
+        "id": "cabelo_ruivo",
+        "nome": "Ruivo",
+        "corPrincipal": "#ea580c",
+        "sombra": "#9a3412",
+        "iluminacao": "#fdba74"
+      },
+      {
+        "id": "cabelo_vermelho",
+        "nome": "Vermelho",
+        "corPrincipal": "#dc2626",
+        "sombra": "#7f1d1d",
+        "iluminacao": "#f87171"
+      },
+      {
+        "id": "cabelo_azul",
+        "nome": "Azul",
+        "corPrincipal": "#2563eb",
+        "sombra": "#1e3a8a",
+        "iluminacao": "#93c5fd"
+      },
+      {
+        "id": "cabelo_branco",
+        "nome": "Branco",
+        "corPrincipal": "#e2e8f0",
+        "sombra": "#94a3b8",
+        "iluminacao": "#ffffff"
+      },
+      {
+        "id": "cabelo_verde",
+        "nome": "Verde",
+        "corPrincipal": "#22c55e",
+        "sombra": "#14532d",
+        "iluminacao": "#86efac"
+      },
+      {
+        "id": "cabelo_roxo",
+        "nome": "Roxo",
+        "corPrincipal": "#9333ea",
+        "sombra": "#581c87",
+        "iluminacao": "#d8b4fe"
+      }
+    ],
+    "bandana": [
+      {
+        "id": "bandana_preta",
+        "nome": "Preto Wano",
+        "corPrincipal": "#1e293b",
+        "sombra": "#090d16",
+        "iluminacao": "#475569"
+      },
+      {
+        "id": "bandana_vermelha",
+        "nome": "Carmesim Pirata",
+        "corPrincipal": "#b91c1c",
+        "sombra": "#7f1d1d",
+        "iluminacao": "#f87171"
+      },
+      {
+        "id": "bandana_azul",
+        "nome": "Azul Marinho",
+        "corPrincipal": "#1d4ed8",
+        "sombra": "#1e3a8a",
+        "iluminacao": "#60a5fa"
+      },
+      {
+        "id": "bandana_verde",
+        "nome": "Verde Esmeralda",
+        "corPrincipal": "#15803d",
+        "sombra": "#14532d",
+        "iluminacao": "#4ade80"
+      },
+      {
+        "id": "bandana_branca",
+        "nome": "Branco Naval",
+        "corPrincipal": "#e2e8f0",
+        "sombra": "#94a3b8",
+        "iluminacao": "#ffffff"
+      },
+      {
+        "id": "bandana_roxa",
+        "nome": "Roxo Corsário",
+        "corPrincipal": "#7e22ce",
+        "sombra": "#4c1d95",
+        "iluminacao": "#c084fc"
+      }
+    ],
+    "roupa": [
+      {
+        "id": "roupa_verde_wano",
+        "nome": "Verde Wano",
+        "corPrincipal": "#166534",
+        "sombra": "#052e16",
+        "iluminacao": "#4ade80"
+      },
+      {
+        "id": "roupa_preta_corsario",
+        "nome": "Preto Corsário",
+        "corPrincipal": "#1e293b",
+        "sombra": "#090d16",
+        "iluminacao": "#475569"
+      },
+      {
+        "id": "roupa_vermelha_pirata",
+        "nome": "Vermelho Pirata",
+        "corPrincipal": "#b91c1c",
+        "sombra": "#7f1d1d",
+        "iluminacao": "#f87171"
+      },
+      {
+        "id": "roupa_azul_marinha",
+        "nome": "Azul Marinha",
+        "corPrincipal": "#1e40af",
+        "sombra": "#172554",
+        "iluminacao": "#60a5fa"
+      },
+      {
+        "id": "roupa_branca_oficial",
+        "nome": "Branco Oficial",
+        "corPrincipal": "#e2e8f0",
+        "sombra": "#94a3b8",
+        "iluminacao": "#ffffff"
+      },
+      {
+        "id": "roupa_dourada_nobre",
+        "nome": "Dourado Capitão",
+        "corPrincipal": "#d97706",
+        "sombra": "#78350f",
+        "iluminacao": "#fde047"
+      },
+      {
+        "id": "roupa_marrom_couro",
+        "nome": "Marrom Aventureiro",
+        "corPrincipal": "#78350f",
+        "sombra": "#451a03",
+        "iluminacao": "#b45309"
+      },
+      {
+        "id": "roupa_roxa_nobre",
+        "nome": "Roxo Imperial",
+        "corPrincipal": "#6b21a8",
+        "sombra": "#3b0764",
+        "iluminacao": "#c084fc"
+      }
+    ],
+    "calcado": [
+      {
+        "id": "calcado_couro_escuro",
+        "nome": "Couro Escuro",
+        "corPrincipal": "#451a03",
+        "sombra": "#1c0a00",
+        "iluminacao": "#92400e"
+      },
+      {
+        "id": "calcado_preto",
+        "nome": "Preto Naval",
+        "corPrincipal": "#1e293b",
+        "sombra": "#090d16",
+        "iluminacao": "#475569"
+      },
+      {
+        "id": "calcado_palha",
+        "nome": "Palha Natural",
+        "corPrincipal": "#ca8a04",
+        "sombra": "#713f12",
+        "iluminacao": "#fef08a"
+      },
+      {
+        "id": "calcado_carmesim",
+        "nome": "Tira Carmesim",
+        "corPrincipal": "#991b1b",
+        "sombra": "#450a0a",
+        "iluminacao": "#ef4444"
+      }
+    ],
+    "acessorio": [
+      {
+        "id": "acess_ouro",
+        "nome": "Ouro Brilhante",
+        "corPrincipal": "#eab308",
+        "sombra": "#854d0e",
+        "iluminacao": "#fef08a"
+      },
+      {
+        "id": "acess_prata",
+        "nome": "Prata Polida",
+        "corPrincipal": "#cbd5e1",
+        "sombra": "#64748b",
+        "iluminacao": "#ffffff"
+      },
+      {
+        "id": "acess_vermelho",
+        "nome": "Faixa Vermelha",
+        "corPrincipal": "#dc2626",
+        "sombra": "#7f1d1d",
+        "iluminacao": "#f87171"
+      },
+      {
+        "id": "acess_roxo",
+        "nome": "Faixa Roxa",
+        "corPrincipal": "#7e22ce",
+        "sombra": "#4c1d95",
+        "iluminacao": "#c084fc"
+      },
+      {
+        "id": "acess_verde",
+        "nome": "Haramaki Verde",
+        "corPrincipal": "#15803d",
+        "sombra": "#052e16",
+        "iluminacao": "#4ade80"
+      },
+      {
+        "id": "acess_marrom",
+        "nome": "Couro Marrom",
+        "corPrincipal": "#78350f",
+        "sombra": "#451a03",
+        "iluminacao": "#b45309"
+      },
+      {
+        "id": "acess_preto",
+        "nome": "Preto Sólido",
+        "corPrincipal": "#1e293b",
+        "sombra": "#090d16",
+        "iluminacao": "#475569"
+      }
+    ],
+    "arma": [
+      {
+        "id": "arma_bainha_preta",
+        "nome": "Bainha Preta",
+        "corPrincipal": "#1e293b",
+        "sombra": "#090d16",
+        "iluminacao": "#475569"
+      },
+      {
+        "id": "arma_bainha_branca",
+        "nome": "Bainha Wado",
+        "corPrincipal": "#e2e8f0",
+        "sombra": "#94a3b8",
+        "iluminacao": "#ffffff"
+      },
+      {
+        "id": "arma_bainha_rubra",
+        "nome": "Bainha Kitetsu",
+        "corPrincipal": "#991b1b",
+        "sombra": "#450a0a",
+        "iluminacao": "#ef4444"
+      },
+      {
+        "id": "arma_bainha_roxa",
+        "nome": "Bainha Enma",
+        "corPrincipal": "#6b21a8",
+        "sombra": "#3b0764",
+        "iluminacao": "#c084fc"
+      },
+      {
+        "id": "arma_ouro_tsuba",
+        "nome": "Guarnição Ouro",
+        "corPrincipal": "#eab308",
+        "sombra": "#854d0e",
+        "iluminacao": "#fef08a"
+      },
+      {
+        "id": "arma_prata_tsuba",
+        "nome": "Guarnição Prata",
+        "corPrincipal": "#cbd5e1",
+        "sombra": "#64748b",
+        "iluminacao": "#ffffff"
+      },
+      {
+        "id": "arma_kairoseki",
+        "nome": "Brilho Kairoseki",
+        "corPrincipal": "#0284c7",
+        "sombra": "#0c4a6e",
+        "iluminacao": "#7dd3fc"
+      }
+    ],
+    "olhos": [
+      {
+        "id": "olhos_escuro",
+        "nome": "Escuro",
+        "corPrincipal": "#1e293b",
+        "sombra": "#090d16",
+        "iluminacao": "#475569"
+      },
+      {
+        "id": "olhos_ambar",
+        "nome": "Âmbar",
+        "corPrincipal": "#b45309",
+        "sombra": "#451a03",
+        "iluminacao": "#fbbf24"
+      },
+      {
+        "id": "olhos_azul",
+        "nome": "Azul",
+        "corPrincipal": "#0284c7",
+        "sombra": "#0c4a6e",
+        "iluminacao": "#7dd3fc"
+      },
+      {
+        "id": "olhos_esmeralda",
+        "nome": "Esmeralda",
+        "corPrincipal": "#15803d",
+        "sombra": "#052e16",
+        "iluminacao": "#4ade80"
+      },
+      {
+        "id": "olhos_rubi",
+        "nome": "Rubi",
+        "corPrincipal": "#dc2626",
+        "sombra": "#7f1d1d",
+        "iluminacao": "#f87171"
+      }
+    ]
+  }
+}

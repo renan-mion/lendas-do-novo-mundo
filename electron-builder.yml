@@ -1,0 +1,28 @@
+appId: com.lendasdonovomundo.rpg
+productName: Lendas do Novo Mundo
+copyright: Copyright © 2026 Lendas do Novo Mundo
+directories:
+  output: release
+  buildResources: public/icons
+files:
+  - dist/**/*
+  - electron/**/*
+  - package.json
+asar: true
+win:
+  target:
+    - target: nsis
+      arch:
+        - x64
+    - target: portable
+      arch:
+        - x64
+  icon: public/icons/icon-512.png
+  artifactName: ${productName}-${version}-win-${arch}.${ext}
+nsis:
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: Lendas do Novo Mundo

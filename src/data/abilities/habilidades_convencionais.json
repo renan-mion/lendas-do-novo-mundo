@@ -1,0 +1,59 @@
+{
+  "habilidades": [
+    {
+      "id": "golpe_reforcado",
+      "nome": "Golpe Reforçado",
+      "tipo": "ativa",
+      "origem": "convencional",
+      "custo_energia": 12,
+      "alcance": 1,
+      "dano": "1d8 + forca",
+      "descricao": "Um golpe corpo a corpo carregado com todo o peso do corpo. Treinado por qualquer pirata experiente.",
+      "requisitos": { "nivelMinimo": 2, "classes": [] }
+    },
+    {
+      "id": "arremesso_improvisado",
+      "nome": "Arremesso Improvisado",
+      "tipo": "ativa",
+      "origem": "convencional",
+      "custo_energia": 10,
+      "alcance": 4,
+      "dano": "1d6 + destreza",
+      "descricao": "Arremessa barris, facas ou qualquer coisa à mão contra um alvo à distância.",
+      "requisitos": { "nivelMinimo": 3, "classes": [] }
+    },
+    {
+      "id": "investida_selvagem",
+      "nome": "Investida Selvagem",
+      "tipo": "ativa",
+      "origem": "convencional",
+      "custo_energia": 18,
+      "alcance": 2,
+      "dano": "2d6 + forca",
+      "descricao": "Avança contra o inimigo com um ataque brutal que atinge quem estiver à frente.",
+      "requisitos": { "nivelMinimo": 4, "classes": ["brigao", "guerreiro"] }
+    },
+    {
+      "id": "tiro_de_cobertura",
+      "nome": "Tiro de Cobertura",
+      "tipo": "ativa",
+      "origem": "convencional",
+      "custo_energia": 14,
+      "alcance": 6,
+      "dano": "1d8 + destreza",
+      "descricao": "Disparo rápido que pressiona o inimigo e abre caminho para os aliados.",
+      "requisitos": { "nivelMinimo": 4, "classes": ["atirador", "ladino"] }
+    },
+    {
+      "id": "golpe_decisivo",
+      "nome": "Golpe Decisivo",
+      "tipo": "ativa",
+      "origem": "convencional",
+      "custo_energia": 25,
+      "alcance": 1,
+      "dano": "3d6 + forca",
+      "descricao": "O golpe final de quem já enfrentou muitas batalhas: lento, caro e devastador.",
+      "requisitos": { "nivelMinimo": 6, "classes": [] }
+    }
+  ]
+}

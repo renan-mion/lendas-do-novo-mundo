@@ -1,0 +1,593 @@
+{
+  "versao": 1,
+  "etapa": "24.10.5.1",
+  "descricao": "Corpos-base humanos masculino e feminino definitivos em perspectiva lateral 3/4 voltada para a esquerda (128x128 RGBA, Idle 1 + Walk 2 + Fallen 1, espelhamento horizontal flipX para direita).",
+  "perspectiva": "lateral_3_4",
+  "orientacaoNativa": "esquerda",
+  "espelhamentoDireita": "flipX",
+  "rigAlvo": {
+    "id": "humanoide_side_hd_128",
+    "largura": 128,
+    "altura": 128,
+    "linhaPesPx": 116,
+    "ancoraFisica": {
+      "x": 0.5,
+      "y": 0.9062
+    },
+    "escalaRender": 0.46
+  },
+  "racasCompartilhadas": [
+    "humano",
+    "homem_peixe",
+    "habitante_do_ceu",
+    "mink",
+    "ciborgue"
+  ],
+  "animacoesPadrao": {
+    "idle": {
+      "quadros": 1,
+      "inicioColuna": 0,
+      "loop": true
+    },
+    "walk": {
+      "quadros": 2,
+      "inicioColuna": 1,
+      "loop": true
+    },
+    "fallen": {
+      "quadros": 1,
+      "inicioColuna": 3,
+      "loop": false,
+      "usos": [
+        "dormindo",
+        "inconsciente",
+        "morto"
+      ]
+    }
+  },
+  "folhasCombinadas": {
+    "completa": "assets/sprites/characters/humanoid_side_v1/sheet_humanoid_side_v1_male_female_128x128.png",
+    "male": "assets/sprites/characters/humanoid_side_v1/male/sheet_male_128x128_4frames.png",
+    "female": "assets/sprites/characters/humanoid_side_v1/female/sheet_female_128x128_4frames.png"
+  },
+  "totalQuadrosIndividuais": 8,
+  "avisoProducao": "Os 8 corpos-base humanos (masculino e feminino, 128x128 RGBA, Idle 1 + Walk 2 + Fallen 1) estão ativos em produção para as 5 raças.",
+  "assets": [
+    {
+      "id": "humanoid_side_v1_male_idle_left_01",
+      "nome": "Corpo-Base Masculino (3/4 Esquerda) — Idle (posição neutra)",
+      "genero": "masculino",
+      "generoPasta": "male",
+      "racasCompartilhadas": [
+        "humano",
+        "homem_peixe",
+        "habitante_do_ceu",
+        "mink",
+        "ciborgue"
+      ],
+      "perspectiva": "lateral_3_4",
+      "orientacaoNativa": "esquerda",
+      "espelhamentoDireita": "flipX",
+      "animacao": "idle",
+      "quadroIndice": 1,
+      "caminho": "assets/sprites/characters/humanoid_side_v1/male/idle/left/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/humanoid_side_v1/male/idle/left/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 46,
+        "y": 13,
+        "largura": 36,
+        "altura": 104
+      },
+      "ancoras": {
+        "pontoAncoraFisica": "pes",
+        "pes": {
+          "x": 64,
+          "y": 116
+        },
+        "origemX": 0.5,
+        "origemY": 0.9062,
+        "topoCabeca": {
+          "x": 62,
+          "y": 13
+        },
+        "cabeca": {
+          "x": 62,
+          "y": 30
+        },
+        "pescoco": {
+          "x": 63,
+          "y": 48
+        },
+        "centroTorax": {
+          "x": 64,
+          "y": 65
+        },
+        "quadril": {
+          "x": 64,
+          "y": 79
+        }
+      },
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 2357,
+        "pixelsTransparentes": 14027,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "2cafa917d7435ea3314ebd2cff3f921b6e6d13338f96ba91a34cb4b14d64079d"
+    },
+    {
+      "id": "humanoid_side_v1_male_walk_left_01",
+      "nome": "Corpo-Base Masculino (3/4 Esquerda) — Walk 1 (passada esquerda à frente)",
+      "genero": "masculino",
+      "generoPasta": "male",
+      "racasCompartilhadas": [
+        "humano",
+        "homem_peixe",
+        "habitante_do_ceu",
+        "mink",
+        "ciborgue"
+      ],
+      "perspectiva": "lateral_3_4",
+      "orientacaoNativa": "esquerda",
+      "espelhamentoDireita": "flipX",
+      "animacao": "walk",
+      "quadroIndice": 1,
+      "caminho": "assets/sprites/characters/humanoid_side_v1/male/walk/left/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/humanoid_side_v1/male/walk/left/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 39,
+        "y": 13,
+        "largura": 49,
+        "altura": 104
+      },
+      "ancoras": {
+        "pontoAncoraFisica": "pes",
+        "pes": {
+          "x": 64,
+          "y": 116
+        },
+        "origemX": 0.5,
+        "origemY": 0.9062,
+        "topoCabeca": {
+          "x": 61,
+          "y": 13
+        },
+        "cabeca": {
+          "x": 61,
+          "y": 30
+        },
+        "pescoco": {
+          "x": 62,
+          "y": 48
+        },
+        "centroTorax": {
+          "x": 63,
+          "y": 65
+        },
+        "quadril": {
+          "x": 63,
+          "y": 79
+        }
+      },
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 2337,
+        "pixelsTransparentes": 14047,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "066a495ccf1ad9847e771d875eec22b96a8526b8f1ccd786c7e8019314c42921"
+    },
+    {
+      "id": "humanoid_side_v1_male_walk_left_02",
+      "nome": "Corpo-Base Masculino (3/4 Esquerda) — Walk 2 (passada direita à frente)",
+      "genero": "masculino",
+      "generoPasta": "male",
+      "racasCompartilhadas": [
+        "humano",
+        "homem_peixe",
+        "habitante_do_ceu",
+        "mink",
+        "ciborgue"
+      ],
+      "perspectiva": "lateral_3_4",
+      "orientacaoNativa": "esquerda",
+      "espelhamentoDireita": "flipX",
+      "animacao": "walk",
+      "quadroIndice": 2,
+      "caminho": "assets/sprites/characters/humanoid_side_v1/male/walk/left/frame_02.png",
+      "caminhoFisico": "public/assets/sprites/characters/humanoid_side_v1/male/walk/left/frame_02.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 40,
+        "y": 13,
+        "largura": 48,
+        "altura": 104
+      },
+      "ancoras": {
+        "pontoAncoraFisica": "pes",
+        "pes": {
+          "x": 64,
+          "y": 116
+        },
+        "origemX": 0.5,
+        "origemY": 0.9062,
+        "topoCabeca": {
+          "x": 62,
+          "y": 13
+        },
+        "cabeca": {
+          "x": 62,
+          "y": 30
+        },
+        "pescoco": {
+          "x": 63,
+          "y": 48
+        },
+        "centroTorax": {
+          "x": 64,
+          "y": 65
+        },
+        "quadril": {
+          "x": 64,
+          "y": 79
+        }
+      },
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 2359,
+        "pixelsTransparentes": 14025,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "c73d7d9c6ac612d6b8775f16108d9be981d67ba218d707bf35bf3b56b265a104"
+    },
+    {
+      "id": "humanoid_side_v1_male_fallen_left_01",
+      "nome": "Corpo-Base Masculino (3/4 Esquerda) — Fallen (deitado — dormindo / inconsciente / morto)",
+      "genero": "masculino",
+      "generoPasta": "male",
+      "racasCompartilhadas": [
+        "humano",
+        "homem_peixe",
+        "habitante_do_ceu",
+        "mink",
+        "ciborgue"
+      ],
+      "perspectiva": "lateral_3_4",
+      "orientacaoNativa": "esquerda",
+      "espelhamentoDireita": "flipX",
+      "animacao": "fallen",
+      "quadroIndice": 1,
+      "caminho": "assets/sprites/characters/humanoid_side_v1/male/fallen/left/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/humanoid_side_v1/male/fallen/left/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 8,
+        "y": 94,
+        "largura": 112,
+        "altura": 23
+      },
+      "ancoras": {
+        "pontoAncoraFisica": "pes",
+        "pes": {
+          "x": 64,
+          "y": 116
+        },
+        "origemX": 0.5,
+        "origemY": 0.9062,
+        "cabeca": {
+          "x": 22,
+          "y": 105
+        },
+        "centroTorax": {
+          "x": 64,
+          "y": 105
+        }
+      },
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 1638,
+        "pixelsTransparentes": 14746,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "746bda8b52fe3c7f2e8c70ac1bd86b97a18b2a710d217c117e7f18403961292a"
+    },
+    {
+      "id": "humanoid_side_v1_female_idle_left_01",
+      "nome": "Corpo-Base Feminino (3/4 Esquerda) — Idle (posição neutra)",
+      "genero": "feminino",
+      "generoPasta": "female",
+      "racasCompartilhadas": [
+        "humano",
+        "homem_peixe",
+        "habitante_do_ceu",
+        "mink",
+        "ciborgue"
+      ],
+      "perspectiva": "lateral_3_4",
+      "orientacaoNativa": "esquerda",
+      "espelhamentoDireita": "flipX",
+      "animacao": "idle",
+      "quadroIndice": 1,
+      "caminho": "assets/sprites/characters/humanoid_side_v1/female/idle/left/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/humanoid_side_v1/female/idle/left/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 47,
+        "y": 15,
+        "largura": 34,
+        "altura": 102
+      },
+      "ancoras": {
+        "pontoAncoraFisica": "pes",
+        "pes": {
+          "x": 64,
+          "y": 116
+        },
+        "origemX": 0.5,
+        "origemY": 0.9062,
+        "topoCabeca": {
+          "x": 62,
+          "y": 15
+        },
+        "cabeca": {
+          "x": 62,
+          "y": 32
+        },
+        "pescoco": {
+          "x": 63,
+          "y": 50
+        },
+        "centroTorax": {
+          "x": 64,
+          "y": 66
+        },
+        "quadril": {
+          "x": 64,
+          "y": 81
+        }
+      },
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 2090,
+        "pixelsTransparentes": 14294,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "dc1e527b78eda7c0bd0718b906660f0c1c82b7b3fab726ca2a26770fee1de5bb"
+    },
+    {
+      "id": "humanoid_side_v1_female_walk_left_01",
+      "nome": "Corpo-Base Feminino (3/4 Esquerda) — Walk 1 (passada esquerda à frente)",
+      "genero": "feminino",
+      "generoPasta": "female",
+      "racasCompartilhadas": [
+        "humano",
+        "homem_peixe",
+        "habitante_do_ceu",
+        "mink",
+        "ciborgue"
+      ],
+      "perspectiva": "lateral_3_4",
+      "orientacaoNativa": "esquerda",
+      "espelhamentoDireita": "flipX",
+      "animacao": "walk",
+      "quadroIndice": 1,
+      "caminho": "assets/sprites/characters/humanoid_side_v1/female/walk/left/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/humanoid_side_v1/female/walk/left/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 41,
+        "y": 15,
+        "largura": 45,
+        "altura": 102
+      },
+      "ancoras": {
+        "pontoAncoraFisica": "pes",
+        "pes": {
+          "x": 64,
+          "y": 116
+        },
+        "origemX": 0.5,
+        "origemY": 0.9062,
+        "topoCabeca": {
+          "x": 61,
+          "y": 15
+        },
+        "cabeca": {
+          "x": 61,
+          "y": 32
+        },
+        "pescoco": {
+          "x": 62,
+          "y": 50
+        },
+        "centroTorax": {
+          "x": 63,
+          "y": 66
+        },
+        "quadril": {
+          "x": 63,
+          "y": 81
+        }
+      },
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 1989,
+        "pixelsTransparentes": 14395,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "d3e1d3a0a56dcd3e4e39c0871f328f5c4b567987918c8b336b56fd2f0975b648"
+    },
+    {
+      "id": "humanoid_side_v1_female_walk_left_02",
+      "nome": "Corpo-Base Feminino (3/4 Esquerda) — Walk 2 (passada direita à frente)",
+      "genero": "feminino",
+      "generoPasta": "female",
+      "racasCompartilhadas": [
+        "humano",
+        "homem_peixe",
+        "habitante_do_ceu",
+        "mink",
+        "ciborgue"
+      ],
+      "perspectiva": "lateral_3_4",
+      "orientacaoNativa": "esquerda",
+      "espelhamentoDireita": "flipX",
+      "animacao": "walk",
+      "quadroIndice": 2,
+      "caminho": "assets/sprites/characters/humanoid_side_v1/female/walk/left/frame_02.png",
+      "caminhoFisico": "public/assets/sprites/characters/humanoid_side_v1/female/walk/left/frame_02.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 42,
+        "y": 15,
+        "largura": 44,
+        "altura": 102
+      },
+      "ancoras": {
+        "pontoAncoraFisica": "pes",
+        "pes": {
+          "x": 64,
+          "y": 116
+        },
+        "origemX": 0.5,
+        "origemY": 0.9062,
+        "topoCabeca": {
+          "x": 62,
+          "y": 15
+        },
+        "cabeca": {
+          "x": 62,
+          "y": 32
+        },
+        "pescoco": {
+          "x": 63,
+          "y": 50
+        },
+        "centroTorax": {
+          "x": 64,
+          "y": 66
+        },
+        "quadril": {
+          "x": 64,
+          "y": 81
+        }
+      },
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 2052,
+        "pixelsTransparentes": 14332,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "c9b209f93c1d89f6525cbebec07039e90b9df8196c185d8731e7462b1ed9dbab"
+    },
+    {
+      "id": "humanoid_side_v1_female_fallen_left_01",
+      "nome": "Corpo-Base Feminino (3/4 Esquerda) — Fallen (deitado — dormindo / inconsciente / morto)",
+      "genero": "feminino",
+      "generoPasta": "female",
+      "racasCompartilhadas": [
+        "humano",
+        "homem_peixe",
+        "habitante_do_ceu",
+        "mink",
+        "ciborgue"
+      ],
+      "perspectiva": "lateral_3_4",
+      "orientacaoNativa": "esquerda",
+      "espelhamentoDireita": "flipX",
+      "animacao": "fallen",
+      "quadroIndice": 1,
+      "caminho": "assets/sprites/characters/humanoid_side_v1/female/fallen/left/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/humanoid_side_v1/female/fallen/left/frame_01.png",
+      "dimensoes": {
+        "largura": 128,
+        "altura": 128
+      },
+      "areaOcupada": {
+        "x": 8,
+        "y": 94,
+        "largura": 111,
+        "altura": 23
+      },
+      "ancoras": {
+        "pontoAncoraFisica": "pes",
+        "pes": {
+          "x": 64,
+          "y": 116
+        },
+        "origemX": 0.5,
+        "origemY": 0.9062,
+        "cabeca": {
+          "x": 22,
+          "y": 105
+        },
+        "centroTorax": {
+          "x": 64,
+          "y": 105
+        }
+      },
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 1576,
+        "pixelsTransparentes": 14808,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "7976ce11f413b6b476100a473d72f54b9090d9fafcdb5490b74a28290d34dd10"
+    }
+  ]
+}

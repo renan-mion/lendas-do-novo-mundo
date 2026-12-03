@@ -1,0 +1,51 @@
+{
+  "nivelInicialElegibilidade": 5,
+  "chanceInicial": 0.03,
+  "incrementoPorNivel": 0.025,
+  "faixasBonusNivel": [
+    {
+      "nivelMin": 5,
+      "nivelMax": 7,
+      "bonusFaixa": 0.0
+    },
+    {
+      "nivelMin": 8,
+      "nivelMax": 11,
+      "bonusFaixa": 0.02
+    },
+    {
+      "nivelMin": 12,
+      "nivelMax": 99,
+      "bonusFaixa": 0.05
+    }
+  ],
+  "limiteMaximoChance": 0.45,
+  "condicoesAdicionais": {
+    "atributoMinimoCarismaOuVontade": 12,
+    "bonusPorCarismaAcimaDe14": 0.015,
+    "exigeDespertarUnico": true,
+    "gatilhosPermitidos": [
+      "subida_nivel",
+      "combate_critico",
+      "evento_narrativo"
+    ]
+  },
+  "regrasAntiRepeticao": {
+    "umaTentativaPorNivelEGatilho": true,
+    "persistirTentativasNoSave": true,
+    "bloquearAposDespertar": true
+  },
+  "apresentacaoDespertar": {
+    "titulo": "👑 O DESPERTAR DO HAKI DO REI!",
+    "subtitulo": "Uma tempestade espiritual irrompe de sua vontade inabalável!",
+    "mensagemNarrativa": "Relâmpagos negros e carmesins rasgam o ar ao seu redor. Sem que você sequer erguesse os punhos, sua presença esmagadora faz o ambiente tremer — você despertou o raríssimo Haki do Rei (Haoshoku)!",
+    "efeitoVisual": "onda_choque_haoshoku",
+    "efeitoSonoro": "haoshoku_awakening_roar",
+    "cores": [
+      "#000000",
+      "#dc2626",
+      "#facc15"
+    ],
+    "duracaoMs": 3200
+  }
+}

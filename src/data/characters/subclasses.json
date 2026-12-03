@@ -1,0 +1,535 @@
+{
+  "nivelMinimo": 3,
+  "subclasses": [
+    {
+      "id": "black_fist_style",
+      "classeId": "brigao",
+      "nome": "Estilo Punho Negro",
+      "nomeOriginal": "Black Fist Style",
+      "descricao": "Punhos endurecidos e postura inabalável que ampliam defesa e dano corpo a corpo.",
+      "bonusPermanentes": {
+        "hpMax": 6,
+        "defesa": 1
+      },
+      "modificadoresCombate": {
+        "bonusDanoFisico": 3
+      },
+      "habilidadeAssinatura": {
+        "id": "sub_punho_ferro_negro",
+        "nome": "Punho Meteoro Negro",
+        "tipo": "ativa",
+        "origem": "classe",
+        "custo_energia": 18,
+        "alcance": 1,
+        "padrao_area": "alvo_unico",
+        "dano_base": 24,
+        "empurrao": 2,
+        "efeito_visual": "particulas_area",
+        "paleta_cores": [
+          "#1e1b4b",
+          "#f43f5e",
+          "#facc15"
+        ],
+        "descricao": "Golpe devastador com punhos endurecidos que empurra o inimigo 2 tiles."
+      }
+    },
+    {
+      "id": "hasshoken_style",
+      "classeId": "brigao",
+      "nome": "Estilo Hasshoken",
+      "nomeOriginal": "Hasshoken Style",
+      "descricao": "Ondas de choque vibracionais que ignoram armaduras e danificam inimigos por dentro.",
+      "bonusPermanentes": {
+        "atributos": {
+          "forca": 1
+        }
+      },
+      "modificadoresCombate": {
+        "bonusDanoFisico": 4,
+        "ignoraDefesa": 2
+      },
+      "habilidadeAssinatura": {
+        "id": "sub_onda_vibracional",
+        "nome": "Onda Vibracional Hasshoken",
+        "tipo": "ativa",
+        "origem": "classe",
+        "custo_energia": 18,
+        "alcance": 3,
+        "padrao_area": "linha",
+        "dano_base": 22,
+        "empurrao": 2,
+        "efeito_visual": "projetil",
+        "paleta_cores": [
+          "#38bdf8",
+          "#a855f7",
+          "#ffffff"
+        ],
+        "descricao": "Emite uma onda vibracional em linha reta através do alvo."
+      }
+    },
+    {
+      "id": "black_leg_style",
+      "classeId": "artista_marcial",
+      "nome": "Estilo Perna Negra",
+      "nomeOriginal": "Black Leg Style",
+      "descricao": "Especialista em chutes flamejantes e mobilidade acrobática pelo campo de batalha.",
+      "bonusPermanentes": {
+        "movimento": 1,
+        "atributos": {
+          "destreza": 1
+        }
+      },
+      "modificadoresCombate": {
+        "bonusDanoFisico": 3
+      },
+      "habilidadeAssinatura": {
+        "id": "sub_diable_jambe",
+        "nome": "Chute Flamejante (Diable)",
+        "tipo": "ativa",
+        "origem": "classe",
+        "custo_energia": 18,
+        "alcance": 1,
+        "padrao_area": "alvo_unico",
+        "dano_base": 24,
+        "empurrao": 2,
+        "efeito_visual": "particulas_area",
+        "paleta_cores": [
+          "#f97316",
+          "#facc15",
+          "#ffffff"
+        ],
+        "descricao": "Chute giratório envolto em chamas que arremessa o inimigo."
+      }
+    },
+    {
+      "id": "six_powers",
+      "classeId": "artista_marcial",
+      "nome": "Rokushiki (Seis Poderes)",
+      "nomeOriginal": "Six Powers",
+      "descricao": "Domina técnicas sobre-humanas como Tekkai, Soru e Rokuogan para dominar duelos.",
+      "bonusPermanentes": {
+        "defesa": 2
+      },
+      "modificadoresCombate": {
+        "bonusDanoFisico": 2,
+        "bonusDanoPoder": 2
+      },
+      "habilidadeAssinatura": {
+        "id": "sub_rokuogan",
+        "nome": "Rokuogan (Arma dos Seis Reis)",
+        "tipo": "ativa",
+        "origem": "classe",
+        "custo_energia": 22,
+        "alcance": 2,
+        "padrao_area": "alvo_unico",
+        "dano_base": 26,
+        "empurrao": 2,
+        "efeito_visual": "particulas_area",
+        "paleta_cores": [
+          "#e2e8f0",
+          "#38bdf8",
+          "#0f172a"
+        ],
+        "descricao": "Onda de choque interna suprema do Rokushiki."
+      }
+    },
+    {
+      "id": "ryuo_samurai",
+      "classeId": "guerreiro",
+      "nome": "Samurai Ryuo",
+      "nomeOriginal": "Ryuo Samurai",
+      "descricao": "Canaliza o fluxo da lâmina em cortes precisos e devastadores.",
+      "bonusPermanentes": {
+        "energiaMax": 10
+      },
+      "modificadoresCombate": {
+        "bonusDanoFisico": 3,
+        "bonusDanoPoder": 2
+      },
+      "habilidadeAssinatura": {
+        "id": "sub_corte_fluxo_ryuo",
+        "nome": "Corte do Fluxo Ryuo",
+        "tipo": "ativa",
+        "origem": "classe",
+        "custo_energia": 18,
+        "alcance": 3,
+        "padrao_area": "linha",
+        "dano_base": 24,
+        "empurrao": 1,
+        "efeito_visual": "projetil",
+        "paleta_cores": [
+          "#ec4899",
+          "#facc15",
+          "#ffffff"
+        ],
+        "descricao": "Corte espiritual projetado em linha reta que atravessa defesas."
+      }
+    },
+    {
+      "id": "black_weapon",
+      "classeId": "guerreiro",
+      "nome": "Lâmina Negra",
+      "nomeOriginal": "Black Weapon",
+      "descricao": "Forja uma arma revestida permanentemente pela vontade do guerreiro.",
+      "bonusPermanentes": {
+        "defesa": 1,
+        "atributos": {
+          "forca": 1
+        }
+      },
+      "modificadoresCombate": {
+        "bonusDanoFisico": 4
+      },
+      "habilidadeAssinatura": {
+        "id": "sub_tatsumaki_negro",
+        "nome": "Tornado da Lâmina Negra",
+        "tipo": "ativa",
+        "origem": "classe",
+        "custo_energia": 20,
+        "alcance": 1,
+        "padrao_area": "ao_redor",
+        "dano_base": 22,
+        "empurrao": 1,
+        "efeito_visual": "particulas_area",
+        "paleta_cores": [
+          "#1e1b4b",
+          "#a855f7",
+          "#e2e8f0"
+        ],
+        "descricao": "Corte giratório que atinge todos os inimigos ao redor."
+      }
+    },
+    {
+      "id": "sniper",
+      "classeId": "atirador",
+      "nome": "Franco-Atirador",
+      "nomeOriginal": "Sniper",
+      "descricao": "Precisão absoluta a distâncias extremas, derrubando alvos antes que se aproximem.",
+      "bonusPermanentes": {
+        "atributos": {
+          "sabedoria": 1
+        }
+      },
+      "modificadoresCombate": {
+        "bonusAlcanceDistancia": 2,
+        "bonusDanoPoder": 4
+      },
+      "habilidadeAssinatura": {
+        "id": "sub_estrela_fogo",
+        "nome": "Disparo Estrela de Fogo",
+        "tipo": "ativa",
+        "origem": "classe",
+        "custo_energia": 16,
+        "alcance": 7,
+        "padrao_area": "alvo_unico",
+        "dano_base": 25,
+        "empurrao": 1,
+        "efeito_visual": "projetil",
+        "paleta_cores": [
+          "#ef4444",
+          "#facc15",
+          "#ffffff"
+        ],
+        "descricao": "Tiro incendiário de altíssimo alcance e impacto."
+      }
+    },
+    {
+      "id": "gunslinger",
+      "classeId": "atirador",
+      "nome": "Pistoleiro",
+      "nomeOriginal": "Gunslinger",
+      "descricao": "Saque rápido e rajadas incessantes de curta e média distância.",
+      "bonusPermanentes": {
+        "atributos": {
+          "destreza": 2
+        }
+      },
+      "modificadoresCombate": {
+        "bonusDanoFisico": 2,
+        "bonusDanoPoder": 2
+      },
+      "habilidadeAssinatura": {
+        "id": "sub_chuva_chumbo",
+        "nome": "Rajada Dupla de Pistolas",
+        "tipo": "ativa",
+        "origem": "classe",
+        "custo_energia": 16,
+        "alcance": 5,
+        "padrao_area": "cone",
+        "dano_base": 20,
+        "empurrao": 1,
+        "efeito_visual": "particulas_area",
+        "paleta_cores": [
+          "#f59e0b",
+          "#cbd5e1",
+          "#ffffff"
+        ],
+        "descricao": "Dispara uma saraivada de projéteis em cone."
+      }
+    },
+    {
+      "id": "assassin",
+      "classeId": "ladino",
+      "nome": "Assassino",
+      "nomeOriginal": "Assassin",
+      "descricao": "Especialista em ataques letais, toxinas e eliminação silenciosa.",
+      "bonusPermanentes": {
+        "atributos": {
+          "destreza": 1
+        }
+      },
+      "modificadoresCombate": {
+        "bonusDanoFisico": 4
+      },
+      "habilidadeAssinatura": {
+        "id": "sub_lamina_venenosa",
+        "nome": "Corte Letal Envenenado",
+        "tipo": "ativa",
+        "origem": "classe",
+        "custo_energia": 16,
+        "alcance": 1,
+        "padrao_area": "alvo_unico",
+        "dano_base": 26,
+        "empurrao": 0,
+        "efeito_visual": "particulas_area",
+        "paleta_cores": [
+          "#7e22ce",
+          "#22c55e",
+          "#0f172a"
+        ],
+        "descricao": "Golpe cirúrgico nos pontos vitais do alvo."
+      }
+    },
+    {
+      "id": "swashbuckler",
+      "classeId": "ladino",
+      "nome": "Espadachim Corsário",
+      "nomeOriginal": "Swashbuckler",
+      "descricao": "Duelista carismático que dança pelo convés desviando de golpes.",
+      "bonusPermanentes": {
+        "movimento": 1,
+        "defesa": 2
+      },
+      "modificadoresCombate": {
+        "bonusDanoFisico": 2
+      },
+      "habilidadeAssinatura": {
+        "id": "sub_estocada_corsaria",
+        "nome": "Estocada Audaciosa",
+        "tipo": "ativa",
+        "origem": "classe",
+        "custo_energia": 15,
+        "alcance": 2,
+        "padrao_area": "alvo_unico",
+        "dano_base": 22,
+        "empurrao": 1,
+        "efeito_visual": "projetil",
+        "paleta_cores": [
+          "#38bdf8",
+          "#facc15",
+          "#ffffff"
+        ],
+        "descricao": "Avança com estocada elegante que desequilibra o oponente."
+      }
+    },
+    {
+      "id": "genetics",
+      "classeId": "quimico",
+      "nome": "Geneticista (Mutação)",
+      "nomeOriginal": "Genetics",
+      "descricao": "Altera o próprio Fator de Linhagem para se tornar uma força monstruosa em combate.",
+      "bonusPermanentes": {
+        "hpMax": 10,
+        "atributos": {
+          "constituicao": 1
+        }
+      },
+      "modificadoresCombate": {
+        "bonusDanoFisico": 3
+      },
+      "habilidadeAssinatura": {
+        "id": "sub_golpe_monstruoso",
+        "nome": "Fúria da Mutação",
+        "tipo": "ativa",
+        "origem": "classe",
+        "custo_energia": 18,
+        "alcance": 1,
+        "padrao_area": "ao_redor",
+        "dano_base": 22,
+        "empurrao": 2,
+        "efeito_visual": "particulas_area",
+        "paleta_cores": [
+          "#84cc16",
+          "#22c55e",
+          "#14532d"
+        ],
+        "descricao": "Desfere uma varredura mutante que empurra todos ao redor."
+      }
+    },
+    {
+      "id": "medicine",
+      "classeId": "quimico",
+      "nome": "Medicina Avançada",
+      "nomeOriginal": "Medicine",
+      "descricao": "Pioneiro em tratamentos de campo e remédios capazes de virar batalhas perdidas.",
+      "bonusPermanentes": {
+        "energiaMax": 15,
+        "atributos": {
+          "sabedoria": 1
+        }
+      },
+      "modificadoresCombate": {
+        "bonusCuraSurto": 6
+      },
+      "habilidadeAssinatura": {
+        "id": "sub_soro_emergencia",
+        "nome": "Soro Corrosivo de Combate",
+        "tipo": "ativa",
+        "origem": "classe",
+        "custo_energia": 15,
+        "alcance": 4,
+        "padrao_area": "alvo_unico",
+        "dano_base": 18,
+        "empurrao": 0,
+        "efeito_visual": "particulas_area",
+        "paleta_cores": [
+          "#10b981",
+          "#6ee7b7",
+          "#ffffff"
+        ],
+        "descricao": "Dispara uma cápsula química corrosiva contra o inimigo."
+      }
+    },
+    {
+      "id": "meteorology",
+      "classeId": "inventor",
+      "nome": "Meteorologia (Clima-Tact)",
+      "nomeOriginal": "Meteorology",
+      "descricao": "Manipula frentes frias, quentes e descargas elétricas no campo de batalha.",
+      "bonusPermanentes": {
+        "energiaMax": 15
+      },
+      "modificadoresCombate": {
+        "bonusDanoPoder": 4
+      },
+      "habilidadeAssinatura": {
+        "id": "sub_thunderbolt_tempo",
+        "nome": "Thunderbolt Tempo",
+        "tipo": "ativa",
+        "origem": "classe",
+        "custo_energia": 20,
+        "alcance": 5,
+        "padrao_area": "ao_redor",
+        "dano_base": 24,
+        "empurrao": 1,
+        "efeito_visual": "particulas_area",
+        "paleta_cores": [
+          "#38bdf8",
+          "#facc15",
+          "#ffffff"
+        ],
+        "descricao": "Descarrega raios de uma nuvem de tempestade sobre a área alvo."
+      }
+    },
+    {
+      "id": "robotics",
+      "classeId": "inventor",
+      "nome": "Robótica & Armamentos",
+      "nomeOriginal": "Robotics",
+      "descricao": "Engenharia pesada com blindagem auxiliar e feixes de energia.",
+      "bonusPermanentes": {
+        "defesa": 2,
+        "hpMax": 6
+      },
+      "modificadoresCombate": {
+        "bonusDanoPoder": 2
+      },
+      "habilidadeAssinatura": {
+        "id": "sub_canhao_laser",
+        "nome": "Raio Radical Experimental",
+        "tipo": "ativa",
+        "origem": "classe",
+        "custo_energia": 20,
+        "alcance": 5,
+        "padrao_area": "linha",
+        "dano_base": 25,
+        "empurrao": 1,
+        "efeito_visual": "projetil",
+        "paleta_cores": [
+          "#facc15",
+          "#f97316",
+          "#ffffff"
+        ],
+        "descricao": "Dispara um feixe de energia concentrada em linha reta."
+      }
+    },
+    {
+      "id": "school_of_battlehymn",
+      "classeId": "escaldo",
+      "nome": "Escola do Hino de Batalha",
+      "nomeOriginal": "School of Battlehymn",
+      "descricao": "Versos triunfantes que elevam a determinação e a força em batalha.",
+      "bonusPermanentes": {
+        "atributos": {
+          "carisma": 2
+        }
+      },
+      "modificadoresCombate": {
+        "bonusDanoFisico": 2,
+        "bonusDanoPoder": 2
+      },
+      "habilidadeAssinatura": {
+        "id": "sub_hino_saque",
+        "nome": "Hino dos Mares (Binks)",
+        "tipo": "ativa",
+        "origem": "classe",
+        "custo_energia": 16,
+        "alcance": 4,
+        "padrao_area": "ao_redor",
+        "dano_base": 20,
+        "empurrao": 1,
+        "efeito_visual": "particulas_area",
+        "paleta_cores": [
+          "#f59e0b",
+          "#fef08a",
+          "#ffffff"
+        ],
+        "descricao": "Onda sonora vibrante que desestabiliza inimigos próximos."
+      }
+    },
+    {
+      "id": "school_of_underworld",
+      "classeId": "escaldo",
+      "nome": "Escola do Submundo",
+      "nomeOriginal": "School of the Underworld",
+      "descricao": "Melodias gélidas e assombrosas que congelam a alma dos adversários.",
+      "bonusPermanentes": {
+        "energiaMax": 15,
+        "atributos": {
+          "sabedoria": 1
+        }
+      },
+      "modificadoresCombate": {
+        "bonusDanoPoder": 3
+      },
+      "habilidadeAssinatura": {
+        "id": "sub_melodia_gelida",
+        "nome": "Lamento Congelante do Submundo",
+        "tipo": "ativa",
+        "origem": "classe",
+        "custo_energia": 18,
+        "alcance": 4,
+        "padrao_area": "cone",
+        "dano_base": 23,
+        "empurrao": 0,
+        "efeito_visual": "terreno",
+        "paleta_cores": [
+          "#38bdf8",
+          "#a855f7",
+          "#e0f2fe"
+        ],
+        "descricao": "Acorde espectral gélido que fere e resfria o terreno."
+      }
+    }
+  ]
+}

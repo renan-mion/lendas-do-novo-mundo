@@ -1,0 +1,127 @@
+{
+  "dreams": [
+    {
+      "id": "rei_dos_piratas",
+      "nome": "Encontrar o One Piece e tornar-se o Rei dos Piratas",
+      "categoria": "lendario",
+      "descricao": "Conquistar a liberdade absoluta e alcançar a última ilha da Grand Line.",
+      "efeitoPassivo": "Reduz em 1 a CD de 'Não Abandonarei Meus Sonhos' (11+) e concede +2 dano contra chefes.",
+      "modificadores": {
+        "reducaoCdNaoDesisto": 1,
+        "bonusDanoChefe": 2
+      }
+    },
+    {
+      "id": "maior_espadachim",
+      "nome": "Tornar-se o Maior Espadachim / Lutador do Mundo",
+      "categoria": "combate",
+      "descricao": "Superar todos os mestres de armas e técnicas marciais até que seu nome ecoe pelos céus.",
+      "efeitoPassivo": "+2 de dano físico em ataques básicos.",
+      "modificadores": {
+        "bonusDanoFisico": 2
+      }
+    },
+    {
+      "id": "mapear_o_mundo",
+      "nome": "Mapear o Planeta Inteiro",
+      "categoria": "exploracao",
+      "descricao": "Desenhar a carta náutica completa de todos os Blues e da Grand Line.",
+      "efeitoPassivo": "+1 de raio de percepção de ilhas no oceano e +10% XP.",
+      "modificadores": {
+        "bonusRaioPercepcaoIlhas": 1,
+        "multiplicadorXp": 1.1
+      }
+    },
+    {
+      "id": "verdadeira_historia",
+      "nome": "Descobrir a Verdadeira História do Mundo",
+      "categoria": "conhecimento",
+      "descricao": "Decifrar os mistérios dos Poneglyphs e revelar o passado oculto.",
+      "efeitoPassivo": "+15% XP obtido em combates e descobertas.",
+      "modificadores": {
+        "multiplicadorXp": 1.15
+      }
+    },
+    {
+      "id": "navio_supremo",
+      "nome": "Construir o Navio Definitivo dos Mares",
+      "categoria": "nautico",
+      "descricao": "Navegar em uma embarcação lendária capaz de cruzar até o fim do Novo Mundo.",
+      "efeitoPassivo": "10% de desconto na compra de embarcações no Estaleiro.",
+      "modificadores": {
+        "descontoEstaleiro": 0.1
+      }
+    },
+    {
+      "id": "bravo_guerreiro_mar",
+      "nome": "Tornar-se um Bravo Guerreiro do Mar",
+      "categoria": "coragem",
+      "descricao": "Superar o medo diante de gigantes, monstros marinhos e imperadores.",
+      "efeitoPassivo": "CD de 'Não Abandonarei Meus Sonhos' reduzida para 10+ (em vez de 12+).",
+      "modificadores": {
+        "reducaoCdNaoDesisto": 2
+      }
+    },
+    {
+      "id": "mestre_haki",
+      "nome": "Despertar e Dominar Todas as Formas de Haki",
+      "categoria": "espiritual",
+      "descricao": "Levar sua força de vontade ao ápice espiritual em Observação, Armamento e Rei.",
+      "efeitoPassivo": "+2 de dano em técnicas de Haki e +5 Energia Máxima.",
+      "modificadores": {
+        "bonusDanoHaki": 2,
+        "bonusEnergiaMax": 5
+      }
+    },
+    {
+      "id": "akuma_lendaria",
+      "nome": "Dominar uma Akuma no Mi Lendária",
+      "categoria": "poder",
+      "descricao": "Despertar o potencial oculto de uma Fruta do Diabo rara.",
+      "efeitoPassivo": "+2 de dano em técnicas de Akuma no Mi.",
+      "modificadores": {
+        "bonusDanoFruta": 2
+      }
+    },
+    {
+      "id": "chef_lendario",
+      "nome": "Tornar-se um Chef Lendário dos Mares",
+      "categoria": "culinaria",
+      "descricao": "Encontrar os ingredientes mais raros do oceano e preparar banquetes inesquecíveis.",
+      "efeitoPassivo": "+25% de cura ao consumir alimentos.",
+      "modificadores": {
+        "multiplicadorCuraComida": 1.25
+      }
+    },
+    {
+      "id": "derrubar_governo",
+      "nome": "Derrubar a Tirania da Marinha e dos Dragões Celestiais",
+      "categoria": "revolucao",
+      "descricao": "Libertar ilhas oprimidas e desafiar a autoridade do Governo Mundial.",
+      "efeitoPassivo": "+2 de dano contra inimigos da Marinha.",
+      "modificadores": {
+        "bonusDanoMarinha": 2
+      }
+    },
+    {
+      "id": "pessoa_mais_rica",
+      "nome": "Tornar-se a Pessoa Mais Rica dos Mares",
+      "categoria": "fortuna",
+      "descricao": "Acumular tesouros lendários de cada arquipélago.",
+      "efeitoPassivo": "+20% Berries ganhos ao vencer combates.",
+      "modificadores": {
+        "multiplicadorBerriesCombate": 1.2
+      }
+    },
+    {
+      "id": "curar_doencas",
+      "nome": "Curar Todas as Doenças do Mundo",
+      "categoria": "medicina",
+      "descricao": "Tornar-se um médico capaz de salvar qualquer tripulante ou ilha enferma.",
+      "efeitoPassivo": "+5 HP extra recuperado ao usar Surto de Cura.",
+      "modificadores": {
+        "bonusCuraSurto": 5
+      }
+    }
+  ]
+}

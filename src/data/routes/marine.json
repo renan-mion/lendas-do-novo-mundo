@@ -1,0 +1,23 @@
+{
+  "id": "marine",
+  "nome": "Marinheiro",
+  "descricao": "Rota futura. Estrutura reservada, sem conteúdo jogável nesta versão.",
+  "status": "futura",
+  "faccaoLegada": "marinheiro",
+  "aparencia": {
+    "acessorioPadrao": null,
+    "emblema": "marinheiro"
+  },
+  "regras": {
+    "equipamentos": {
+      "categoriasBloqueadas": [],
+      "itensBloqueados": []
+    },
+    "atividades": {
+      "bloqueadas": []
+    }
+  },
+  "missoesEspecificas": [],
+  "recompensasEspecificas": [],
+  "interacoesNpcExclusivas": []
+}

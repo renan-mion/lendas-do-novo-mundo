@@ -1,0 +1,23 @@
+{
+  "id": "pirate",
+  "nome": "Pirata",
+  "descricao": "Liberdade, aventura e recompensa. Navegue pelos mares, monte sua tripulação e escreva sua própria lenda.",
+  "status": "jogavel",
+  "faccaoLegada": "pirata",
+  "aparencia": {
+    "acessorioPadrao": "chapeu_pirata",
+    "emblema": "pirata"
+  },
+  "regras": {
+    "equipamentos": {
+      "categoriasBloqueadas": [],
+      "itensBloqueados": []
+    },
+    "atividades": {
+      "bloqueadas": []
+    }
+  },
+  "missoesEspecificas": [],
+  "recompensasEspecificas": [],
+  "interacoesNpcExclusivas": []
+}

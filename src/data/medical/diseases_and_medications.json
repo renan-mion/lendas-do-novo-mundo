@@ -1,0 +1,310 @@
+{
+  "doencas": [
+    {
+      "id": "scurvy",
+      "nome": "Escorbuto",
+      "nomeOriginal": "Scurvy",
+      "severidade": "moderada",
+      "cdRecuperacao": 12,
+      "sucessosParaCura": 2,
+      "origem": "navegacao_sem_provisoes",
+      "penalidades": {
+        "danoFisico": -2,
+        "defesa": -1
+      },
+      "danoPorTurno": 0,
+      "multiplicadorCustoEnergia": 1.0,
+      "medicamentosEficazes": [
+        "tonico_citrico",
+        "panaceia_medica"
+      ],
+      "descricao": "Deficiência nutricional severa em viagens longas: reduz -2 de dano físico e -1 Defesa."
+    },
+    {
+      "id": "blue_disease",
+      "nome": "Doença Azul",
+      "nomeOriginal": "Blue Disease",
+      "severidade": "alta",
+      "cdRecuperacao": 13,
+      "sucessosParaCura": 3,
+      "origem": "clima_frio_maritimo",
+      "penalidades": {
+        "defesa": -2,
+        "movimento": -1
+      },
+      "danoPorTurno": 1,
+      "multiplicadorCustoEnergia": 1.0,
+      "medicamentosEficazes": [
+        "soro_antibiotico",
+        "panaceia_medica"
+      ],
+      "descricao": "Pele azulada e tremores gélidos: -2 Defesa, -1 Movimento e 1 de dano por turno de combate."
+    },
+    {
+      "id": "shivering_disease",
+      "nome": "Febre dos Calafrios",
+      "nomeOriginal": "Shivering Disease",
+      "severidade": "moderada",
+      "cdRecuperacao": 12,
+      "sucessosParaCura": 2,
+      "origem": "tempestade_grand_line",
+      "penalidades": {
+        "movimento": -1,
+        "danoFisico": -1
+      },
+      "danoPorTurno": 0,
+      "multiplicadorCustoEnergia": 1.15,
+      "medicamentosEficazes": [
+        "soro_antibiotico",
+        "panaceia_medica"
+      ],
+      "descricao": "Calafrios incessantes que reduzem mobilidade (-1 Movimento) e aumentam gasto de energia (+15%)."
+    },
+    {
+      "id": "tree_fever",
+      "nome": "Febre da Árvore",
+      "nomeOriginal": "Tree Fever",
+      "severidade": "alta",
+      "cdRecuperacao": 14,
+      "sucessosParaCura": 3,
+      "origem": "ilha_tropical",
+      "penalidades": {
+        "danoFisico": -2
+      },
+      "danoPorTurno": 2,
+      "multiplicadorCustoEnergia": 1.0,
+      "medicamentosEficazes": [
+        "soro_antibiotico",
+        "panaceia_medica"
+      ],
+      "descricao": "Infecção tropical perigosa que drena 2 HP por turno e reduz dano físico em -2."
+    },
+    {
+      "id": "five_day_disease",
+      "nome": "Doença dos Cinco Dias (Kestia)",
+      "nomeOriginal": "Five-Day Disease",
+      "severidade": "critica",
+      "cdRecuperacao": 16,
+      "sucessosParaCura": 3,
+      "origem": "ilha_pre_historica",
+      "penalidades": {
+        "danoFisico": -3,
+        "defesa": -2,
+        "movimento": -1
+      },
+      "danoPorTurno": 3,
+      "multiplicadorCustoEnergia": 1.2,
+      "medicamentosEficazes": [
+        "antidoto_kestia",
+        "panaceia_medica"
+      ],
+      "descricao": "Febre letal transmitida pelo inseto Kestia: febre de 42°C que drena 3 HP/turno e enfraquece todo o corpo."
+    },
+    {
+      "id": "emperor_fever",
+      "nome": "Febre do Imperador",
+      "nomeOriginal": "Emperor Fever",
+      "severidade": "alta",
+      "cdRecuperacao": 15,
+      "sucessosParaCura": 3,
+      "origem": "novo_mundo",
+      "penalidades": {
+        "danoFisico": -2,
+        "defesa": -1
+      },
+      "danoPorTurno": 2,
+      "multiplicadorCustoEnergia": 1.25,
+      "medicamentosEficazes": [
+        "antidoto_kestia",
+        "panaceia_medica"
+      ],
+      "descricao": "Doença rara do Novo Mundo que consome vigor e amplia o custo de técnicas (+25% Energia)."
+    },
+    {
+      "id": "ice_oni_plague",
+      "nome": "Praga Ice Oni",
+      "nomeOriginal": "Ice Oni Plague",
+      "severidade": "letal",
+      "cdRecuperacao": 18,
+      "sucessosParaCura": 4,
+      "origem": "arma_biologica",
+      "penalidades": {
+        "danoFisico": 3,
+        "defesa": -3
+      },
+      "danoPorTurno": 4,
+      "multiplicadorCustoEnergia": 1.0,
+      "medicamentosEficazes": [
+        "chopperphage_cure",
+        "panaceia_medica"
+      ],
+      "descricao": "Vírus demoníaco congelante: concede fúria (+3 dano físico), mas destrói a defesa (-3) e causa 4 de dano/turno!"
+    },
+    {
+      "id": "mummy_plague",
+      "nome": "Praga da Múmia",
+      "nomeOriginal": "Mummy Plague",
+      "severidade": "critica",
+      "cdRecuperacao": 16,
+      "sucessosParaCura": 3,
+      "origem": "arma_biologica",
+      "penalidades": {
+        "defesa": -2
+      },
+      "danoPorTurno": 3,
+      "multiplicadorCustoEnergia": 1.4,
+      "medicamentosEficazes": [
+        "chopperphage_cure",
+        "panaceia_medica"
+      ],
+      "descricao": "Vírus escaldante que desidrata o corpo (+40% custo de energia e 3 de dano/turno)."
+    },
+    {
+      "id": "amber_lead_syndrome",
+      "nomeOriginal": "Amber Lead Syndrome",
+      "nome": "Síndrome do Chumbo Âmbar",
+      "severidade": "critica",
+      "cdRecuperacao": 17,
+      "sucessosParaCura": 4,
+      "origem": "toxina_mineral",
+      "penalidades": {
+        "defesa": -2,
+        "movimento": -1
+      },
+      "danoPorTurno": 2,
+      "multiplicadorCustoEnergia": 1.15,
+      "medicamentosEficazes": [
+        "panaceia_medica"
+      ],
+      "descricao": "Envenenamento mineral acumulado que só cede com Panaceia de Drum ou tratamento cirúrgico especializado."
+    },
+    {
+      "id": "sea_sickness",
+      "nome": "Enjoo Severo de Redemoinho",
+      "nomeOriginal": "Severe Seasickness",
+      "severidade": "leve",
+      "cdRecuperacao": 10,
+      "sucessosParaCura": 1,
+      "origem": "desastre_maritimo",
+      "penalidades": {
+        "defesa": -1
+      },
+      "danoPorTurno": 0,
+      "multiplicadorCustoEnergia": 1.1,
+      "medicamentosEficazes": [
+        "tonico_citrico",
+        "soro_antibiotico",
+        "panaceia_medica"
+      ],
+      "descricao": "Tontura intensa após redemoinhos e marés violentas (-1 Defesa)."
+    }
+  ],
+  "medicamentos": [
+    {
+      "id": "tonico_citrico",
+      "nome": "Tônico Cítrico Antiescorbuto",
+      "categoria": "consumivel",
+      "subcategoria": "medicamento",
+      "raridade": "comum",
+      "preco": 350,
+      "efeito": {
+        "hp": 10
+      },
+      "curaDoencas": [
+        "scurvy",
+        "sea_sickness"
+      ],
+      "descricao": "Elixir rico em vitamina C: recupera +10 HP e cura Escorbuto e Enjoo Severo."
+    },
+    {
+      "id": "soro_antibiotico",
+      "nome": "Soro Antibiótico da Grand Line",
+      "categoria": "consumivel",
+      "subcategoria": "medicamento",
+      "raridade": "incomum",
+      "preco": 850,
+      "efeito": {
+        "hp": 12
+      },
+      "curaDoencas": [
+        "blue_disease",
+        "shivering_disease",
+        "tree_fever",
+        "sea_sickness"
+      ],
+      "descricao": "Medicamento de amplo espectro: cura Doença Azul, Febre dos Calafrios e Febre da Árvore."
+    },
+    {
+      "id": "antidoto_kestia",
+      "nome": "Antídoto Kestia Especial",
+      "categoria": "consumivel",
+      "subcategoria": "medicamento",
+      "raridade": "raro",
+      "preco": 1600,
+      "efeito": {
+        "hp": 15
+      },
+      "curaDoencas": [
+        "five_day_disease",
+        "emperor_fever"
+      ],
+      "descricao": "Soro raro formulado para combater a Doença dos Cinco Dias (Kestia) e a Febre do Imperador."
+    },
+    {
+      "id": "chopperphage_cure",
+      "nome": "Anticorpo Chopperphage",
+      "categoria": "consumivel",
+      "subcategoria": "medicamento",
+      "raridade": "muito_raro",
+      "preco": 3200,
+      "efeito": {
+        "hp": 20
+      },
+      "curaDoencas": [
+        "ice_oni_plague",
+        "mummy_plague"
+      ],
+      "descricao": "Anticorpo milagroso capaz de erradicar instantaneamente a Praga Ice Oni e a Praga da Múmia."
+    },
+    {
+      "id": "panaceia_medica",
+      "nome": "Panaceia da Ilha de Drum",
+      "categoria": "consumivel",
+      "subcategoria": "medicamento",
+      "raridade": "lendario",
+      "preco": 4500,
+      "efeito": {
+        "hp": 25,
+        "energia": 15
+      },
+      "curaTodasDoencas": true,
+      "descricao": "Remédio supremo desenvolvido em Drum: cura TODAS as doenças ativas e restaura +25 HP e +15 Energia."
+    },
+    {
+      "id": "bandagem_cirurgica",
+      "nome": "Kit Cirúrgico de Convés",
+      "categoria": "consumivel",
+      "subcategoria": "medicamento",
+      "raridade": "incomum",
+      "preco": 700,
+      "efeito": {
+        "hp": 30
+      },
+      "curaDoencas": [],
+      "descricao": "Bandagens estéreis e pomadas medicinais que restauram +30 HP imediatamente."
+    },
+    {
+      "id": "estimulante_adrenalina",
+      "nome": "Estimulante Marinho",
+      "categoria": "consumivel",
+      "subcategoria": "medicamento",
+      "raridade": "incomum",
+      "preco": 650,
+      "efeito": {
+        "energia": 35
+      },
+      "curaDoencas": [],
+      "descricao": "Restaura +35 de Energia instantaneamente em expedições e batalhas intensas."
+    }
+  ]
+}

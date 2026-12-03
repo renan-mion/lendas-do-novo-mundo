@@ -1,0 +1,30 @@
+// Capacitor plugins integration for Android (updated automatically by `npx cap sync android`)
+android {
+  compileOptions {
+      sourceCompatibility JavaVersion.VERSION_17
+      targetCompatibility JavaVersion.VERSION_17
+  }
+}
+
+dependencies {
+    def capApp = new File(rootProject.projectDir, '../node_modules/@capacitor/app/android')
+    if (capApp.exists()) {
+        implementation project(':capacitor-app')
+    }
+    def capFs = new File(rootProject.projectDir, '../node_modules/@capacitor/filesystem/android')
+    if (capFs.exists()) {
+        implementation project(':capacitor-filesystem')
+    }
+    def capPref = new File(rootProject.projectDir, '../node_modules/@capacitor/preferences/android')
+    if (capPref.exists()) {
+        implementation project(':capacitor-preferences')
+    }
+    def capSplash = new File(rootProject.projectDir, '../node_modules/@capacitor/splash-screen/android')
+    if (capSplash.exists()) {
+        implementation project(':capacitor-splash-screen')
+    }
+    def capStatus = new File(rootProject.projectDir, '../node_modules/@capacitor/status-bar/android')
+    if (capStatus.exists()) {
+        implementation project(':capacitor-status-bar')
+    }
+}

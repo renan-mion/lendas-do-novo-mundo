@@ -1,0 +1,3711 @@
+{
+  "versao": 1,
+  "etapa": "24.8",
+  "id": "preset_demo_zoro_wano",
+  "nome": "Roronoa Zoro (Wano com Bandana)",
+  "rotuloDemonstracao": "PERSONAGEM DE EXEMPLO — ZORO WANO",
+  "categoria": "demonstracao",
+  "jogavel": false,
+  "somenteDemonstracao": true,
+  "racaId": "humano",
+  "rigId": "humanoide_padrao",
+  "formatoCorpo": "padrao",
+  "modoVisualDemonstracao": "hibrido_referencia_e_pecas_modulares",
+  "retratoReferencia": {
+    "id": "zoro_wano_portrait_ref",
+    "caminho": "assets/sprites/characters/zoro_wano/reference/zoro_wano_portrait_ref.png",
+    "caminhoFisico": "public/assets/sprites/characters/zoro_wano/reference/zoro_wano_portrait_ref.png",
+    "dimensoes": {
+      "largura": 228,
+      "altura": 268
+    }
+  },
+  "aparenciaPadraoDemo": {
+    "estadoAnimacao": "parado",
+    "direcao": "baixo",
+    "frameIndex": 0,
+    "categoriaPecaAtiva": "hair",
+    "pecaPorCategoria": {
+      "hair": "zoro_hair_green_short_01",
+      "headgear": "zoro_headgear_wano_bandana_01",
+      "face": "zoro_face_neutral_01",
+      "bottom": "zoro_bottom_wano_hakama_02",
+      "footwear": "zoro_footwear_sandal_02",
+      "accessories": "zoro_accessory_haramaki_green_04",
+      "weapons": "zoro_weapon_katana_kitetsu_02"
+    },
+    "paletaPorCategoria": {
+      "hair": {
+        "regiao_primaria": "original"
+      },
+      "headgear": {
+        "regiao_primaria": "original"
+      },
+      "face": {
+        "regiao_primaria": "original"
+      },
+      "bottom": {
+        "regiao_primaria": "original"
+      },
+      "footwear": {
+        "regiao_primaria": "original"
+      },
+      "accessories": {
+        "regiao_primaria": "original"
+      },
+      "weapons": {
+        "regiao_primaria": "original"
+      }
+    }
+  },
+  "camadasDisponiveis": [
+    "hair",
+    "headgear",
+    "face",
+    "bottom",
+    "footwear",
+    "accessories",
+    "weapons"
+  ],
+  "camadasIndisponiveis": [
+    {
+      "camada": "body",
+      "motivo": "Nenhum corpo-base nu aprovado foi extraído da folha de referência."
+    },
+    {
+      "camada": "top",
+      "motivo": "As 4 peças superiores extraídas permanecem em revisao_manual (contêm pele do torso, faixa ou punhos fundidos)."
+    }
+  ],
+  "pecasModularesAprovadas": {
+    "hair": [
+      {
+        "id": "zoro_hair_green_short_01",
+        "nome": "Cabelo Verde Curto Frontal 01",
+        "categoria": "hair",
+        "camada": "hair",
+        "caminho": "assets/sprites/characters/zoro_wano/hair/hair_green_short_01.png",
+        "caminhoFisico": "public/assets/sprites/characters/zoro_wano/hair/hair_green_short_01.png",
+        "dimensoes": {
+          "largura": 88,
+          "altura": 73
+        },
+        "direcao": "baixo",
+        "estadoValidacao": "aprovado",
+        "estadoCalibracao": "pendente_corpo_base",
+        "ancora": {
+          "pontoAncora": "cabelo",
+          "coordenadaRig64": {
+            "x": 32,
+            "y": 17
+          },
+          "origemX": 0.5,
+          "origemY": 0.5,
+          "escalaReferenciaRig64": 0.2812,
+          "estado": "pendente_corpo_base"
+        },
+        "recolorivel": true,
+        "mascaraCaminho": "assets/sprites/characters/zoro_wano/masks/hair/hair_green_short_01_mask.png",
+        "mascaraCaminhoFisico": "public/assets/sprites/characters/zoro_wano/masks/hair/hair_green_short_01_mask.png",
+        "regioes": {
+          "regiao_primaria": {
+            "canal": "R",
+            "nome": "Cabelo",
+            "corOriginal": "#22c55e",
+            "paletaGrupo": "cabelo",
+            "permitirCorPersonalizada": true,
+            "pixelsRegiao": 3179,
+            "lumMin": 42.26,
+            "lumMed": 110.8,
+            "lumMax": 161.91
+          }
+        }
+      },
+      {
+        "id": "zoro_hair_green_short_02",
+        "nome": "Cabelo Verde Curto Frontal 02",
+        "categoria": "hair",
+        "camada": "hair",
+        "caminho": "assets/sprites/characters/zoro_wano/hair/hair_green_short_02.png",
+        "caminhoFisico": "public/assets/sprites/characters/zoro_wano/hair/hair_green_short_02.png",
+        "dimensoes": {
+          "largura": 78,
+          "altura": 71
+        },
+        "direcao": "baixo",
+        "estadoValidacao": "aprovado",
+        "estadoCalibracao": "pendente_corpo_base",
+        "ancora": {
+          "pontoAncora": "cabelo",
+          "coordenadaRig64": {
+            "x": 32,
+            "y": 17
+          },
+          "origemX": 0.5,
+          "origemY": 0.5,
+          "escalaReferenciaRig64": 0.2812,
+          "estado": "pendente_corpo_base"
+        },
+        "recolorivel": true,
+        "mascaraCaminho": "assets/sprites/characters/zoro_wano/masks/hair/hair_green_short_02_mask.png",
+        "mascaraCaminhoFisico": "public/assets/sprites/characters/zoro_wano/masks/hair/hair_green_short_02_mask.png",
+        "regioes": {
+          "regiao_primaria": {
+            "canal": "R",
+            "nome": "Cabelo",
+            "corOriginal": "#22c55e",
+            "paletaGrupo": "cabelo",
+            "permitirCorPersonalizada": true,
+            "pixelsRegiao": 3042,
+            "lumMin": 43.54,
+            "lumMed": 114.92,
+            "lumMax": 162.61
+          }
+        }
+      },
+      {
+        "id": "zoro_hair_mid_r01_c1",
+        "nome": "Cabelo Verde Variação (L1C1)",
+        "categoria": "hair",
+        "camada": "hair",
+        "caminho": "assets/sprites/characters/zoro_wano/hair/hair_green_variant_r01_c1.png",
+        "caminhoFisico": "public/assets/sprites/characters/zoro_wano/hair/hair_green_variant_r01_c1.png",
+        "dimensoes": {
+          "largura": 106,
+          "altura": 89
+        },
+        "direcao": "indeterminada",
+        "estadoValidacao": "aprovado",
+        "estadoCalibracao": "pendente_corpo_base",
+        "ancora": {
+          "pontoAncora": "cabelo",
+          "coordenadaRig64": {
+            "x": 32,
+            "y": 17
+          },
+          "origemX": 0.5,
+          "origemY": 0.5,
+          "escalaReferenciaRig64": 0.2812,
+          "estado": "pendente_corpo_base"
+        },
+        "recolorivel": true,
+        "mascaraCaminho": "assets/sprites/characters/zoro_wano/masks/hair/hair_green_variant_r01_c1_mask.png",
+        "mascaraCaminhoFisico": "public/assets/sprites/characters/zoro_wano/masks/hair/hair_green_variant_r01_c1_mask.png",
+        "regioes": {
+          "regiao_primaria": {
+            "canal": "R",
+            "nome": "Cabelo",
+            "corOriginal": "#22c55e",
+            "paletaGrupo": "cabelo",
+            "permitirCorPersonalizada": true,
+            "pixelsRegiao": 4902,
+            "lumMin": 43.32,
+            "lumMed": 101.58,
+            "lumMax": 157.26
+          }
+        }
+      },
+      {
+        "id": "zoro_hair_mid_r01_c2",
+        "nome": "Cabelo Verde Variação (L1C2)",
+        "categoria": "hair",
+        "camada": "hair",
+        "caminho": "assets/sprites/characters/zoro_wano/hair/hair_green_variant_r01_c2.png",
+        "caminhoFisico": "public/assets/sprites/characters/zoro_wano/hair/hair_green_variant_r01_c2.png",
+        "dimensoes": {
+          "largura": 99,
+          "altura": 82
+        },
+        "direcao": "indeterminada",
+        "estadoValidacao": "aprovado",
+        "estadoCalibracao": "pendente_corpo_base",
+        "ancora": {
+          "pontoAncora": "cabelo",
+          "coordenadaRig64": {
+            "x": 32,
+            "y": 17
+          },
+          "origemX": 0.5,
+          "origemY": 0.5,
+          "escalaReferenciaRig64": 0.2812,
+          "estado": "pendente_corpo_base"
+        },
+        "recolorivel": true,
+        "mascaraCaminho": "assets/sprites/characters/zoro_wano/masks/hair/hair_green_variant_r01_c2_mask.png",
+        "mascaraCaminhoFisico": "public/assets/sprites/characters/zoro_wano/masks/hair/hair_green_variant_r01_c2_mask.png",
+        "regioes": {
+          "regiao_primaria": {
+            "canal": "R",
+            "nome": "Cabelo",
+            "corOriginal": "#22c55e",
+            "paletaGrupo": "cabelo",
+            "permitirCorPersonalizada": true,
+            "pixelsRegiao": 3895,
+            "lumMin": 45.24,
+            "lumMed": 107.74,
+            "lumMax": 160.72
+          }
+        }
+      },
+      {
+        "id": "zoro_hair_mid_r02_c1",
+        "nome": "Cabelo Verde Variação (L2C1)",
+        "categoria": "hair",
+        "camada": "hair",
+        "caminho": "assets/sprites/characters/zoro_wano/hair/hair_green_variant_r02_c1.png",
+        "caminhoFisico": "public/assets/sprites/characters/zoro_wano/hair/hair_green_variant_r02_c1.png",
+        "dimensoes": {
+          "largura": 98,
+          "altura": 94
+        },
+        "direcao": "indeterminada",
+        "estadoValidacao": "aprovado",
+        "estadoCalibracao": "pendente_corpo_base",
+        "ancora": {
+          "pontoAncora": "cabelo",
+          "coordenadaRig64": {
+            "x": 32,
+            "y": 17
+          },
+          "origemX": 0.5,
+          "origemY": 0.5,
+          "escalaReferenciaRig64": 0.2812,
+          "estado": "pendente_corpo_base"
+        },
+        "recolorivel": true,
+        "mascaraCaminho": "assets/sprites/characters/zoro_wano/masks/hair/hair_green_variant_r02_c1_mask.png",
+        "mascaraCaminhoFisico": "public/assets/sprites/characters/zoro_wano/masks/hair/hair_green_variant_r02_c1_mask.png",
+        "regioes": {
+          "regiao_primaria": {
+            "canal": "R",
+            "nome": "Cabelo",
+            "corOriginal": "#22c55e",
+            "paletaGrupo": "cabelo",
+            "permitirCorPersonalizada": true,
+            "pixelsRegiao": 5220,
+            "lumMin": 44.32,
+            "lumMed": 102.72,
+            "lumMax": 161.08
+          }
+        }
+      },
+      {
+        "id": "zoro_hair_mid_r02_c2",
+        "nome": "Cabelo Verde Variação (L2C2)",
+        "categoria": "hair",
+        "camada": "hair",
+        "caminho": "assets/sprites/characters/zoro_wano/hair/hair_green_variant_r02_c2.png",
+        "caminhoFisico": "public/assets/sprites/characters/zoro_wano/hair/hair_green_variant_r02_c2.png",
+        "dimensoes": {
+          "largura": 96,
+          "altura": 98
+        },
+        "direcao": "indeterminada",
+        "estadoValidacao": "aprovado",
+        "estadoCalibracao": "pendente_corpo_base",
+        "ancora": {
+          "pontoAncora": "cabelo",
+          "coordenadaRig64": {
+            "x": 32,
+            "y": 17
+          },
+          "origemX": 0.5,
+          "origemY": 0.5,
+          "escalaReferenciaRig64": 0.2812,
+          "estado": "pendente_corpo_base"
+        },
+        "recolorivel": true,
+        "mascaraCaminho": "assets/sprites/characters/zoro_wano/masks/hair/hair_green_variant_r02_c2_mask.png",
+        "mascaraCaminhoFisico": "public/assets/sprites/characters/zoro_wano/masks/hair/hair_green_variant_r02_c2_mask.png",
+        "regioes": {
+          "regiao_primaria": {
+            "canal": "R",
+            "nome": "Cabelo",
+            "corOriginal": "#22c55e",
+            "paletaGrupo": "cabelo",
+            "permitirCorPersonalizada": true,
+            "pixelsRegiao": 5646,
+            "lumMin": 47.72,
+            "lumMed": 98.63,
+            "lumMax": 158.54
+          }
+        }
+      },
+      {
+        "id": "zoro_hair_mid_r02_c3",
+        "nome": "Cabelo Verde Variação (L2C3)",
+        "categoria": "hair",
+        "camada": "hair",
+        "caminho": "assets/sprites/characters/zoro_wano/hair/hair_green_variant_r02_c3.png",
+        "caminhoFisico": "public/assets/sprites/characters/zoro_wano/hair/hair_green_variant_r02_c3.png",
+        "dimensoes": {
+          "largura": 96,
+          "altura": 88
+        },
+        "direcao": "indeterminada",
+        "estadoValidacao": "aprovado",
+        "estadoCalibracao": "pendente_corpo_base",
+        "ancora": {
+          "pontoAncora": "cabelo",
+          "coordenadaRig64": {
+            "x": 32,
+            "y": 17
+          },
+          "origemX": 0.5,
+          "origemY": 0.5,
+          "escalaReferenciaRig64": 0.2812,
+          "estado": "pendente_corpo_base"
+        },
+        "recolorivel": true,
+        "mascaraCaminho": "assets/sprites/characters/zoro_wano/masks/hair/hair_green_variant_r02_c3_mask.png",
+        "mascaraCaminhoFisico": "public/assets/sprites/characters/zoro_wano/masks/hair/hair_green_variant_r02_c3_mask.png",
+        "regioes": {
+          "regiao_primaria": {
+            "canal": "R",
+            "nome": "Cabelo",
+            "corOriginal": "#22c55e",
+            "paletaGrupo": "cabelo",
+            "permitirCorPersonalizada": true,
+            "pixelsRegiao": 4320,
+            "lumMin": 42.56,
+            "lumMed": 109.04,
+            "lumMax": 164.8
+          }
+        }
+      },
+      {
+        "id": "zoro_hair_mid_r03_c3",
+        "nome": "Cabelo Verde Variação (L3C3)",
+        "categoria": "hair",
+        "camada": "hair",
+        "caminho": "assets/sprites/characters/zoro_wano/hair/hair_green_variant_r03_c3.png",
+        "caminhoFisico": "public/assets/sprites/characters/zoro_wano/hair/hair_green_variant_r03_c3.png",
+        "dimensoes": {
+          "largura": 90,
+          "altura": 88
+        },
+        "direcao": "indeterminada",
+        "estadoValidacao": "aprovado",
+        "estadoCalibracao": "pendente_corpo_base",
+        "ancora": {
+          "pontoAncora": "cabelo",
+          "coordenadaRig64": {
+            "x": 32,
+            "y": 17
+          },
+          "origemX": 0.5,
+          "origemY": 0.5,
+          "escalaReferenciaRig64": 0.2812,
+          "estado": "pendente_corpo_base"
+        },
+        "recolorivel": true,
+        "mascaraCaminho": "assets/sprites/characters/zoro_wano/masks/hair/hair_green_variant_r03_c3_mask.png",
+        "mascaraCaminhoFisico": "public/assets/sprites/characters/zoro_wano/masks/hair/hair_green_variant_r03_c3_mask.png",
+        "regioes": {
+          "regiao_primaria": {
+            "canal": "R",
+            "nome": "Cabelo",
+            "corOriginal": "#22c55e",
+            "paletaGrupo": "cabelo",
+            "permitirCorPersonalizada": true,
+            "pixelsRegiao": 4297,
+            "lumMin": 45.32,
+            "lumMed": 105.01,
+            "lumMax": 157.66
+          }
+        }
+      },
+      {
+        "id": "zoro_hair_mid_r04_c1",
+        "nome": "Cabelo Verde Variação (L4C1)",
+        "categoria": "hair",
+        "camada": "hair",
+        "caminho": "assets/sprites/characters/zoro_wano/hair/hair_green_variant_r04_c1.png",
+        "caminhoFisico": "public/assets/sprites/characters/zoro_wano/hair/hair_green_variant_r04_c1.png",
+        "dimensoes": {
+          "largura": 86,
+          "altura": 77
+        },
+        "direcao": "indeterminada",
+        "estadoValidacao": "aprovado",
+        "estadoCalibracao": "pendente_corpo_base",
+        "ancora": {
+          "pontoAncora": "cabelo",
+          "coordenadaRig64": {
+            "x": 32,
+            "y": 17
+          },
+          "origemX": 0.5,
+          "origemY": 0.5,
+          "escalaReferenciaRig64": 0.2812,
+          "estado": "pendente_corpo_base"
+        },
+        "recolorivel": true,
+        "mascaraCaminho": "assets/sprites/characters/zoro_wano/masks/hair/hair_green_variant_r04_c1_mask.png",
+        "mascaraCaminhoFisico": "public/assets/sprites/characters/zoro_wano/masks/hair/hair_green_variant_r04_c1_mask.png",
+        "regioes": {
+          "regiao_primaria": {
+            "canal": "R",
+            "nome": "Cabelo",
+            "corOriginal": "#22c55e",
+            "paletaGrupo": "cabelo",
+            "permitirCorPersonalizada": true,
+            "pixelsRegiao": 3302,
+            "lumMin": 47.54,
+            "lumMed": 112.69,
+            "lumMax": 165.79
+          }
+        }
+      },
+      {
+        "id": "zoro_hair_mid_r04_c2",
+        "nome": "Cabelo Verde Variação (L4C2)",
+        "categoria": "hair",
+        "camada": "hair",
+        "caminho": "assets/sprites/characters/zoro_wano/hair/hair_green_variant_r04_c2.png",
+        "caminhoFisico": "public/assets/sprites/characters/zoro_wano/hair/hair_green_variant_r04_c2.png",
+        "dimensoes": {
+          "largura": 91,
+          "altura": 83
+        },
+        "direcao": "indeterminada",
+        "estadoValidacao": "aprovado",
+        "estadoCalibracao": "pendente_corpo_base",
+        "ancora": {
+          "pontoAncora": "cabelo",
+          "coordenadaRig64": {
+            "x": 32,
+            "y": 17
+          },
+          "origemX": 0.5,
+          "origemY": 0.5,
+          "escalaReferenciaRig64": 0.2812,
+          "estado": "pendente_corpo_base"
+        },
+        "recolorivel": true,
+        "mascaraCaminho": "assets/sprites/characters/zoro_wano/masks/hair/hair_green_variant_r04_c2_mask.png",
+        "mascaraCaminhoFisico": "public/assets/sprites/characters/zoro_wano/masks/hair/hair_green_variant_r04_c2_mask.png",
+        "regioes": {
+          "regiao_primaria": {
+            "canal": "R",
+            "nome": "Cabelo",
+            "corOriginal": "#22c55e",
+            "paletaGrupo": "cabelo",
+            "permitirCorPersonalizada": true,
+            "pixelsRegiao": 3789,
+            "lumMin": 43.95,
+            "lumMed": 106.86,
+            "lumMax": 160.26
+          }
+        }
+      },
+      {
+        "id": "zoro_hair_mid_r04_c3",
+        "nome": "Cabelo Verde Variação (L4C3)",
+        "categoria": "hair",
+        "camada": "hair",
+        "caminho": "assets/sprites/characters/zoro_wano/hair/hair_green_variant_r04_c3.png",
+        "caminhoFisico": "public/assets/sprites/characters/zoro_wano/hair/hair_green_variant_r04_c3.png",
+        "dimensoes": {
+          "largura": 89,
+          "altura": 89
+        },
+        "direcao": "indeterminada",
+        "estadoValidacao": "aprovado",
+        "estadoCalibracao": "pendente_corpo_base",
+        "ancora": {
+          "pontoAncora": "cabelo",
+          "coordenadaRig64": {
+            "x": 32,
+            "y": 17
+          },
+          "origemX": 0.5,
+          "origemY": 0.5,
+          "escalaReferenciaRig64": 0.2812,
+          "estado": "pendente_corpo_base"
+        },
+        "recolorivel": true,
+        "mascaraCaminho": "assets/sprites/characters/zoro_wano/masks/hair/hair_green_variant_r04_c3_mask.png",
+        "mascaraCaminhoFisico": "public/assets/sprites/characters/zoro_wano/masks/hair/hair_green_variant_r04_c3_mask.png",
+        "regioes": {
+          "regiao_primaria": {
+            "canal": "R",
+            "nome": "Cabelo",
+            "corOriginal": "#22c55e",
+            "paletaGrupo": "cabelo",
+            "permitirCorPersonalizada": true,
+            "pixelsRegiao": 4005,
+            "lumMin": 44.45,
+            "lumMed": 104.84,
+            "lumMax": 161.13
+          }
+        }
+      },
+      {
+        "id": "zoro_hair_mid_r05_c1",
+        "nome": "Cabelo Verde Variação (L5C1)",
+        "categoria": "hair",
+        "camada": "hair",
+        "caminho": "assets/sprites/characters/zoro_wano/hair/hair_green_variant_r05_c1.png",
+        "caminhoFisico": "public/assets/sprites/characters/zoro_wano/hair/hair_green_variant_r05_c1.png",
+        "dimensoes": {
+          "largura": 85,
+          "altura": 71
+        },
+        "direcao": "indeterminada",
+        "estadoValidacao": "aprovado",
+        "estadoCalibracao": "pendente_corpo_base",
+        "ancora": {
+          "pontoAncora": "cabelo",
+          "coordenadaRig64": {
+            "x": 32,
+            "y": 17
+          },
+          "origemX": 0.5,
+          "origemY": 0.5,
+          "escalaReferenciaRig64": 0.2812,
+          "estado": "pendente_corpo_base"
+        },
+        "recolorivel": true,
+        "mascaraCaminho": "assets/sprites/characters/zoro_wano/masks/hair/hair_green_variant_r05_c1_mask.png",
+        "mascaraCaminhoFisico": "public/assets/sprites/characters/zoro_wano/masks/hair/hair_green_variant_r05_c1_mask.png",
+        "regioes": {
+          "regiao_primaria": {
+            "canal": "R",
+            "nome": "Cabelo",
+            "corOriginal": "#22c55e",
+            "paletaGrupo": "cabelo",
+            "permitirCorPersonalizada": true,
+            "pixelsRegiao": 2991,
+            "lumMin": 42.47,
+            "lumMed": 105.3,
+            "lumMax": 160.37
+          }
+        }
+      },
+      {
+        "id": "zoro_hair_mid_r05_c2",
+        "nome": "Cabelo Verde Variação (L5C2)",
+        "categoria": "hair",
+        "camada": "hair",
+        "caminho": "assets/sprites/characters/zoro_wano/hair/hair_green_variant_r05_c2.png",
+        "caminhoFisico": "public/assets/sprites/characters/zoro_wano/hair/hair_green_variant_r05_c2.png",
+        "dimensoes": {
+          "largura": 95,
+          "altura": 88
+        },
+        "direcao": "indeterminada",
+        "estadoValidacao": "aprovado",
+        "estadoCalibracao": "pendente_corpo_base",
+        "ancora": {
+          "pontoAncora": "cabelo",
+          "coordenadaRig64": {
+            "x": 32,
+            "y": 17
+          },
+          "origemX": 0.5,
+          "origemY": 0.5,
+          "escalaReferenciaRig64": 0.2812,
+          "estado": "pendente_corpo_base"
+        },
+        "recolorivel": true,
+        "mascaraCaminho": "assets/sprites/characters/zoro_wano/masks/hair/hair_green_variant_r05_c2_mask.png",
+        "mascaraCaminhoFisico": "public/assets/sprites/characters/zoro_wano/masks/hair/hair_green_variant_r05_c2_mask.png",
+        "regioes": {
+          "regiao_primaria": {
+            "canal": "R",
+            "nome": "Cabelo",
+            "corOriginal": "#22c55e",
+            "paletaGrupo": "cabelo",
+            "permitirCorPersonalizada": true,
+            "pixelsRegiao": 4162,
+            "lumMin": 42.63,
+            "lumMed": 106.35,
+            "lumMax": 159.8
+          }
+        }
+      },
+      {
+        "id": "zoro_hair_mid_r05_c3",
+        "nome": "Cabelo Verde Variação (L5C3)",
+        "categoria": "hair",
+        "camada": "hair",
+        "caminho": "assets/sprites/characters/zoro_wano/hair/hair_green_variant_r05_c3.png",
+        "caminhoFisico": "public/assets/sprites/characters/zoro_wano/hair/hair_green_variant_r05_c3.png",
+        "dimensoes": {
+          "largura": 91,
+          "altura": 84
+        },
+        "direcao": "indeterminada",
+        "estadoValidacao": "aprovado",
+        "estadoCalibracao": "pendente_corpo_base",
+        "ancora": {
+          "pontoAncora": "cabelo",
+          "coordenadaRig64": {
+            "x": 32,
+            "y": 17
+          },
+          "origemX": 0.5,
+          "origemY": 0.5,
+          "escalaReferenciaRig64": 0.2812,
+          "estado": "pendente_corpo_base"
+        },
+        "recolorivel": true,
+        "mascaraCaminho": "assets/sprites/characters/zoro_wano/masks/hair/hair_green_variant_r05_c3_mask.png",
+        "mascaraCaminhoFisico": "public/assets/sprites/characters/zoro_wano/masks/hair/hair_green_variant_r05_c3_mask.png",
+        "regioes": {
+          "regiao_primaria": {
+            "canal": "R",
+            "nome": "Cabelo",
+            "corOriginal": "#22c55e",
+            "paletaGrupo": "cabelo",
+            "permitirCorPersonalizada": true,
+            "pixelsRegiao": 3669,
+            "lumMin": 42.68,
+            "lumMed": 107.89,
+            "lumMax": 162.28
+          }
+        }
+      },
+      {
+        "id": "zoro_hair_mid_r06_c1",
+        "nome": "Cabelo Verde Variação (L6C1)",
+        "categoria": "hair",
+        "camada": "hair",
+        "caminho": "assets/sprites/characters/zoro_wano/hair/hair_green_variant_r06_c1.png",
+        "caminhoFisico": "public/assets/sprites/characters/zoro_wano/hair/hair_green_variant_r06_c1.png",
+        "dimensoes": {
+          "largura": 95,
+          "altura": 93
+        },
+        "direcao": "indeterminada",
+        "estadoValidacao": "aprovado",
+        "estadoCalibracao": "pendente_corpo_base",
+        "ancora": {
+          "pontoAncora": "cabelo",
+          "coordenadaRig64": {
+            "x": 32,
+            "y": 17
+          },
+          "origemX": 0.5,
+          "origemY": 0.5,
+          "escalaReferenciaRig64": 0.2812,
+          "estado": "pendente_corpo_base"
+        },
+        "recolorivel": true,
+        "mascaraCaminho": "assets/sprites/characters/zoro_wano/masks/hair/hair_green_variant_r06_c1_mask.png",
+        "mascaraCaminhoFisico": "public/assets/sprites/characters/zoro_wano/masks/hair/hair_green_variant_r06_c1_mask.png",
+        "regioes": {
+          "regiao_primaria": {
+            "canal": "R",
+            "nome": "Cabelo",
+            "corOriginal": "#22c55e",
+            "paletaGrupo": "cabelo",
+            "permitirCorPersonalizada": true,
+            "pixelsRegiao": 4915,
+            "lumMin": 45.29,
+            "lumMed": 95.42,
+            "lumMax": 160.35
+          }
+        }
+      },
+      {
+        "id": "zoro_hair_mid_r06_c3",
+        "nome": "Cabelo Verde Variação (L6C3)",
+        "categoria": "hair",
+        "camada": "hair",
+        "caminho": "assets/sprites/characters/zoro_wano/hair/hair_green_variant_r06_c3.png",
+        "caminhoFisico": "public/assets/sprites/characters/zoro_wano/hair/hair_green_variant_r06_c3.png",
+        "dimensoes": {
+          "largura": 95,
+          "altura": 89
+        },
+        "direcao": "indeterminada",
+        "estadoValidacao": "aprovado",
+        "estadoCalibracao": "pendente_corpo_base",
+        "ancora": {
+          "pontoAncora": "cabelo",
+          "coordenadaRig64": {
+            "x": 32,
+            "y": 17
+          },
+          "origemX": 0.5,
+          "origemY": 0.5,
+          "escalaReferenciaRig64": 0.2812,
+          "estado": "pendente_corpo_base"
+        },
+        "recolorivel": true,
+        "mascaraCaminho": "assets/sprites/characters/zoro_wano/masks/hair/hair_green_variant_r06_c3_mask.png",
+        "mascaraCaminhoFisico": "public/assets/sprites/characters/zoro_wano/masks/hair/hair_green_variant_r06_c3_mask.png",
+        "regioes": {
+          "regiao_primaria": {
+            "canal": "R",
+            "nome": "Cabelo",
+            "corOriginal": "#22c55e",
+            "paletaGrupo": "cabelo",
+            "permitirCorPersonalizada": true,
+            "pixelsRegiao": 4768,
+            "lumMin": 43.63,
+            "lumMed": 107.6,
+            "lumMax": 158.1
+          }
+        }
+      },
+      {
+        "id": "zoro_hair_mid_r07_c1",
+        "nome": "Cabelo Verde Variação (L7C1)",
+        "categoria": "hair",
+        "camada": "hair",
+        "caminho": "assets/sprites/characters/zoro_wano/hair/hair_green_variant_r07_c1.png",
+        "caminhoFisico": "public/assets/sprites/characters/zoro_wano/hair/hair_green_variant_r07_c1.png",
+        "dimensoes": {
+          "largura": 87,
+          "altura": 81
+        },
+        "direcao": "indeterminada",
+        "estadoValidacao": "aprovado",
+        "estadoCalibracao": "pendente_corpo_base",
+        "ancora": {
+          "pontoAncora": "cabelo",
+          "coordenadaRig64": {
+            "x": 32,
+            "y": 17
+          },
+          "origemX": 0.5,
+          "origemY": 0.5,
+          "escalaReferenciaRig64": 0.2812,
+          "estado": "pendente_corpo_base"
+        },
+        "recolorivel": true,
+        "mascaraCaminho": "assets/sprites/characters/zoro_wano/masks/hair/hair_green_variant_r07_c1_mask.png",
+        "mascaraCaminhoFisico": "public/assets/sprites/characters/zoro_wano/masks/hair/hair_green_variant_r07_c1_mask.png",
+        "regioes": {
+          "regiao_primaria": {
+            "canal": "R",
+            "nome": "Cabelo",
+            "corOriginal": "#22c55e",
+            "paletaGrupo": "cabelo",
+            "permitirCorPersonalizada": true,
+            "pixelsRegiao": 3857,
+            "lumMin": 45.16,
+            "lumMed": 116.68,
+            "lumMax": 164.13
+          }
+        }
+      },
+      {
+        "id": "zoro_hair_mid_r07_c2",
+        "nome": "Cabelo Verde Variação (L7C2)",
+        "categoria": "hair",
+        "camada": "hair",
+        "caminho": "assets/sprites/characters/zoro_wano/hair/hair_green_variant_r07_c2.png",
+        "caminhoFisico": "public/assets/sprites/characters/zoro_wano/hair/hair_green_variant_r07_c2.png",
+        "dimensoes": {
+          "largura": 91,
+          "altura": 79
+        },
+        "direcao": "indeterminada",
+        "estadoValidacao": "aprovado",
+        "estadoCalibracao": "pendente_corpo_base",
+        "ancora": {
+          "pontoAncora": "cabelo",
+          "coordenadaRig64": {
+            "x": 32,
+            "y": 17
+          },
+          "origemX": 0.5,
+          "origemY": 0.5,
+          "escalaReferenciaRig64": 0.2812,
+          "estado": "pendente_corpo_base"
+        },
+        "recolorivel": true,
+        "mascaraCaminho": "assets/sprites/characters/zoro_wano/masks/hair/hair_green_variant_r07_c2_mask.png",
+        "mascaraCaminhoFisico": "public/assets/sprites/characters/zoro_wano/masks/hair/hair_green_variant_r07_c2_mask.png",
+        "regioes": {
+          "regiao_primaria": {
+            "canal": "R",
+            "nome": "Cabelo",
+            "corOriginal": "#22c55e",
+            "paletaGrupo": "cabelo",
+            "permitirCorPersonalizada": true,
+            "pixelsRegiao": 3819,
+            "lumMin": 45.63,
+            "lumMed": 112.69,
+            "lumMax": 163.26
+          }
+        }
+      },
+      {
+        "id": "zoro_hair_mid_r07_c3",
+        "nome": "Cabelo Verde Variação (L7C3)",
+        "categoria": "hair",
+        "camada": "hair",
+        "caminho": "assets/sprites/characters/zoro_wano/hair/hair_green_variant_r07_c3.png",
+        "caminhoFisico": "public/assets/sprites/characters/zoro_wano/hair/hair_green_variant_r07_c3.png",
+        "dimensoes": {
+          "largura": 88,
+          "altura": 81
+        },
+        "direcao": "indeterminada",
+        "estadoValidacao": "aprovado",
+        "estadoCalibracao": "pendente_corpo_base",
+        "ancora": {
+          "pontoAncora": "cabelo",
+          "coordenadaRig64": {
+            "x": 32,
+            "y": 17
+          },
+          "origemX": 0.5,
+          "origemY": 0.5,
+          "escalaReferenciaRig64": 0.2812,
+          "estado": "pendente_corpo_base"
+        },
+        "recolorivel": true,
+        "mascaraCaminho": "assets/sprites/characters/zoro_wano/masks/hair/hair_green_variant_r07_c3_mask.png",
+        "mascaraCaminhoFisico": "public/assets/sprites/characters/zoro_wano/masks/hair/hair_green_variant_r07_c3_mask.png",
+        "regioes": {
+          "regiao_primaria": {
+            "canal": "R",
+            "nome": "Cabelo",
+            "corOriginal": "#22c55e",
+            "paletaGrupo": "cabelo",
+            "permitirCorPersonalizada": true,
+            "pixelsRegiao": 3541,
+            "lumMin": 44.92,
+            "lumMed": 104.01,
+            "lumMax": 163.16
+          }
+        }
+      },
+      {
+        "id": "zoro_hair_mid_r08_c1",
+        "nome": "Cabelo Verde Variação (L8C1)",
+        "categoria": "hair",
+        "camada": "hair",
+        "caminho": "assets/sprites/characters/zoro_wano/hair/hair_green_variant_r08_c1.png",
+        "caminhoFisico": "public/assets/sprites/characters/zoro_wano/hair/hair_green_variant_r08_c1.png",
+        "dimensoes": {
+          "largura": 88,
+          "altura": 86
+        },
+        "direcao": "indeterminada",
+        "estadoValidacao": "aprovado",
+        "estadoCalibracao": "pendente_corpo_base",
+        "ancora": {
+          "pontoAncora": "cabelo",
+          "coordenadaRig64": {
+            "x": 32,
+            "y": 17
+          },
+          "origemX": 0.5,
+          "origemY": 0.5,
+          "escalaReferenciaRig64": 0.2812,
+          "estado": "pendente_corpo_base"
+        },
+        "recolorivel": true,
+        "mascaraCaminho": "assets/sprites/characters/zoro_wano/masks/hair/hair_green_variant_r08_c1_mask.png",
+        "mascaraCaminhoFisico": "public/assets/sprites/characters/zoro_wano/masks/hair/hair_green_variant_r08_c1_mask.png",
+        "regioes": {
+          "regiao_primaria": {
+            "canal": "R",
+            "nome": "Cabelo",
+            "corOriginal": "#22c55e",
+            "paletaGrupo": "cabelo",
+            "permitirCorPersonalizada": true,
+            "pixelsRegiao": 4563,
+            "lumMin": 45.5,
+            "lumMed": 118.12,
+            "lumMax": 160.28
+          }
+        }
+      }
+    ],
+    "headgear": [
+      {
+        "id": "zoro_headgear_wano_bandana_01",
+        "nome": "Bandana Preta Wano — Perfil Esquerdo 01",
+        "categoria": "headgear",
+        "camada": "headgear",
+        "caminho": "assets/sprites/characters/zoro_wano/headgear/headgear_wano_bandana_01.png",
+        "caminhoFisico": "public/assets/sprites/characters/zoro_wano/headgear/headgear_wano_bandana_01.png",
+        "dimensoes": {
+          "largura": 85,
+          "altura": 78
+        },
+        "direcao": "esquerda",
+        "estadoValidacao": "aprovado",
+        "estadoCalibracao": "pendente_corpo_base",
+        "ancora": {
+          "pontoAncora": "chapeu",
+          "coordenadaRig64": {
+            "x": 32,
+            "y": 14
+          },
+          "origemX": 0.5,
+          "origemY": 0.5,
+          "escalaReferenciaRig64": 0.2812,
+          "estado": "pendente_corpo_base"
+        },
+        "recolorivel": true,
+        "mascaraCaminho": "assets/sprites/characters/zoro_wano/masks/headgear/headgear_wano_bandana_01_mask.png",
+        "mascaraCaminhoFisico": "public/assets/sprites/characters/zoro_wano/masks/headgear/headgear_wano_bandana_01_mask.png",
+        "regioes": {
+          "regiao_primaria": {
+            "canal": "R",
+            "nome": "Tecido da Bandana",
+            "corOriginal": "#1e293b",
+            "paletaGrupo": "bandana",
+            "permitirCorPersonalizada": true,
+            "pixelsRegiao": 2140,
+            "lumMin": 24.52,
+            "lumMed": 37.81,
+            "lumMax": 44.46
+          }
+        }
+      },
+      {
+        "id": "zoro_headgear_wano_bandana_02",
+        "nome": "Bandana Preta Wano — Perfil/Nó 02",
+        "categoria": "headgear",
+        "camada": "headgear",
+        "caminho": "assets/sprites/characters/zoro_wano/headgear/headgear_wano_bandana_02.png",
+        "caminhoFisico": "public/assets/sprites/characters/zoro_wano/headgear/headgear_wano_bandana_02.png",
+        "dimensoes": {
+          "largura": 85,
+          "altura": 79
+        },
+        "direcao": "esquerda",
+        "estadoValidacao": "aprovado",
+        "estadoCalibracao": "pendente_corpo_base",
+        "ancora": {
+          "pontoAncora": "chapeu",
+          "coordenadaRig64": {
+            "x": 32,
+            "y": 14
+          },
+          "origemX": 0.5,
+          "origemY": 0.5,
+          "escalaReferenciaRig64": 0.2812,
+          "estado": "pendente_corpo_base"
+        },
+        "recolorivel": true,
+        "mascaraCaminho": "assets/sprites/characters/zoro_wano/masks/headgear/headgear_wano_bandana_02_mask.png",
+        "mascaraCaminhoFisico": "public/assets/sprites/characters/zoro_wano/masks/headgear/headgear_wano_bandana_02_mask.png",
+        "regioes": {
+          "regiao_primaria": {
+            "canal": "R",
+            "nome": "Tecido da Bandana",
+            "corOriginal": "#1e293b",
+            "paletaGrupo": "bandana",
+            "permitirCorPersonalizada": true,
+            "pixelsRegiao": 2157,
+            "lumMin": 23.93,
+            "lumMed": 39.34,
+            "lumMax": 44.06
+          }
+        }
+      },
+      {
+        "id": "zoro_headgear_wano_bandana_03",
+        "nome": "Bandana Preta Wano — Traseira/Nó 03",
+        "categoria": "headgear",
+        "camada": "headgear",
+        "caminho": "assets/sprites/characters/zoro_wano/headgear/headgear_wano_bandana_03.png",
+        "caminhoFisico": "public/assets/sprites/characters/zoro_wano/headgear/headgear_wano_bandana_03.png",
+        "dimensoes": {
+          "largura": 86,
+          "altura": 85
+        },
+        "direcao": "cima",
+        "estadoValidacao": "aprovado",
+        "estadoCalibracao": "pendente_corpo_base",
+        "ancora": {
+          "pontoAncora": "chapeu",
+          "coordenadaRig64": {
+            "x": 32,
+            "y": 14
+          },
+          "origemX": 0.5,
+          "origemY": 0.5,
+          "escalaReferenciaRig64": 0.2812,
+          "estado": "pendente_corpo_base"
+        },
+        "recolorivel": true,
+        "mascaraCaminho": "assets/sprites/characters/zoro_wano/masks/headgear/headgear_wano_bandana_03_mask.png",
+        "mascaraCaminhoFisico": "public/assets/sprites/characters/zoro_wano/masks/headgear/headgear_wano_bandana_03_mask.png",
+        "regioes": {
+          "regiao_primaria": {
+            "canal": "R",
+            "nome": "Tecido da Bandana",
+            "corOriginal": "#1e293b",
+            "paletaGrupo": "bandana",
+            "permitirCorPersonalizada": true,
+            "pixelsRegiao": 2445,
+            "lumMin": 23.82,
+            "lumMed": 39.04,
+            "lumMax": 43.93
+          }
+        }
+      },
+      {
+        "id": "zoro_headgear_wano_bandana_04",
+        "nome": "Bandana Preta Wano — Direita/Nó 04",
+        "categoria": "headgear",
+        "camada": "headgear",
+        "caminho": "assets/sprites/characters/zoro_wano/headgear/headgear_wano_bandana_04.png",
+        "caminhoFisico": "public/assets/sprites/characters/zoro_wano/headgear/headgear_wano_bandana_04.png",
+        "dimensoes": {
+          "largura": 91,
+          "altura": 80
+        },
+        "direcao": "direita",
+        "estadoValidacao": "aprovado",
+        "estadoCalibracao": "pendente_corpo_base",
+        "ancora": {
+          "pontoAncora": "chapeu",
+          "coordenadaRig64": {
+            "x": 32,
+            "y": 14
+          },
+          "origemX": 0.5,
+          "origemY": 0.5,
+          "escalaReferenciaRig64": 0.2812,
+          "estado": "pendente_corpo_base"
+        },
+        "recolorivel": true,
+        "mascaraCaminho": "assets/sprites/characters/zoro_wano/masks/headgear/headgear_wano_bandana_04_mask.png",
+        "mascaraCaminhoFisico": "public/assets/sprites/characters/zoro_wano/masks/headgear/headgear_wano_bandana_04_mask.png",
+        "regioes": {
+          "regiao_primaria": {
+            "canal": "R",
+            "nome": "Tecido da Bandana",
+            "corOriginal": "#1e293b",
+            "paletaGrupo": "bandana",
+            "permitirCorPersonalizada": true,
+            "pixelsRegiao": 2694,
+            "lumMin": 24.0,
+            "lumMed": 39.04,
+            "lumMax": 42.93
+          }
+        }
+      }
+    ],
+    "face": [
+      {
+        "id": "zoro_face_neutral_01",
+        "nome": "Rosto Zoro Neutro/Determinado com Cicatriz",
+        "categoria": "face",
+        "camada": "head",
+        "caminho": "assets/sprites/characters/zoro_wano/face/face_zoro_neutral_01.png",
+        "caminhoFisico": "public/assets/sprites/characters/zoro_wano/face/face_zoro_neutral_01.png",
+        "dimensoes": {
+          "largura": 62,
+          "altura": 64
+        },
+        "direcao": "baixo",
+        "estadoValidacao": "aprovado",
+        "estadoCalibracao": "pendente_corpo_base",
+        "ancora": {
+          "pontoAncora": "cabeca",
+          "coordenadaRig64": {
+            "x": 32,
+            "y": 24
+          },
+          "origemX": 0.5,
+          "origemY": 0.5,
+          "escalaReferenciaRig64": 0.2812,
+          "estado": "pendente_corpo_base"
+        },
+        "recolorivel": true,
+        "mascaraCaminho": "assets/sprites/characters/zoro_wano/masks/face/face_zoro_neutral_01_mask.png",
+        "mascaraCaminhoFisico": "public/assets/sprites/characters/zoro_wano/masks/face/face_zoro_neutral_01_mask.png",
+        "regioes": {
+          "regiao_primaria": {
+            "canal": "R",
+            "nome": "Tom de Pele Facial",
+            "corOriginal": "#f1c27d",
+            "paletaGrupo": "pele",
+            "paletaControlada": "skin_colors",
+            "permitirCorPersonalizada": false,
+            "pixelsRegiao": 1867,
+            "lumMin": 128.23,
+            "lumMed": 183.62,
+            "lumMax": 195.64
+          }
+        }
+      },
+      {
+        "id": "zoro_face_closed_eyes_02",
+        "nome": "Rosto Zoro Olhos Fechados com Cicatriz",
+        "categoria": "face",
+        "camada": "head",
+        "caminho": "assets/sprites/characters/zoro_wano/face/face_zoro_closed_eyes_02.png",
+        "caminhoFisico": "public/assets/sprites/characters/zoro_wano/face/face_zoro_closed_eyes_02.png",
+        "dimensoes": {
+          "largura": 61,
+          "altura": 64
+        },
+        "direcao": "baixo",
+        "estadoValidacao": "aprovado",
+        "estadoCalibracao": "pendente_corpo_base",
+        "ancora": {
+          "pontoAncora": "cabeca",
+          "coordenadaRig64": {
+            "x": 32,
+            "y": 24
+          },
+          "origemX": 0.5,
+          "origemY": 0.5,
+          "escalaReferenciaRig64": 0.2812,
+          "estado": "pendente_corpo_base"
+        },
+        "recolorivel": true,
+        "mascaraCaminho": "assets/sprites/characters/zoro_wano/masks/face/face_zoro_closed_eyes_02_mask.png",
+        "mascaraCaminhoFisico": "public/assets/sprites/characters/zoro_wano/masks/face/face_zoro_closed_eyes_02_mask.png",
+        "regioes": {
+          "regiao_primaria": {
+            "canal": "R",
+            "nome": "Tom de Pele Facial",
+            "corOriginal": "#f1c27d",
+            "paletaGrupo": "pele",
+            "paletaControlada": "skin_colors",
+            "permitirCorPersonalizada": false,
+            "pixelsRegiao": 1866,
+            "lumMin": 132.24,
+            "lumMed": 185.31,
+            "lumMax": 198.4
+          }
+        }
+      },
+      {
+        "id": "zoro_face_angry_shout_03",
+        "nome": "Rosto Zoro Grito/Fúria com Cicatriz",
+        "categoria": "face",
+        "camada": "head",
+        "caminho": "assets/sprites/characters/zoro_wano/face/face_zoro_angry_shout_03.png",
+        "caminhoFisico": "public/assets/sprites/characters/zoro_wano/face/face_zoro_angry_shout_03.png",
+        "dimensoes": {
+          "largura": 63,
+          "altura": 64
+        },
+        "direcao": "baixo",
+        "estadoValidacao": "aprovado",
+        "estadoCalibracao": "pendente_corpo_base",
+        "ancora": {
+          "pontoAncora": "cabeca",
+          "coordenadaRig64": {
+            "x": 32,
+            "y": 24
+          },
+          "origemX": 0.5,
+          "origemY": 0.5,
+          "escalaReferenciaRig64": 0.2812,
+          "estado": "pendente_corpo_base"
+        },
+        "recolorivel": true,
+        "mascaraCaminho": "assets/sprites/characters/zoro_wano/masks/face/face_zoro_angry_shout_03_mask.png",
+        "mascaraCaminhoFisico": "public/assets/sprites/characters/zoro_wano/masks/face/face_zoro_angry_shout_03_mask.png",
+        "regioes": {
+          "regiao_primaria": {
+            "canal": "R",
+            "nome": "Tom de Pele Facial",
+            "corOriginal": "#f1c27d",
+            "paletaGrupo": "pele",
+            "paletaControlada": "skin_colors",
+            "permitirCorPersonalizada": false,
+            "pixelsRegiao": 1642,
+            "lumMin": 127.81,
+            "lumMed": 180.48,
+            "lumMax": 197.99
+          }
+        }
+      },
+      {
+        "id": "zoro_face_smirk_scar_04",
+        "nome": "Rosto Zoro Sorriso Intenso com Cicatriz",
+        "categoria": "face",
+        "camada": "head",
+        "caminho": "assets/sprites/characters/zoro_wano/face/face_zoro_smirk_scar_04.png",
+        "caminhoFisico": "public/assets/sprites/characters/zoro_wano/face/face_zoro_smirk_scar_04.png",
+        "dimensoes": {
+          "largura": 65,
+          "altura": 66
+        },
+        "direcao": "baixo",
+        "estadoValidacao": "aprovado",
+        "estadoCalibracao": "pendente_corpo_base",
+        "ancora": {
+          "pontoAncora": "cabeca",
+          "coordenadaRig64": {
+            "x": 32,
+            "y": 24
+          },
+          "origemX": 0.5,
+          "origemY": 0.5,
+          "escalaReferenciaRig64": 0.2812,
+          "estado": "pendente_corpo_base"
+        },
+        "recolorivel": true,
+        "mascaraCaminho": "assets/sprites/characters/zoro_wano/masks/face/face_zoro_smirk_scar_04_mask.png",
+        "mascaraCaminhoFisico": "public/assets/sprites/characters/zoro_wano/masks/face/face_zoro_smirk_scar_04_mask.png",
+        "regioes": {
+          "regiao_primaria": {
+            "canal": "R",
+            "nome": "Tom de Pele Facial",
+            "corOriginal": "#f1c27d",
+            "paletaGrupo": "pele",
+            "paletaControlada": "skin_colors",
+            "permitirCorPersonalizada": false,
+            "pixelsRegiao": 1999,
+            "lumMin": 125.65,
+            "lumMed": 181.99,
+            "lumMax": 198.65
+          }
+        }
+      },
+      {
+        "id": "zoro_eyes_determined_01",
+        "nome": "Par de Olhos Determinados 01",
+        "categoria": "face",
+        "camada": "eyes",
+        "caminho": "assets/sprites/characters/zoro_wano/face/eyes_zoro_determined_pair_01.png",
+        "caminhoFisico": "public/assets/sprites/characters/zoro_wano/face/eyes_zoro_determined_pair_01.png",
+        "dimensoes": {
+          "largura": 57,
+          "altura": 18
+        },
+        "direcao": "baixo",
+        "estadoValidacao": "aprovado",
+        "estadoCalibracao": "pendente_corpo_base",
+        "ancora": {
+          "pontoAncora": "olhos",
+          "coordenadaRig64": {
+            "x": 32,
+            "y": 24
+          },
+          "origemX": 0.5,
+          "origemY": 0.5,
+          "escalaReferenciaRig64": 0.2812,
+          "estado": "pendente_corpo_base"
+        },
+        "recolorivel": false,
+        "mascaraCaminho": null,
+        "mascaraCaminhoFisico": null,
+        "regioes": {}
+      },
+      {
+        "id": "zoro_eyes_closed_02",
+        "nome": "Olho/Expressão Fechada 02",
+        "categoria": "face",
+        "camada": "eyes",
+        "caminho": "assets/sprites/characters/zoro_wano/face/eyes_zoro_closed_02.png",
+        "caminhoFisico": "public/assets/sprites/characters/zoro_wano/face/eyes_zoro_closed_02.png",
+        "dimensoes": {
+          "largura": 38,
+          "altura": 19
+        },
+        "direcao": "baixo",
+        "estadoValidacao": "aprovado",
+        "estadoCalibracao": "pendente_corpo_base",
+        "ancora": {
+          "pontoAncora": "olhos",
+          "coordenadaRig64": {
+            "x": 32,
+            "y": 24
+          },
+          "origemX": 0.5,
+          "origemY": 0.5,
+          "escalaReferenciaRig64": 0.2812,
+          "estado": "pendente_corpo_base"
+        },
+        "recolorivel": false,
+        "mascaraCaminho": null,
+        "mascaraCaminhoFisico": null,
+        "regioes": {}
+      },
+      {
+        "id": "zoro_eyes_glare_03",
+        "nome": "Olho/Expressão Intensa 03",
+        "categoria": "face",
+        "camada": "eyes",
+        "caminho": "assets/sprites/characters/zoro_wano/face/eyes_zoro_glare_03.png",
+        "caminhoFisico": "public/assets/sprites/characters/zoro_wano/face/eyes_zoro_glare_03.png",
+        "dimensoes": {
+          "largura": 36,
+          "altura": 18
+        },
+        "direcao": "baixo",
+        "estadoValidacao": "aprovado",
+        "estadoCalibracao": "pendente_corpo_base",
+        "ancora": {
+          "pontoAncora": "olhos",
+          "coordenadaRig64": {
+            "x": 32,
+            "y": 24
+          },
+          "origemX": 0.5,
+          "origemY": 0.5,
+          "escalaReferenciaRig64": 0.2812,
+          "estado": "pendente_corpo_base"
+        },
+        "recolorivel": false,
+        "mascaraCaminho": null,
+        "mascaraCaminhoFisico": null,
+        "regioes": {}
+      },
+      {
+        "id": "zoro_eyes_narrow_04",
+        "nome": "Olho/Expressão Estreita 04",
+        "categoria": "face",
+        "camada": "eyes",
+        "caminho": "assets/sprites/characters/zoro_wano/face/eyes_zoro_narrow_04.png",
+        "caminhoFisico": "public/assets/sprites/characters/zoro_wano/face/eyes_zoro_narrow_04.png",
+        "dimensoes": {
+          "largura": 33,
+          "altura": 17
+        },
+        "direcao": "baixo",
+        "estadoValidacao": "aprovado",
+        "estadoCalibracao": "pendente_corpo_base",
+        "ancora": {
+          "pontoAncora": "olhos",
+          "coordenadaRig64": {
+            "x": 32,
+            "y": 24
+          },
+          "origemX": 0.5,
+          "origemY": 0.5,
+          "escalaReferenciaRig64": 0.2812,
+          "estado": "pendente_corpo_base"
+        },
+        "recolorivel": false,
+        "mascaraCaminho": null,
+        "mascaraCaminhoFisico": null,
+        "regioes": {}
+      },
+      {
+        "id": "zoro_eyes_intense_05",
+        "nome": "Olho/Expressão Focada 05",
+        "categoria": "face",
+        "camada": "eyes",
+        "caminho": "assets/sprites/characters/zoro_wano/face/eyes_zoro_intense_05.png",
+        "caminhoFisico": "public/assets/sprites/characters/zoro_wano/face/eyes_zoro_intense_05.png",
+        "dimensoes": {
+          "largura": 37,
+          "altura": 19
+        },
+        "direcao": "baixo",
+        "estadoValidacao": "aprovado",
+        "estadoCalibracao": "pendente_corpo_base",
+        "ancora": {
+          "pontoAncora": "olhos",
+          "coordenadaRig64": {
+            "x": 32,
+            "y": 24
+          },
+          "origemX": 0.5,
+          "origemY": 0.5,
+          "escalaReferenciaRig64": 0.2812,
+          "estado": "pendente_corpo_base"
+        },
+        "recolorivel": false,
+        "mascaraCaminho": null,
+        "mascaraCaminhoFisico": null,
+        "regioes": {}
+      },
+      {
+        "id": "zoro_facemark_scar_01",
+        "nome": "Marca/Brilho de Cicatriz Facial 01",
+        "categoria": "face",
+        "camada": "faceMark",
+        "caminho": "assets/sprites/characters/zoro_wano/face/facemark_scar_glint_01.png",
+        "caminhoFisico": "public/assets/sprites/characters/zoro_wano/face/facemark_scar_glint_01.png",
+        "dimensoes": {
+          "largura": 21,
+          "altura": 29
+        },
+        "direcao": "baixo",
+        "estadoValidacao": "aprovado",
+        "estadoCalibracao": "pendente_corpo_base",
+        "ancora": {
+          "pontoAncora": "rosto",
+          "coordenadaRig64": {
+            "x": 32,
+            "y": 26
+          },
+          "origemX": 0.5,
+          "origemY": 0.5,
+          "escalaReferenciaRig64": 0.2812,
+          "estado": "pendente_corpo_base"
+        },
+        "recolorivel": false,
+        "mascaraCaminho": null,
+        "mascaraCaminhoFisico": null,
+        "regioes": {}
+      }
+    ],
+    "bottom": [
+      {
+        "id": "zoro_bottom_wano_trousers_01",
+        "nome": "Calça Escura Wano 01",
+        "categoria": "bottom",
+        "camada": "bottom",
+        "caminho": "assets/sprites/characters/zoro_wano/bottom/bottom_wano_trousers_dark_01.png",
+        "caminhoFisico": "public/assets/sprites/characters/zoro_wano/bottom/bottom_wano_trousers_dark_01.png",
+        "dimensoes": {
+          "largura": 78,
+          "altura": 92
+        },
+        "direcao": "baixo",
+        "estadoValidacao": "aprovado",
+        "estadoCalibracao": "pendente_corpo_base",
+        "ancora": {
+          "pontoAncora": "quadril",
+          "coordenadaRig64": {
+            "x": 32,
+            "y": 44
+          },
+          "origemX": 0.5,
+          "origemY": 0.5,
+          "escalaReferenciaRig64": 0.2812,
+          "estado": "pendente_corpo_base"
+        },
+        "recolorivel": true,
+        "mascaraCaminho": "assets/sprites/characters/zoro_wano/masks/bottom/bottom_wano_trousers_dark_01_mask.png",
+        "mascaraCaminhoFisico": "public/assets/sprites/characters/zoro_wano/masks/bottom/bottom_wano_trousers_dark_01_mask.png",
+        "regioes": {
+          "regiao_primaria": {
+            "canal": "R",
+            "nome": "Tecido da Calça",
+            "corOriginal": "#1e293b",
+            "paletaGrupo": "roupa",
+            "permitirCorPersonalizada": true,
+            "pixelsRegiao": 3360,
+            "lumMin": 24.33,
+            "lumMed": 38.51,
+            "lumMax": 47.05
+          }
+        }
+      },
+      {
+        "id": "zoro_bottom_wano_hakama_02",
+        "nome": "Hakama / Saia Longa Verde 02",
+        "categoria": "bottom",
+        "camada": "bottom",
+        "caminho": "assets/sprites/characters/zoro_wano/bottom/bottom_wano_hakama_green_02.png",
+        "caminhoFisico": "public/assets/sprites/characters/zoro_wano/bottom/bottom_wano_hakama_green_02.png",
+        "dimensoes": {
+          "largura": 85,
+          "altura": 97
+        },
+        "direcao": "baixo",
+        "estadoValidacao": "aprovado",
+        "estadoCalibracao": "pendente_corpo_base",
+        "ancora": {
+          "pontoAncora": "quadril",
+          "coordenadaRig64": {
+            "x": 32,
+            "y": 44
+          },
+          "origemX": 0.5,
+          "origemY": 0.5,
+          "escalaReferenciaRig64": 0.2812,
+          "estado": "pendente_corpo_base"
+        },
+        "recolorivel": true,
+        "mascaraCaminho": "assets/sprites/characters/zoro_wano/masks/bottom/bottom_wano_hakama_green_02_mask.png",
+        "mascaraCaminhoFisico": "public/assets/sprites/characters/zoro_wano/masks/bottom/bottom_wano_hakama_green_02_mask.png",
+        "regioes": {
+          "regiao_primaria": {
+            "canal": "R",
+            "nome": "Tecido do Hakama",
+            "corOriginal": "#166534",
+            "paletaGrupo": "roupa",
+            "permitirCorPersonalizada": true,
+            "pixelsRegiao": 4354,
+            "lumMin": 31.69,
+            "lumMed": 62.87,
+            "lumMax": 80.11
+          }
+        }
+      },
+      {
+        "id": "zoro_bottom_wano_cloak_skirt_03",
+        "nome": "Manto / Peça Inferior Escura 03",
+        "categoria": "bottom",
+        "camada": "bottom",
+        "caminho": "assets/sprites/characters/zoro_wano/bottom/bottom_wano_cloak_skirt_dark_03.png",
+        "caminhoFisico": "public/assets/sprites/characters/zoro_wano/bottom/bottom_wano_cloak_skirt_dark_03.png",
+        "dimensoes": {
+          "largura": 83,
+          "altura": 99
+        },
+        "direcao": "baixo",
+        "estadoValidacao": "aprovado",
+        "estadoCalibracao": "pendente_corpo_base",
+        "ancora": {
+          "pontoAncora": "quadril",
+          "coordenadaRig64": {
+            "x": 32,
+            "y": 44
+          },
+          "origemX": 0.5,
+          "origemY": 0.5,
+          "escalaReferenciaRig64": 0.2812,
+          "estado": "pendente_corpo_base"
+        },
+        "recolorivel": true,
+        "mascaraCaminho": "assets/sprites/characters/zoro_wano/masks/bottom/bottom_wano_cloak_skirt_dark_03_mask.png",
+        "mascaraCaminhoFisico": "public/assets/sprites/characters/zoro_wano/masks/bottom/bottom_wano_cloak_skirt_dark_03_mask.png",
+        "regioes": {
+          "regiao_primaria": {
+            "canal": "R",
+            "nome": "Tecido Principal",
+            "corOriginal": "#1e293b",
+            "paletaGrupo": "roupa",
+            "permitirCorPersonalizada": true,
+            "pixelsRegiao": 2965,
+            "lumMin": 24.48,
+            "lumMed": 45.35,
+            "lumMax": 87.76
+          },
+          "regiao_secundaria": {
+            "canal": "G",
+            "nome": "Detalhes/Estampa",
+            "corOriginal": "#22c55e",
+            "paletaGrupo": "roupa",
+            "permitirCorPersonalizada": true,
+            "pixelsRegiao": 1059,
+            "lumMin": 33.95,
+            "lumMed": 68.38,
+            "lumMax": 111.44
+          }
+        }
+      }
+    ],
+    "footwear": [
+      {
+        "id": "zoro_footwear_sandal_01",
+        "nome": "Sandália Wano 01 (Esquerda/Perfil)",
+        "categoria": "footwear",
+        "camada": "footwear",
+        "caminho": "assets/sprites/characters/zoro_wano/footwear/footwear_wano_sandal_left_01.png",
+        "caminhoFisico": "public/assets/sprites/characters/zoro_wano/footwear/footwear_wano_sandal_left_01.png",
+        "dimensoes": {
+          "largura": 44,
+          "altura": 34
+        },
+        "direcao": "esquerda",
+        "estadoValidacao": "aprovado",
+        "estadoCalibracao": "pendente_corpo_base",
+        "ancora": {
+          "pontoAncora": "pes",
+          "coordenadaRig64": {
+            "x": 32,
+            "y": 56
+          },
+          "origemX": 0.5,
+          "origemY": 0.92,
+          "escalaReferenciaRig64": 0.2812,
+          "estado": "pendente_corpo_base"
+        },
+        "recolorivel": true,
+        "mascaraCaminho": "assets/sprites/characters/zoro_wano/masks/footwear/footwear_wano_sandal_left_01_mask.png",
+        "mascaraCaminhoFisico": "public/assets/sprites/characters/zoro_wano/masks/footwear/footwear_wano_sandal_left_01_mask.png",
+        "regioes": {
+          "regiao_primaria": {
+            "canal": "R",
+            "nome": "Tiras da Sandália",
+            "corOriginal": "#451a03",
+            "paletaGrupo": "calcado",
+            "permitirCorPersonalizada": true,
+            "pixelsRegiao": 252,
+            "lumMin": 23.47,
+            "lumMed": 42.97,
+            "lumMax": 65.99
+          },
+          "regiao_secundaria": {
+            "canal": "G",
+            "nome": "Base / Solado",
+            "corOriginal": "#ca8a04",
+            "paletaGrupo": "calcado",
+            "permitirCorPersonalizada": true,
+            "pixelsRegiao": 318,
+            "lumMin": 72.47,
+            "lumMed": 136.77,
+            "lumMax": 203.05
+          }
+        }
+      },
+      {
+        "id": "zoro_footwear_sandal_02",
+        "nome": "Sandália Wano 02 (Frontal)",
+        "categoria": "footwear",
+        "camada": "footwear",
+        "caminho": "assets/sprites/characters/zoro_wano/footwear/footwear_wano_sandal_front_02.png",
+        "caminhoFisico": "public/assets/sprites/characters/zoro_wano/footwear/footwear_wano_sandal_front_02.png",
+        "dimensoes": {
+          "largura": 44,
+          "altura": 33
+        },
+        "direcao": "baixo",
+        "estadoValidacao": "aprovado",
+        "estadoCalibracao": "pendente_corpo_base",
+        "ancora": {
+          "pontoAncora": "pes",
+          "coordenadaRig64": {
+            "x": 32,
+            "y": 56
+          },
+          "origemX": 0.5,
+          "origemY": 0.92,
+          "escalaReferenciaRig64": 0.2812,
+          "estado": "pendente_corpo_base"
+        },
+        "recolorivel": true,
+        "mascaraCaminho": "assets/sprites/characters/zoro_wano/masks/footwear/footwear_wano_sandal_front_02_mask.png",
+        "mascaraCaminhoFisico": "public/assets/sprites/characters/zoro_wano/masks/footwear/footwear_wano_sandal_front_02_mask.png",
+        "regioes": {
+          "regiao_primaria": {
+            "canal": "R",
+            "nome": "Tiras da Sandália",
+            "corOriginal": "#451a03",
+            "paletaGrupo": "calcado",
+            "permitirCorPersonalizada": true,
+            "pixelsRegiao": 232,
+            "lumMin": 24.24,
+            "lumMed": 41.21,
+            "lumMax": 63.37
+          },
+          "regiao_secundaria": {
+            "canal": "G",
+            "nome": "Base / Solado",
+            "corOriginal": "#ca8a04",
+            "paletaGrupo": "calcado",
+            "permitirCorPersonalizada": true,
+            "pixelsRegiao": 319,
+            "lumMin": 75.97,
+            "lumMed": 130.68,
+            "lumMax": 183.67
+          }
+        }
+      },
+      {
+        "id": "zoro_footwear_sandal_03",
+        "nome": "Sandália Wano 03 (Direita/Perfil)",
+        "categoria": "footwear",
+        "camada": "footwear",
+        "caminho": "assets/sprites/characters/zoro_wano/footwear/footwear_wano_sandal_right_03.png",
+        "caminhoFisico": "public/assets/sprites/characters/zoro_wano/footwear/footwear_wano_sandal_right_03.png",
+        "dimensoes": {
+          "largura": 45,
+          "altura": 35
+        },
+        "direcao": "direita",
+        "estadoValidacao": "aprovado",
+        "estadoCalibracao": "pendente_corpo_base",
+        "ancora": {
+          "pontoAncora": "pes",
+          "coordenadaRig64": {
+            "x": 32,
+            "y": 56
+          },
+          "origemX": 0.5,
+          "origemY": 0.92,
+          "escalaReferenciaRig64": 0.2812,
+          "estado": "pendente_corpo_base"
+        },
+        "recolorivel": true,
+        "mascaraCaminho": "assets/sprites/characters/zoro_wano/masks/footwear/footwear_wano_sandal_right_03_mask.png",
+        "mascaraCaminhoFisico": "public/assets/sprites/characters/zoro_wano/masks/footwear/footwear_wano_sandal_right_03_mask.png",
+        "regioes": {
+          "regiao_primaria": {
+            "canal": "R",
+            "nome": "Tiras da Sandália",
+            "corOriginal": "#451a03",
+            "paletaGrupo": "calcado",
+            "permitirCorPersonalizada": true,
+            "pixelsRegiao": 233,
+            "lumMin": 24.31,
+            "lumMed": 44.54,
+            "lumMax": 62.58
+          },
+          "regiao_secundaria": {
+            "canal": "G",
+            "nome": "Base / Solado",
+            "corOriginal": "#ca8a04",
+            "paletaGrupo": "calcado",
+            "permitirCorPersonalizada": true,
+            "pixelsRegiao": 332,
+            "lumMin": 73.07,
+            "lumMed": 135.23,
+            "lumMax": 190.81
+          }
+        }
+      },
+      {
+        "id": "zoro_footwear_boot_01",
+        "nome": "Bota de Couro 01 (Perfil)",
+        "categoria": "footwear",
+        "camada": "footwear",
+        "caminho": "assets/sprites/characters/zoro_wano/footwear/footwear_leather_boot_side_01.png",
+        "caminhoFisico": "public/assets/sprites/characters/zoro_wano/footwear/footwear_leather_boot_side_01.png",
+        "dimensoes": {
+          "largura": 64,
+          "altura": 48
+        },
+        "direcao": "esquerda",
+        "estadoValidacao": "aprovado",
+        "estadoCalibracao": "pendente_corpo_base",
+        "ancora": {
+          "pontoAncora": "pes",
+          "coordenadaRig64": {
+            "x": 32,
+            "y": 56
+          },
+          "origemX": 0.5,
+          "origemY": 0.92,
+          "escalaReferenciaRig64": 0.2812,
+          "estado": "pendente_corpo_base"
+        },
+        "recolorivel": true,
+        "mascaraCaminho": "assets/sprites/characters/zoro_wano/masks/footwear/footwear_leather_boot_side_01_mask.png",
+        "mascaraCaminhoFisico": "public/assets/sprites/characters/zoro_wano/masks/footwear/footwear_leather_boot_side_01_mask.png",
+        "regioes": {
+          "regiao_primaria": {
+            "canal": "R",
+            "nome": "Couro da Bota",
+            "corOriginal": "#451a03",
+            "paletaGrupo": "calcado",
+            "permitirCorPersonalizada": true,
+            "pixelsRegiao": 1168,
+            "lumMin": 23.5,
+            "lumMed": 43.97,
+            "lumMax": 142.74
+          }
+        }
+      },
+      {
+        "id": "zoro_footwear_boot_02",
+        "nome": "Bota de Couro 02 (Frontal)",
+        "categoria": "footwear",
+        "camada": "footwear",
+        "caminho": "assets/sprites/characters/zoro_wano/footwear/footwear_leather_boot_front_02.png",
+        "caminhoFisico": "public/assets/sprites/characters/zoro_wano/footwear/footwear_leather_boot_front_02.png",
+        "dimensoes": {
+          "largura": 45,
+          "altura": 48
+        },
+        "direcao": "baixo",
+        "estadoValidacao": "aprovado",
+        "estadoCalibracao": "pendente_corpo_base",
+        "ancora": {
+          "pontoAncora": "pes",
+          "coordenadaRig64": {
+            "x": 32,
+            "y": 56
+          },
+          "origemX": 0.5,
+          "origemY": 0.92,
+          "escalaReferenciaRig64": 0.2812,
+          "estado": "pendente_corpo_base"
+        },
+        "recolorivel": true,
+        "mascaraCaminho": "assets/sprites/characters/zoro_wano/masks/footwear/footwear_leather_boot_front_02_mask.png",
+        "mascaraCaminhoFisico": "public/assets/sprites/characters/zoro_wano/masks/footwear/footwear_leather_boot_front_02_mask.png",
+        "regioes": {
+          "regiao_primaria": {
+            "canal": "R",
+            "nome": "Couro da Bota",
+            "corOriginal": "#451a03",
+            "paletaGrupo": "calcado",
+            "permitirCorPersonalizada": true,
+            "pixelsRegiao": 941,
+            "lumMin": 23.77,
+            "lumMed": 43.49,
+            "lumMax": 163.4
+          }
+        }
+      },
+      {
+        "id": "zoro_footwear_boot_03",
+        "nome": "Bota de Couro 03 (3/4)",
+        "categoria": "footwear",
+        "camada": "footwear",
+        "caminho": "assets/sprites/characters/zoro_wano/footwear/footwear_leather_boot_angle_03.png",
+        "caminhoFisico": "public/assets/sprites/characters/zoro_wano/footwear/footwear_leather_boot_angle_03.png",
+        "dimensoes": {
+          "largura": 52,
+          "altura": 47
+        },
+        "direcao": "direita",
+        "estadoValidacao": "aprovado",
+        "estadoCalibracao": "pendente_corpo_base",
+        "ancora": {
+          "pontoAncora": "pes",
+          "coordenadaRig64": {
+            "x": 32,
+            "y": 56
+          },
+          "origemX": 0.5,
+          "origemY": 0.92,
+          "escalaReferenciaRig64": 0.2812,
+          "estado": "pendente_corpo_base"
+        },
+        "recolorivel": true,
+        "mascaraCaminho": "assets/sprites/characters/zoro_wano/masks/footwear/footwear_leather_boot_angle_03_mask.png",
+        "mascaraCaminhoFisico": "public/assets/sprites/characters/zoro_wano/masks/footwear/footwear_leather_boot_angle_03_mask.png",
+        "regioes": {
+          "regiao_primaria": {
+            "canal": "R",
+            "nome": "Couro da Bota",
+            "corOriginal": "#451a03",
+            "paletaGrupo": "calcado",
+            "permitirCorPersonalizada": true,
+            "pixelsRegiao": 933,
+            "lumMin": 24.45,
+            "lumMed": 45.02,
+            "lumMax": 169.79
+          }
+        }
+      }
+    ],
+    "accessories": [
+      {
+        "id": "zoro_accessory_sash_brown_01",
+        "nome": "Faixa de Cintura Marrom 01",
+        "categoria": "accessories",
+        "camada": "accessories",
+        "caminho": "assets/sprites/characters/zoro_wano/accessories/accessory_sash_brown_01.png",
+        "caminhoFisico": "public/assets/sprites/characters/zoro_wano/accessories/accessory_sash_brown_01.png",
+        "dimensoes": {
+          "largura": 95,
+          "altura": 60
+        },
+        "direcao": "baixo",
+        "estadoValidacao": "aprovado",
+        "estadoCalibracao": "pendente_corpo_base",
+        "ancora": {
+          "pontoAncora": "acessorio",
+          "coordenadaRig64": {
+            "x": 32,
+            "y": 25
+          },
+          "origemX": 0.5,
+          "origemY": 0.5,
+          "escalaReferenciaRig64": 0.2812,
+          "estado": "pendente_corpo_base"
+        },
+        "recolorivel": true,
+        "mascaraCaminho": "assets/sprites/characters/zoro_wano/masks/accessories/accessory_sash_brown_01_mask.png",
+        "mascaraCaminhoFisico": "public/assets/sprites/characters/zoro_wano/masks/accessories/accessory_sash_brown_01_mask.png",
+        "regioes": {
+          "regiao_primaria": {
+            "canal": "R",
+            "nome": "Tecido da Faixa",
+            "corOriginal": "#78350f",
+            "paletaGrupo": "acessorio",
+            "permitirCorPersonalizada": true,
+            "pixelsRegiao": 1497,
+            "lumMin": 23.98,
+            "lumMed": 42.41,
+            "lumMax": 64.13
+          }
+        }
+      },
+      {
+        "id": "zoro_accessory_sash_red_02",
+        "nome": "Faixa / Cinto Vermelho 02",
+        "categoria": "accessories",
+        "camada": "accessories",
+        "caminho": "assets/sprites/characters/zoro_wano/accessories/accessory_sash_red_02.png",
+        "caminhoFisico": "public/assets/sprites/characters/zoro_wano/accessories/accessory_sash_red_02.png",
+        "dimensoes": {
+          "largura": 50,
+          "altura": 61
+        },
+        "direcao": "baixo",
+        "estadoValidacao": "aprovado",
+        "estadoCalibracao": "pendente_corpo_base",
+        "ancora": {
+          "pontoAncora": "acessorio",
+          "coordenadaRig64": {
+            "x": 32,
+            "y": 25
+          },
+          "origemX": 0.5,
+          "origemY": 0.5,
+          "escalaReferenciaRig64": 0.2812,
+          "estado": "pendente_corpo_base"
+        },
+        "recolorivel": true,
+        "mascaraCaminho": "assets/sprites/characters/zoro_wano/masks/accessories/accessory_sash_red_02_mask.png",
+        "mascaraCaminhoFisico": "public/assets/sprites/characters/zoro_wano/masks/accessories/accessory_sash_red_02_mask.png",
+        "regioes": {
+          "regiao_primaria": {
+            "canal": "R",
+            "nome": "Tecido da Faixa",
+            "corOriginal": "#dc2626",
+            "paletaGrupo": "acessorio",
+            "permitirCorPersonalizada": true,
+            "pixelsRegiao": 1083,
+            "lumMin": 25.1,
+            "lumMed": 51.8,
+            "lumMax": 82.48
+          }
+        }
+      },
+      {
+        "id": "zoro_accessory_sash_purple_03",
+        "nome": "Faixa Horizontal Roxa 03",
+        "categoria": "accessories",
+        "camada": "accessories",
+        "caminho": "assets/sprites/characters/zoro_wano/accessories/accessory_sash_purple_03.png",
+        "caminhoFisico": "public/assets/sprites/characters/zoro_wano/accessories/accessory_sash_purple_03.png",
+        "dimensoes": {
+          "largura": 91,
+          "altura": 41
+        },
+        "direcao": "baixo",
+        "estadoValidacao": "aprovado",
+        "estadoCalibracao": "pendente_corpo_base",
+        "ancora": {
+          "pontoAncora": "acessorio",
+          "coordenadaRig64": {
+            "x": 32,
+            "y": 25
+          },
+          "origemX": 0.5,
+          "origemY": 0.5,
+          "escalaReferenciaRig64": 0.2812,
+          "estado": "pendente_corpo_base"
+        },
+        "recolorivel": true,
+        "mascaraCaminho": "assets/sprites/characters/zoro_wano/masks/accessories/accessory_sash_purple_03_mask.png",
+        "mascaraCaminhoFisico": "public/assets/sprites/characters/zoro_wano/masks/accessories/accessory_sash_purple_03_mask.png",
+        "regioes": {
+          "regiao_primaria": {
+            "canal": "R",
+            "nome": "Tecido da Faixa",
+            "corOriginal": "#7e22ce",
+            "paletaGrupo": "acessorio",
+            "permitirCorPersonalizada": true,
+            "pixelsRegiao": 980,
+            "lumMin": 24.45,
+            "lumMed": 42.85,
+            "lumMax": 70.08
+          }
+        }
+      },
+      {
+        "id": "zoro_accessory_haramaki_green_04",
+        "nome": "Faixa / Haramaki Verde 04",
+        "categoria": "accessories",
+        "camada": "accessories",
+        "caminho": "assets/sprites/characters/zoro_wano/accessories/accessory_haramaki_green_04.png",
+        "caminhoFisico": "public/assets/sprites/characters/zoro_wano/accessories/accessory_haramaki_green_04.png",
+        "dimensoes": {
+          "largura": 56,
+          "altura": 37
+        },
+        "direcao": "baixo",
+        "estadoValidacao": "aprovado",
+        "estadoCalibracao": "pendente_corpo_base",
+        "ancora": {
+          "pontoAncora": "acessorio",
+          "coordenadaRig64": {
+            "x": 32,
+            "y": 25
+          },
+          "origemX": 0.5,
+          "origemY": 0.5,
+          "escalaReferenciaRig64": 0.2812,
+          "estado": "pendente_corpo_base"
+        },
+        "recolorivel": true,
+        "mascaraCaminho": "assets/sprites/characters/zoro_wano/masks/accessories/accessory_haramaki_green_04_mask.png",
+        "mascaraCaminhoFisico": "public/assets/sprites/characters/zoro_wano/masks/accessories/accessory_haramaki_green_04_mask.png",
+        "regioes": {
+          "regiao_primaria": {
+            "canal": "R",
+            "nome": "Tecido da Faixa",
+            "corOriginal": "#15803d",
+            "paletaGrupo": "acessorio",
+            "permitirCorPersonalizada": true,
+            "pixelsRegiao": 942,
+            "lumMin": 26.71,
+            "lumMed": 57.57,
+            "lumMax": 99.18
+          }
+        }
+      },
+      {
+        "id": "zoro_accessory_scarf_purple_05",
+        "nome": "Laço / Lenço Roxo 05",
+        "categoria": "accessories",
+        "camada": "accessories",
+        "caminho": "assets/sprites/characters/zoro_wano/accessories/accessory_scarf_purple_05.png",
+        "caminhoFisico": "public/assets/sprites/characters/zoro_wano/accessories/accessory_scarf_purple_05.png",
+        "dimensoes": {
+          "largura": 41,
+          "altura": 68
+        },
+        "direcao": "baixo",
+        "estadoValidacao": "aprovado",
+        "estadoCalibracao": "pendente_corpo_base",
+        "ancora": {
+          "pontoAncora": "acessorio",
+          "coordenadaRig64": {
+            "x": 32,
+            "y": 25
+          },
+          "origemX": 0.5,
+          "origemY": 0.5,
+          "escalaReferenciaRig64": 0.2812,
+          "estado": "pendente_corpo_base"
+        },
+        "recolorivel": true,
+        "mascaraCaminho": "assets/sprites/characters/zoro_wano/masks/accessories/accessory_scarf_purple_05_mask.png",
+        "mascaraCaminhoFisico": "public/assets/sprites/characters/zoro_wano/masks/accessories/accessory_scarf_purple_05_mask.png",
+        "regioes": {
+          "regiao_primaria": {
+            "canal": "R",
+            "nome": "Tecido da Faixa",
+            "corOriginal": "#7e22ce",
+            "paletaGrupo": "acessorio",
+            "permitirCorPersonalizada": true,
+            "pixelsRegiao": 1102,
+            "lumMin": 24.65,
+            "lumMed": 44.87,
+            "lumMax": 61.93
+          }
+        }
+      },
+      {
+        "id": "zoro_accessory_gold_earrings_06",
+        "nome": "Três Brincos Dourados do Zoro",
+        "categoria": "accessories",
+        "camada": "accessories",
+        "caminho": "assets/sprites/characters/zoro_wano/accessories/accessory_gold_triple_earrings_06.png",
+        "caminhoFisico": "public/assets/sprites/characters/zoro_wano/accessories/accessory_gold_triple_earrings_06.png",
+        "dimensoes": {
+          "largura": 38,
+          "altura": 47
+        },
+        "direcao": "baixo",
+        "estadoValidacao": "aprovado",
+        "estadoCalibracao": "pendente_corpo_base",
+        "ancora": {
+          "pontoAncora": "acessorio",
+          "coordenadaRig64": {
+            "x": 32,
+            "y": 25
+          },
+          "origemX": 0.5,
+          "origemY": 0.5,
+          "escalaReferenciaRig64": 0.2812,
+          "estado": "pendente_corpo_base"
+        },
+        "recolorivel": true,
+        "mascaraCaminho": "assets/sprites/characters/zoro_wano/masks/accessories/accessory_gold_triple_earrings_06_mask.png",
+        "mascaraCaminhoFisico": "public/assets/sprites/characters/zoro_wano/masks/accessories/accessory_gold_triple_earrings_06_mask.png",
+        "regioes": {
+          "regiao_primaria": {
+            "canal": "R",
+            "nome": "Metal dos Brincos",
+            "corOriginal": "#eab308",
+            "paletaGrupo": "acessorio",
+            "permitirCorPersonalizada": true,
+            "pixelsRegiao": 1178,
+            "lumMin": 56.58,
+            "lumMed": 93.89,
+            "lumMax": 211.53
+          }
+        }
+      }
+    ],
+    "weapons": [
+      {
+        "id": "zoro_weapon_katana_wado_01",
+        "nome": "Katana Branca/Preta (Estilo Wado Ichimonji)",
+        "categoria": "weapons",
+        "camada": "weaponFront",
+        "caminho": "assets/sprites/characters/zoro_wano/weapons/weapon_katana_wado_01.png",
+        "caminhoFisico": "public/assets/sprites/characters/zoro_wano/weapons/weapon_katana_wado_01.png",
+        "dimensoes": {
+          "largura": 183,
+          "altura": 39
+        },
+        "direcao": "direita",
+        "estadoValidacao": "aprovado",
+        "estadoCalibracao": "pendente_corpo_base",
+        "ancora": {
+          "pontoAncora": "arma",
+          "coordenadaRig64": {
+            "x": 43,
+            "y": 42
+          },
+          "origemX": 0.5,
+          "origemY": 0.5,
+          "escalaReferenciaRig64": 0.2812,
+          "estado": "pendente_corpo_base"
+        },
+        "recolorivel": true,
+        "mascaraCaminho": "assets/sprites/characters/zoro_wano/masks/weapons/weapon_katana_wado_01_mask.png",
+        "mascaraCaminhoFisico": "public/assets/sprites/characters/zoro_wano/masks/weapons/weapon_katana_wado_01_mask.png",
+        "regioes": {
+          "regiao_primaria": {
+            "canal": "R",
+            "nome": "Punho / Bainha",
+            "corOriginal": "#1e293b",
+            "paletaGrupo": "arma",
+            "permitirCorPersonalizada": true,
+            "pixelsRegiao": 1548,
+            "lumMin": 23.82,
+            "lumMed": 43.49,
+            "lumMax": 92.96
+          },
+          "regiao_secundaria": {
+            "canal": "G",
+            "nome": "Guarnição Metálica (Tsuba)",
+            "corOriginal": "#eab308",
+            "paletaGrupo": "arma",
+            "permitirCorPersonalizada": true,
+            "pixelsRegiao": 109,
+            "lumMin": 104.41,
+            "lumMed": 159.02,
+            "lumMax": 208.9
+          }
+        }
+      },
+      {
+        "id": "zoro_weapon_katana_kitetsu_02",
+        "nome": "Katana Rubra/Preta (Estilo Sandai Kitetsu)",
+        "categoria": "weapons",
+        "camada": "weaponFront",
+        "caminho": "assets/sprites/characters/zoro_wano/weapons/weapon_katana_kitetsu_02.png",
+        "caminhoFisico": "public/assets/sprites/characters/zoro_wano/weapons/weapon_katana_kitetsu_02.png",
+        "dimensoes": {
+          "largura": 191,
+          "altura": 41
+        },
+        "direcao": "direita",
+        "estadoValidacao": "aprovado",
+        "estadoCalibracao": "pendente_corpo_base",
+        "ancora": {
+          "pontoAncora": "arma",
+          "coordenadaRig64": {
+            "x": 43,
+            "y": 42
+          },
+          "origemX": 0.5,
+          "origemY": 0.5,
+          "escalaReferenciaRig64": 0.2812,
+          "estado": "pendente_corpo_base"
+        },
+        "recolorivel": true,
+        "mascaraCaminho": "assets/sprites/characters/zoro_wano/masks/weapons/weapon_katana_kitetsu_02_mask.png",
+        "mascaraCaminhoFisico": "public/assets/sprites/characters/zoro_wano/masks/weapons/weapon_katana_kitetsu_02_mask.png",
+        "regioes": {
+          "regiao_primaria": {
+            "canal": "R",
+            "nome": "Punho / Bainha",
+            "corOriginal": "#1e293b",
+            "paletaGrupo": "arma",
+            "permitirCorPersonalizada": true,
+            "pixelsRegiao": 2320,
+            "lumMin": 25.61,
+            "lumMed": 45.89,
+            "lumMax": 92.11
+          },
+          "regiao_secundaria": {
+            "canal": "G",
+            "nome": "Guarnição Metálica (Tsuba)",
+            "corOriginal": "#eab308",
+            "paletaGrupo": "arma",
+            "permitirCorPersonalizada": true,
+            "pixelsRegiao": 244,
+            "lumMin": 104.06,
+            "lumMed": 131.38,
+            "lumMax": 175.21
+          }
+        }
+      },
+      {
+        "id": "zoro_weapon_katana_enma_03",
+        "nome": "Katana Escura (Estilo Enma/Shusui)",
+        "categoria": "weapons",
+        "camada": "weaponFront",
+        "caminho": "assets/sprites/characters/zoro_wano/weapons/weapon_katana_enma_03.png",
+        "caminhoFisico": "public/assets/sprites/characters/zoro_wano/weapons/weapon_katana_enma_03.png",
+        "dimensoes": {
+          "largura": 194,
+          "altura": 38
+        },
+        "direcao": "direita",
+        "estadoValidacao": "aprovado",
+        "estadoCalibracao": "pendente_corpo_base",
+        "ancora": {
+          "pontoAncora": "arma",
+          "coordenadaRig64": {
+            "x": 43,
+            "y": 42
+          },
+          "origemX": 0.5,
+          "origemY": 0.5,
+          "escalaReferenciaRig64": 0.2812,
+          "estado": "pendente_corpo_base"
+        },
+        "recolorivel": true,
+        "mascaraCaminho": "assets/sprites/characters/zoro_wano/masks/weapons/weapon_katana_enma_03_mask.png",
+        "mascaraCaminhoFisico": "public/assets/sprites/characters/zoro_wano/masks/weapons/weapon_katana_enma_03_mask.png",
+        "regioes": {
+          "regiao_primaria": {
+            "canal": "R",
+            "nome": "Punho / Bainha",
+            "corOriginal": "#1e293b",
+            "paletaGrupo": "arma",
+            "permitirCorPersonalizada": true,
+            "pixelsRegiao": 1583,
+            "lumMin": 24.59,
+            "lumMed": 43.18,
+            "lumMax": 92.63
+          },
+          "regiao_secundaria": {
+            "canal": "G",
+            "nome": "Guarnição Metálica (Tsuba)",
+            "corOriginal": "#eab308",
+            "paletaGrupo": "arma",
+            "permitirCorPersonalizada": true,
+            "pixelsRegiao": 172,
+            "lumMin": 111.97,
+            "lumMed": 147.32,
+            "lumMax": 187.35
+          }
+        }
+      },
+      {
+        "id": "zoro_weapon_katana_slanted_04",
+        "nome": "Katana Inclinada Superior Direita 04",
+        "categoria": "weapons",
+        "camada": "weaponBack",
+        "caminho": "assets/sprites/characters/zoro_wano/weapons/weapon_katana_slanted_04.png",
+        "caminhoFisico": "public/assets/sprites/characters/zoro_wano/weapons/weapon_katana_slanted_04.png",
+        "dimensoes": {
+          "largura": 183,
+          "altura": 46
+        },
+        "direcao": "direita",
+        "estadoValidacao": "aprovado",
+        "estadoCalibracao": "pendente_corpo_base",
+        "ancora": {
+          "pontoAncora": "costas",
+          "coordenadaRig64": {
+            "x": 32,
+            "y": 36
+          },
+          "origemX": 0.5,
+          "origemY": 0.5,
+          "escalaReferenciaRig64": 0.2812,
+          "estado": "pendente_corpo_base"
+        },
+        "recolorivel": true,
+        "mascaraCaminho": "assets/sprites/characters/zoro_wano/masks/weapons/weapon_katana_slanted_04_mask.png",
+        "mascaraCaminhoFisico": "public/assets/sprites/characters/zoro_wano/masks/weapons/weapon_katana_slanted_04_mask.png",
+        "regioes": {
+          "regiao_primaria": {
+            "canal": "R",
+            "nome": "Punho / Bainha",
+            "corOriginal": "#1e293b",
+            "paletaGrupo": "arma",
+            "permitirCorPersonalizada": true,
+            "pixelsRegiao": 1752,
+            "lumMin": 26.3,
+            "lumMed": 42.14,
+            "lumMax": 99.53
+          },
+          "regiao_secundaria": {
+            "canal": "G",
+            "nome": "Guarnição Metálica (Tsuba)",
+            "corOriginal": "#eab308",
+            "paletaGrupo": "arma",
+            "permitirCorPersonalizada": true,
+            "pixelsRegiao": 151,
+            "lumMin": 105.24,
+            "lumMed": 145.35,
+            "lumMax": 202.51
+          }
+        }
+      }
+    ]
+  },
+  "regioesRecoloriveis": {
+    "hair": {
+      "totalPecasRecoloriveis": 20,
+      "regioes": [
+        "regiao_primaria"
+      ],
+      "modo": "livre_e_paleta",
+      "permitirCorPersonalizada": true,
+      "paletaGrupo": "cabelo"
+    },
+    "headgear": {
+      "totalPecasRecoloriveis": 4,
+      "regioes": [
+        "regiao_primaria"
+      ],
+      "modo": "livre_e_paleta",
+      "permitirCorPersonalizada": true,
+      "paletaGrupo": "bandana"
+    },
+    "face": {
+      "totalPecasRecoloriveis": 4,
+      "regioes": [
+        "regiao_primaria"
+      ],
+      "modo": "paleta_controlada",
+      "permitirCorPersonalizada": false,
+      "paletaGrupo": "pele"
+    },
+    "bottom": {
+      "totalPecasRecoloriveis": 3,
+      "regioes": [
+        "regiao_primaria",
+        "regiao_secundaria"
+      ],
+      "modo": "por_regiao",
+      "permitirCorPersonalizada": true,
+      "paletaGrupo": "roupa"
+    },
+    "footwear": {
+      "totalPecasRecoloriveis": 6,
+      "regioes": [
+        "regiao_primaria",
+        "regiao_secundaria"
+      ],
+      "modo": "conforme_materiais",
+      "permitirCorPersonalizada": true,
+      "paletaGrupo": "calcado"
+    },
+    "accessories": {
+      "totalPecasRecoloriveis": 6,
+      "regioes": [
+        "regiao_primaria"
+      ],
+      "modo": "por_regiao",
+      "permitirCorPersonalizada": true,
+      "paletaGrupo": "acessorio"
+    },
+    "weapons": {
+      "totalPecasRecoloriveis": 4,
+      "regioes": [
+        "regiao_primaria",
+        "regiao_secundaria"
+      ],
+      "modo": "por_material",
+      "permitirCorPersonalizada": true,
+      "paletaGrupo": "arma"
+    }
+  },
+  "paletasDisponiveis": {
+    "cabelo": [
+      {
+        "id": "original",
+        "nome": "Verde Original",
+        "corPrincipal": "#22c55e",
+        "sombra": "#14532d",
+        "iluminacao": "#86efac",
+        "ehOriginal": true
+      },
+      {
+        "id": "cabelo_preto",
+        "nome": "Preto",
+        "corPrincipal": "#1e293b",
+        "sombra": "#090d16",
+        "iluminacao": "#475569"
+      },
+      {
+        "id": "cabelo_castanho",
+        "nome": "Castanho",
+        "corPrincipal": "#78350f",
+        "sombra": "#451a03",
+        "iluminacao": "#b45309"
+      },
+      {
+        "id": "cabelo_loiro",
+        "nome": "Loiro",
+        "corPrincipal": "#eab308",
+        "sombra": "#a16207",
+        "iluminacao": "#fef08a"
+      },
+      {
+        "id": "cabelo_ruivo",
+        "nome": "Ruivo",
+        "corPrincipal": "#ea580c",
+        "sombra": "#9a3412",
+        "iluminacao": "#fdba74"
+      },
+      {
+        "id": "cabelo_vermelho",
+        "nome": "Vermelho",
+        "corPrincipal": "#dc2626",
+        "sombra": "#7f1d1d",
+        "iluminacao": "#f87171"
+      },
+      {
+        "id": "cabelo_azul",
+        "nome": "Azul",
+        "corPrincipal": "#2563eb",
+        "sombra": "#1e3a8a",
+        "iluminacao": "#93c5fd"
+      },
+      {
+        "id": "cabelo_branco",
+        "nome": "Branco",
+        "corPrincipal": "#e2e8f0",
+        "sombra": "#94a3b8",
+        "iluminacao": "#ffffff"
+      },
+      {
+        "id": "cabelo_roxo",
+        "nome": "Roxo",
+        "corPrincipal": "#9333ea",
+        "sombra": "#581c87",
+        "iluminacao": "#d8b4fe"
+      }
+    ],
+    "bandana": [
+      {
+        "id": "original",
+        "nome": "Original",
+        "corPrincipal": "#1e293b",
+        "ehOriginal": true
+      },
+      {
+        "id": "bandana_preta",
+        "nome": "Preto Wano",
+        "corPrincipal": "#1e293b",
+        "sombra": "#090d16",
+        "iluminacao": "#475569"
+      },
+      {
+        "id": "bandana_vermelha",
+        "nome": "Carmesim Pirata",
+        "corPrincipal": "#b91c1c",
+        "sombra": "#7f1d1d",
+        "iluminacao": "#f87171"
+      },
+      {
+        "id": "bandana_azul",
+        "nome": "Azul Marinho",
+        "corPrincipal": "#1d4ed8",
+        "sombra": "#1e3a8a",
+        "iluminacao": "#60a5fa"
+      },
+      {
+        "id": "bandana_verde",
+        "nome": "Verde Esmeralda",
+        "corPrincipal": "#15803d",
+        "sombra": "#14532d",
+        "iluminacao": "#4ade80"
+      },
+      {
+        "id": "bandana_branca",
+        "nome": "Branco Naval",
+        "corPrincipal": "#e2e8f0",
+        "sombra": "#94a3b8",
+        "iluminacao": "#ffffff"
+      },
+      {
+        "id": "bandana_roxa",
+        "nome": "Roxo Corsário",
+        "corPrincipal": "#7e22ce",
+        "sombra": "#4c1d95",
+        "iluminacao": "#c084fc"
+      }
+    ],
+    "roupa": [
+      {
+        "id": "original",
+        "nome": "Original",
+        "corPrincipal": "#166534",
+        "ehOriginal": true
+      },
+      {
+        "id": "roupa_verde_wano",
+        "nome": "Verde Wano",
+        "corPrincipal": "#166534",
+        "sombra": "#052e16",
+        "iluminacao": "#4ade80"
+      },
+      {
+        "id": "roupa_preta_corsario",
+        "nome": "Preto Corsário",
+        "corPrincipal": "#1e293b",
+        "sombra": "#090d16",
+        "iluminacao": "#475569"
+      },
+      {
+        "id": "roupa_vermelha_pirata",
+        "nome": "Vermelho Pirata",
+        "corPrincipal": "#b91c1c",
+        "sombra": "#7f1d1d",
+        "iluminacao": "#f87171"
+      },
+      {
+        "id": "roupa_azul_marinha",
+        "nome": "Azul Marinha",
+        "corPrincipal": "#1e40af",
+        "sombra": "#172554",
+        "iluminacao": "#60a5fa"
+      },
+      {
+        "id": "roupa_branca_oficial",
+        "nome": "Branco Oficial",
+        "corPrincipal": "#e2e8f0",
+        "sombra": "#94a3b8",
+        "iluminacao": "#ffffff"
+      },
+      {
+        "id": "roupa_dourada_nobre",
+        "nome": "Dourado Capitão",
+        "corPrincipal": "#d97706",
+        "sombra": "#78350f",
+        "iluminacao": "#fde047"
+      },
+      {
+        "id": "roupa_marrom_couro",
+        "nome": "Marrom Aventureiro",
+        "corPrincipal": "#78350f",
+        "sombra": "#451a03",
+        "iluminacao": "#b45309"
+      },
+      {
+        "id": "roupa_roxa_nobre",
+        "nome": "Roxo Imperial",
+        "corPrincipal": "#6b21a8",
+        "sombra": "#3b0764",
+        "iluminacao": "#c084fc"
+      }
+    ],
+    "calcado": [
+      {
+        "id": "original",
+        "nome": "Original",
+        "corPrincipal": "#451a03",
+        "ehOriginal": true
+      },
+      {
+        "id": "calcado_couro_escuro",
+        "nome": "Couro Escuro",
+        "corPrincipal": "#451a03",
+        "sombra": "#1c0a00",
+        "iluminacao": "#92400e"
+      },
+      {
+        "id": "calcado_preto",
+        "nome": "Preto Naval",
+        "corPrincipal": "#1e293b",
+        "sombra": "#090d16",
+        "iluminacao": "#475569"
+      },
+      {
+        "id": "calcado_palha",
+        "nome": "Palha Natural",
+        "corPrincipal": "#ca8a04",
+        "sombra": "#713f12",
+        "iluminacao": "#fef08a"
+      },
+      {
+        "id": "calcado_carmesim",
+        "nome": "Tira Carmesim",
+        "corPrincipal": "#991b1b",
+        "sombra": "#450a0a",
+        "iluminacao": "#ef4444"
+      }
+    ],
+    "acessorio": [
+      {
+        "id": "original",
+        "nome": "Original",
+        "corPrincipal": "#15803d",
+        "ehOriginal": true
+      },
+      {
+        "id": "acess_ouro",
+        "nome": "Ouro Brilhante",
+        "corPrincipal": "#eab308",
+        "sombra": "#854d0e",
+        "iluminacao": "#fef08a"
+      },
+      {
+        "id": "acess_prata",
+        "nome": "Prata Polida",
+        "corPrincipal": "#cbd5e1",
+        "sombra": "#64748b",
+        "iluminacao": "#ffffff"
+      },
+      {
+        "id": "acess_vermelho",
+        "nome": "Faixa Vermelha",
+        "corPrincipal": "#dc2626",
+        "sombra": "#7f1d1d",
+        "iluminacao": "#f87171"
+      },
+      {
+        "id": "acess_roxo",
+        "nome": "Faixa Roxa",
+        "corPrincipal": "#7e22ce",
+        "sombra": "#4c1d95",
+        "iluminacao": "#c084fc"
+      },
+      {
+        "id": "acess_verde",
+        "nome": "Haramaki Verde",
+        "corPrincipal": "#15803d",
+        "sombra": "#052e16",
+        "iluminacao": "#4ade80"
+      },
+      {
+        "id": "acess_marrom",
+        "nome": "Couro Marrom",
+        "corPrincipal": "#78350f",
+        "sombra": "#451a03",
+        "iluminacao": "#b45309"
+      },
+      {
+        "id": "acess_preto",
+        "nome": "Preto Sólido",
+        "corPrincipal": "#1e293b",
+        "sombra": "#090d16",
+        "iluminacao": "#475569"
+      }
+    ],
+    "arma": [
+      {
+        "id": "original",
+        "nome": "Original",
+        "corPrincipal": "#1e293b",
+        "ehOriginal": true
+      },
+      {
+        "id": "arma_bainha_preta",
+        "nome": "Bainha Preta",
+        "corPrincipal": "#1e293b",
+        "sombra": "#090d16",
+        "iluminacao": "#475569"
+      },
+      {
+        "id": "arma_bainha_branca",
+        "nome": "Bainha Wado",
+        "corPrincipal": "#e2e8f0",
+        "sombra": "#94a3b8",
+        "iluminacao": "#ffffff"
+      },
+      {
+        "id": "arma_bainha_rubra",
+        "nome": "Bainha Kitetsu",
+        "corPrincipal": "#991b1b",
+        "sombra": "#450a0a",
+        "iluminacao": "#ef4444"
+      },
+      {
+        "id": "arma_bainha_roxa",
+        "nome": "Bainha Enma",
+        "corPrincipal": "#6b21a8",
+        "sombra": "#3b0764",
+        "iluminacao": "#c084fc"
+      },
+      {
+        "id": "arma_ouro_tsuba",
+        "nome": "Guarnição Ouro",
+        "corPrincipal": "#eab308",
+        "sombra": "#854d0e",
+        "iluminacao": "#fef08a"
+      },
+      {
+        "id": "arma_prata_tsuba",
+        "nome": "Guarnição Prata",
+        "corPrincipal": "#cbd5e1",
+        "sombra": "#64748b",
+        "iluminacao": "#ffffff"
+      },
+      {
+        "id": "arma_kairoseki",
+        "nome": "Brilho Kairoseki",
+        "corPrincipal": "#0284c7",
+        "sombra": "#0c4a6e",
+        "iluminacao": "#7dd3fc"
+      }
+    ],
+    "pele": [
+      {
+        "id": "original",
+        "nome": "Original",
+        "corPrincipal": "#f1c27d",
+        "ehOriginal": true
+      },
+      {
+        "id": "pele_clara_porcelana",
+        "nome": "Clara Porcelana",
+        "corPrincipal": "#fce5cd"
+      },
+      {
+        "id": "pele_bronzeada",
+        "nome": "Bronzeada",
+        "corPrincipal": "#e0ac69"
+      },
+      {
+        "id": "pele_oliva",
+        "nome": "Oliva Dourada",
+        "corPrincipal": "#c68642"
+      },
+      {
+        "id": "pele_castanha_media",
+        "nome": "Castanha Média",
+        "corPrincipal": "#8d5524"
+      },
+      {
+        "id": "pele_retinta",
+        "nome": "Retinta Profunda",
+        "corPrincipal": "#4a2511"
+      }
+    ]
+  },
+  "direcoesDisponiveis": [
+    "baixo",
+    "cima",
+    "direita",
+    "esquerda"
+  ],
+  "animacoesDisponiveis": {
+    "parado": {
+      "estadoContrato": "idle",
+      "totalFrames": 8,
+      "direcoesDisponiveis": [
+        "baixo",
+        "cima",
+        "esquerda"
+      ],
+      "framesPorDirecao": {
+        "baixo": [
+          {
+            "id": "zoro_anim_idle_down_01",
+            "nome": "Zoro Parado — Frente (Pose 1)",
+            "caminho": "assets/sprites/characters/zoro_wano/animations/idle/zoro_idle_baixo_01.png",
+            "caminhoFisico": "public/assets/sprites/characters/zoro_wano/animations/idle/zoro_idle_baixo_01.png",
+            "dimensoes": {
+              "largura": 144,
+              "altura": 144
+            },
+            "direcao": "baixo",
+            "ancora": {
+              "pontoAncora": "pes",
+              "coordenadaRig64": {
+                "x": 32,
+                "y": 56
+              },
+              "origemX": 0.5,
+              "origemY": 0.9583,
+              "escalaReferenciaRig64": 0.2901,
+              "estado": "calibrado_referencia"
+            }
+          },
+          {
+            "id": "zoro_anim_idle_down_02",
+            "nome": "Zoro Parado — Frente (Pose 2)",
+            "caminho": "assets/sprites/characters/zoro_wano/animations/idle/zoro_idle_baixo_02.png",
+            "caminhoFisico": "public/assets/sprites/characters/zoro_wano/animations/idle/zoro_idle_baixo_02.png",
+            "dimensoes": {
+              "largura": 144,
+              "altura": 144
+            },
+            "direcao": "baixo",
+            "ancora": {
+              "pontoAncora": "pes",
+              "coordenadaRig64": {
+                "x": 32,
+                "y": 56
+              },
+              "origemX": 0.5,
+              "origemY": 0.9583,
+              "escalaReferenciaRig64": 0.2901,
+              "estado": "calibrado_referencia"
+            }
+          }
+        ],
+        "cima": [
+          {
+            "id": "zoro_anim_idle_up_01",
+            "nome": "Zoro Parado — Costas (Pose 1)",
+            "caminho": "assets/sprites/characters/zoro_wano/animations/idle/zoro_idle_cima_01.png",
+            "caminhoFisico": "public/assets/sprites/characters/zoro_wano/animations/idle/zoro_idle_cima_01.png",
+            "dimensoes": {
+              "largura": 144,
+              "altura": 144
+            },
+            "direcao": "cima",
+            "ancora": {
+              "pontoAncora": "pes",
+              "coordenadaRig64": {
+                "x": 32,
+                "y": 56
+              },
+              "origemX": 0.5,
+              "origemY": 0.9583,
+              "escalaReferenciaRig64": 0.2946,
+              "estado": "calibrado_referencia"
+            }
+          },
+          {
+            "id": "zoro_anim_idle_up_02",
+            "nome": "Zoro Parado — Costas (Pose 2)",
+            "caminho": "assets/sprites/characters/zoro_wano/animations/idle/zoro_idle_cima_02.png",
+            "caminhoFisico": "public/assets/sprites/characters/zoro_wano/animations/idle/zoro_idle_cima_02.png",
+            "dimensoes": {
+              "largura": 144,
+              "altura": 144
+            },
+            "direcao": "cima",
+            "ancora": {
+              "pontoAncora": "pes",
+              "coordenadaRig64": {
+                "x": 32,
+                "y": 56
+              },
+              "origemX": 0.5,
+              "origemY": 0.9583,
+              "escalaReferenciaRig64": 0.2992,
+              "estado": "calibrado_referencia"
+            }
+          }
+        ],
+        "esquerda": [
+          {
+            "id": "zoro_anim_idle_left_01",
+            "nome": "Zoro Parado — Esquerda (Pose 1)",
+            "caminho": "assets/sprites/characters/zoro_wano/animations/idle/zoro_idle_esquerda_01.png",
+            "caminhoFisico": "public/assets/sprites/characters/zoro_wano/animations/idle/zoro_idle_esquerda_01.png",
+            "dimensoes": {
+              "largura": 144,
+              "altura": 144
+            },
+            "direcao": "esquerda",
+            "ancora": {
+              "pontoAncora": "pes",
+              "coordenadaRig64": {
+                "x": 32,
+                "y": 56
+              },
+              "origemX": 0.5,
+              "origemY": 0.9583,
+              "escalaReferenciaRig64": 0.2969,
+              "estado": "calibrado_referencia"
+            }
+          },
+          {
+            "id": "zoro_anim_idle_left_02",
+            "nome": "Zoro Parado — Esquerda 3/4 (Pose 1B)",
+            "caminho": "assets/sprites/characters/zoro_wano/animations/idle/zoro_idle_esquerda_02.png",
+            "caminhoFisico": "public/assets/sprites/characters/zoro_wano/animations/idle/zoro_idle_esquerda_02.png",
+            "dimensoes": {
+              "largura": 144,
+              "altura": 144
+            },
+            "direcao": "esquerda",
+            "ancora": {
+              "pontoAncora": "pes",
+              "coordenadaRig64": {
+                "x": 32,
+                "y": 56
+              },
+              "origemX": 0.5,
+              "origemY": 0.9583,
+              "escalaReferenciaRig64": 0.2901,
+              "estado": "calibrado_referencia"
+            }
+          },
+          {
+            "id": "zoro_anim_idle_left_03",
+            "nome": "Zoro Parado — Esquerda (Pose 2)",
+            "caminho": "assets/sprites/characters/zoro_wano/animations/idle/zoro_idle_esquerda_03.png",
+            "caminhoFisico": "public/assets/sprites/characters/zoro_wano/animations/idle/zoro_idle_esquerda_03.png",
+            "dimensoes": {
+              "largura": 144,
+              "altura": 144
+            },
+            "direcao": "esquerda",
+            "ancora": {
+              "pontoAncora": "pes",
+              "coordenadaRig64": {
+                "x": 32,
+                "y": 56
+              },
+              "origemX": 0.5,
+              "origemY": 0.9583,
+              "escalaReferenciaRig64": 0.2969,
+              "estado": "calibrado_referencia"
+            }
+          },
+          {
+            "id": "zoro_anim_idle_left_04",
+            "nome": "Zoro Parado — Esquerda 3/4 (Pose 2B)",
+            "caminho": "assets/sprites/characters/zoro_wano/animations/idle/zoro_idle_esquerda_04.png",
+            "caminhoFisico": "public/assets/sprites/characters/zoro_wano/animations/idle/zoro_idle_esquerda_04.png",
+            "dimensoes": {
+              "largura": 144,
+              "altura": 144
+            },
+            "direcao": "esquerda",
+            "ancora": {
+              "pontoAncora": "pes",
+              "coordenadaRig64": {
+                "x": 32,
+                "y": 56
+              },
+              "origemX": 0.5,
+              "origemY": 0.9583,
+              "escalaReferenciaRig64": 0.3016,
+              "estado": "calibrado_referencia"
+            }
+          }
+        ]
+      }
+    },
+    "caminhada": {
+      "estadoContrato": "walk",
+      "totalFrames": 5,
+      "direcoesDisponiveis": [
+        "baixo",
+        "cima",
+        "direita",
+        "esquerda"
+      ],
+      "framesPorDirecao": {
+        "baixo": [
+          {
+            "id": "zoro_anim_walk_down_01",
+            "nome": "Zoro Caminhada — Frente 01",
+            "caminho": "assets/sprites/characters/zoro_wano/animations/walk/zoro_walk_baixo_01.png",
+            "caminhoFisico": "public/assets/sprites/characters/zoro_wano/animations/walk/zoro_walk_baixo_01.png",
+            "dimensoes": {
+              "largura": 144,
+              "altura": 144
+            },
+            "direcao": "baixo",
+            "ancora": {
+              "pontoAncora": "pes",
+              "coordenadaRig64": {
+                "x": 32,
+                "y": 56
+              },
+              "origemX": 0.5,
+              "origemY": 0.9583,
+              "escalaReferenciaRig64": 0.3115,
+              "estado": "calibrado_referencia"
+            }
+          }
+        ],
+        "cima": [
+          {
+            "id": "zoro_anim_walk_up_01",
+            "nome": "Zoro Caminhada — Costas 01",
+            "caminho": "assets/sprites/characters/zoro_wano/animations/walk/zoro_walk_cima_01.png",
+            "caminhoFisico": "public/assets/sprites/characters/zoro_wano/animations/walk/zoro_walk_cima_01.png",
+            "dimensoes": {
+              "largura": 144,
+              "altura": 144
+            },
+            "direcao": "cima",
+            "ancora": {
+              "pontoAncora": "pes",
+              "coordenadaRig64": {
+                "x": 32,
+                "y": 56
+              },
+              "origemX": 0.5,
+              "origemY": 0.9583,
+              "escalaReferenciaRig64": 0.3167,
+              "estado": "calibrado_referencia"
+            }
+          }
+        ],
+        "direita": [
+          {
+            "id": "zoro_anim_walk_right_01",
+            "nome": "Zoro Caminhada — Direita 01",
+            "caminho": "assets/sprites/characters/zoro_wano/animations/walk/zoro_walk_direita_01.png",
+            "caminhoFisico": "public/assets/sprites/characters/zoro_wano/animations/walk/zoro_walk_direita_01.png",
+            "dimensoes": {
+              "largura": 144,
+              "altura": 144
+            },
+            "direcao": "direita",
+            "ancora": {
+              "pontoAncora": "pes",
+              "coordenadaRig64": {
+                "x": 32,
+                "y": 56
+              },
+              "origemX": 0.5,
+              "origemY": 0.9583,
+              "escalaReferenciaRig64": 0.3248,
+              "estado": "calibrado_referencia"
+            }
+          },
+          {
+            "id": "zoro_anim_walk_right_02",
+            "nome": "Zoro Caminhada — Direita 02",
+            "caminho": "assets/sprites/characters/zoro_wano/animations/walk/zoro_walk_direita_02.png",
+            "caminhoFisico": "public/assets/sprites/characters/zoro_wano/animations/walk/zoro_walk_direita_02.png",
+            "dimensoes": {
+              "largura": 144,
+              "altura": 144
+            },
+            "direcao": "direita",
+            "ancora": {
+              "pontoAncora": "pes",
+              "coordenadaRig64": {
+                "x": 32,
+                "y": 56
+              },
+              "origemX": 0.5,
+              "origemY": 0.9583,
+              "escalaReferenciaRig64": 0.3276,
+              "estado": "calibrado_referencia"
+            }
+          }
+        ],
+        "esquerda": [
+          {
+            "id": "zoro_anim_walk_left_01",
+            "nome": "Zoro Caminhada — Esquerda 01",
+            "caminho": "assets/sprites/characters/zoro_wano/animations/walk/zoro_walk_esquerda_01.png",
+            "caminhoFisico": "public/assets/sprites/characters/zoro_wano/animations/walk/zoro_walk_esquerda_01.png",
+            "dimensoes": {
+              "largura": 144,
+              "altura": 144
+            },
+            "direcao": "esquerda",
+            "ancora": {
+              "pontoAncora": "pes",
+              "coordenadaRig64": {
+                "x": 32,
+                "y": 56
+              },
+              "origemX": 0.5,
+              "origemY": 0.9583,
+              "escalaReferenciaRig64": 0.3276,
+              "estado": "calibrado_referencia"
+            }
+          }
+        ]
+      }
+    },
+    "corrida": {
+      "estadoContrato": "run",
+      "totalFrames": 5,
+      "direcoesDisponiveis": [
+        "direita"
+      ],
+      "framesPorDirecao": {
+        "direita": [
+          {
+            "id": "zoro_anim_run_right_01",
+            "nome": "Zoro Corrida — Direita 01",
+            "caminho": "assets/sprites/characters/zoro_wano/animations/run/zoro_run_direita_01.png",
+            "caminhoFisico": "public/assets/sprites/characters/zoro_wano/animations/run/zoro_run_direita_01.png",
+            "dimensoes": {
+              "largura": 144,
+              "altura": 144
+            },
+            "direcao": "direita",
+            "ancora": {
+              "pontoAncora": "pes",
+              "coordenadaRig64": {
+                "x": 32,
+                "y": 56
+              },
+              "origemX": 0.5,
+              "origemY": 0.9583,
+              "escalaReferenciaRig64": 0.3115,
+              "estado": "calibrado_referencia"
+            }
+          },
+          {
+            "id": "zoro_anim_run_right_02",
+            "nome": "Zoro Corrida — Direita 02",
+            "caminho": "assets/sprites/characters/zoro_wano/animations/run/zoro_run_direita_02.png",
+            "caminhoFisico": "public/assets/sprites/characters/zoro_wano/animations/run/zoro_run_direita_02.png",
+            "dimensoes": {
+              "largura": 144,
+              "altura": 144
+            },
+            "direcao": "direita",
+            "ancora": {
+              "pontoAncora": "pes",
+              "coordenadaRig64": {
+                "x": 32,
+                "y": 56
+              },
+              "origemX": 0.5,
+              "origemY": 0.9583,
+              "escalaReferenciaRig64": 0.322,
+              "estado": "calibrado_referencia"
+            }
+          },
+          {
+            "id": "zoro_anim_run_right_03",
+            "nome": "Zoro Corrida — Direita 03",
+            "caminho": "assets/sprites/characters/zoro_wano/animations/run/zoro_run_direita_03.png",
+            "caminhoFisico": "public/assets/sprites/characters/zoro_wano/animations/run/zoro_run_direita_03.png",
+            "dimensoes": {
+              "largura": 144,
+              "altura": 144
+            },
+            "direcao": "direita",
+            "ancora": {
+              "pontoAncora": "pes",
+              "coordenadaRig64": {
+                "x": 32,
+                "y": 56
+              },
+              "origemX": 0.5,
+              "origemY": 0.9583,
+              "escalaReferenciaRig64": 0.3167,
+              "estado": "calibrado_referencia"
+            }
+          },
+          {
+            "id": "zoro_anim_run_right_04",
+            "nome": "Zoro Corrida — Direita 04",
+            "caminho": "assets/sprites/characters/zoro_wano/animations/run/zoro_run_direita_04.png",
+            "caminhoFisico": "public/assets/sprites/characters/zoro_wano/animations/run/zoro_run_direita_04.png",
+            "dimensoes": {
+              "largura": 144,
+              "altura": 144
+            },
+            "direcao": "direita",
+            "ancora": {
+              "pontoAncora": "pes",
+              "coordenadaRig64": {
+                "x": 32,
+                "y": 56
+              },
+              "origemX": 0.5,
+              "origemY": 0.9583,
+              "escalaReferenciaRig64": 0.3276,
+              "estado": "calibrado_referencia"
+            }
+          },
+          {
+            "id": "zoro_anim_run_right_05",
+            "nome": "Zoro Corrida — Direita 05",
+            "caminho": "assets/sprites/characters/zoro_wano/animations/run/zoro_run_direita_05.png",
+            "caminhoFisico": "public/assets/sprites/characters/zoro_wano/animations/run/zoro_run_direita_05.png",
+            "dimensoes": {
+              "largura": 144,
+              "altura": 144
+            },
+            "direcao": "direita",
+            "ancora": {
+              "pontoAncora": "pes",
+              "coordenadaRig64": {
+                "x": 32,
+                "y": 56
+              },
+              "origemX": 0.5,
+              "origemY": 0.9583,
+              "escalaReferenciaRig64": 0.3276,
+              "estado": "calibrado_referencia"
+            }
+          }
+        ]
+      }
+    },
+    "ataque": {
+      "estadoContrato": "attack",
+      "totalFrames": 5,
+      "direcoesDisponiveis": [
+        "direita",
+        "baixo"
+      ],
+      "framesPorDirecao": {
+        "direita": [
+          {
+            "id": "zoro_anim_attack_01",
+            "nome": "Zoro Ataque — Direita 01",
+            "caminho": "assets/sprites/characters/zoro_wano/animations/attack/zoro_attack_direita_01.png",
+            "caminhoFisico": "public/assets/sprites/characters/zoro_wano/animations/attack/zoro_attack_direita_01.png",
+            "dimensoes": {
+              "largura": 144,
+              "altura": 144
+            },
+            "direcao": "direita",
+            "ancora": {
+              "pontoAncora": "pes",
+              "coordenadaRig64": {
+                "x": 32,
+                "y": 56
+              },
+              "origemX": 0.5,
+              "origemY": 0.9583,
+              "escalaReferenciaRig64": 0.2946,
+              "estado": "calibrado_referencia"
+            }
+          },
+          {
+            "id": "zoro_anim_attack_02",
+            "nome": "Zoro Ataque — Direita 02",
+            "caminho": "assets/sprites/characters/zoro_wano/animations/attack/zoro_attack_direita_02.png",
+            "caminhoFisico": "public/assets/sprites/characters/zoro_wano/animations/attack/zoro_attack_direita_02.png",
+            "dimensoes": {
+              "largura": 144,
+              "altura": 144
+            },
+            "direcao": "direita",
+            "ancora": {
+              "pontoAncora": "pes",
+              "coordenadaRig64": {
+                "x": 32,
+                "y": 56
+              },
+              "origemX": 0.5,
+              "origemY": 0.9583,
+              "escalaReferenciaRig64": 0.3304,
+              "estado": "calibrado_referencia"
+            }
+          },
+          {
+            "id": "zoro_anim_attack_03",
+            "nome": "Zoro Ataque — Direita 03",
+            "caminho": "assets/sprites/characters/zoro_wano/animations/attack/zoro_attack_direita_03.png",
+            "caminhoFisico": "public/assets/sprites/characters/zoro_wano/animations/attack/zoro_attack_direita_03.png",
+            "dimensoes": {
+              "largura": 144,
+              "altura": 144
+            },
+            "direcao": "direita",
+            "ancora": {
+              "pontoAncora": "pes",
+              "coordenadaRig64": {
+                "x": 32,
+                "y": 56
+              },
+              "origemX": 0.5,
+              "origemY": 0.9583,
+              "escalaReferenciaRig64": 0.3304,
+              "estado": "calibrado_referencia"
+            }
+          }
+        ],
+        "baixo": [
+          {
+            "id": "zoro_anim_attack_04",
+            "nome": "Zoro Ataque — Frente/Direita 04",
+            "caminho": "assets/sprites/characters/zoro_wano/animations/attack/zoro_attack_baixo_04.png",
+            "caminhoFisico": "public/assets/sprites/characters/zoro_wano/animations/attack/zoro_attack_baixo_04.png",
+            "dimensoes": {
+              "largura": 144,
+              "altura": 144
+            },
+            "direcao": "baixo",
+            "ancora": {
+              "pontoAncora": "pes",
+              "coordenadaRig64": {
+                "x": 32,
+                "y": 56
+              },
+              "origemX": 0.5,
+              "origemY": 0.9583,
+              "escalaReferenciaRig64": 0.3455,
+              "estado": "calibrado_referencia"
+            }
+          },
+          {
+            "id": "zoro_anim_attack_05",
+            "nome": "Zoro Ataque — Frente 05",
+            "caminho": "assets/sprites/characters/zoro_wano/animations/attack/zoro_attack_baixo_05.png",
+            "caminhoFisico": "public/assets/sprites/characters/zoro_wano/animations/attack/zoro_attack_baixo_05.png",
+            "dimensoes": {
+              "largura": 144,
+              "altura": 144
+            },
+            "direcao": "baixo",
+            "ancora": {
+              "pontoAncora": "pes",
+              "coordenadaRig64": {
+                "x": 32,
+                "y": 56
+              },
+              "origemX": 0.5,
+              "origemY": 0.9583,
+              "escalaReferenciaRig64": 0.3486,
+              "estado": "calibrado_referencia"
+            }
+          }
+        ]
+      }
+    },
+    "dano": {
+      "estadoContrato": "damage",
+      "totalFrames": 5,
+      "direcoesDisponiveis": [
+        "baixo",
+        "direita"
+      ],
+      "framesPorDirecao": {
+        "baixo": [
+          {
+            "id": "zoro_anim_damage_01",
+            "nome": "Zoro Dano — Frente 01",
+            "caminho": "assets/sprites/characters/zoro_wano/animations/damage/zoro_damage_baixo_01.png",
+            "caminhoFisico": "public/assets/sprites/characters/zoro_wano/animations/damage/zoro_damage_baixo_01.png",
+            "dimensoes": {
+              "largura": 144,
+              "altura": 144
+            },
+            "direcao": "baixo",
+            "ancora": {
+              "pontoAncora": "pes",
+              "coordenadaRig64": {
+                "x": 32,
+                "y": 56
+              },
+              "origemX": 0.5,
+              "origemY": 0.9583,
+              "escalaReferenciaRig64": 0.2992,
+              "estado": "calibrado_referencia"
+            }
+          }
+        ],
+        "direita": [
+          {
+            "id": "zoro_anim_damage_02",
+            "nome": "Zoro Dano — Direita 02",
+            "caminho": "assets/sprites/characters/zoro_wano/animations/damage/zoro_damage_direita_02.png",
+            "caminhoFisico": "public/assets/sprites/characters/zoro_wano/animations/damage/zoro_damage_direita_02.png",
+            "dimensoes": {
+              "largura": 144,
+              "altura": 144
+            },
+            "direcao": "direita",
+            "ancora": {
+              "pontoAncora": "pes",
+              "coordenadaRig64": {
+                "x": 32,
+                "y": 56
+              },
+              "origemX": 0.5,
+              "origemY": 0.9583,
+              "escalaReferenciaRig64": 0.2879,
+              "estado": "calibrado_referencia"
+            }
+          },
+          {
+            "id": "zoro_anim_damage_03",
+            "nome": "Zoro Dano — Direita 03",
+            "caminho": "assets/sprites/characters/zoro_wano/animations/damage/zoro_damage_direita_03.png",
+            "caminhoFisico": "public/assets/sprites/characters/zoro_wano/animations/damage/zoro_damage_direita_03.png",
+            "dimensoes": {
+              "largura": 144,
+              "altura": 144
+            },
+            "direcao": "direita",
+            "ancora": {
+              "pontoAncora": "pes",
+              "coordenadaRig64": {
+                "x": 32,
+                "y": 56
+              },
+              "origemX": 0.5,
+              "origemY": 0.9583,
+              "escalaReferenciaRig64": 0.304,
+              "estado": "calibrado_referencia"
+            }
+          },
+          {
+            "id": "zoro_anim_damage_04",
+            "nome": "Zoro Dano — Direita 04",
+            "caminho": "assets/sprites/characters/zoro_wano/animations/damage/zoro_damage_direita_04.png",
+            "caminhoFisico": "public/assets/sprites/characters/zoro_wano/animations/damage/zoro_damage_direita_04.png",
+            "dimensoes": {
+              "largura": 144,
+              "altura": 144
+            },
+            "direcao": "direita",
+            "ancora": {
+              "pontoAncora": "pes",
+              "coordenadaRig64": {
+                "x": 32,
+                "y": 56
+              },
+              "origemX": 0.5,
+              "origemY": 0.9583,
+              "escalaReferenciaRig64": 0.2879,
+              "estado": "calibrado_referencia"
+            }
+          },
+          {
+            "id": "zoro_anim_damage_05",
+            "nome": "Zoro Dano — Direita 05",
+            "caminho": "assets/sprites/characters/zoro_wano/animations/damage/zoro_damage_direita_05.png",
+            "caminhoFisico": "public/assets/sprites/characters/zoro_wano/animations/damage/zoro_damage_direita_05.png",
+            "dimensoes": {
+              "largura": 144,
+              "altura": 144
+            },
+            "direcao": "direita",
+            "ancora": {
+              "pontoAncora": "pes",
+              "coordenadaRig64": {
+                "x": 32,
+                "y": 56
+              },
+              "origemX": 0.5,
+              "origemY": 0.9583,
+              "escalaReferenciaRig64": 0.2857,
+              "estado": "calibrado_referencia"
+            }
+          }
+        ]
+      }
+    },
+    "morte": {
+      "estadoContrato": "death",
+      "totalFrames": 5,
+      "direcoesDisponiveis": [
+        "indeterminada"
+      ],
+      "framesPorDirecao": {
+        "indeterminada": [
+          {
+            "id": "zoro_anim_death_01",
+            "nome": "Zoro Morte/Derrota — Frame 01",
+            "caminho": "assets/sprites/characters/zoro_wano/animations/death/zoro_death_01.png",
+            "caminhoFisico": "public/assets/sprites/characters/zoro_wano/animations/death/zoro_death_01.png",
+            "dimensoes": {
+              "largura": 144,
+              "altura": 144
+            },
+            "direcao": "indeterminada",
+            "ancora": {
+              "pontoAncora": "pes",
+              "coordenadaRig64": {
+                "x": 32,
+                "y": 56
+              },
+              "origemX": 0.5,
+              "origemY": 0.9583,
+              "escalaReferenciaRig64": 0.6786,
+              "estado": "calibrado_referencia"
+            }
+          },
+          {
+            "id": "zoro_anim_death_02",
+            "nome": "Zoro Morte/Derrota — Frame 02",
+            "caminho": "assets/sprites/characters/zoro_wano/animations/death/zoro_death_02.png",
+            "caminhoFisico": "public/assets/sprites/characters/zoro_wano/animations/death/zoro_death_02.png",
+            "dimensoes": {
+              "largura": 144,
+              "altura": 144
+            },
+            "direcao": "indeterminada",
+            "ancora": {
+              "pontoAncora": "pes",
+              "coordenadaRig64": {
+                "x": 32,
+                "y": 56
+              },
+              "origemX": 0.5,
+              "origemY": 0.9583,
+              "escalaReferenciaRig64": 0.5672,
+              "estado": "calibrado_referencia"
+            }
+          },
+          {
+            "id": "zoro_anim_death_03",
+            "nome": "Zoro Morte/Derrota — Frame 03",
+            "caminho": "assets/sprites/characters/zoro_wano/animations/death/zoro_death_03.png",
+            "caminhoFisico": "public/assets/sprites/characters/zoro_wano/animations/death/zoro_death_03.png",
+            "dimensoes": {
+              "largura": 144,
+              "altura": 144
+            },
+            "direcao": "indeterminada",
+            "ancora": {
+              "pontoAncora": "pes",
+              "coordenadaRig64": {
+                "x": 32,
+                "y": 56
+              },
+              "origemX": 0.5,
+              "origemY": 0.9583,
+              "escalaReferenciaRig64": 0.5938,
+              "estado": "calibrado_referencia"
+            }
+          },
+          {
+            "id": "zoro_anim_death_04",
+            "nome": "Zoro Morte/Derrota — Frame 04",
+            "caminho": "assets/sprites/characters/zoro_wano/animations/death/zoro_death_04.png",
+            "caminhoFisico": "public/assets/sprites/characters/zoro_wano/animations/death/zoro_death_04.png",
+            "dimensoes": {
+              "largura": 144,
+              "altura": 144
+            },
+            "direcao": "indeterminada",
+            "ancora": {
+              "pontoAncora": "pes",
+              "coordenadaRig64": {
+                "x": 32,
+                "y": 56
+              },
+              "origemX": 0.5,
+              "origemY": 0.9583,
+              "escalaReferenciaRig64": 0.5278,
+              "estado": "calibrado_referencia"
+            }
+          },
+          {
+            "id": "zoro_anim_death_05",
+            "nome": "Zoro Morte/Derrota — Frame 05",
+            "caminho": "assets/sprites/characters/zoro_wano/animations/death/zoro_death_05.png",
+            "caminhoFisico": "public/assets/sprites/characters/zoro_wano/animations/death/zoro_death_05.png",
+            "dimensoes": {
+              "largura": 144,
+              "altura": 144
+            },
+            "direcao": "indeterminada",
+            "ancora": {
+              "pontoAncora": "pes",
+              "coordenadaRig64": {
+                "x": 32,
+                "y": 56
+              },
+              "origemX": 0.5,
+              "origemY": 0.9583,
+              "escalaReferenciaRig64": 0.6333,
+              "estado": "calibrado_referencia"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "assetsPendentesNaoUtilizados": {
+    "hair": [
+      {
+        "id": "zoro_hair_green_back_03",
+        "estadoValidacao": "revisao_manual",
+        "motivo": "Reclassificado na auditoria independente da Etapa 24.7: contém 22 px de pele/orelha diretamente acoplados ao contorno do cabelo (exige limpeza artística manual)."
+      },
+      {
+        "id": "zoro_hair_green_back_04",
+        "estadoValidacao": "revisao_manual",
+        "motivo": "Reclassificado na auditoria independente da Etapa 24.7: contém 14 px de pele/orelha diretamente acoplados ao contorno do cabelo (exige limpeza artística manual)."
+      },
+      {
+        "id": "zoro_hair_green_side_05",
+        "estadoValidacao": "revisao_manual",
+        "motivo": "Contém pequena borda de pele/orelha (33 px) — requer limpeza manual antes da integração modular."
+      },
+      {
+        "id": "zoro_hair_mid_r01_c3",
+        "estadoValidacao": "revisao_manual",
+        "motivo": "Cabelo com pequena porção de orelha acoplada (15 px de pele) — revisão manual recomendada."
+      },
+      {
+        "id": "zoro_hair_mid_r03_c1",
+        "estadoValidacao": "revisao_manual",
+        "motivo": "Cabelo com pequena porção de orelha acoplada (29 px de pele) — revisão manual recomendada."
+      },
+      {
+        "id": "zoro_hair_mid_r03_c2",
+        "estadoValidacao": "revisao_manual",
+        "motivo": "Cabelo com pequena porção de orelha acoplada (57 px de pele) — revisão manual recomendada."
+      },
+      {
+        "id": "zoro_hair_mid_r06_c2",
+        "estadoValidacao": "revisao_manual",
+        "motivo": "Cabelo com pequena porção de orelha acoplada (67 px de pele) — revisão manual recomendada."
+      },
+      {
+        "id": "zoro_hair_mid_r08_c2",
+        "estadoValidacao": "revisao_manual",
+        "motivo": "Sprite composto contendo cabelo e rosto/orelha/brincos fundidos (565 px de pele) — requer separação manual."
+      },
+      {
+        "id": "zoro_hair_mid_r08_c3",
+        "estadoValidacao": "revisao_manual",
+        "motivo": "Sprite composto contendo cabelo e rosto/orelha/brincos fundidos (163 px de pele) — requer separação manual."
+      },
+      {
+        "id": "zoro_hair_mid_r09_c1",
+        "estadoValidacao": "revisao_manual",
+        "motivo": "Sprite composto contendo cabelo, bandana verde e perfil facial (473 px de pele) — não é peça pura de cabelo."
+      },
+      {
+        "id": "zoro_hair_mid_r09_c2",
+        "estadoValidacao": "revisao_manual",
+        "motivo": "Sprite composto contendo cabelo e rosto/orelha/brincos fundidos (156 px de pele) — requer separação manual."
+      },
+      {
+        "id": "zoro_hair_mid_r09_c3",
+        "estadoValidacao": "revisao_manual",
+        "motivo": "Sprite composto contendo cabelo e rosto/orelha/brincos fundidos (704 px de pele) — requer separação manual."
+      },
+      {
+        "id": "zoro_hair_mid_r10_c1",
+        "estadoValidacao": "revisao_manual",
+        "motivo": "Sprite composto contendo cabelo, bandana verde e perfil facial (475 px de pele) — não é peça pura de cabelo."
+      },
+      {
+        "id": "zoro_hair_mid_r10_c2",
+        "estadoValidacao": "revisao_manual",
+        "motivo": "Sprite composto contendo cabelo e rosto/orelha/brincos fundidos (590 px de pele) — requer separação manual."
+      },
+      {
+        "id": "zoro_hair_mid_r10_c3",
+        "estadoValidacao": "revisao_manual",
+        "motivo": "Sprite composto contendo cabelo e rosto/orelha/brincos fundidos (781 px de pele) — requer separação manual."
+      }
+    ],
+    "top": [
+      {
+        "id": "zoro_top_wano_robe_closed_01",
+        "estadoValidacao": "revisao_manual",
+        "motivo": "Quimono verde fechado com decote contendo pele do peito embutida (requer vazamento do decote para suportar troca de cor de pele)."
+      },
+      {
+        "id": "zoro_top_wano_haori_open_02",
+        "estadoValidacao": "revisao_manual",
+        "motivo": "Peça composta contendo haori verde aberto, peito nu, faixa e punhos de espadas fundidos — exige limpeza manual para uso modular."
+      },
+      {
+        "id": "zoro_top_wano_kimono_dark_03",
+        "estadoValidacao": "revisao_manual",
+        "motivo": "Peça composta contendo quimono escuro aberto, peito nu, faixa e punhos de espadas fundidos — exige limpeza manual."
+      },
+      {
+        "id": "zoro_top_wano_full_outfit_04",
+        "estadoValidacao": "revisao_manual",
+        "motivo": "Na folha aparece na fileira de roupas inferiores, mas é um traje completo composto (haori verde + peito nu + calção) — requer separação manual."
+      }
+    ],
+    "weapons": [
+      {
+        "id": "zoro_weapon_katana_cluster_05",
+        "estadoValidacao": "revisao_manual",
+        "motivo": "As 3 katanas inferiores da direita fundem pixels sólidos (alpha=250 entre tsuba e lâmina em y=868..875). Preservadas intactas em bloco para separação manual sem cortes destrutivos."
+      }
+    ]
+  },
+  "limitacoesConhecidas": [
+    "Não existe corpo-base nu aprovado (body/) nem peças superiores aprovadas (top/ tem 4 itens em revisao_manual); por isso a prévia de corpo inteiro utiliza os 33 frames completos de referência em 144x144.",
+    "Os frames completos de animação não possuem máscaras individuais por frame; a recoloração real por paleta com máscaras RGBA opera exclusivamente sobre as 47 peças modulares aprovadas e mascaradas.",
+    "Direções ausentes na folha original não foram inventadas: 'parado' não possui direção 'direita'; 'corrida' possui apenas 'direita'; 'ataque' e 'dano' não possuem 'cima' nem 'esquerda'; 'morte' possui 5 poses no solo sem direção.",
+    "20 assets da folha permanecem em revisao_manual e não são oferecidos como peças utilizáveis.",
+    "Esta demonstração é estritamente isolada e temporária: não cria personagem jogável, não modifica atributos, equipamentos, habilidades ou saves."
+  ]
+}

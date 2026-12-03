@@ -1,0 +1,98 @@
+[
+  {
+    "id": "peixe_sardinha_azul",
+    "nome": "Sardinha Azul do East Blue",
+    "categoria": "ingrediente",
+    "subcategoria": "peixe",
+    "raridade": "comum",
+    "valorNutricional": 12,
+    "peso": 1,
+    "validadeTurnos": 25,
+    "preco": 90,
+    "descricao": "Peixe costeiro leve, ótimo para grelhados rápidos."
+  },
+  {
+    "id": "peixe_atum_elefante",
+    "nome": "Atum-Elefante da Grand Line",
+    "categoria": "ingrediente",
+    "subcategoria": "peixe",
+    "raridade": "raro",
+    "valorNutricional": 35,
+    "peso": 3,
+    "validadeTurnos": 30,
+    "preco": 450,
+    "descricao": "Corte nobre de peixe gigante, rico em energia."
+  },
+  {
+    "id": "peixe_rei_mar_juvenil",
+    "nome": "Filé de Rei dos Mares Jovem",
+    "categoria": "ingrediente",
+    "subcategoria": "peixe",
+    "raridade": "epico",
+    "valorNutricional": 55,
+    "peso": 4,
+    "validadeTurnos": 35,
+    "preco": 950,
+    "descricao": "Carne marinha lendária que revigora toda a tripulação."
+  },
+  {
+    "id": "carne_javali_costeiro",
+    "nome": "Costela de Javali Costeiro",
+    "categoria": "ingrediente",
+    "subcategoria": "carne",
+    "raridade": "comum",
+    "valorNutricional": 24,
+    "peso": 2,
+    "validadeTurnos": 20,
+    "preco": 180,
+    "descricao": "Carne suculenta obtida em caçadas nas florestas costeiras."
+  },
+  {
+    "id": "carne_fera_colina",
+    "nome": "Lombo de Fera das Colinas",
+    "categoria": "ingrediente",
+    "subcategoria": "carne",
+    "raridade": "raro",
+    "valorNutricional": 40,
+    "peso": 3,
+    "validadeTurnos": 25,
+    "preco": 420,
+    "descricao": "Corte denso e nutritivo de predadores das ilhas."
+  },
+  {
+    "id": "ervas_aromaticas",
+    "nome": "Ervas Aromáticas Silvestres",
+    "categoria": "ingrediente",
+    "subcategoria": "tempero",
+    "raridade": "comum",
+    "valorNutricional": 8,
+    "peso": 0.5,
+    "validadeTurnos": 50,
+    "preco": 75,
+    "descricao": "Folhas e especiarias usadas para realçar refeições e curar fadiga."
+  },
+  {
+    "id": "frutas_tropicais",
+    "nome": "Frutas Tropicais Frescas",
+    "categoria": "ingrediente",
+    "subcategoria": "fruta",
+    "raridade": "comum",
+    "valorNutricional": 14,
+    "peso": 1,
+    "validadeTurnos": 18,
+    "preco": 110,
+    "descricao": "Frutas doces colhidas nas ilhas, evitam escorbuto em viagens longas."
+  },
+  {
+    "id": "sal_marinho_puro",
+    "nome": "Sal Marinho Cristalizado",
+    "categoria": "ingrediente",
+    "subcategoria": "tempero",
+    "raridade": "incomum",
+    "valorNutricional": 5,
+    "peso": 0.5,
+    "validadeTurnos": 999,
+    "preco": 130,
+    "descricao": "Conserva alimentos por mais tempo e intensifica o sabor."
+  }
+]

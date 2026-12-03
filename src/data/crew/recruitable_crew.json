@@ -1,0 +1,364 @@
+{
+  "recrutaveis": [
+    {
+      "id": "crew_koby_cadete",
+      "nome": "Koby (Navegador Aprendiz)",
+      "funcao": "navegador",
+      "ilhaId": "foosha_village",
+      "custoRecrutamento": 800,
+      "requisitoNivel": 1,
+      "atributos": {
+        "forca": 9,
+        "destreza": 12,
+        "constituicao": 10,
+        "inteligencia": 13,
+        "sabedoria": 14,
+        "carisma": 12
+      },
+      "habilidades": [
+        "Leitura de Correntes",
+        "Alerta de Tempestade"
+      ],
+      "bonusTripulacao": {
+        "reducaoConsumoSuprimentos": 1
+      },
+      "relacionamentoInicial": 60,
+      "moralInicial": 85,
+      "eventoPessoal": {
+        "id": "ev_koby_sonho",
+        "titulo": "O Sonho de Koby",
+        "descricao": "Koby treina dia e noite no convés para superar seus medos nos mares."
+      }
+    },
+    {
+      "id": "crew_yassop_atirador",
+      "nome": "Rico (Atirador da Costa)",
+      "funcao": "atirador",
+      "ilhaId": "foosha_village",
+      "custoRecrutamento": 1200,
+      "requisitoNivel": 1,
+      "atributos": {
+        "forca": 11,
+        "destreza": 15,
+        "constituicao": 11,
+        "inteligencia": 12,
+        "sabedoria": 12,
+        "carisma": 11
+      },
+      "habilidades": [
+        "Tiro de Precisão",
+        "Mira de Canhão"
+      ],
+      "bonusTripulacao": {
+        "danoNavalExtra": 4
+      },
+      "relacionamentoInicial": 55,
+      "moralInicial": 80,
+      "eventoPessoal": {
+        "id": "ev_rico_alvo",
+        "titulo": "Desafio de Pontaria",
+        "descricao": "Rico aposta que acerta uma gaivota de madeira a 100 metros de distância."
+      }
+    },
+    {
+      "id": "crew_sano_cozinheiro",
+      "nome": "Sano (Cozinheiro de Bordo)",
+      "funcao": "cozinheiro",
+      "ilhaId": "foosha_village",
+      "custoRecrutamento": 950,
+      "requisitoNivel": 1,
+      "atributos": {
+        "forca": 11,
+        "destreza": 13,
+        "constituicao": 12,
+        "inteligencia": 12,
+        "sabedoria": 13,
+        "carisma": 14
+      },
+      "habilidades": [
+        "Banquete Nutritivo",
+        "Chute Culinário"
+      ],
+      "bonusTripulacao": {
+        "reducaoConsumoSuprimentos": 1,
+        "recuperacaoHpViagem": 2
+      },
+      "relacionamentoInicial": 65,
+      "moralInicial": 90,
+      "eventoPessoal": {
+        "id": "ev_sano_all_blue",
+        "titulo": "O Tempero Perdido",
+        "descricao": "Sano procura especiarias raras do East Blue para aprimorar as refeições do bando."
+      }
+    },
+    {
+      "id": "crew_kenzo_combatente",
+      "nome": "Kenzo (Combatente do Dojo)",
+      "funcao": "combatente",
+      "ilhaId": "foosha_village",
+      "custoRecrutamento": 1100,
+      "requisitoNivel": 1,
+      "atributos": {
+        "forca": 15,
+        "destreza": 13,
+        "constituicao": 14,
+        "inteligencia": 10,
+        "sabedoria": 11,
+        "carisma": 10
+      },
+      "habilidades": [
+        "Corte Relâmpago",
+        "Guarda Inabalável"
+      ],
+      "bonusTripulacao": {
+        "danoNavalExtra": 3
+      },
+      "relacionamentoInicial": 58,
+      "moralInicial": 85,
+      "eventoPessoal": {
+        "id": "ev_kenzo_lamina",
+        "titulo": "Lâmina do Prometido",
+        "descricao": "Kenzo busca provar sua força contra espadachins renomados da Grand Line."
+      }
+    },
+    {
+      "id": "crew_mira_carpinteira",
+      "nome": "Mira (Carpinteira Naval)",
+      "funcao": "carpinteiro",
+      "ilhaId": "foosha_village",
+      "custoRecrutamento": 1300,
+      "requisitoNivel": 1,
+      "atributos": {
+        "forca": 13,
+        "destreza": 12,
+        "constituicao": 13,
+        "inteligencia": 14,
+        "sabedoria": 12,
+        "carisma": 11
+      },
+      "habilidades": [
+        "Reparo Rápido de Casco",
+        "Reforço de Velas"
+      ],
+      "bonusTripulacao": {
+        "reducaoConsumoSuprimentos": 1
+      },
+      "relacionamentoInicial": 62,
+      "moralInicial": 88,
+      "eventoPessoal": {
+        "id": "ev_mira_casco",
+        "titulo": "Madeira dos Mares",
+        "descricao": "Mira sonha em construir um navio capaz de cruzar o Novo Mundo sem rachar."
+      }
+    },
+    {
+      "id": "crew_hanna_medica",
+      "nome": "Hanna (Médica de Bordo)",
+      "funcao": "medico",
+      "ilhaId": "foosha_village",
+      "custoRecrutamento": 1400,
+      "requisitoNivel": 1,
+      "atributos": {
+        "forca": 8,
+        "destreza": 12,
+        "constituicao": 11,
+        "inteligencia": 15,
+        "sabedoria": 15,
+        "carisma": 13
+      },
+      "habilidades": [
+        "Primeiros Socorros",
+        "Tônico Revigorante"
+      ],
+      "bonusTripulacao": {
+        "recuperacaoHpViagem": 3
+      },
+      "relacionamentoInicial": 65,
+      "moralInicial": 90,
+      "eventoPessoal": {
+        "id": "ev_hanna_ervas",
+        "titulo": "Ervas Raras do East Blue",
+        "descricao": "Hanna cataloga plantas medicinais encontradas em ilhas tropicais."
+      }
+    },
+    {
+      "id": "crew_tomas_navegador_extra",
+      "nome": "Bruno (Cartógrafo de Shells Town)",
+      "funcao": "navegador",
+      "ilhaId": "shells_town",
+      "custoRecrutamento": 1400,
+      "requisitoNivel": 2,
+      "atributos": {
+        "forca": 9,
+        "destreza": 12,
+        "constituicao": 10,
+        "inteligencia": 15,
+        "sabedoria": 14,
+        "carisma": 12
+      },
+      "habilidades": [
+        "Rotas Secretas"
+      ],
+      "bonusTripulacao": {
+        "reducaoConsumoSuprimentos": 1
+      },
+      "relacionamentoInicial": 60,
+      "moralInicial": 85,
+      "eventoPessoal": {
+        "id": "ev_bruno_mapas",
+        "titulo": "Mapa da Grand Line",
+        "descricao": "Bruno desenha cartas náuticas precisas de cada ilha visitada."
+      }
+    },
+    {
+      "id": "crew_jin_timoneiro",
+      "nome": "Jin (Timoneiro das Marés)",
+      "funcao": "timoneiro",
+      "ilhaId": "foosha_village",
+      "custoRecrutamento": 1150,
+      "requisitoNivel": 1,
+      "atributos": {
+        "forca": 13,
+        "destreza": 14,
+        "constituicao": 13,
+        "inteligencia": 11,
+        "sabedoria": 13,
+        "carisma": 11
+      },
+      "habilidades": [
+        "Guinada Relâmpago",
+        "Leitura de Maré"
+      ],
+      "bonusTripulacao": {
+        "danoNavalExtra": 2
+      },
+      "relacionamentoInicial": 60,
+      "moralInicial": 86,
+      "eventoPessoal": {
+        "id": "ev_jin_leme",
+        "titulo": "Domador de Redemoinhos",
+        "descricao": "Jin deseja guiar um navio através das correntes mais traiçoeiras da Grand Line."
+      }
+    },
+    {
+      "id": "crew_lira_musica",
+      "nome": "Lira (Violinista do Porto)",
+      "funcao": "musico",
+      "ilhaId": "foosha_village",
+      "custoRecrutamento": 900,
+      "requisitoNivel": 1,
+      "atributos": {
+        "forca": 9,
+        "destreza": 13,
+        "constituicao": 10,
+        "inteligencia": 12,
+        "sabedoria": 12,
+        "carisma": 16
+      },
+      "habilidades": [
+        "Canção de Bordo",
+        "Hino da Esperança"
+      ],
+      "bonusTripulacao": {
+        "recuperacaoHpViagem": 1
+      },
+      "relacionamentoInicial": 68,
+      "moralInicial": 92,
+      "eventoPessoal": {
+        "id": "ev_lira_cancao",
+        "titulo": "A Melodia da Liberdade",
+        "descricao": "Lira compõe uma canção para eternizar as aventuras do bando pelos quatro mares."
+      }
+    },
+    {
+      "id": "crew_clara_arqueologa",
+      "nome": "Clara (Historiadora de Ohara)",
+      "funcao": "arqueologo",
+      "ilhaId": "shells_town",
+      "custoRecrutamento": 1500,
+      "requisitoNivel": 2,
+      "atributos": {
+        "forca": 9,
+        "destreza": 12,
+        "constituicao": 11,
+        "inteligencia": 16,
+        "sabedoria": 14,
+        "carisma": 13
+      },
+      "habilidades": [
+        "Decifrar Inscrições",
+        "Arquivo Antigo"
+      ],
+      "bonusTripulacao": {
+        "reducaoConsumoSuprimentos": 1
+      },
+      "relacionamentoInicial": 58,
+      "moralInicial": 84,
+      "eventoPessoal": {
+        "id": "ev_clara_ruinas",
+        "titulo": "Fragmento do Século Perdido",
+        "descricao": "Clara investiga monumentos submersos que citam uma ilha além do fim da rota."
+      }
+    },
+    {
+      "id": "crew_falk_vigia",
+      "nome": "Falk (Vigia Olho de Falcão)",
+      "funcao": "vigia",
+      "ilhaId": "foosha_village",
+      "custoRecrutamento": 950,
+      "requisitoNivel": 1,
+      "atributos": {
+        "forca": 10,
+        "destreza": 15,
+        "constituicao": 11,
+        "inteligencia": 11,
+        "sabedoria": 15,
+        "carisma": 10
+      },
+      "habilidades": [
+        "Olho de Águia",
+        "Alerta de Patrulha"
+      ],
+      "bonusTripulacao": {
+        "danoNavalExtra": 2
+      },
+      "relacionamentoInicial": 60,
+      "moralInicial": 85,
+      "eventoPessoal": {
+        "id": "ev_falk_horizonte",
+        "titulo": "O Farol Fantasma",
+        "descricao": "Falk jura ter avistado uma ilha flutuante além da neblina do East Blue."
+      }
+    },
+    {
+      "id": "crew_dante_intendente",
+      "nome": "Dante (Intendente Mercante)",
+      "funcao": "intendente",
+      "ilhaId": "shells_town",
+      "custoRecrutamento": 1300,
+      "requisitoNivel": 2,
+      "atributos": {
+        "forca": 10,
+        "destreza": 11,
+        "constituicao": 11,
+        "inteligencia": 15,
+        "sabedoria": 13,
+        "carisma": 15
+      },
+      "habilidades": [
+        "Contabilidade Pirata",
+        "Partilha Justa"
+      ],
+      "bonusTripulacao": {
+        "reducaoConsumoSuprimentos": 1
+      },
+      "relacionamentoInicial": 62,
+      "moralInicial": 85,
+      "eventoPessoal": {
+        "id": "ev_dante_tesouro",
+        "titulo": "O Livro-Razão de Ouro",
+        "descricao": "Dante mantém os cofres do bando equilibrados para que nenhum tripulante passe fome."
+      }
+    }
+  ]
+}

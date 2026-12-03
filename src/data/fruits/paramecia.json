@@ -1,0 +1,485 @@
+[
+  {
+    "id": "gomu_gomu",
+    "nome": "Gomu Gomu no Mi (Fruta da Borracha)",
+    "categoria": "Paramecia",
+    "custo_energia": 20,
+    "alcance": 4,
+    "padrao_area": "linha",
+    "dano_base": 22,
+    "empurrao": 3,
+    "efeito_visual": "projetil",
+    "paleta_cores": [
+      "#ff69b4",
+      "#ffb6c1",
+      "#8b0000"
+    ],
+    "descricao": "Transforma o corpo em borracha. Lança a 'Bazuca de Borracha', arremessando o alvo a longa distância.",
+    "requisitos": {
+      "nivelMinimo": 1,
+      "semOutraFruta": true
+    },
+    "efeitos": {
+      "tipoVisual": "projetil",
+      "intangibilidadeElemental": false,
+      "transformacaoZoan": false,
+      "alteraTerreno": false
+    },
+    "dominio": {
+      "nivelAtual": 1,
+      "nivelMaximo": 5,
+      "xpAtual": 0,
+      "xpPorNivel": 100
+    },
+    "despertar": {
+      "desbloqueado": false,
+      "nivelRequerido": 5,
+      "dominioRequerido": 5,
+      "bonusDano": 15,
+      "descricao": "Despertar de Gomu Gomu no Mi (Fruta da Borracha): amplia alcance e afeta o ambiente ao redor."
+    },
+    "fraquezas": [
+      "agua_profunda",
+      "kairoseki"
+    ],
+    "tecnicas": [
+      {
+        "id": "gomu_gomu_base",
+        "nome": "Técnica Base: Gomu Gomu no Mi",
+        "dominioMinimo": 1,
+        "custo_energia": 20,
+        "alcance": 4,
+        "padrao_area": "linha",
+        "dano_base": 22,
+        "empurrao": 3,
+        "efeito_visual": "projetil",
+        "paleta_cores": [
+          "#ff69b4",
+          "#ffb6c1",
+          "#8b0000"
+        ]
+      },
+      {
+        "id": "gomu_gomu_avancada",
+        "nome": "Técnica Avançada: Impacto Paramecia",
+        "dominioMinimo": 3,
+        "custo_energia": 30,
+        "alcance": 5,
+        "padrao_area": "linha",
+        "dano_base": 32,
+        "empurrao": 4,
+        "efeito_visual": "projetil",
+        "paleta_cores": [
+          "#ff69b4",
+          "#ffb6c1",
+          "#8b0000"
+        ]
+      }
+    ],
+    "nomeAlternativo": "Fruta da Borracha",
+    "raridade": "paramecia",
+    "icone": "icon_fruit_gomu_gomu",
+    "aparenciaItem": {
+      "corPrimaria": "#ff69b4",
+      "corSecundaria": "#ffb6c1",
+      "padraoEspiral": "paramecia"
+    },
+    "habilidadesConcedidas": [
+      "gomu_gomu_base",
+      "gomu_gomu_avancada"
+    ],
+    "efeitosPassivos": [
+      {
+        "id": "pass_corpo_borracha",
+        "descricao": "Absorve impactos contundentes (+1 Defesa, +4 HP Máx)",
+        "bonusDefesa": 1,
+        "bonusHpMax": 4
+      }
+    ],
+    "transformacao": null,
+    "valorComercio": 24000,
+    "metodosAquisicao": [
+      "bau_especial",
+      "recompensa_missao",
+      "local_secreto",
+      "evento_especial",
+      "comercio_npc"
+    ],
+    "ilhasDistribuicao": [
+      "foosha_village",
+      "shells_town",
+      "orange_town",
+      "syrup_village",
+      "baratie",
+      "arlong_park",
+      "loguetown",
+      "alabasta",
+      "water_seven",
+      "dressrosa",
+      "wano_kingdom"
+    ]
+  },
+  {
+    "id": "gura_gura",
+    "nome": "Gura Gura no Mi (Fruta do Terremoto)",
+    "categoria": "Paramecia",
+    "custo_energia": 35,
+    "alcance": 3,
+    "padrao_area": "cone",
+    "dano_base": 32,
+    "empurrao": 3,
+    "efeito_visual": "particulas_area",
+    "paleta_cores": [
+      "#ffffff",
+      "#add8e6",
+      "#4682b4"
+    ],
+    "descricao": "Rachadura atmosférica que gera ondas sísmicas destrutivas, causando dano massivo e forte tremor de tela.",
+    "requisitos": {
+      "nivelMinimo": 1,
+      "semOutraFruta": true
+    },
+    "efeitos": {
+      "tipoVisual": "particulas_area",
+      "intangibilidadeElemental": false,
+      "transformacaoZoan": false,
+      "alteraTerreno": false
+    },
+    "dominio": {
+      "nivelAtual": 1,
+      "nivelMaximo": 5,
+      "xpAtual": 0,
+      "xpPorNivel": 100
+    },
+    "despertar": {
+      "desbloqueado": false,
+      "nivelRequerido": 5,
+      "dominioRequerido": 5,
+      "bonusDano": 15,
+      "descricao": "Despertar de Gura Gura no Mi (Fruta do Terremoto): amplia alcance e afeta o ambiente ao redor."
+    },
+    "fraquezas": [
+      "agua_profunda",
+      "kairoseki"
+    ],
+    "tecnicas": [
+      {
+        "id": "gura_gura_base",
+        "nome": "Técnica Base: Gura Gura no Mi",
+        "dominioMinimo": 1,
+        "custo_energia": 35,
+        "alcance": 3,
+        "padrao_area": "cone",
+        "dano_base": 32,
+        "empurrao": 3,
+        "efeito_visual": "particulas_area",
+        "paleta_cores": [
+          "#ffffff",
+          "#add8e6",
+          "#4682b4"
+        ]
+      },
+      {
+        "id": "gura_gura_avancada",
+        "nome": "Técnica Avançada: Impacto Paramecia",
+        "dominioMinimo": 3,
+        "custo_energia": 45,
+        "alcance": 4,
+        "padrao_area": "cone",
+        "dano_base": 42,
+        "empurrao": 4,
+        "efeito_visual": "particulas_area",
+        "paleta_cores": [
+          "#ffffff",
+          "#add8e6",
+          "#4682b4"
+        ]
+      }
+    ],
+    "nomeAlternativo": "Fruta do Terremoto",
+    "raridade": "paramecia",
+    "icone": "icon_fruit_gura_gura",
+    "aparenciaItem": {
+      "corPrimaria": "#ffffff",
+      "corSecundaria": "#add8e6",
+      "padraoEspiral": "paramecia"
+    },
+    "habilidadesConcedidas": [
+      "gura_gura_base",
+      "gura_gura_avancada"
+    ],
+    "efeitosPassivos": [
+      {
+        "id": "pass_forca_sismica",
+        "descricao": "Amplifica força física (+2 Força)",
+        "bonusAtributos": {
+          "forca": 2
+        }
+      }
+    ],
+    "transformacao": null,
+    "valorComercio": 24000,
+    "metodosAquisicao": [
+      "bau_especial",
+      "recompensa_missao",
+      "local_secreto",
+      "evento_especial",
+      "comercio_npc"
+    ],
+    "ilhasDistribuicao": [
+      "foosha_village",
+      "shells_town",
+      "orange_town",
+      "syrup_village",
+      "baratie",
+      "arlong_park",
+      "loguetown",
+      "alabasta",
+      "water_seven",
+      "dressrosa",
+      "wano_kingdom"
+    ]
+  },
+  {
+    "id": "ope_ope",
+    "nome": "Ope Ope no Mi (Fruta da Operação)",
+    "categoria": "Paramecia",
+    "custo_energia": 25,
+    "alcance": 5,
+    "padrao_area": "ao_redor",
+    "dano_base": 20,
+    "empurrao": 0,
+    "efeito_visual": "terreno",
+    "paleta_cores": [
+      "#1e90ff",
+      "#00fa9a",
+      "#e0ffff"
+    ],
+    "descricao": "Cria uma sala cirúrgica esférica ('SALA') no grid que permite cortes espaciais ignorando armadura.",
+    "requisitos": {
+      "nivelMinimo": 1,
+      "semOutraFruta": true
+    },
+    "efeitos": {
+      "tipoVisual": "terreno",
+      "intangibilidadeElemental": false,
+      "transformacaoZoan": false,
+      "alteraTerreno": true
+    },
+    "dominio": {
+      "nivelAtual": 1,
+      "nivelMaximo": 5,
+      "xpAtual": 0,
+      "xpPorNivel": 100
+    },
+    "despertar": {
+      "desbloqueado": false,
+      "nivelRequerido": 5,
+      "dominioRequerido": 5,
+      "bonusDano": 15,
+      "descricao": "Despertar de Ope Ope no Mi (Fruta da Operação): amplia alcance e afeta o ambiente ao redor."
+    },
+    "fraquezas": [
+      "agua_profunda",
+      "kairoseki"
+    ],
+    "tecnicas": [
+      {
+        "id": "ope_ope_base",
+        "nome": "Técnica Base: Ope Ope no Mi",
+        "dominioMinimo": 1,
+        "custo_energia": 25,
+        "alcance": 5,
+        "padrao_area": "ao_redor",
+        "dano_base": 20,
+        "empurrao": 0,
+        "efeito_visual": "terreno",
+        "paleta_cores": [
+          "#1e90ff",
+          "#00fa9a",
+          "#e0ffff"
+        ]
+      },
+      {
+        "id": "ope_ope_avancada",
+        "nome": "Técnica Avançada: Impacto Paramecia",
+        "dominioMinimo": 3,
+        "custo_energia": 35,
+        "alcance": 6,
+        "padrao_area": "ao_redor",
+        "dano_base": 30,
+        "empurrao": 1,
+        "efeito_visual": "terreno",
+        "paleta_cores": [
+          "#1e90ff",
+          "#00fa9a",
+          "#e0ffff"
+        ]
+      }
+    ],
+    "nomeAlternativo": "Fruta da Operação",
+    "raridade": "paramecia",
+    "icone": "icon_fruit_ope_ope",
+    "aparenciaItem": {
+      "corPrimaria": "#1e90ff",
+      "corSecundaria": "#00fa9a",
+      "padraoEspiral": "paramecia"
+    },
+    "habilidadesConcedidas": [
+      "ope_ope_base",
+      "ope_ope_avancada"
+    ],
+    "efeitosPassivos": [
+      {
+        "id": "pass_precisao_cirurgica",
+        "descricao": "Amplifica percepção espacial (+2 Inteligência)",
+        "bonusAtributos": {
+          "inteligencia": 2
+        }
+      }
+    ],
+    "transformacao": null,
+    "valorComercio": 24000,
+    "metodosAquisicao": [
+      "bau_especial",
+      "recompensa_missao",
+      "local_secreto",
+      "evento_especial",
+      "comercio_npc"
+    ],
+    "ilhasDistribuicao": [
+      "foosha_village",
+      "shells_town",
+      "orange_town",
+      "syrup_village",
+      "baratie",
+      "arlong_park",
+      "loguetown",
+      "alabasta",
+      "water_seven",
+      "dressrosa",
+      "wano_kingdom"
+    ]
+  },
+  {
+    "id": "doku_doku",
+    "nome": "Doku Doku no Mi (Fruta do Veneno)",
+    "categoria": "Paramecia",
+    "custo_energia": 25,
+    "alcance": 4,
+    "padrao_area": "cone",
+    "dano_base": 22,
+    "empurrao": 1,
+    "efeito_visual": "particulas_area",
+    "paleta_cores": [
+      "#800080",
+      "#9932cc",
+      "#da70d6"
+    ],
+    "descricao": "Expele uma hidra de veneno corrosivo que contamina os inimigos em área.",
+    "requisitos": {
+      "nivelMinimo": 1,
+      "semOutraFruta": true
+    },
+    "efeitos": {
+      "tipoVisual": "particulas_area",
+      "intangibilidadeElemental": false,
+      "transformacaoZoan": false,
+      "alteraTerreno": false
+    },
+    "dominio": {
+      "nivelAtual": 1,
+      "nivelMaximo": 5,
+      "xpAtual": 0,
+      "xpPorNivel": 100
+    },
+    "despertar": {
+      "desbloqueado": false,
+      "nivelRequerido": 5,
+      "dominioRequerido": 5,
+      "bonusDano": 15,
+      "descricao": "Despertar de Doku Doku no Mi (Fruta do Veneno): amplia alcance e afeta o ambiente ao redor."
+    },
+    "fraquezas": [
+      "agua_profunda",
+      "kairoseki"
+    ],
+    "tecnicas": [
+      {
+        "id": "doku_doku_base",
+        "nome": "Técnica Base: Doku Doku no Mi",
+        "dominioMinimo": 1,
+        "custo_energia": 25,
+        "alcance": 4,
+        "padrao_area": "cone",
+        "dano_base": 22,
+        "empurrao": 1,
+        "efeito_visual": "particulas_area",
+        "paleta_cores": [
+          "#800080",
+          "#9932cc",
+          "#da70d6"
+        ]
+      },
+      {
+        "id": "doku_doku_avancada",
+        "nome": "Técnica Avançada: Impacto Paramecia",
+        "dominioMinimo": 3,
+        "custo_energia": 35,
+        "alcance": 5,
+        "padrao_area": "cone",
+        "dano_base": 32,
+        "empurrao": 2,
+        "efeito_visual": "particulas_area",
+        "paleta_cores": [
+          "#800080",
+          "#9932cc",
+          "#da70d6"
+        ]
+      }
+    ],
+    "nomeAlternativo": "Fruta do Veneno",
+    "raridade": "paramecia",
+    "icone": "icon_fruit_doku_doku",
+    "aparenciaItem": {
+      "corPrimaria": "#800080",
+      "corSecundaria": "#9932cc",
+      "padraoEspiral": "paramecia"
+    },
+    "habilidadesConcedidas": [
+      "doku_doku_base",
+      "doku_doku_avancada"
+    ],
+    "efeitosPassivos": [
+      {
+        "id": "pass_imunidade_toxinas",
+        "descricao": "Resistência a venenos e +1 Constituição",
+        "bonusAtributos": {
+          "constituicao": 1
+        }
+      }
+    ],
+    "transformacao": null,
+    "valorComercio": 24000,
+    "metodosAquisicao": [
+      "bau_especial",
+      "recompensa_missao",
+      "local_secreto",
+      "evento_especial",
+      "comercio_npc"
+    ],
+    "ilhasDistribuicao": [
+      "foosha_village",
+      "shells_town",
+      "orange_town",
+      "syrup_village",
+      "baratie",
+      "arlong_park",
+      "loguetown",
+      "alabasta",
+      "water_seven",
+      "dressrosa",
+      "wano_kingdom"
+    ]
+  }
+]

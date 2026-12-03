@@ -1,0 +1,196 @@
+{
+  "versao": 1,
+  "biomas": {
+    "tropical": {
+      "densidadeVegetacaoPadrao": 0.65,
+      "distanciaMinimaCaminhoArvore": 2,
+      "distanciaMinimaConstrucaoArvore": 2,
+      "regras": {
+        "arvores_floresta": [
+          {
+            "assetId": "arvore_tropical_grande",
+            "peso": 50,
+            "terrenos": [
+              "grama",
+              "grama_variacao"
+            ]
+          },
+          {
+            "assetId": "arvore_tropical_copa_larga",
+            "peso": 30,
+            "terrenos": [
+              "grama",
+              "grama_variacao"
+            ]
+          },
+          {
+            "assetId": "palmeira_costeira",
+            "peso": 20,
+            "terrenos": [
+              "areia",
+              "praia",
+              "grama"
+            ]
+          }
+        ],
+        "vegetacao_rasteira": [
+          {
+            "assetId": "veg_arbusto_tropical",
+            "peso": 45,
+            "terrenos": [
+              "grama",
+              "grama_variacao",
+              "terra"
+            ]
+          },
+          {
+            "assetId": "veg_flores_tropicais",
+            "peso": 30,
+            "terrenos": [
+              "grama",
+              "grama_variacao"
+            ]
+          },
+          {
+            "assetId": "veg_samambaia_tropical",
+            "peso": 25,
+            "terrenos": [
+              "grama_variacao",
+              "terra"
+            ]
+          }
+        ],
+        "pedras_encosta": [
+          {
+            "assetId": "obj_rocha_tropical",
+            "peso": 70,
+            "terrenos": [
+              "terra",
+              "grama",
+              "areia"
+            ]
+          },
+          {
+            "assetId": "obj_tronco_caido",
+            "peso": 30,
+            "terrenos": [
+              "grama",
+              "terra"
+            ]
+          }
+        ],
+        "decoracao_vila": [
+          {
+            "assetId": "decor_barril",
+            "peso": 30,
+            "tags": [
+              "vila",
+              "porto"
+            ]
+          },
+          {
+            "assetId": "decor_caixa",
+            "peso": 25,
+            "tags": [
+              "vila",
+              "porto"
+            ]
+          },
+          {
+            "assetId": "decor_banco",
+            "peso": 20,
+            "tags": [
+              "vila"
+            ]
+          },
+          {
+            "assetId": "decor_lanterna",
+            "peso": 15,
+            "tags": [
+              "vila",
+              "caminho"
+            ]
+          },
+          {
+            "assetId": "decor_vaso",
+            "peso": 10,
+            "tags": [
+              "vila"
+            ]
+          }
+        ]
+      }
+    },
+    "deserto": {
+      "densidadeVegetacaoPadrao": 0.18,
+      "distanciaMinimaCaminhoArvore": 2,
+      "distanciaMinimaConstrucaoArvore": 2,
+      "regras": {
+        "arvores_floresta": [
+          {
+            "assetId": "palmeira_costeira",
+            "peso": 100,
+            "terrenos": [
+              "areia",
+              "terra",
+              "grama"
+            ]
+          }
+        ],
+        "pedras_encosta": [
+          {
+            "assetId": "obj_rocha_tropical",
+            "peso": 100,
+            "terrenos": [
+              "areia",
+              "terra"
+            ]
+          }
+        ],
+        "decoracao_vila": [
+          {
+            "assetId": "decor_vaso",
+            "peso": 50,
+            "tags": [
+              "vila"
+            ]
+          },
+          {
+            "assetId": "decor_caixa",
+            "peso": 50,
+            "tags": [
+              "vila"
+            ]
+          }
+        ]
+      }
+    },
+    "inverno": {
+      "densidadeVegetacaoPadrao": 0.45,
+      "distanciaMinimaCaminhoArvore": 2,
+      "distanciaMinimaConstrucaoArvore": 2,
+      "regras": {
+        "arvores_floresta": [
+          {
+            "assetId": "arvore_pinheiro_neve",
+            "peso": 100,
+            "terrenos": [
+              "grama",
+              "terra"
+            ]
+          }
+        ],
+        "pedras_encosta": [
+          {
+            "assetId": "obj_rocha_tropical",
+            "peso": 100,
+            "terrenos": [
+              "terra",
+              "grama"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

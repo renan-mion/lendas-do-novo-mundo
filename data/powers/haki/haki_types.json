@@ -1,0 +1,95 @@
+[
+  {
+    "id": "haki_observacao",
+    "nome": "Haki da Observação (Kenbunshoku)",
+    "nomeCurto": "Observação",
+    "categoria": "Haki",
+    "tipoAdquisicao": "treinamento",
+    "raridade": "comum_treinavel",
+    "nivelMinimoDesbloqueio": 2,
+    "custo_energia": 15,
+    "alcance": 0,
+    "padrao_area": "alvo_unico",
+    "dano_base": 0,
+    "empurrao": 0,
+    "efeito_visual": "transformacao",
+    "paleta_cores": [
+      "#00ffcc",
+      "#7fffd4",
+      "#ffffff"
+    ],
+    "atributoAfinidade": "sabedoria",
+    "descricao": "Desperta a percepção sensorial da presença, intenção e movimentos dos oponentes antes mesmo de atacarem.",
+    "mecanicasProprias": {
+      "percepcaoAmeacas": true,
+      "antecipacaoAtaques": true,
+      "esquivaPorDominio": [
+        0.12,
+        0.2,
+        0.28,
+        0.36,
+        0.45
+      ],
+      "bonusPrecisaoPorNivel": 1,
+      "cargasEsquivaGarantida": 1
+    }
+  },
+  {
+    "id": "haki_armamento",
+    "nome": "Haki do Armamento (Busoshoku)",
+    "nomeCurto": "Armamento",
+    "categoria": "Haki",
+    "tipoAdquisicao": "treinamento",
+    "raridade": "comum_treinavel",
+    "nivelMinimoDesbloqueio": 2,
+    "custo_energia": 15,
+    "alcance": 1,
+    "padrao_area": "alvo_unico",
+    "dano_base": 18,
+    "empurrao": 1,
+    "efeito_visual": "particulas_area",
+    "paleta_cores": [
+      "#1a1a1a",
+      "#4b0082",
+      "#ff0055"
+    ],
+    "atributoAfinidade": "forca",
+    "descricao": "Projeta a força espiritual como uma armadura invisível ou revestimento negro endurecido, ampliando ataques, defesa e permitindo ferir usuários de Logia.",
+    "mecanicasProprias": {
+      "anulaIntangibilidadeLogia": true,
+      "bonusDanoPorNivel": 3,
+      "bonusDefesaPorNivel": 1,
+      "reducaoDanoRecebidoPorNivel": 1,
+      "custoManutencaoPorTurno": 4
+    }
+  },
+  {
+    "id": "haki_rei",
+    "nome": "Haki do Rei (Haoshoku)",
+    "nomeCurto": "Haki do Rei",
+    "categoria": "Haki",
+    "tipoAdquisicao": "despertar_raro",
+    "raridade": "lendaria_inata",
+    "nivelMinimoDesbloqueio": 5,
+    "custo_energia": 40,
+    "alcance": 4,
+    "padrao_area": "ao_redor",
+    "dano_base": 25,
+    "empurrao": 2,
+    "efeito_visual": "particulas_area",
+    "paleta_cores": [
+      "#8b0000",
+      "#000000",
+      "#ff0000"
+    ],
+    "atributoAfinidade": "carisma",
+    "descricao": "O poder raríssimo de impor a própria vontade suprema sobre o mundo, subjugando inimigos mais fracos e abalando o espírito de combatentes veteranos.",
+    "mecanicasProprias": {
+      "pressaoInimigosFracos": true,
+      "intimidaCombatentes": true,
+      "diferencaNivelNocaute": 2,
+      "limiarHpRelativoNocaute": 0.45,
+      "penalidadeMoralInimigos": 20
+    }
+  }
+]

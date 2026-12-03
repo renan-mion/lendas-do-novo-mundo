@@ -1,0 +1,118 @@
+[
+  {
+    "id": "receita_peixe_grelhado",
+    "nome": "Espetinho de Sardinha Grelhada",
+    "resultadoId": "prato_peixe_grelhado",
+    "quantidadeResultado": 1,
+    "desbloqueadaPorPadrao": true,
+    "locaisPermitidos": [
+      "navio",
+      "cozinha",
+      "fogueira"
+    ],
+    "requisitoNivel": 1,
+    "ingredientes": [
+      {
+        "itemId": "peixe_sardinha_azul",
+        "quantidade": 1
+      },
+      {
+        "itemId": "ervas_aromaticas",
+        "quantidade": 1
+      }
+    ]
+  },
+  {
+    "id": "receita_ensopado_pirata",
+    "nome": "Ensopado Farto do Convés",
+    "resultadoId": "prato_ensopado_pirata",
+    "quantidadeResultado": 1,
+    "desbloqueadaPorPadrao": true,
+    "locaisPermitidos": [
+      "navio",
+      "cozinha"
+    ],
+    "requisitoNivel": 1,
+    "ingredientes": [
+      {
+        "itemId": "carne_javali_costeiro",
+        "quantidade": 1
+      },
+      {
+        "itemId": "ervas_aromaticas",
+        "quantidade": 1
+      },
+      {
+        "itemId": "sal_marinho_puro",
+        "quantidade": 1
+      }
+    ]
+  },
+  {
+    "id": "receita_salada_tropical",
+    "nome": "Mix Tropical Refrescante",
+    "resultadoId": "prato_salada_tropical_revigorante",
+    "quantidadeResultado": 1,
+    "desbloqueadaPorPadrao": true,
+    "locaisPermitidos": [
+      "navio",
+      "cozinha",
+      "fogueira"
+    ],
+    "requisitoNivel": 1,
+    "ingredientes": [
+      {
+        "itemId": "frutas_tropicais",
+        "quantidade": 2
+      }
+    ]
+  },
+  {
+    "id": "receita_sashimi_atum",
+    "nome": "Sashimi Real de Atum-Elefante",
+    "resultadoId": "prato_sashimi_atum_gigante",
+    "quantidadeResultado": 1,
+    "desbloqueadaPorPadrao": false,
+    "locaisPermitidos": [
+      "navio",
+      "cozinha"
+    ],
+    "requisitoNivel": 2,
+    "ingredientes": [
+      {
+        "itemId": "peixe_atum_elefante",
+        "quantidade": 1
+      },
+      {
+        "itemId": "sal_marinho_puro",
+        "quantidade": 1
+      }
+    ]
+  },
+  {
+    "id": "receita_banquete_rei_mares",
+    "nome": "Banquete Imperial de Rei dos Mares",
+    "resultadoId": "prato_banquete_rei_mares",
+    "quantidadeResultado": 1,
+    "desbloqueadaPorPadrao": false,
+    "locaisPermitidos": [
+      "navio",
+      "cozinha"
+    ],
+    "requisitoNivel": 3,
+    "ingredientes": [
+      {
+        "itemId": "peixe_rei_mar_juvenil",
+        "quantidade": 1
+      },
+      {
+        "itemId": "carne_fera_colina",
+        "quantidade": 1
+      },
+      {
+        "itemId": "ervas_aromaticas",
+        "quantidade": 1
+      }
+    ]
+  }
+]

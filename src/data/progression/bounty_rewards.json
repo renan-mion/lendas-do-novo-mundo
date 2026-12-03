@@ -1,0 +1,107 @@
+{
+  "recompensaInicialCapitao": 0,
+  "primeiraRecompensaMinima": 1500000,
+  "aumentoBasePorCategoriaIlha": {
+    "ilhota": 1500000,
+    "ilha_pequena": 4500000,
+    "ilha_media": 12000000,
+    "ilha_grande": 30000000,
+    "ilha_colossal": 75000000,
+    "territorio_lendario": 180000000
+  },
+  "multiplicadorNivelChefe": 0.04,
+  "multiplicadorDificuldadeConfronto": {
+    "iniciante": 1.0,
+    "moderada": 1.15,
+    "desafiadora": 1.3,
+    "alta": 1.5,
+    "extrema": 1.75,
+    "lendaria": 2.0
+  },
+  "multiplicadorImportanciaTerritorio": {
+    "east_blue": 1.0,
+    "north_blue": 1.05,
+    "west_blue": 1.05,
+    "south_blue": 1.05,
+    "paradise": 1.35,
+    "novo_mundo": 1.8
+  },
+  "bonusPorAcao": {
+    "conquista_ilha": 1.0,
+    "derrota_chefe": 0.65,
+    "derrota_mini_chefe": 0.25,
+    "ataque_base_marinha": 0.45,
+    "ataque_navio_marinha": 0.3,
+    "evento_notorio": 0.2
+  },
+  "fatorDiminuicaoRecompensaAlta": [
+    {
+      "limite": 500000000,
+      "fator": 0.5
+    },
+    {
+      "limite": 100000000,
+      "fator": 0.75
+    },
+    {
+      "limite": 30000000,
+      "fator": 0.9
+    },
+    {
+      "limite": 0,
+      "fator": 1.0
+    }
+  ],
+  "regrasTripulacao": {
+    "tetoProporcionalCapitao": 0.85,
+    "recompensaMinimaAtiva": 100000,
+    "pesoNivel": 150000,
+    "pesoForcaAtributos": 45000,
+    "pesoHabilidadeEspecial": 150000,
+    "pesoParticipacaoAventura": 100000,
+    "pesoConquistaImportante": 200000,
+    "pesoAcaoRelevante": 250000
+  },
+  "faixasReacaoMundo": [
+    {
+      "id": "desconhecido",
+      "min": 0,
+      "rotulo": "Novato Desconhecido",
+      "hostilidadeMarinha": 1,
+      "respeitoPirata": 0,
+      "interesseCacadores": 0
+    },
+    {
+      "id": "procurado_local",
+      "min": 1000000,
+      "rotulo": "Procurado nos Blues",
+      "hostilidadeMarinha": 2,
+      "respeitoPirata": 1,
+      "interesseCacadores": 1
+    },
+    {
+      "id": "rookie_notorio",
+      "min": 15000000,
+      "rotulo": "Pirata Notório",
+      "hostilidadeMarinha": 3,
+      "respeitoPirata": 2,
+      "interesseCacadores": 2
+    },
+    {
+      "id": "supernova",
+      "min": 100000000,
+      "rotulo": "Supernova",
+      "hostilidadeMarinha": 4,
+      "respeitoPirata": 3,
+      "interesseCacadores": 4
+    },
+    {
+      "id": "ameaca_global",
+      "min": 500000000,
+      "rotulo": "Grande Ameaça aos Mares",
+      "hostilidadeMarinha": 5,
+      "respeitoPirata": 5,
+      "interesseCacadores": 5
+    }
+  ]
+}

@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <title>Lendas do Novo Mundo — RPG Tático 2D</title>
+  <link rel="stylesheet" href="/src/styles/main.css" />
+</head>
+<body class="jogo-viewport-integrado">
+
+  <!-- PALCO PRINCIPAL FULL-VIEWPORT DO JOGO (100% DA ÁREA DISPONÍVEL) -->
+  <main class="palco-jogo-fullscreen">
+    <div id="phaser-container" class="canvas-full-viewport" aria-label="Palco de renderização Phaser"></div>
+    <div id="camada-rotulos-mundo" class="camada-rotulos-mundo" aria-hidden="true"></div>
+
+    <!-- CAMADA 1: HUD INTEGRADA SOBRE O CENÁRIO -->
+    <header id="hud-integrada-topo" class="hud-flutuante-topo">
+      <div class="hud-cartao-capitao">
+        <div class="hud-linha-topo">
+          <strong id="hud-nome" class="hud-nome-capitao">Monkey D. Rael</strong>
+          <span id="hud-suprimentos-mini" class="hud-suprimentos-mini" title="Suprimentos">⚓ 100%</span>
+          <span id="hud-faccao" class="badge-faccao">PIRATA</span>
+          <button type="button" id="btn-toggle-hud-capitao" class="btn-toggle-hud-capitao" aria-expanded="false" aria-label="Expandir atributos do personagem">▾</button>
+        </div>
+        <div class="hud-medidores">
+          <div class="hud-medidor-item">
+            <span class="hud-medidor-label">HP <strong id="hud-hp">24/24</strong></span>
+            <div class="barra-progresso-trilha"><div id="hud-hp-barra" class="barra-progresso-fill barra-hp" style="width:100%"></div></div>
+          </div>
+          <div class="hud-medidor-item">
+            <span class="hud-medidor-label">EN <strong id="hud-energia">50/50</strong></span>
+            <div class="barra-progresso-trilha"><div id="hud-energia-barra" class="barra-progresso-fill barra-energia" style="width:100%"></div></div>
+          </div>
+        </div>
+        <div class="hud-recursos-linha">
+          <span>Berries: <strong id="hud-berries">฿ 5.000</strong></span>
+          <span>Suprimentos: <strong id="hud-suprimentos">100%</strong></span>
+        </div>
+      </div>
+
+      <div class="hud-centro-bussola">
+        <div id="barra-status-topo" class="hud-pill-status">
+          <span>Motor Phaser 3 • Inicializando...</span>
+        </div>
+        <span id="coordenadas-jogador" class="hud-pill-coord">Tile: (14, 14)</span>
+      </div>
+
+      <div id="hud-mobile-barra-atalhos" class="hud-mobile-barra-atalhos" aria-label="Atalhos Mobile">
+        <button type="button" id="btn-mobile-atalho-campanha" class="btn-hud-mobile-icone" aria-label="Campanha">🧭</button>
+        <button type="button" id="btn-mobile-atalho-inventario" class="btn-hud-mobile-icone" aria-label="Inventário">🎒</button>
+        <button type="button" id="btn-toggle-menu-hud-mobile" class="btn-hud-mobile-icone" aria-expanded="false" aria-label="Abrir Menu de Opções">☰</button>
+      </div>
+
+      <nav id="hud-acoes-rapidas" class="hud-acoes-rapidas" aria-label="Atalhos do Jogo">
+        <span id="badge-dev-mode-ativo" class="badge-dev-ativo oculto">🛠️ DEV ATIVO</span>
+        <button type="button" id="btn-toggle-painel-campanha" class="btn-hud-nautico" title="Diário do Capitão (Tab)">🧭 Campanha [Tab]</button>
+        <button type="button" id="btn-abrir-inventario" class="btn-hud-nautico" title="Inventário (I)">🎒 Inventário [I]</button>
+        <button type="button" id="btn-abrir-criacao" class="btn-hud-nautico" title="Criar / Editar Personagem">🎭 Personagem</button>
+        <div id="botoes-sistema" class="hud-grupo-save oculto">
+          <button type="button" id="btn-salvar-jogo" class="btn-hud-nautico" title="Salvar Rápido (F5)">💾 Salvar [F5]</button>
+          <button type="button" id="btn-carregar-jogo" class="btn-hud-nautico" title="Carregar Rápido (F8)">📂 Carregar [F8]</button>
+        </div>
+        <button type="button" id="btn-abrir-configuracoes" class="btn-hud-nautico" title="Configurações (O)">⚙️ Opções [O]</button>
+        <button type="button" id="btn-abrir-dev-mode" class="btn-hud-nautico" title="Modo Desenvolvedor (F9)">🛠️ Dev [F9]</button>
+        <button type="button" id="btn-abrir-menu-principal" class="btn-hud-nautico" title="Menu Principal (Esc)">🏴‍☠️ Menu [Esc]</button>
+      </nav>
+    </header>
+
+    <!-- CAMADA 2: GAVETA SOBREPOSTA DE CAMPANHA (INVENTÁRIO, FICHA, TRIPULAÇÃO, MISSÕES, COZINHA, FAMA) -->
+    <aside id="gaveta-campanha" class="painel-flutuante-campanha oculto" aria-label="Menu de Campanha">
+      <div class="cabecalho-dialogo">
+        <strong class="titulo-pergaminho-pequeno">📜 Diário do Capitão</strong>
+        <button type="button" id="btn-fechar-gaveta-campanha" class="btn-fechar">✕</button>
+      </div>
+      <div class="barra-abas">
+        <button type="button" class="btn-aba-campanha ativa" data-aba="ficha" title="Atalho: C">Ficha [C]</button>
+        <button type="button" class="btn-aba-campanha" data-aba="mochila" title="Atalho: B">Mochila [B]</button>
+        <button type="button" class="btn-aba-campanha" data-aba="tripulacao" title="Atalho: P">Tripulação [P]</button>
+        <button type="button" class="btn-aba-campanha" data-aba="missoes" title="Atalho: J">Missões [J]</button>
+        <button type="button" class="btn-aba-campanha" data-aba="provisoes" title="Atalho: G">Cozinha [G]</button>
+        <button type="button" class="btn-aba-campanha" data-aba="navegacao" title="Atalho: M">Navegação [M]</button>
+        <button type="button" class="btn-aba-campanha" data-aba="reputacao" title="Atalho: K">Fama [K]</button>
+      </div>
+      <div id="conteudo-aba-campanha" class="conteudo-aba"></div>
+    </aside>
+
+    <!-- CAMADA 3: NOTIFICAÇÕES / DIÁRIO DE BORDO DISCRETO -->
+    <section id="painel-lateral-exploracao" class="diario-flutuante-canto oculto">
+      <div class="cabecalho-dialogo">
+        <h3>📜 Registro de Bordo</h3>
+        <button type="button" id="btn-toggle-log" class="btn-mini">−/+</button>
+      </div>
+      <ul id="lista-log" class="lista-log"></ul>
+    </section>
+
+
+    <!-- CAMADA 3B: INSTRUMENTO DE NAVEGAÇÃO MARÍTIMA (BÚSSOLA / LOG POSE / ETERNAL POSE) -->
+    <section id="hud-instrumento-navegacao" class="hud-bussola-flutuante oculto" aria-label="Instrumentos de Navegação">
+      <div class="bussola-rosa-ventos" aria-hidden="true">
+        <span class="cardeal-n">N</span>
+        <span class="cardeal-l">L</span>
+        <span class="cardeal-s">S</span>
+        <span class="cardeal-o">O</span>
+        <div id="hud-bussola-agulha" class="bussola-agulha"></div>
+      </div>
+      <div class="bussola-info-coluna">
+        <strong id="hud-inst-titulo">Bússola Náutica</strong>
+        <small id="hud-inst-status">Curso atual: Oeste (O)</small>
+        <div class="bussola-botoes-instrumento">
+          <button type="button" id="btn-inst-bussola" class="btn-mini ativa">Bússola</button>
+          <button type="button" id="btn-inst-logpose" class="btn-mini" disabled>Log Pose</button>
+          <button type="button" id="btn-inst-eternal" class="btn-mini" disabled>Eternal</button>
+          <button type="button" id="btn-alternar-cruzeiro" class="btn-mini">⛵ Ritmo: 1x Normal</button>
+        </div>
+        <select id="select-eternal-pose-hud" class="select-mini-dev oculto" style="margin-top:0.25rem;"></select>
+      </div>
+    </section>
+
+    <!-- CAMADA 4: CAIXA INFERIOR SOBREPOSTA DE DIÁLOGO, INTERAÇÃO E COMBATE -->
+    <section id="caixa-dialogo-inferior" class="caixa-dialogo-sobreposta">
+      <div class="barra-interacao-rapida">
+        <button type="button" id="btn-toggle-diario-acoes" class="btn-toggle-diario-acoes" aria-expanded="false">
+          📜 Diário & Ações <span id="badge-notif-diario" class="badge-notif-diario oculto">0</span>
+        </button>
+        <button type="button" id="btn-interagir" class="btn-interagir" disabled>
+          Caminhe perto de um NPC ou edifício
+        </button>
+        <div class="barra-controles-inferior">
+          <span class="dica-teclas"><strong>WASD/Setas:</strong> Mover • <strong>E:</strong> Interagir • <strong>F:</strong> Atacar</span>
+          <div class="dpad-compacto">
+            <button type="button" class="btn-dpad" data-dir="esquerda">◀</button>
+            <button type="button" class="btn-dpad" data-dir="cima">▲</button>
+            <button type="button" class="btn-dpad" data-dir="baixo">▼</button>
+            <button type="button" class="btn-dpad" data-dir="direita">▶</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="caixa-narrativa">
+        <div class="cabecalho-dialogo">
+          <h3 id="dialogo-titulo">Diário & Ações</h3>
+          <div style="display:flex; gap:0.3rem; align-items:center;">
+            <button type="button" id="btn-recolher-diario-acoes" class="btn-mini btn-recolher-diario-acoes" aria-label="Recolher Diário">▾</button>
+            <button type="button" id="btn-fechar-dialogo" class="btn-fechar oculto">Fechar</button>
+          </div>
+        </div>
+        <p id="dialogo-texto">Explore a ilha ou navegue pelos mares para descobrir eventos.</p>
+        <div id="dialogo-opcoes" class="narrativa-opcoes"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- TELA TÍTULO / MENU INICIAL PIRATA (CARTAZ DE PROCURADO & DOCUMENTO NÁUTICO) -->
+  <section id="tela-menu-inicial" class="menu-inicial-sobreposicao oculto" aria-label="Menu Principal">
+    <div class="cartaz-menu-principal">
+      <div class="cartaz-ornamento-canto canto-se"></div>
+      <div class="cartaz-ornamento-canto canto-sd"></div>
+      <div class="cartaz-ornamento-canto canto-ie"></div>
+      <div class="cartaz-ornamento-canto canto-id"></div>
+
+      <div class="menu-cabecalho-procurado">
+        <span class="menu-carimbo-marinha">GRANDE ERA DOS PIRATAS • EDIÇÃO OFICIAL</span>
+        <div class="menu-rosa-ventos" aria-hidden="true">🧭</div>
+        <h1 class="menu-titulo-principal">LENDAS DO NOVO MUNDO</h1>
+        <p class="menu-subtitulo-nautico">Aventura Tática nos Mares • East Blue & Grand Line</p>
+      </div>
+
+      <div class="menu-divisor-corda"></div>
+
+      <div class="menu-botoes-coluna">
+        <button type="button" id="btn-menu-fechar" class="btn-cartaz-pirata btn-menu-fechar oculto" disabled>
+          <span class="btn-cartaz-titulo">✕ VOLTAR À AVENTURA</span>
+          <span class="btn-cartaz-sub">Fechar Menu e Retomar Partida Atual</span>
+        </button>
+        <button type="button" id="btn-menu-novo-jogo" class="btn-cartaz-pirata btn-cartaz-destaque">
+          <span class="btn-cartaz-titulo">NOVO JOGO</span>
+          <span class="btn-cartaz-sub">Forjar Capitão e Zarpar para os Mares</span>
+        </button>
+
+        <button type="button" id="btn-menu-continuar" class="btn-cartaz-pirata" disabled>
+          <span class="btn-cartaz-titulo">CONTINUAR</span>
+          <span class="btn-cartaz-sub">Retomar Diário de Bordo Salvo</span>
+        </button>
+
+        <button type="button" id="btn-menu-configuracoes" class="btn-cartaz-pirata">
+          <span class="btn-cartaz-titulo">CONFIGURAÇÕES</span>
+          <span class="btn-cartaz-sub">Vídeo, Áudio, Zoom Pixel Art e Controles</span>
+        </button>
+
+        <button type="button" id="btn-menu-creditos" class="btn-cartaz-pirata">
+          <span class="btn-cartaz-titulo">CRÉDITOS</span>
+          <span class="btn-cartaz-sub">Direção Artística, Sistemas e Tecnologia</span>
+        </button>
+      </div>
+
+      <footer class="menu-rodape-selo">
+        <span class="selo-cera-pirata">WANTED</span>
+        <span>Web • Windows • Android — Pixel Art HD</span>
+      </footer>
+    </div>
+  </section>
+
+
+  <!-- PAINEL DO MODO DESENVOLVEDOR (F9) -->
+  <section id="painel-modo-desenvolvedor" class="modal-sobreposicao oculto" aria-label="Modo Desenvolvedor">
+    <div class="modal-card" style="max-width: 660px; max-height: 90vh; overflow-y: auto; border-color: #38bdf8;">
+      <div class="cabecalho-dialogo">
+        <h2>🛠️ Modo Desenvolvedor & Ferramentas de Teste</h2>
+        <div style="display:flex; gap:0.35rem;">
+          <button type="button" id="btn-restaurar-estado-dev" class="btn-mini" style="border-color:#f59e0b; color:#f59e0b;">↩️ Restaurar Estado</button>
+          <button type="button" id="btn-desativar-dev-mode" class="btn-mini" style="border-color:#ef4444; color:#ef4444;">Desativar Dev</button>
+          <button type="button" id="btn-fechar-dev-painel" class="btn-fechar">Fechar</button>
+        </div>
+      </div>
+      <div class="barra-abas">
+        <button type="button" class="btn-aba-campanha btn-aba-dev ativa" data-dev-aba="poderes">Haki & Akuma no Mi</button>
+        <button type="button" class="btn-aba-campanha btn-aba-dev" data-dev-aba="progressao">Progressão & Itens</button>
+        <button type="button" class="btn-aba-campanha btn-aba-dev" data-dev-aba="teleporte">Teletransporte</button>
+        <button type="button" class="btn-aba-campanha btn-aba-dev" data-dev-aba="combate_debug">Combate & Debug</button>
+        <button type="button" class="btn-aba-campanha btn-aba-dev" data-dev-aba="galeria_assets">🖼️ Galeria Assets</button>
+      </div>
+      <div id="conteudo-dev-mode" class="conteudo-aba"></div>
+    </div>
+  </section>
+
+  <!-- GALERIA AMPLA DE VISUALIZAÇÃO DE ASSETS PIXEL ART (MODO DESENVOLVEDOR) -->
+  <section id="modal-galeria-assets" class="modal-sobreposicao oculto" aria-label="Galeria de Assets Pixel Art (Modo Dev)">
+    <div class="modal-card modal-card-galeria-assets">
+      <div class="cabecalho-dialogo">
+        <h2>🖼️ Galeria de Assets Pixel Art — Modo Desenvolvedor</h2>
+        <button type="button" id="btn-fechar-galeria-assets" class="btn-fechar">Fechar [Esc]</button>
+      </div>
+      <div id="conteudo-galeria-assets-ampla" class="conteudo-aba"></div>
+    </div>
+  </section>
+
+
+  <!-- MODAL DO ESTALEIRO NAVAL (COMPRA DE EMBARCAÇÕES) -->
+  <section id="modal-estaleiro-navios" class="modal-sobreposicao oculto" aria-label="Estaleiro Naval">
+    <div class="modal-card" style="max-width: 640px; max-height: 90vh; overflow-y: auto; border-color: #d4a359;">
+      <div class="cabecalho-dialogo">
+        <h2>⚓ Estaleiro Naval — Compra de Embarcações</h2>
+        <button type="button" id="btn-fechar-estaleiro" class="btn-fechar">Fechar</button>
+      </div>
+      <p id="estaleiro-berries-atual" style="font-weight:700; color:#facc15; margin-bottom:0.4rem;"></p>
+      <p id="estaleiro-feedback" style="font-size:0.8rem; margin-bottom:0.4rem;"></p>
+      <div id="lista-navios-estaleiro" class="conteudo-aba"></div>
+    </div>
+  </section>
+
+  <!-- MODAL OBRIGATÓRIO DE FINALIZAÇÃO DOS INIMIGOS DERROTADOS -->
+  <section id="modal-finalizacao-combate" class="modal-sobreposicao oculto" aria-label="Destino dos Inimigos Derrotados">
+    <div class="modal-card" style="max-width: 600px; border-color: #f59e0b;">
+      <div class="cabecalho-dialogo">
+        <h2>⚖️ Vitória! Decida o Destino dos Inimigos</h2>
+      </div>
+      <p style="font-size:0.82rem; color:#cbd5e1; margin-bottom:0.5rem;">
+        Os adversários foram derrotados. Escolha como finalizar cada inimigo antes de retornar à exploração:
+      </p>
+      <div id="lista-finalizacao-inimigos" class="conteudo-aba"></div>
+    </div>
+  </section>
+
+
+  <!-- JANELA COMPACTA DE SAQUE DE INIMIGOS DERROTADOS (MORTOS OU INCONSCIENTES) -->
+  <section id="modal-saque-inimigo" class="modal-sobreposicao oculto" aria-label="Saque de Inimigo Derrotado">
+    <div class="modal-card" style="max-width: 440px; border-color: #d4a359;">
+      <div class="cabecalho-dialogo">
+        <h2 id="saque-titulo-inimigo">🎒 Saque do Inimigo</h2>
+        <button type="button" id="btn-fechar-saque" class="btn-fechar">Fechar</button>
+      </div>
+      <p id="saque-status-inimigo" style="font-size:0.78rem; color:#94a3b8; margin-bottom:0.45rem;"></p>
+      <div id="lista-itens-saque" class="conteudo-aba"></div>
+    </div>
+  </section>
+
+
+  <!-- MODAL DEDICADO DE INVENTÁRIO (ATALHO I / B OU BOTÃO INVENTÁRIO) -->
+  <section id="modal-inventario" class="modal-sobreposicao oculto" aria-label="Inventário do Capitão">
+    <div class="modal-card" style="max-width: 680px; max-height: 90vh; overflow-y: auto; border-color: #d4a359;">
+      <div class="cabecalho-dialogo">
+        <h2>🎒 Inventário & Equipamentos</h2>
+        <button type="button" id="btn-fechar-inventario" class="btn-fechar">Fechar</button>
+      </div>
+      <p id="inventario-resumo-status" style="font-size:0.78rem; color:#fde68a; margin-bottom:0.4rem;"></p>
+      <div id="inventario-slots-equipados" class="grade-slots-equipados"></div>
+      <div id="inventario-abas-categorias" class="barra-abas" style="margin-top:0.45rem;"></div>
+      <p id="inventario-feedback" style="font-size:0.78rem; min-height:1.1rem; margin:0.25rem 0;"></p>
+      <div id="inventario-lista-itens" class="conteudo-aba"></div>
+    </div>
+  </section>
+
+
+  <!-- MODAL OBRIGATÓRIO DE MORTE / DERROTA EM COMBATE (0 HP) -->
+  <section id="modal-derrota-jogador" class="modal-sobreposicao oculto" aria-label="Derrota em Combate">
+    <div class="modal-card" style="max-width: 520px; border-color: #ef4444;">
+      <div class="cabecalho-dialogo">
+        <h2 style="color:#f87171;">☠️ Você Caiu em Combate!</h2>
+      </div>
+      <p id="derrota-resumo-texto" style="font-size:0.86rem; color:#e2e8f0; margin:0.5rem 0 0.85rem;"></p>
+      <div id="derrota-acoes" style="display:flex; flex-direction:column; gap:0.45rem;"></div>
+    </div>
+  </section>
+
+  <!-- MODAL DE CRÉDITOS -->
+  <section id="modal-creditos" class="modal-sobreposicao oculto">
+    <div class="modal-card modal-pergaminho" style="max-width: 520px;">
+      <div class="cabecalho-dialogo">
+        <h2>📜 Créditos — Lendas do Novo Mundo</h2>
+        <button type="button" id="btn-fechar-creditos" class="btn-fechar">Fechar</button>
+      </div>
+      <div class="bloco-sub">
+        <strong>Direção & Desenvolvimento</strong>
+        <p>RPG Tático 2D inspirado no universo de One Piece (Dungeons & Devil Fruits).</p>
+      </div>
+      <div class="bloco-sub">
+        <strong>Arquitetura & Motor</strong>
+        <p>Phaser 3 • Vite • JavaScript ES Modules • Electron • Capacitor Multiplataforma.</p>
+      </div>
+      <div class="bloco-sub">
+        <strong>Sistemas Integrados</strong>
+        <p>Criação de Personagem, Akuma no Mi, Haki, Combate Tático, Navegação Marítima, Batalhas Navais, Pesca, Caça e Culinária.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- MODAL DE CRIAÇÃO DE PERSONAGEM -->
+  <section id="modal-criacao-personagem" class="modal-sobreposicao oculto">
+    <div class="modal-card" style="max-width: 780px; max-height: 92vh; overflow-y: auto;">
+      <div class="cabecalho-dialogo">
+        <h2>🎭 Forje Sua Lenda nos Mares</h2>
+        <div style="display:flex; gap:0.45rem; align-items:center; flex-wrap:wrap; justify-content:flex-end;">
+          <button type="button" id="btn-gerar-zoro-exemplo" class="btn-topo btn-demo-zoro" title="Pré-visualizar demonstração isolada dos assets reais do Zoro Wano">⚔️ GERAR ZORO DE EXEMPLO</button>
+          <button type="button" id="btn-continuar-save-criacao" class="btn-topo oculto" style="border-color:#f59e0b; color:#f59e0b;">📂 Continuar Aventura Salva</button>
+          <button type="button" id="btn-fechar-criacao" class="btn-fechar">Fechar</button>
+        </div>
+      </div>
+
+      <!-- DEMONSTRAÇÃO ISOLADA DO ZORO WANO (ETAPA 24.8) -->
+      <div id="criacao-demo-zoro-painel" class="bloco-sub demo-zoro-painel oculto" aria-label="Demonstração Zoro Wano">
+        <div class="demo-zoro-topo">
+          <span id="demo-zoro-badge" class="badge-demo-zoro">PERSONAGEM DE EXEMPLO — ZORO WANO</span>
+          <button type="button" id="btn-sair-demo-zoro" class="btn-fechar">↩️ Sair da Demonstração</button>
+        </div>
+        <p id="demo-zoro-status" class="demo-zoro-status"></p>
+
+        <div class="demo-zoro-layout">
+          <div class="bloco-sub demo-zoro-preview-col">
+            <canvas id="demo-zoro-preview-canvas" width="144" height="144" class="demo-zoro-canvas"></canvas>
+            <div class="demo-zoro-modos" role="tablist" aria-label="Modo de visualização">
+              <button type="button" id="btn-demo-zoro-modo-anim" class="btn-mini ativa" data-demo-modo="animacao_referencia">🎞️ Animações (144×144)</button>
+              <button type="button" id="btn-demo-zoro-modo-pecas" class="btn-mini" data-demo-modo="pecas_modulares">🎨 Peças &amp; Recoloração</button>
+            </div>
+            <small id="demo-zoro-legenda-preview" class="demo-zoro-legenda"></small>
+          </div>
+
+          <div class="demo-zoro-controles-col">
+            <!-- Controles de Animações de Referência -->
+            <div id="demo-zoro-bloco-animacoes" class="bloco-sub demo-zoro-subbloco">
+              <strong>🎞️ Animações &amp; Direções Reais Disponíveis</strong>
+              <div id="demo-zoro-estados-anim" class="demo-zoro-chips"></div>
+              <div id="demo-zoro-direcoes-anim" class="demo-zoro-chips" style="margin-top:0.35rem;"></div>
+              <div class="demo-zoro-frame-bar">
+                <button type="button" id="btn-demo-zoro-frame-prev" class="btn-mini">◀ Frame</button>
+                <span id="demo-zoro-frame-info" style="font-size:0.74rem; color:#cbd5e1;">Frame 1/1</span>
+                <button type="button" id="btn-demo-zoro-frame-next" class="btn-mini">Frame ▶</button>
+                <button type="button" id="btn-demo-zoro-play-toggle" class="btn-mini">▶ Reproduzir</button>
+              </div>
+              <small style="display:block; color:#94a3b8; margin-top:0.3rem;">
+                Frames completos de referência (144×144) sem máscaras por frame. Para testar recoloração real por paleta com máscaras RGBA, abra "Peças &amp; Recoloração".
+              </small>
+            </div>
+
+            <!-- Controles de Peças Modulares Aprovadas & Recoloração Real -->
+            <div id="demo-zoro-bloco-pecas" class="bloco-sub demo-zoro-subbloco oculto">
+              <strong>🎨 Peças Modulares Aprovadas &amp; Recoloração por Paleta</strong>
+              <div id="demo-zoro-categorias-pecas" class="demo-zoro-chips"></div>
+              <div style="display:flex; gap:0.35rem; align-items:center; margin-top:0.4rem; flex-wrap:wrap;">
+                <label class="campo-coluna" style="flex:1; min-width:170px;">Peça Aprovada
+                  <select id="demo-zoro-select-peca"></select>
+                </label>
+                <button type="button" id="btn-demo-zoro-restaurar-cores" class="btn-mini" style="margin-top:0.95rem;">↩️ Restaurar Cores Originais</button>
+              </div>
+              <div id="demo-zoro-paletas-container" style="margin-top:0.4rem;"></div>
+            </div>
+
+            <!-- Aviso Transparente de Limitações -->
+            <div class="bloco-sub demo-zoro-limitacoes-box">
+              <strong>⚠️ Limitações Conhecidas desta Demonstração</strong>
+              <ul id="demo-zoro-limitacoes" class="demo-zoro-lista-limitacoes"></ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="criacao-formulario-normal">
+      <div style="display:grid; grid-template-columns: 168px 1fr; gap: 0.75rem; align-items: start;">
+        <div class="bloco-sub" style="text-align:center;">
+          <canvas id="criacao-preview-canvas" width="128" height="128" style="background:#0f172a; border:1px solid #f59e0b; border-radius:6px; image-rendering:pixelated;"></canvas>
+          <div style="display:flex; gap:0.25rem; justify-content:center; margin-top:0.3rem;">
+            <select id="criacao-preview-direcao" aria-label="Direção da prévia" style="font-size:0.7rem; padding:0.15rem;">
+              <option value="baixo">▼ Frente</option>
+              <option value="cima">▲ Costas</option>
+              <option value="esquerda">◀ Esquerda</option>
+              <option value="direita">▶ Direita (flipX)</option>
+            </select>
+            <select id="criacao-preview-animacao" aria-label="Animação da prévia" style="font-size:0.7rem; padding:0.15rem;">
+              <option value="idle">Idle</option>
+              <option value="walk:0">Walk 1</option>
+              <option value="walk:1">Walk 2</option>
+              <option value="fallen">Fallen</option>
+            </select>
+          </div>
+          <div id="criacao-tracos-raciais" style="font-size:0.72rem; color:#94a3b8; margin-top:0.35rem; text-align:left;"></div>
+        </div>
+
+        <div class="grid-2-compacto">
+          <label class="campo-coluna">Nome
+            <input type="text" id="criacao-nome" value="Monkey D. Rael" />
+          </label>
+          <label class="campo-coluna">Rota
+            <select id="criacao-rota"></select>
+          </label>
+          <label class="campo-coluna">Mar de Origem
+            <select id="criacao-mar"></select>
+          </label>
+          <label class="campo-coluna">Raça
+            <select id="criacao-raca"></select>
+          </label>
+          <label class="campo-coluna">Sexo / Gênero
+            <select id="criacao-genero">
+              <option value="masculino">Masculino</option>
+              <option value="feminino">Feminino</option>
+            </select>
+          </label>
+          <label class="campo-coluna">Sub-raça / Linhagem
+            <select id="criacao-subraca"></select>
+          </label>
+          <label class="campo-coluna">Estilo de Luta / Classe
+            <select id="criacao-classe"></select>
+          </label>
+          <label class="campo-coluna">Antecedente (Background)
+            <select id="criacao-background"></select>
+          </label>
+          <label class="campo-coluna">Sonho do Personagem (Dream)
+            <select id="criacao-sonho"></select>
+          </label>
+          <label class="campo-coluna">Cor de Pele (Raça)
+            <select id="criacao-cor-pele"></select>
+          </label>
+        </div>
+      </div>
+
+      <div class="bloco-sub">
+        <strong>🧥 Vestuário Modular Unissex (128×128 • Padrão SD)</strong>
+        <div class="grid-2-compacto" style="margin-top:0.35rem;">
+          <label class="campo-coluna">Camisa
+            <select id="criacao-roupa-top"></select>
+          </label>
+          <label class="campo-coluna">Calça
+            <select id="criacao-roupa-bottom"></select>
+          </label>
+          <label class="campo-coluna">Calçado
+            <select id="criacao-roupa-footwear"></select>
+          </label>
+        </div>
+      </div>
+
+      <div class="bloco-sub">
+        <div class="cabecalho-dialogo">
+          <strong>Distribuição de Atributos</strong>
+          <span class="badge-pontos">Pontos: <strong id="criacao-pontos-restantes">8</strong></span>
+        </div>
+        <div id="criacao-grade-atributos" class="grid-3-compacto"></div>
+      </div>
+
+      <p id="criacao-resumo-identidade" style="font-size:0.75rem; color:#cbd5e1; margin:0.2rem 0;"></p>
+      <p id="criacao-resumo-status" class="resumo-criacao-linha"></p>
+      <p class="resumo-criacao-linha">Akuma no Mi e Haki são conquistados durante a aventura, não na criação.</p>
+
+      <button type="button" id="btn-confirmar-criacao" class="btn-interagir" style="width:100%; padding:0.65rem;">
+        ⛵ Iniciar Aventura com este Personagem
+      </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- MODAL DE CONFIGURAÇÕES -->
+  <section id="modal-configuracoes" class="modal-sobreposicao oculto">
+    <div class="modal-card" style="max-width: 480px;">
+      <div class="cabecalho-dialogo">
+        <h2>⚙️ Configurações do Jogo</h2>
+        <button type="button" id="btn-fechar-configuracoes" class="btn-fechar">Fechar</button>
+      </div>
+      <div class="grid-2-compacto">
+        <label class="campo-coluna">Volume Geral (%)
+          <input type="range" id="cfg-volume-geral" min="0" max="100" value="80" />
+        </label>
+        <label class="campo-coluna">Escala / Zoom da Câmera
+          <select id="cfg-escala-zoom">
+            <option value="1">1.0x (Amplo)</option>
+            <option value="1.5" selected>1.5x (Padrão HD)</option>
+            <option value="2">2.0x (Aproximado)</option>
+          </select>
+        </label>
+        <label class="campo-coluna">Qualidade Gráfica
+          <select id="cfg-qualidade-grafica">
+            <option value="alta" selected>Alta (Partículas + Iluminação)</option>
+            <option value="media">Média (Partículas)</option>
+            <option value="baixa">Baixa (Desempenho Máximo)</option>
+          </select>
+        </label>
+        <label class="campo-coluna">Esquema de Controles
+          <select id="cfg-controles">
+            <option value="wasd_setas" selected>WASD + Setas + E/Espaço/F</option>
+            <option value="apenas_setas">Apenas Setas + E/Espaço/F</option>
+          </select>
+        </label>
+      </div>
+      <label style="display:flex; align-items:center; gap:0.5rem; font-size:0.85rem;">
+        <input type="checkbox" id="cfg-tela-cheia" /> Modo Tela Cheia
+      </label>
+      <button type="button" id="btn-salvar-configuracoes" class="btn-interagir" style="width:100%; padding:0.6rem;">
+        Aplicar e Salvar Configurações
+      </button>
+    </div>
+  </section>
+
+  <!-- MODAL DE DESPERTAR DO HAKI DO REI -->
+  <section id="modal-despertar-haki-rei" class="modal-sobreposicao oculto">
+    <div class="modal-card" style="max-width: 540px; border-color: #ef4444; background: radial-gradient(circle at center, #1e1b4b 0%, #090d16 100%); box-shadow: 0 0 32px rgba(239, 68, 68, 0.55);">
+      <div class="cabecalho-dialogo">
+        <h2 id="haoshoku-titulo" style="color:#facc15;">👑 O DESPERTAR DO HAKI DO REI!</h2>
+      </div>
+      <p id="haoshoku-subtitulo" style="color:#f87171; font-weight:bold; font-size:0.9rem;"></p>
+      <p id="haoshoku-narrativa" style="color:#f1f5f9; font-size:0.88rem; line-height:1.5;"></p>
+      <p id="haoshoku-habilidades" style="color:#38bdf8; font-size:0.82rem; font-weight:bold;"></p>
+      <button type="button" id="btn-fechar-haoshoku" class="btn-interagir" style="width:100%; padding:0.6rem;">
+        ⚡ Dominar Minha Vontade
+      </button>
+    </div>
+  </section>
+
+  <!-- MODAL DE ENCONTRO & COMBATE NAVAL -->
+  <section id="modal-combate-naval" class="modal-sobreposicao oculto">
+    <div class="modal-card" style="max-width: 680px; border-color: #38bdf8;">
+      <div class="cabecalho-dialogo">
+        <h2>⚓ Confronto Marítimo & Artilharia Naval</h2>
+      </div>
+      <div id="conteudo-combate-naval"></div>
+    </div>
+  </section>
+
+  <!-- MODAL DO EDITOR VISUAL DE APARÊNCIA PÓS-CRIAÇÃO (ETAPA 24.4) -->
+  <section id="modal-editor-aparencia" class="modal-sobreposicao oculto" aria-label="Editor Visual de Aparência">
+    <div class="modal-card editor-aparencia-card">
+      <div class="cabecalho-dialogo">
+        <h2>🪞 Espelho do Capitão — Editor de Aparência</h2>
+        <button type="button" id="btn-fechar-editor-aparencia" class="btn-fechar">Fechar</button>
+      </div>
+      <p id="editor-aparencia-resumo" class="editor-aparencia-resumo"></p>
+      <div class="editor-aparencia-layout">
+        <div class="bloco-sub editor-aparencia-preview-col">
+          <canvas id="editor-aparencia-preview-canvas" width="128" height="128" class="editor-preview-canvas"></canvas>
+          <div id="editor-aparencia-direcoes" class="editor-direcoes-barra"></div>
+          <small style="display:block; color:#94a3b8; margin-top:0.35rem;">Pré-visualização em tempo real (4 direções)</small>
+        </div>
+        <div class="editor-aparencia-opcoes-col">
+          <div id="editor-aparencia-abas" class="barra-abas"></div>
+          <p id="editor-aparencia-feedback" class="editor-aparencia-feedback"></p>
+          <div id="editor-aparencia-conteudo" class="conteudo-aba editor-aparencia-conteudo"></div>
+        </div>
+      </div>
+      <div class="editor-aparencia-rodape">
+        <button type="button" id="btn-restaurar-editor-aparencia" class="btn-mini">↩️ Restaurar Anterior</button>
+        <div style="display:flex; gap:0.45rem;">
+          <button type="button" id="btn-cancelar-editor-aparencia" class="btn-fechar">Cancelar</button>
+          <button type="button" id="btn-confirmar-editor-aparencia" class="btn-interagir">✅ Confirmar & Salvar</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CORTINA DE CARREGAMENTO DO MAPA (ETAPA 23.2.2) -->
+  <div id="overlay-carregamento-mapa" class="overlay-carregamento-mapa oculto" role="status" aria-live="polite">
+    <div class="card-carregamento-mapa">
+      <div class="icone-carregamento-mapa">⛵</div>
+      <h2 id="titulo-carregamento-mapa">Navegando até a Ilha...</h2>
+      <p id="status-carregamento-mapa">Preparando recursos gráficos HD...</p>
+      <div class="barra-carregamento-trilha">
+        <div id="barra-carregamento-mapa" class="barra-carregamento-preenchimento" style="width: 0%;"></div>
+      </div>
+      <div id="pct-carregamento-mapa" class="pct-carregamento-mapa">0%</div>
+    </div>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

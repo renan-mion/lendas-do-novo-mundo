@@ -1,0 +1,1770 @@
+{
+  "pecas": [
+    {
+      "id": "sd_top_adventurer",
+      "nome": "Camisa de Aventureiro",
+      "categoria": "top",
+      "subcategoria": "camisa",
+      "spriteKey": "clothing_sd_v1/tops/sd_top_adventurer",
+      "camadaRenderizacao": "top",
+      "racasCompativeis": [
+        "*"
+      ],
+      "incompativelCom": [],
+      "coresPermitidas": [
+        "#d6c5a3"
+      ],
+      "corPadrao": "#d6c5a3",
+      "rigsCompativeis": [
+        "*"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "socketsOcupados": [
+        "torso_base"
+      ],
+      "requisitosAnatomicos": [],
+      "anatomiasIncompativeis": [],
+      "unissex": true,
+      "possuiAssetSd": true,
+      "biblioteca": "clothing_sd_v1",
+      "tags": [
+        "zoro_sd",
+        "unissex"
+      ]
+    },
+    {
+      "id": "sd_top_pirate",
+      "nome": "Camisa Aberta Pirata",
+      "categoria": "top",
+      "subcategoria": "camisa",
+      "spriteKey": "clothing_sd_v1/tops/sd_top_pirate",
+      "camadaRenderizacao": "top",
+      "racasCompativeis": [
+        "*"
+      ],
+      "incompativelCom": [],
+      "coresPermitidas": [
+        "#b91c1c"
+      ],
+      "corPadrao": "#b91c1c",
+      "rigsCompativeis": [
+        "*"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "socketsOcupados": [
+        "torso_base"
+      ],
+      "requisitosAnatomicos": [],
+      "anatomiasIncompativeis": [],
+      "unissex": true,
+      "possuiAssetSd": true,
+      "biblioteca": "clothing_sd_v1",
+      "tags": [
+        "zoro_sd",
+        "unissex"
+      ]
+    },
+    {
+      "id": "sd_top_sailor",
+      "nome": "Túnica Naval",
+      "categoria": "top",
+      "subcategoria": "uniforme",
+      "spriteKey": "clothing_sd_v1/tops/sd_top_sailor",
+      "camadaRenderizacao": "top",
+      "racasCompativeis": [
+        "*"
+      ],
+      "incompativelCom": [],
+      "coresPermitidas": [
+        "#f8fafc"
+      ],
+      "corPadrao": "#f8fafc",
+      "rigsCompativeis": [
+        "*"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "socketsOcupados": [
+        "torso_base"
+      ],
+      "requisitosAnatomicos": [],
+      "anatomiasIncompativeis": [],
+      "unissex": true,
+      "possuiAssetSd": true,
+      "biblioteca": "clothing_sd_v1",
+      "tags": [
+        "zoro_sd",
+        "unissex"
+      ]
+    },
+    {
+      "id": "sd_top_none",
+      "nome": "Sem Camisa",
+      "categoria": "top",
+      "subcategoria": "nenhum",
+      "spriteKey": null,
+      "camadaRenderizacao": "top",
+      "racasCompativeis": [
+        "*"
+      ],
+      "incompativelCom": [],
+      "coresPermitidas": [
+        "#ffffff"
+      ],
+      "corPadrao": "#ffffff",
+      "rigsCompativeis": [
+        "*"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "socketsOcupados": [],
+      "requisitosAnatomicos": [],
+      "anatomiasIncompativeis": [],
+      "unissex": true,
+      "possuiAssetSd": true,
+      "biblioteca": "clothing_sd_v1",
+      "tags": [
+        "zoro_sd",
+        "unissex"
+      ]
+    },
+    {
+      "id": "sd_bottom_adventurer",
+      "nome": "Calça de Aventureiro",
+      "categoria": "bottom",
+      "subcategoria": "calca",
+      "spriteKey": "clothing_sd_v1/bottoms/sd_bottom_adventurer",
+      "camadaRenderizacao": "bottom",
+      "racasCompativeis": [
+        "*"
+      ],
+      "incompativelCom": [],
+      "coresPermitidas": [
+        "#78350f"
+      ],
+      "corPadrao": "#78350f",
+      "rigsCompativeis": [
+        "*"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "socketsOcupados": [
+        "pernas"
+      ],
+      "requisitosAnatomicos": [],
+      "anatomiasIncompativeis": [],
+      "unissex": true,
+      "possuiAssetSd": true,
+      "biblioteca": "clothing_sd_v1",
+      "tags": [
+        "zoro_sd",
+        "unissex"
+      ]
+    },
+    {
+      "id": "sd_bottom_pirate",
+      "nome": "Calça Larga Pirata",
+      "categoria": "bottom",
+      "subcategoria": "calca",
+      "spriteKey": "clothing_sd_v1/bottoms/sd_bottom_pirate",
+      "camadaRenderizacao": "bottom",
+      "racasCompativeis": [
+        "*"
+      ],
+      "incompativelCom": [],
+      "coresPermitidas": [
+        "#1e293b"
+      ],
+      "corPadrao": "#1e293b",
+      "rigsCompativeis": [
+        "*"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "socketsOcupados": [
+        "pernas"
+      ],
+      "requisitosAnatomicos": [],
+      "anatomiasIncompativeis": [],
+      "unissex": true,
+      "possuiAssetSd": true,
+      "biblioteca": "clothing_sd_v1",
+      "tags": [
+        "zoro_sd",
+        "unissex"
+      ]
+    },
+    {
+      "id": "sd_bottom_sailor",
+      "nome": "Calça Naval",
+      "categoria": "bottom",
+      "subcategoria": "calca",
+      "spriteKey": "clothing_sd_v1/bottoms/sd_bottom_sailor",
+      "camadaRenderizacao": "bottom",
+      "racasCompativeis": [
+        "*"
+      ],
+      "incompativelCom": [],
+      "coresPermitidas": [
+        "#1e3a8a"
+      ],
+      "corPadrao": "#1e3a8a",
+      "rigsCompativeis": [
+        "*"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "socketsOcupados": [
+        "pernas"
+      ],
+      "requisitosAnatomicos": [],
+      "anatomiasIncompativeis": [],
+      "unissex": true,
+      "possuiAssetSd": true,
+      "biblioteca": "clothing_sd_v1",
+      "tags": [
+        "zoro_sd",
+        "unissex"
+      ]
+    },
+    {
+      "id": "sd_bottom_none",
+      "nome": "Sem Calça",
+      "categoria": "bottom",
+      "subcategoria": "nenhum",
+      "spriteKey": null,
+      "camadaRenderizacao": "bottom",
+      "racasCompativeis": [
+        "*"
+      ],
+      "incompativelCom": [],
+      "coresPermitidas": [
+        "#ffffff"
+      ],
+      "corPadrao": "#ffffff",
+      "rigsCompativeis": [
+        "*"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "socketsOcupados": [],
+      "requisitosAnatomicos": [],
+      "anatomiasIncompativeis": [],
+      "unissex": true,
+      "possuiAssetSd": true,
+      "biblioteca": "clothing_sd_v1",
+      "tags": [
+        "zoro_sd",
+        "unissex"
+      ]
+    },
+    {
+      "id": "sd_boots_adventurer",
+      "nome": "Botas de Couro Dobradas",
+      "categoria": "footwear",
+      "subcategoria": "botas",
+      "spriteKey": "clothing_sd_v1/footwear/sd_boots_adventurer",
+      "camadaRenderizacao": "footwear",
+      "racasCompativeis": [
+        "*"
+      ],
+      "incompativelCom": [],
+      "coresPermitidas": [
+        "#78350f"
+      ],
+      "corPadrao": "#78350f",
+      "rigsCompativeis": [
+        "*"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "socketsOcupados": [
+        "pes"
+      ],
+      "requisitosAnatomicos": [],
+      "anatomiasIncompativeis": [],
+      "unissex": true,
+      "possuiAssetSd": true,
+      "biblioteca": "clothing_sd_v1",
+      "tags": [
+        "zoro_sd",
+        "unissex"
+      ]
+    },
+    {
+      "id": "sd_boots_sailor",
+      "nome": "Botas Navais Pretas",
+      "categoria": "footwear",
+      "subcategoria": "botas",
+      "spriteKey": "clothing_sd_v1/footwear/sd_boots_sailor",
+      "camadaRenderizacao": "footwear",
+      "racasCompativeis": [
+        "*"
+      ],
+      "incompativelCom": [],
+      "coresPermitidas": [
+        "#1e293b"
+      ],
+      "corPadrao": "#1e293b",
+      "rigsCompativeis": [
+        "*"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "socketsOcupados": [
+        "pes"
+      ],
+      "requisitosAnatomicos": [],
+      "anatomiasIncompativeis": [],
+      "unissex": true,
+      "possuiAssetSd": true,
+      "biblioteca": "clothing_sd_v1",
+      "tags": [
+        "zoro_sd",
+        "unissex"
+      ]
+    },
+    {
+      "id": "sd_footwear_none",
+      "nome": "Descalço",
+      "categoria": "footwear",
+      "subcategoria": "nenhum",
+      "spriteKey": null,
+      "camadaRenderizacao": "footwear",
+      "racasCompativeis": [
+        "*"
+      ],
+      "incompativelCom": [],
+      "coresPermitidas": [
+        "#ffffff"
+      ],
+      "corPadrao": "#ffffff",
+      "rigsCompativeis": [
+        "*"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "socketsOcupados": [],
+      "requisitosAnatomicos": [],
+      "anatomiasIncompativeis": [],
+      "unissex": true,
+      "possuiAssetSd": true,
+      "biblioteca": "clothing_sd_v1",
+      "tags": [
+        "zoro_sd",
+        "unissex"
+      ]
+    },
+    {
+      "id": "side_top_adventurer",
+      "nome": "Camisa de Aventureiro",
+      "categoria": "top",
+      "subcategoria": "camisa",
+      "spriteKey": "clothing_side_v1/tops/side_top_adventurer",
+      "camadaRenderizacao": "top",
+      "racasCompativeis": [
+        "*"
+      ],
+      "incompativelCom": [],
+      "coresPermitidas": [
+        "#d6c5a3"
+      ],
+      "corPadrao": "#d6c5a3",
+      "rigsCompativeis": [
+        "*"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "socketsOcupados": [
+        "torso_base"
+      ],
+      "requisitosAnatomicos": [],
+      "anatomiasIncompativeis": [],
+      "possuiAssetLateral": true,
+      "biblioteca": "clothing_side_v1",
+      "tags": [
+        "aventureiro",
+        "lateral_3_4"
+      ]
+    },
+    {
+      "id": "side_top_pirate",
+      "nome": "Camisa Aberta Pirata",
+      "categoria": "top",
+      "subcategoria": "camisa",
+      "spriteKey": "clothing_side_v1/tops/side_top_pirate",
+      "camadaRenderizacao": "top",
+      "racasCompativeis": [
+        "*"
+      ],
+      "incompativelCom": [],
+      "coresPermitidas": [
+        "#b91c1c"
+      ],
+      "corPadrao": "#b91c1c",
+      "rigsCompativeis": [
+        "*"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "socketsOcupados": [
+        "torso_base"
+      ],
+      "requisitosAnatomicos": [],
+      "anatomiasIncompativeis": [],
+      "possuiAssetLateral": true,
+      "biblioteca": "clothing_side_v1",
+      "tags": [
+        "pirata",
+        "lateral_3_4"
+      ]
+    },
+    {
+      "id": "side_top_sailor",
+      "nome": "Túnica Naval",
+      "categoria": "top",
+      "subcategoria": "uniforme",
+      "spriteKey": "clothing_side_v1/tops/side_top_sailor",
+      "camadaRenderizacao": "top",
+      "racasCompativeis": [
+        "*"
+      ],
+      "incompativelCom": [],
+      "coresPermitidas": [
+        "#f8fafc"
+      ],
+      "corPadrao": "#f8fafc",
+      "rigsCompativeis": [
+        "*"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "socketsOcupados": [
+        "torso_base"
+      ],
+      "requisitosAnatomicos": [],
+      "anatomiasIncompativeis": [],
+      "possuiAssetLateral": true,
+      "biblioteca": "clothing_side_v1",
+      "tags": [
+        "marinheiro",
+        "lateral_3_4"
+      ]
+    },
+    {
+      "id": "side_top_none",
+      "nome": "Sem Camisa",
+      "categoria": "top",
+      "subcategoria": "nenhum",
+      "spriteKey": null,
+      "camadaRenderizacao": "top",
+      "racasCompativeis": [
+        "*"
+      ],
+      "incompativelCom": [],
+      "coresPermitidas": [
+        "#ffffff"
+      ],
+      "corPadrao": "#ffffff",
+      "rigsCompativeis": [
+        "*"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "socketsOcupados": [],
+      "requisitosAnatomicos": [],
+      "anatomiasIncompativeis": [],
+      "possuiAssetLateral": true,
+      "biblioteca": "clothing_side_v1",
+      "tags": [
+        "vazio",
+        "lateral_3_4"
+      ]
+    },
+    {
+      "id": "side_bottom_adventurer",
+      "nome": "Calça de Aventureiro",
+      "categoria": "bottom",
+      "subcategoria": "calca",
+      "spriteKey": "clothing_side_v1/bottoms/side_bottom_adventurer",
+      "camadaRenderizacao": "bottom",
+      "racasCompativeis": [
+        "*"
+      ],
+      "incompativelCom": [],
+      "coresPermitidas": [
+        "#78350f"
+      ],
+      "corPadrao": "#78350f",
+      "rigsCompativeis": [
+        "*"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "socketsOcupados": [
+        "pernas"
+      ],
+      "requisitosAnatomicos": [],
+      "anatomiasIncompativeis": [
+        "cauda_sereiana_ativa"
+      ],
+      "possuiAssetLateral": true,
+      "biblioteca": "clothing_side_v1",
+      "tags": [
+        "aventureiro",
+        "lateral_3_4"
+      ]
+    },
+    {
+      "id": "side_bottom_pirate",
+      "nome": "Calça Larga Pirata",
+      "categoria": "bottom",
+      "subcategoria": "calca",
+      "spriteKey": "clothing_side_v1/bottoms/side_bottom_pirate",
+      "camadaRenderizacao": "bottom",
+      "racasCompativeis": [
+        "*"
+      ],
+      "incompativelCom": [],
+      "coresPermitidas": [
+        "#1e293b"
+      ],
+      "corPadrao": "#1e293b",
+      "rigsCompativeis": [
+        "*"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "socketsOcupados": [
+        "pernas"
+      ],
+      "requisitosAnatomicos": [],
+      "anatomiasIncompativeis": [
+        "cauda_sereiana_ativa"
+      ],
+      "possuiAssetLateral": true,
+      "biblioteca": "clothing_side_v1",
+      "tags": [
+        "pirata",
+        "lateral_3_4"
+      ]
+    },
+    {
+      "id": "side_bottom_sailor",
+      "nome": "Calça Naval",
+      "categoria": "bottom",
+      "subcategoria": "calca",
+      "spriteKey": "clothing_side_v1/bottoms/side_bottom_sailor",
+      "camadaRenderizacao": "bottom",
+      "racasCompativeis": [
+        "*"
+      ],
+      "incompativelCom": [],
+      "coresPermitidas": [
+        "#1e3a8a"
+      ],
+      "corPadrao": "#1e3a8a",
+      "rigsCompativeis": [
+        "*"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "socketsOcupados": [
+        "pernas"
+      ],
+      "requisitosAnatomicos": [],
+      "anatomiasIncompativeis": [
+        "cauda_sereiana_ativa"
+      ],
+      "possuiAssetLateral": true,
+      "biblioteca": "clothing_side_v1",
+      "tags": [
+        "marinheiro",
+        "lateral_3_4"
+      ]
+    },
+    {
+      "id": "side_bottom_none",
+      "nome": "Sem Calça",
+      "categoria": "bottom",
+      "subcategoria": "nenhum",
+      "spriteKey": null,
+      "camadaRenderizacao": "bottom",
+      "racasCompativeis": [
+        "*"
+      ],
+      "incompativelCom": [],
+      "coresPermitidas": [
+        "#ffffff"
+      ],
+      "corPadrao": "#ffffff",
+      "rigsCompativeis": [
+        "*"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "socketsOcupados": [],
+      "requisitosAnatomicos": [],
+      "anatomiasIncompativeis": [],
+      "possuiAssetLateral": true,
+      "biblioteca": "clothing_side_v1",
+      "tags": [
+        "vazio",
+        "lateral_3_4"
+      ]
+    },
+    {
+      "id": "side_boots_adventurer",
+      "nome": "Botas de Couro Dobradas",
+      "categoria": "footwear",
+      "subcategoria": "botas",
+      "spriteKey": "clothing_side_v1/footwear/side_boots_adventurer",
+      "camadaRenderizacao": "footwear",
+      "racasCompativeis": [
+        "*"
+      ],
+      "incompativelCom": [],
+      "coresPermitidas": [
+        "#78350f"
+      ],
+      "corPadrao": "#78350f",
+      "rigsCompativeis": [
+        "*"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "socketsOcupados": [
+        "pes"
+      ],
+      "requisitosAnatomicos": [],
+      "anatomiasIncompativeis": [
+        "cauda_sereiana_ativa"
+      ],
+      "possuiAssetLateral": true,
+      "biblioteca": "clothing_side_v1",
+      "tags": [
+        "aventureiro",
+        "pirata",
+        "lateral_3_4"
+      ]
+    },
+    {
+      "id": "side_boots_sailor",
+      "nome": "Botas Navais Pretas",
+      "categoria": "footwear",
+      "subcategoria": "botas",
+      "spriteKey": "clothing_side_v1/footwear/side_boots_sailor",
+      "camadaRenderizacao": "footwear",
+      "racasCompativeis": [
+        "*"
+      ],
+      "incompativelCom": [],
+      "coresPermitidas": [
+        "#1e293b"
+      ],
+      "corPadrao": "#1e293b",
+      "rigsCompativeis": [
+        "*"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "socketsOcupados": [
+        "pes"
+      ],
+      "requisitosAnatomicos": [],
+      "anatomiasIncompativeis": [
+        "cauda_sereiana_ativa"
+      ],
+      "possuiAssetLateral": true,
+      "biblioteca": "clothing_side_v1",
+      "tags": [
+        "marinheiro",
+        "lateral_3_4"
+      ]
+    },
+    {
+      "id": "side_footwear_none",
+      "nome": "Descalço",
+      "categoria": "footwear",
+      "subcategoria": "nenhum",
+      "spriteKey": null,
+      "camadaRenderizacao": "footwear",
+      "racasCompativeis": [
+        "*"
+      ],
+      "incompativelCom": [],
+      "coresPermitidas": [
+        "#ffffff"
+      ],
+      "corPadrao": "#ffffff",
+      "rigsCompativeis": [
+        "*"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "socketsOcupados": [],
+      "requisitosAnatomicos": [],
+      "anatomiasIncompativeis": [],
+      "possuiAssetLateral": true,
+      "biblioteca": "clothing_side_v1",
+      "tags": [
+        "vazio",
+        "lateral_3_4"
+      ]
+    },
+    {
+      "id": "top_camisa_pirata",
+      "nome": "Camisa Aberta de Pirata",
+      "categoria": "top",
+      "subcategoria": "camisa",
+      "spriteKey": "clothing/tops/top_camisa_pirata",
+      "camadaRenderizacao": "top",
+      "racasCompativeis": [
+        "*"
+      ],
+      "incompativelCom": [],
+      "coresPermitidas": [
+        "#dc2626",
+        "#2563eb",
+        "#f8fafc",
+        "#16a34a",
+        "#1e293b",
+        "#d97706"
+      ],
+      "corPadrao": "#dc2626",
+      "rigsCompativeis": [
+        "*"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "socketsOcupados": [
+        "torso_base"
+      ],
+      "requisitosAnatomicos": [],
+      "anatomiasIncompativeis": [],
+      "tags": [
+        "leve"
+      ]
+    },
+    {
+      "id": "top_colete_marujo",
+      "nome": "Colete Reforçado de Marujo",
+      "categoria": "top",
+      "subcategoria": "colete",
+      "spriteKey": "clothing/tops/top_colete_marujo",
+      "camadaRenderizacao": "top",
+      "racasCompativeis": [
+        "*"
+      ],
+      "incompativelCom": [],
+      "coresPermitidas": [
+        "#1e293b",
+        "#78350f",
+        "#991b1b",
+        "#0f766e",
+        "#f59e0b"
+      ],
+      "corPadrao": "#1e293b",
+      "rigsCompativeis": [
+        "*"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "socketsOcupados": [
+        "torso_base"
+      ],
+      "requisitosAnatomicos": [],
+      "anatomiasIncompativeis": [],
+      "tags": [
+        "naval"
+      ]
+    },
+    {
+      "id": "top_casaco_capitao",
+      "nome": "Casaco Longo de Capitão",
+      "categoria": "top",
+      "subcategoria": "casaco",
+      "spriteKey": "clothing/tops/top_casaco_capitao",
+      "camadaRenderizacao": "top",
+      "racasCompativeis": [
+        "*"
+      ],
+      "incompativelCom": [],
+      "coresPermitidas": [
+        "#7f1d1d",
+        "#1e3a8a",
+        "#0f172a",
+        "#f8fafc",
+        "#6b21a8"
+      ],
+      "corPadrao": "#7f1d1d",
+      "rigsCompativeis": [
+        "*"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "socketsOcupados": [
+        "torso_base",
+        "ombros"
+      ],
+      "requisitosAnatomicos": [],
+      "anatomiasIncompativeis": [],
+      "segmentos": [
+        "torso",
+        "mangas"
+      ],
+      "tags": [
+        "capitao"
+      ]
+    },
+    {
+      "id": "top_tunica_celeste",
+      "nome": "Túnica Leve dos Mares",
+      "categoria": "top",
+      "subcategoria": "blusa",
+      "spriteKey": "clothing/tops/top_tunica_celeste",
+      "camadaRenderizacao": "top",
+      "racasCompativeis": [
+        "*"
+      ],
+      "incompativelCom": [],
+      "coresPermitidas": [
+        "#0284c7",
+        "#f8fafc",
+        "#f59e0b",
+        "#10b981",
+        "#ec4899"
+      ],
+      "corPadrao": "#0284c7",
+      "rigsCompativeis": [
+        "*"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "socketsOcupados": [
+        "torso_base"
+      ],
+      "requisitosAnatomicos": [],
+      "anatomiasIncompativeis": [],
+      "tags": [
+        "abertura_costas"
+      ]
+    },
+    {
+      "id": "bottom_calca_aventureiro",
+      "nome": "Calça de Aventureiro",
+      "categoria": "bottom",
+      "subcategoria": "calca",
+      "spriteKey": "clothing/bottoms/bottom_calca_aventureiro",
+      "camadaRenderizacao": "bottom",
+      "racasCompativeis": [
+        "*"
+      ],
+      "incompativelCom": [],
+      "coresPermitidas": [
+        "#1d4ed8",
+        "#1e293b",
+        "#78350f",
+        "#334155",
+        "#f8fafc"
+      ],
+      "corPadrao": "#1d4ed8",
+      "rigsCompativeis": [
+        "*"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "socketsOcupados": [
+        "pernas"
+      ],
+      "requisitosAnatomicos": [],
+      "anatomiasIncompativeis": [
+        "cauda_sereiana_ativa"
+      ],
+      "tags": [
+        "pernas_humanoides"
+      ]
+    },
+    {
+      "id": "bottom_bermuda_pirata",
+      "nome": "Bermuda Dobrada Pirata",
+      "categoria": "bottom",
+      "subcategoria": "bermuda",
+      "spriteKey": "clothing/bottoms/bottom_bermuda_pirata",
+      "camadaRenderizacao": "bottom",
+      "racasCompativeis": [
+        "*"
+      ],
+      "incompativelCom": [],
+      "coresPermitidas": [
+        "#2563eb",
+        "#0f172a",
+        "#92400e",
+        "#dc2626"
+      ],
+      "corPadrao": "#2563eb",
+      "rigsCompativeis": [
+        "*"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "socketsOcupados": [
+        "pernas"
+      ],
+      "requisitosAnatomicos": [],
+      "anatomiasIncompativeis": [
+        "cauda_sereiana_ativa"
+      ],
+      "tags": [
+        "pernas_humanoides"
+      ]
+    },
+    {
+      "id": "bottom_saia_corsaria",
+      "nome": "Saia Corsária com Faixa",
+      "categoria": "bottom",
+      "subcategoria": "saia",
+      "spriteKey": "clothing/bottoms/bottom_saia_corsaria",
+      "camadaRenderizacao": "bottom",
+      "racasCompativeis": [
+        "humano",
+        "sereiano",
+        "habitante_do_ceu",
+        "mink",
+        "tribo_yokai"
+      ],
+      "incompativelCom": [],
+      "coresPermitidas": [
+        "#991b1b",
+        "#1e3a8a",
+        "#6b21a8",
+        "#0f172a",
+        "#d97706"
+      ],
+      "corPadrao": "#991b1b",
+      "rigsCompativeis": [
+        "humanoide_padrao",
+        "aquatico_sereiano",
+        "humanoide_alado",
+        "humanoide_mink",
+        "humanoide_alongado"
+      ],
+      "formatosCorpoCompativeis": [
+        "padrao",
+        "esguio",
+        "agil",
+        "alongado"
+      ],
+      "socketsOcupados": [
+        "pernas"
+      ],
+      "requisitosAnatomicos": [],
+      "anatomiasIncompativeis": [],
+      "tags": [
+        "flexivel_cauda"
+      ]
+    },
+    {
+      "id": "footwear_botas_couro",
+      "nome": "Botas de Couro Naval",
+      "categoria": "footwear",
+      "subcategoria": "botas",
+      "spriteKey": "clothing/footwear/footwear_botas_couro",
+      "camadaRenderizacao": "footwear",
+      "racasCompativeis": [
+        "*"
+      ],
+      "incompativelCom": [],
+      "coresPermitidas": [
+        "#334155",
+        "#451a03",
+        "#0f172a",
+        "#78350f"
+      ],
+      "corPadrao": "#451a03",
+      "rigsCompativeis": [
+        "*"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "socketsOcupados": [
+        "pes"
+      ],
+      "requisitosAnatomicos": [],
+      "anatomiasIncompativeis": [
+        "cauda_sereiana_ativa"
+      ],
+      "tags": [
+        "pes_humanoides"
+      ]
+    },
+    {
+      "id": "footwear_sandalias_palha",
+      "nome": "Sandálias Leves de Viagem",
+      "categoria": "footwear",
+      "subcategoria": "sandalias",
+      "spriteKey": "clothing/footwear/footwear_sandalias_palha",
+      "camadaRenderizacao": "footwear",
+      "racasCompativeis": [
+        "*"
+      ],
+      "incompativelCom": [],
+      "coresPermitidas": [
+        "#ca8a04",
+        "#78350f",
+        "#1e293b"
+      ],
+      "corPadrao": "#ca8a04",
+      "rigsCompativeis": [
+        "*"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "socketsOcupados": [
+        "pes"
+      ],
+      "requisitosAnatomicos": [],
+      "anatomiasIncompativeis": [
+        "cauda_sereiana_ativa"
+      ],
+      "tags": [
+        "pes_humanoides"
+      ]
+    },
+    {
+      "id": "acc_chapeu_palha",
+      "nome": "Chapéu de Palha",
+      "categoria": "accessory",
+      "subcategoria": "chapeu",
+      "spriteKey": "accessories/acc_chapeu_palha",
+      "camadaRenderizacao": "accessories",
+      "racasCompativeis": [
+        "*"
+      ],
+      "incompativelCom": [
+        "cabelo_topete_aco"
+      ],
+      "coresPermitidas": [
+        "#facc15",
+        "#eab308",
+        "#f8fafc"
+      ],
+      "corPadrao": "#facc15",
+      "rigsCompativeis": [
+        "*"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "socketsOcupados": [
+        "cabeca_topo"
+      ],
+      "requisitosAnatomicos": [],
+      "anatomiasIncompativeis": [],
+      "modoSobChapeu": "achatado",
+      "camadaModular": "headgear",
+      "tags": [
+        "chapeu"
+      ]
+    },
+    {
+      "id": "acc_bandana_pirata",
+      "nome": "Bandana de Combate",
+      "categoria": "accessory",
+      "subcategoria": "bandana",
+      "spriteKey": "accessories/acc_bandana_pirata",
+      "camadaRenderizacao": "accessories",
+      "racasCompativeis": [
+        "*"
+      ],
+      "incompativelCom": [],
+      "coresPermitidas": [
+        "#991b1b",
+        "#0f172a",
+        "#1d4ed8",
+        "#15803d"
+      ],
+      "corPadrao": "#991b1b",
+      "rigsCompativeis": [
+        "*"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "socketsOcupados": [
+        "cabeca_testa"
+      ],
+      "requisitosAnatomicos": [],
+      "anatomiasIncompativeis": [],
+      "modoSobChapeu": "normal",
+      "camadaModular": "headgear",
+      "tags": [
+        "bandana"
+      ]
+    },
+    {
+      "id": "acc_cinto_fivela",
+      "nome": "Faixa & Cinto de Capitão",
+      "categoria": "accessory",
+      "subcategoria": "cinto",
+      "spriteKey": "accessories/acc_cinto_fivela",
+      "camadaRenderizacao": "accessories",
+      "racasCompativeis": [
+        "*"
+      ],
+      "incompativelCom": [],
+      "coresPermitidas": [
+        "#f59e0b",
+        "#dc2626",
+        "#f8fafc"
+      ],
+      "corPadrao": "#f59e0b",
+      "rigsCompativeis": [
+        "*"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "socketsOcupados": [
+        "cintura"
+      ],
+      "requisitosAnatomicos": [],
+      "anatomiasIncompativeis": [],
+      "camadaModular": "accessories",
+      "tags": [
+        "cinto"
+      ]
+    },
+    {
+      "id": "acc_nenhum",
+      "nome": "Sem Acessório",
+      "categoria": "accessory",
+      "subcategoria": "nenhum",
+      "spriteKey": null,
+      "camadaRenderizacao": "accessories",
+      "racasCompativeis": [
+        "*"
+      ],
+      "incompativelCom": [],
+      "coresPermitidas": [
+        "#ffffff"
+      ],
+      "corPadrao": "#ffffff",
+      "rigsCompativeis": [
+        "*"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "socketsOcupados": [],
+      "requisitosAnatomicos": [],
+      "anatomiasIncompativeis": [],
+      "camadaModular": "accessories",
+      "tags": [
+        "vazio"
+      ]
+    },
+    {
+      "id": "outer_sobretudo_capitao",
+      "nome": "Sobretudo de Capitão nos Ombros",
+      "categoria": "outerwear",
+      "subcategoria": "casaco_externo",
+      "spriteKey": "clothing/outerwear/outer_sobretudo_capitao",
+      "camadaRenderizacao": "outerwear",
+      "camadaModular": "outerwear",
+      "segmentos": [
+        "ombros_frente",
+        "costas_longas"
+      ],
+      "racasCompativeis": [
+        "*"
+      ],
+      "rigsCompativeis": [
+        "*"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "socketsOcupados": [
+        "sobreposicao_ombros"
+      ],
+      "requisitosAnatomicos": [],
+      "anatomiasIncompativeis": [],
+      "incompativelCom": [
+        "back_mochila_explorador"
+      ],
+      "coresPermitidas": [
+        "#7f1d1d",
+        "#1e3a8a",
+        "#0f172a",
+        "#f8fafc",
+        "#6b21a8"
+      ],
+      "corPadrao": "#7f1d1d",
+      "tags": [
+        "casaco_longo"
+      ]
+    },
+    {
+      "id": "outer_nenhum",
+      "nome": "Sem Casaco Externo",
+      "categoria": "outerwear",
+      "subcategoria": "nenhum",
+      "spriteKey": null,
+      "camadaRenderizacao": "outerwear",
+      "camadaModular": "outerwear",
+      "racasCompativeis": [
+        "*"
+      ],
+      "rigsCompativeis": [
+        "*"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "socketsOcupados": [],
+      "requisitosAnatomicos": [],
+      "anatomiasIncompativeis": [],
+      "incompativelCom": [],
+      "coresPermitidas": [
+        "#ffffff"
+      ],
+      "corPadrao": "#ffffff",
+      "tags": [
+        "vazio"
+      ]
+    },
+    {
+      "id": "cape_manto_justica",
+      "nome": "Capa de Oficial / Corsário",
+      "categoria": "cape",
+      "subcategoria": "capa",
+      "spriteKey": "clothing/outerwear/cape_manto_justica",
+      "camadaRenderizacao": "backGear",
+      "camadaModular": "backGear",
+      "segmentos": [
+        "gola_frente",
+        "manto_costas"
+      ],
+      "racasCompativeis": [
+        "*"
+      ],
+      "rigsCompativeis": [
+        "*"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "socketsOcupados": [
+        "costas"
+      ],
+      "requisitosAnatomicos": [],
+      "anatomiasIncompativeis": [
+        "asas_abertas"
+      ],
+      "incompativelCom": [
+        "back_mochila_explorador"
+      ],
+      "coresPermitidas": [
+        "#f8fafc",
+        "#991b1b",
+        "#1e3a8a",
+        "#0f172a"
+      ],
+      "corPadrao": "#f8fafc",
+      "tags": [
+        "capa_segmentada",
+        "costas_fechadas_rigidas"
+      ]
+    },
+    {
+      "id": "cape_nenhuma",
+      "nome": "Sem Capa",
+      "categoria": "cape",
+      "subcategoria": "nenhum",
+      "spriteKey": null,
+      "camadaRenderizacao": "backGear",
+      "camadaModular": "backGear",
+      "racasCompativeis": [
+        "*"
+      ],
+      "rigsCompativeis": [
+        "*"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "socketsOcupados": [],
+      "requisitosAnatomicos": [],
+      "anatomiasIncompativeis": [],
+      "incompativelCom": [],
+      "coresPermitidas": [
+        "#ffffff"
+      ],
+      "corPadrao": "#ffffff",
+      "tags": [
+        "vazio"
+      ]
+    },
+    {
+      "id": "gloves_couro_marujo",
+      "nome": "Luvas de Couro de Marujo",
+      "categoria": "gloves",
+      "subcategoria": "luvas",
+      "spriteKey": "clothing/gloves/gloves_couro_marujo",
+      "camadaRenderizacao": "top",
+      "camadaModular": "top",
+      "racasCompativeis": [
+        "*"
+      ],
+      "rigsCompativeis": [
+        "*"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "socketsOcupados": [
+        "maos_vestuario"
+      ],
+      "requisitosAnatomicos": [
+        "maos_livres"
+      ],
+      "anatomiasIncompativeis": [],
+      "incompativelCom": [],
+      "coresPermitidas": [
+        "#451a03",
+        "#1e293b",
+        "#78350f",
+        "#991b1b"
+      ],
+      "corPadrao": "#451a03",
+      "tags": [
+        "luvas"
+      ]
+    },
+    {
+      "id": "gloves_nenhuma",
+      "nome": "Sem Luvas",
+      "categoria": "gloves",
+      "subcategoria": "nenhum",
+      "spriteKey": null,
+      "camadaRenderizacao": "top",
+      "camadaModular": "top",
+      "racasCompativeis": [
+        "*"
+      ],
+      "rigsCompativeis": [
+        "*"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "socketsOcupados": [],
+      "requisitosAnatomicos": [],
+      "anatomiasIncompativeis": [],
+      "incompativelCom": [],
+      "coresPermitidas": [
+        "#ffffff"
+      ],
+      "corPadrao": "#ffffff",
+      "tags": [
+        "vazio"
+      ]
+    },
+    {
+      "id": "belt_faixa_capitao",
+      "nome": "Faixa de Cintura de Capitão",
+      "categoria": "belt",
+      "subcategoria": "cinto",
+      "spriteKey": "accessories/belt_faixa_capitao",
+      "camadaRenderizacao": "accessories",
+      "camadaModular": "accessories",
+      "racasCompativeis": [
+        "*"
+      ],
+      "rigsCompativeis": [
+        "*"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "socketsOcupados": [
+        "cintura"
+      ],
+      "requisitosAnatomicos": [],
+      "anatomiasIncompativeis": [],
+      "incompativelCom": [],
+      "coresPermitidas": [
+        "#f59e0b",
+        "#dc2626",
+        "#1e3a8a",
+        "#0f172a"
+      ],
+      "corPadrao": "#f59e0b",
+      "tags": [
+        "cinto"
+      ]
+    },
+    {
+      "id": "belt_nenhum",
+      "nome": "Sem Cinto",
+      "categoria": "belt",
+      "subcategoria": "nenhum",
+      "spriteKey": null,
+      "camadaRenderizacao": "accessories",
+      "camadaModular": "accessories",
+      "racasCompativeis": [
+        "*"
+      ],
+      "rigsCompativeis": [
+        "*"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "socketsOcupados": [],
+      "requisitosAnatomicos": [],
+      "anatomiasIncompativeis": [],
+      "incompativelCom": [],
+      "coresPermitidas": [
+        "#ffffff"
+      ],
+      "corPadrao": "#ffffff",
+      "tags": [
+        "vazio"
+      ]
+    },
+    {
+      "id": "eye_oculos_navegador",
+      "nome": "Óculos de Navegador",
+      "categoria": "eyewear",
+      "subcategoria": "oculos",
+      "spriteKey": "accessories/eye_oculos_navegador",
+      "camadaRenderizacao": "accessories",
+      "camadaModular": "accessories",
+      "racasCompativeis": [
+        "*"
+      ],
+      "rigsCompativeis": [
+        "*"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "socketsOcupados": [
+        "olhos_acessorio"
+      ],
+      "requisitosAnatomicos": [],
+      "anatomiasIncompativeis": [],
+      "incompativelCom": [
+        "rosto_visor_ciborgue"
+      ],
+      "coresPermitidas": [
+        "#f59e0b",
+        "#38bdf8",
+        "#0f172a"
+      ],
+      "corPadrao": "#f59e0b",
+      "tags": [
+        "oculos"
+      ]
+    },
+    {
+      "id": "eye_tapa_olho",
+      "nome": "Tapa-Olho de Corsário",
+      "categoria": "eyewear",
+      "subcategoria": "tapa_olho",
+      "spriteKey": "accessories/eye_tapa_olho",
+      "camadaRenderizacao": "accessories",
+      "camadaModular": "accessories",
+      "racasCompativeis": [
+        "*"
+      ],
+      "rigsCompativeis": [
+        "*"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "socketsOcupados": [
+        "olhos_acessorio"
+      ],
+      "requisitosAnatomicos": [],
+      "anatomiasIncompativeis": [],
+      "incompativelCom": [
+        "rosto_visor_ciborgue"
+      ],
+      "coresPermitidas": [
+        "#0f172a",
+        "#7f1d1d",
+        "#78350f"
+      ],
+      "corPadrao": "#0f172a",
+      "tags": [
+        "tapa_olho"
+      ]
+    },
+    {
+      "id": "eye_nenhum",
+      "nome": "Sem Óculos",
+      "categoria": "eyewear",
+      "subcategoria": "nenhum",
+      "spriteKey": null,
+      "camadaRenderizacao": "accessories",
+      "camadaModular": "accessories",
+      "racasCompativeis": [
+        "*"
+      ],
+      "rigsCompativeis": [
+        "*"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "socketsOcupados": [],
+      "requisitosAnatomicos": [],
+      "anatomiasIncompativeis": [],
+      "incompativelCom": [],
+      "coresPermitidas": [
+        "#ffffff"
+      ],
+      "corPadrao": "#ffffff",
+      "tags": [
+        "vazio"
+      ]
+    },
+    {
+      "id": "mask_lenco_bandido",
+      "nome": "Lenço Facial de Bandido",
+      "categoria": "mask",
+      "subcategoria": "mascara",
+      "spriteKey": "accessories/mask_lenco_bandido",
+      "camadaRenderizacao": "accessories",
+      "camadaModular": "accessories",
+      "racasCompativeis": [
+        "*"
+      ],
+      "rigsCompativeis": [
+        "*"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "socketsOcupados": [
+        "boca_mascara"
+      ],
+      "requisitosAnatomicos": [],
+      "anatomiasIncompativeis": [],
+      "incompativelCom": [
+        "rosto_focinho_mink"
+      ],
+      "coresPermitidas": [
+        "#0f172a",
+        "#991b1b",
+        "#1e3a8a"
+      ],
+      "corPadrao": "#0f172a",
+      "tags": [
+        "mascara"
+      ]
+    },
+    {
+      "id": "mask_nenhuma",
+      "nome": "Sem Máscara",
+      "categoria": "mask",
+      "subcategoria": "nenhum",
+      "spriteKey": null,
+      "camadaRenderizacao": "accessories",
+      "camadaModular": "accessories",
+      "racasCompativeis": [
+        "*"
+      ],
+      "rigsCompativeis": [
+        "*"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "socketsOcupados": [],
+      "requisitosAnatomicos": [],
+      "anatomiasIncompativeis": [],
+      "incompativelCom": [],
+      "coresPermitidas": [
+        "#ffffff"
+      ],
+      "corPadrao": "#ffffff",
+      "tags": [
+        "vazio"
+      ]
+    },
+    {
+      "id": "back_mochila_explorador",
+      "nome": "Mochila de Explorador",
+      "categoria": "backpack",
+      "subcategoria": "mochila",
+      "spriteKey": "accessories/back_mochila_explorador",
+      "camadaRenderizacao": "backGear",
+      "camadaModular": "backGear",
+      "racasCompativeis": [
+        "*"
+      ],
+      "rigsCompativeis": [
+        "*"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "socketsOcupados": [
+        "costas"
+      ],
+      "requisitosAnatomicos": [],
+      "anatomiasIncompativeis": [
+        "asas_abertas",
+        "barbatana_dorsal_grande"
+      ],
+      "incompativelCom": [
+        "cape_manto_justica",
+        "outer_sobretudo_capitao"
+      ],
+      "coresPermitidas": [
+        "#78350f",
+        "#15803d",
+        "#334155"
+      ],
+      "corPadrao": "#78350f",
+      "tags": [
+        "mochila",
+        "costas_fechadas_rigidas"
+      ]
+    },
+    {
+      "id": "back_nenhum",
+      "nome": "Sem Mochila / Costas",
+      "categoria": "backpack",
+      "subcategoria": "nenhum",
+      "spriteKey": null,
+      "camadaRenderizacao": "backGear",
+      "camadaModular": "backGear",
+      "racasCompativeis": [
+        "*"
+      ],
+      "rigsCompativeis": [
+        "*"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "socketsOcupados": [],
+      "requisitosAnatomicos": [],
+      "anatomiasIncompativeis": [],
+      "incompativelCom": [],
+      "coresPermitidas": [
+        "#ffffff"
+      ],
+      "corPadrao": "#ffffff",
+      "tags": [
+        "vazio"
+      ]
+    },
+    {
+      "id": "special_traje_mergulho_aquatico",
+      "nome": "Arnês Aquático de Recifes",
+      "categoria": "specialOutfit",
+      "subcategoria": "traje_aquatico",
+      "spriteKey": "clothing/special/special_traje_mergulho_aquatico",
+      "camadaRenderizacao": "top",
+      "camadaModular": "top",
+      "racasCompativeis": [
+        "homem_peixe",
+        "sereiano"
+      ],
+      "rigsCompativeis": [
+        "humanoide_robusto",
+        "aquatico_sereiano"
+      ],
+      "formatosCorpoCompativeis": [
+        "robusto",
+        "esguio",
+        "padrao"
+      ],
+      "socketsOcupados": [
+        "torso_base"
+      ],
+      "requisitosAnatomicos": [
+        "possuiNadadeiras"
+      ],
+      "anatomiasIncompativeis": [],
+      "incompativelCom": [],
+      "coresPermitidas": [
+        "#0891b2",
+        "#1e3a8a",
+        "#f59e0b"
+      ],
+      "corPadrao": "#0891b2",
+      "tags": [
+        "aquatico_exclusivo"
+      ]
+    },
+    {
+      "id": "special_nenhum",
+      "nome": "Sem Roupa Especial",
+      "categoria": "specialOutfit",
+      "subcategoria": "nenhum",
+      "spriteKey": null,
+      "camadaRenderizacao": "top",
+      "camadaModular": "top",
+      "racasCompativeis": [
+        "*"
+      ],
+      "rigsCompativeis": [
+        "*"
+      ],
+      "formatosCorpoCompativeis": [
+        "*"
+      ],
+      "socketsOcupados": [],
+      "requisitosAnatomicos": [],
+      "anatomiasIncompativeis": [],
+      "incompativelCom": [],
+      "coresPermitidas": [
+        "#ffffff"
+      ],
+      "corPadrao": "#ffffff",
+      "tags": [
+        "vazio"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "cores": [
+    {
+      "id": "pele_clara_porcelana",
+      "nome": "Clara Porcelana",
+      "hex": "#ffe0bd",
+      "grupo": "humana"
+    },
+    {
+      "id": "pele_clara_pessego",
+      "nome": "Clara Pêssego",
+      "hex": "#f1c27d",
+      "grupo": "humana"
+    },
+    {
+      "id": "pele_bronzeada",
+      "nome": "Bronzeada dos Mares",
+      "hex": "#e0ac69",
+      "grupo": "humana"
+    },
+    {
+      "id": "pele_oliva",
+      "nome": "Oliva Dourada",
+      "hex": "#c68642",
+      "grupo": "humana"
+    },
+    {
+      "id": "pele_retinta",
+      "nome": "Retinta Escura",
+      "hex": "#8d5524",
+      "grupo": "humana"
+    },
+    {
+      "id": "pele_azul_marinho",
+      "nome": "Azul Oceânico",
+      "hex": "#2563eb",
+      "grupo": "aquatica"
+    },
+    {
+      "id": "pele_azul_turquesa",
+      "nome": "Turquesa dos Recifes",
+      "hex": "#0891b2",
+      "grupo": "aquatica"
+    },
+    {
+      "id": "pele_roxo_profundo",
+      "nome": "Púrpura Abissal",
+      "hex": "#7e22ce",
+      "grupo": "aquatica"
+    },
+    {
+      "id": "pele_vermelho_coral",
+      "nome": "Vermelho Coral",
+      "hex": "#dc2626",
+      "grupo": "aquatica"
+    },
+    {
+      "id": "pele_verde_alga",
+      "nome": "Verde Marinho",
+      "hex": "#15803d",
+      "grupo": "aquatica"
+    },
+    {
+      "id": "pele_cinza_tubarao",
+      "nome": "Cinza Tubarão",
+      "hex": "#475569",
+      "grupo": "aquatica"
+    },
+    {
+      "id": "pele_perola_celeste",
+      "nome": "Pérola das Nuvens",
+      "hex": "#f8fafc",
+      "grupo": "celeste"
+    },
+    {
+      "id": "pelagem_laranja_tigre",
+      "nome": "Pelagem Laranja",
+      "hex": "#ea580c",
+      "grupo": "mink"
+    },
+    {
+      "id": "pelagem_marrom_urso",
+      "nome": "Pelagem Castanha",
+      "hex": "#78350f",
+      "grupo": "mink"
+    },
+    {
+      "id": "pelagem_branca_coelho",
+      "nome": "Pelagem Branca",
+      "hex": "#f1f5f9",
+      "grupo": "mink"
+    },
+    {
+      "id": "pelagem_preta_pantera",
+      "nome": "Pelagem Negra",
+      "hex": "#1e293b",
+      "grupo": "mink"
+    },
+    {
+      "id": "pelagem_dourada_leao",
+      "nome": "Pelagem Dourada",
+      "hex": "#d97706",
+      "grupo": "mink"
+    },
+    {
+      "id": "chassi_aco_cromado",
+      "nome": "Chassi Aço & Pele",
+      "hex": "#cbd5e1",
+      "grupo": "ciborgue"
+    },
+    {
+      "id": "chassi_titanio_escuro",
+      "nome": "Chassi Titânio",
+      "hex": "#64748b",
+      "grupo": "ciborgue"
+    }
+  ]
+}

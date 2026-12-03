@@ -1,0 +1,284 @@
+{
+  "backgrounds": [
+    {
+      "id": "pirata",
+      "nome": "Pirata dos Mares",
+      "nomeOriginal": "Pirate",
+      "descricao": "Experiente na vida a bordo, acostumado a navegar entre ilhas e sobreviver em alto-mar.",
+      "pericias": [
+        "Atletismo",
+        "Percepção"
+      ],
+      "ferramentas": [
+        "Ferramentas de Navegador",
+        "Ferramentas de Carpinteiro"
+      ],
+      "berriesBonus": 0,
+      "bonusAtributos": {},
+      "bonusHpMax": 0,
+      "bonusDefesa": 0,
+      "bonusPontosSonho": 0,
+      "traco": {
+        "id": "ships_passage",
+        "nome": "Passagem de Navio",
+        "descricao": "Conhece as rotas costeiras: +10% Berries em saques e menor desgaste em viagens."
+      },
+      "modificadores": {
+        "multiplicadorBerriesCombate": 1.1
+      }
+    },
+    {
+      "id": "cacador_recompensas",
+      "nome": "Caçador de Recompensas",
+      "nomeOriginal": "Bounty Hunter",
+      "descricao": "Rastreador implacável especializado em localizar foragidos e cobrar recompensas.",
+      "pericias": [
+        "Investigação",
+        "Sobrevivência"
+      ],
+      "ferramentas": [
+        "Ferramentas de Ladrão"
+      ],
+      "berriesBonus": 500,
+      "bonusAtributos": {
+        "destreza": 1
+      },
+      "bonusHpMax": 0,
+      "bonusDefesa": 0,
+      "bonusPontosSonho": 0,
+      "traco": {
+        "id": "trackers_network",
+        "nome": "Rede de Rastreadores",
+        "descricao": "Contatos no submundo garantem +20% Berries em vitórias de combate e +1 Dano físico."
+      },
+      "modificadores": {
+        "multiplicadorBerriesCombate": 1.2,
+        "bonusDanoFisico": 1
+      }
+    },
+    {
+      "id": "arqueologo",
+      "nome": "Arqueólogo",
+      "nomeOriginal": "Archaeologist",
+      "descricao": "Estudioso de ruínas antigas, tesouros perdidos e inscrições do Século Perdido.",
+      "pericias": [
+        "História",
+        "Sobrevivência"
+      ],
+      "ferramentas": [
+        "Ferramentas de Cartógrafo",
+        "Ferramentas de Navegador"
+      ],
+      "berriesBonus": 1000,
+      "bonusAtributos": {
+        "inteligencia": 1
+      },
+      "bonusHpMax": 0,
+      "bonusDefesa": 0,
+      "bonusPontosSonho": 0,
+      "traco": {
+        "id": "historical_knowledge",
+        "nome": "Conhecimento Histórico",
+        "descricao": "Identifica artefatos e segredos antigos (+20% XP em explorações e combates)."
+      },
+      "modificadores": {
+        "multiplicadorXp": 1.2
+      }
+    },
+    {
+      "id": "samurai",
+      "nome": "Samurai de Wano",
+      "nomeOriginal": "Samurai",
+      "descricao": "Guerreiro disciplinado criado sob rígido código de honra e domínio da lâmina.",
+      "pericias": [
+        "Intuição",
+        "História"
+      ],
+      "ferramentas": [
+        "Ferramentas de Ferreiro"
+      ],
+      "berriesBonus": 500,
+      "bonusAtributos": {
+        "forca": 1
+      },
+      "bonusHpMax": 0,
+      "bonusDefesa": 1,
+      "bonusPontosSonho": 0,
+      "traco": {
+        "id": "social_status",
+        "nome": "Honra do Espadachim",
+        "descricao": "Sua postura impõe respeito e concede +2 de dano físico em ataques básicos."
+      },
+      "modificadores": {
+        "bonusDanoFisico": 2
+      }
+    },
+    {
+      "id": "chef_lutador",
+      "nome": "Chef Lutador",
+      "nomeOriginal": "Fighting Chef",
+      "descricao": "Mestre de cozinhas caóticas dos mares que combina arte culinária com combate feroz.",
+      "pericias": [
+        "Atletismo",
+        "Prestidigitação"
+      ],
+      "ferramentas": [
+        "Utensílios de Cozinheiro"
+      ],
+      "berriesBonus": 0,
+      "bonusAtributos": {
+        "constituicao": 1
+      },
+      "bonusHpMax": 2,
+      "bonusDefesa": 0,
+      "bonusPontosSonho": 0,
+      "traco": {
+        "id": "culinary_combatant",
+        "nome": "Combatente Culinário",
+        "descricao": "Aproveita cada refeição ao máximo (+30% cura de alimentos consumíveis)."
+      },
+      "modificadores": {
+        "multiplicadorCuraComida": 1.3
+      }
+    },
+    {
+      "id": "mercador",
+      "nome": "Mercador dos Mares",
+      "nomeOriginal": "Merchant",
+      "descricao": "Negociante experiente com contatos em portos, armazéns e rotas comerciais.",
+      "pericias": [
+        "Investigação",
+        "Persuasão"
+      ],
+      "ferramentas": [
+        "Balança de Mercador"
+      ],
+      "berriesBonus": 2000,
+      "bonusAtributos": {
+        "carisma": 1
+      },
+      "bonusHpMax": 0,
+      "bonusDefesa": 0,
+      "bonusPontosSonho": 0,
+      "traco": {
+        "id": "supply_chain",
+        "nome": "Cadeia de Suprimentos",
+        "descricao": "Inicia com +฿ 2.000 extras e recebe +15% Berries adicionais em negociações/vitórias."
+      },
+      "modificadores": {
+        "descontoLojas": 0.15,
+        "multiplicadorBerriesCombate": 1.15
+      }
+    },
+    {
+      "id": "nobre",
+      "nome": "Nobre",
+      "nomeOriginal": "Noble",
+      "descricao": "Nascido em linhagem aristocrática de um reino influente, acostumado a liderança e privilégios.",
+      "pericias": [
+        "História",
+        "Persuasão"
+      ],
+      "ferramentas": [
+        "Conjunto de Jogos"
+      ],
+      "berriesBonus": 3000,
+      "bonusAtributos": {
+        "carisma": 1
+      },
+      "bonusHpMax": 0,
+      "bonusDefesa": 0,
+      "bonusPontosSonho": 0,
+      "traco": {
+        "id": "position_of_privilege",
+        "nome": "Posição de Privilégio",
+        "descricao": "Inicia com fortuna de +฿ 3.000 e aura de autoridade."
+      },
+      "modificadores": {}
+    },
+    {
+      "id": "revolucionario",
+      "nome": "Agente Revolucionário",
+      "nomeOriginal": "Revolutionary",
+      "descricao": "Treinado em infiltração, espionagem e combate contra a tirania do Governo Mundial.",
+      "pericias": [
+        "Enganação",
+        "Furtividade"
+      ],
+      "ferramentas": [
+        "Kit de Disfarce",
+        "Kit de Venenos"
+      ],
+      "berriesBonus": 500,
+      "bonusAtributos": {
+        "destreza": 1,
+        "inteligencia": 1
+      },
+      "bonusHpMax": 0,
+      "bonusDefesa": 0,
+      "bonusPontosSonho": 0,
+      "traco": {
+        "id": "shadow_network",
+        "nome": "Rede das Sombras",
+        "descricao": "Treinamento clandestino aumenta +1 dano em poderes e +1 em Destreza e Inteligência."
+      },
+      "modificadores": {
+        "bonusDanoPoder": 1
+      }
+    },
+    {
+      "id": "heroi_popular",
+      "nome": "Herói Popular",
+      "nomeOriginal": "Folk Hero",
+      "descricao": "Nascido entre o povo comum, ficou conhecido por enfrentar tiranos ou monstros marinhos.",
+      "pericias": [
+        "Lidar com Animais",
+        "Sobrevivência"
+      ],
+      "ferramentas": [
+        "Ferramentas de Artesão"
+      ],
+      "berriesBonus": 0,
+      "bonusAtributos": {},
+      "bonusHpMax": 4,
+      "bonusDefesa": 0,
+      "bonusPontosSonho": 0,
+      "traco": {
+        "id": "rustic_hospitality",
+        "nome": "Hospitalidade Rústica",
+        "descricao": "Resiliência do povo: +4 HP Máximo inicial e +3 HP extra no Surto de Cura."
+      },
+      "modificadores": {
+        "bonusCuraSurto": 3
+      }
+    },
+    {
+      "id": "escravo_fugitivo",
+      "nome": "Escravo Fugitivo",
+      "nomeOriginal": "Runaway Slave",
+      "descricao": "Sobreviveu a provações brutais e rompeu suas correntes com uma vontade indomável de liberdade.",
+      "pericias": [
+        "Furtividade",
+        "Intuição"
+      ],
+      "ferramentas": [
+        "Ferramentas de Artesão"
+      ],
+      "berriesBonus": 0,
+      "bonusAtributos": {
+        "constituicao": 1
+      },
+      "bonusHpMax": 2,
+      "bonusDefesa": 0,
+      "bonusPontosSonho": 1,
+      "traco": {
+        "id": "scars_of_servitude",
+        "nome": "Cicatrizes da Servidão",
+        "descricao": "Determinação forjada na dor: +1 Ponto de Sonho Máximo permanente."
+      },
+      "modificadores": {
+        "bonusPontosSonhoMax": 1
+      }
+    }
+  ]
+}

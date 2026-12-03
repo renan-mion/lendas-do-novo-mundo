@@ -1,0 +1,280 @@
+{
+  "niveisDesbloqueio": [
+    4,
+    8,
+    12,
+    16,
+    19
+  ],
+  "feats": [
+    {
+      "id": "boarding_cutlass",
+      "nome": "Cutelo de Abordagem",
+      "nomeOriginal": "Boarding Cutlass",
+      "categoria": "combate",
+      "descricao": "Agilidade mortal em combates navais: +2 de dano em ataques básicos e +1 de movimento.",
+      "requisitos": {},
+      "efeitosPermanentes": {
+        "movimento": 1
+      },
+      "modificadoresCombate": {
+        "bonusDanoFisico": 2
+      }
+    },
+    {
+      "id": "samurai_warrior",
+      "nome": "Guerreiro Samurai",
+      "nomeOriginal": "Samurai Warrior",
+      "categoria": "combate",
+      "descricao": "Domínio preciso da lâmina: +2 de dano físico e +1 de Defesa permanente.",
+      "requisitos": {},
+      "efeitosPermanentes": {
+        "defesa": 1
+      },
+      "modificadoresCombate": {
+        "bonusDanoFisico": 2
+      }
+    },
+    {
+      "id": "two_weapon_style",
+      "nome": "Estilo Duas Armas",
+      "nomeOriginal": "Two-Weapon Style",
+      "categoria": "combate",
+      "descricao": "Combate simultâneo com duas armas: +2 de dano físico e +1 de Defesa.",
+      "requisitos": {},
+      "efeitosPermanentes": {
+        "defesa": 1
+      },
+      "modificadoresCombate": {
+        "bonusDanoFisico": 2
+      }
+    },
+    {
+      "id": "three_weapon_style",
+      "nome": "Estilo Três Armas (Santoryu)",
+      "nomeOriginal": "Three-Weapon Style",
+      "categoria": "combate",
+      "descricao": "Mestria lendária com três lâminas: +4 de dano físico adicional em ataques e +2 em técnicas.",
+      "requisitos": {
+        "talentoRequerido": "two_weapon_style"
+      },
+      "efeitosPermanentes": {},
+      "modificadoresCombate": {
+        "bonusDanoFisico": 4,
+        "bonusDanoPoder": 2
+      }
+    },
+    {
+      "id": "sharpshooter",
+      "nome": "Atirador de Elite",
+      "nomeOriginal": "Sharpshooter",
+      "categoria": "combate",
+      "descricao": "Disparos impossíveis à longa distância: +2 alcance em habilidades de longo alcance e +3 de dano em poderes.",
+      "requisitos": {},
+      "efeitosPermanentes": {},
+      "modificadoresCombate": {
+        "bonusAlcanceDistancia": 2,
+        "bonusDanoPoder": 3
+      }
+    },
+    {
+      "id": "great_weapon_master",
+      "nome": "Mestre de Armas Pesadas",
+      "nomeOriginal": "Great Weapon Master",
+      "categoria": "combate",
+      "descricao": "Aproveita o embalo de golpes pesados para causar +4 de dano físico extra (Req: Força 13+).",
+      "requisitos": {
+        "atributoMinimo": {
+          "forca": 13
+        }
+      },
+      "efeitosPermanentes": {},
+      "modificadoresCombate": {
+        "bonusDanoFisico": 4
+      }
+    },
+    {
+      "id": "sentinel",
+      "nome": "Sentinela",
+      "nomeOriginal": "Sentinel",
+      "categoria": "combate",
+      "descricao": "Pune qualquer abertura inimiga: +2 Defesa e +4 de dano em Contra-Ataques.",
+      "requisitos": {},
+      "efeitosPermanentes": {
+        "defesa": 2
+      },
+      "modificadoresCombate": {
+        "bonusContraAtaque": 4
+      }
+    },
+    {
+      "id": "shield_master",
+      "nome": "Mestre do Escudo",
+      "nomeOriginal": "Shield Master",
+      "categoria": "combate",
+      "descricao": "Transforma defesa em ataque: +2 Defesa e +4 de dano na reação Golpe de Escudo.",
+      "requisitos": {},
+      "efeitosPermanentes": {
+        "defesa": 2
+      },
+      "modificadoresCombate": {
+        "bonusGolpeEscudo": 4
+      }
+    },
+    {
+      "id": "tough",
+      "nome": "Resistente (Tough)",
+      "nomeOriginal": "Tough",
+      "categoria": "sobrevivencia",
+      "descricao": "Aumenta seu HP Máximo em +2 por nível atual e concede +2 HP extra a cada novo nível.",
+      "requisitos": {},
+      "efeitosPermanentes": {
+        "hpPorNivel": 2
+      },
+      "modificadoresCombate": {}
+    },
+    {
+      "id": "mobile",
+      "nome": "Ágil (Mobile)",
+      "nomeOriginal": "Mobile",
+      "categoria": "sobrevivencia",
+      "descricao": "Velocidade excepcional em batalha: +2 quadrados de movimento permanente.",
+      "requisitos": {},
+      "efeitosPermanentes": {
+        "movimento": 2
+      },
+      "modificadoresCombate": {}
+    },
+    {
+      "id": "big_eater",
+      "nome": "Grande Comilão",
+      "nomeOriginal": "Big Eater",
+      "categoria": "sobrevivencia",
+      "descricao": "Estômago insaciável estilo pirata: +1 Constituição, +6 HP Máx e +50% cura de alimentos.",
+      "requisitos": {},
+      "efeitosPermanentes": {
+        "atributos": {
+          "constituicao": 1
+        },
+        "hpMax": 6
+      },
+      "modificadoresCombate": {
+        "multiplicadorCuraComida": 1.5
+      }
+    },
+    {
+      "id": "durable",
+      "nome": "Durável (Durable)",
+      "nomeOriginal": "Durable",
+      "categoria": "sobrevivencia",
+      "descricao": "Recuperação física acelerada: +1 Constituição e +6 HP adicionais ao usar Surto de Cura.",
+      "requisitos": {},
+      "efeitosPermanentes": {
+        "atributos": {
+          "constituicao": 1
+        }
+      },
+      "modificadoresCombate": {
+        "bonusCuraSurto": 6
+      }
+    },
+    {
+      "id": "lucky",
+      "nome": "Sortudo (Lucky)",
+      "nomeOriginal": "Lucky",
+      "categoria": "sobrevivencia",
+      "descricao": "Sorte inexplicável nos momentos decisivos: +1 Ponto de Sonho Máximo permanente.",
+      "requisitos": {},
+      "efeitosPermanentes": {
+        "pontosSonhoMax": 1
+      },
+      "modificadoresCombate": {}
+    },
+    {
+      "id": "sharkskin",
+      "nome": "Pele de Tubarão",
+      "nomeOriginal": "Sharkskin",
+      "categoria": "racial",
+      "descricao": "Exclusivo Homem-Peixe: +1 Constituição, +1 Defesa e devolve 3 de dano perfurante a atacantes corpo a corpo.",
+      "requisitos": {
+        "racaId": "homem_peixe"
+      },
+      "efeitosPermanentes": {
+        "atributos": {
+          "constituicao": 1
+        },
+        "defesa": 1
+      },
+      "modificadoresCombate": {
+        "danoRetornoCorpoACorpo": 3
+      }
+    },
+    {
+      "id": "electro_conduit",
+      "nome": "Condutor de Electro",
+      "nomeOriginal": "Electro Conduit",
+      "categoria": "racial",
+      "descricao": "Exclusivo Mink: envolve a pelagem em eletricidade (+3 dano em ataques básicos e 3 de dano elétrico de retorno).",
+      "requisitos": {
+        "racaId": "mink"
+      },
+      "efeitosPermanentes": {},
+      "modificadoresCombate": {
+        "bonusDanoFisico": 3,
+        "danoRetornoCorpoACorpo": 3
+      }
+    },
+    {
+      "id": "sky_mastery",
+      "nome": "Maestria dos Céus",
+      "nomeOriginal": "Sky Mastery",
+      "categoria": "racial",
+      "descricao": "Exclusivo Habitante do Céu: +1 Sabedoria, +10 Energia Máx e +3 de dano em técnicas/Dials.",
+      "requisitos": {
+        "racaId": "habitante_do_ceu"
+      },
+      "efeitosPermanentes": {
+        "atributos": {
+          "sabedoria": 1
+        },
+        "energiaMax": 10
+      },
+      "modificadoresCombate": {
+        "bonusDanoPoder": 3
+      }
+    },
+    {
+      "id": "super_cyborg_upgrade",
+      "nome": "Super Melhoria Ciborgue",
+      "nomeOriginal": "Super Cyborg Upgrade",
+      "categoria": "racial",
+      "descricao": "Exclusivo Ciborgue: instala blindagem e armamentos extras (+2 Defesa e +10 HP Máximo).",
+      "requisitos": {
+        "racaId": "ciborgue"
+      },
+      "efeitosPermanentes": {
+        "defesa": 2,
+        "hpMax": 10
+      },
+      "modificadoresCombate": {}
+    },
+    {
+      "id": "limitless_adaptability",
+      "nome": "Adaptabilidade Sem Limites",
+      "nomeOriginal": "Limitless Adaptability",
+      "categoria": "racial",
+      "descricao": "Exclusivo Humano: versatilidade inigualável (+1 Destreza, +1 Sabedoria e +1 Ponto de Atributo Livre).",
+      "requisitos": {
+        "racaId": "humano"
+      },
+      "efeitosPermanentes": {
+        "atributos": {
+          "destreza": 1,
+          "sabedoria": 1
+        },
+        "pontosAtributoLivres": 1
+      },
+      "modificadoresCombate": {}
+    }
+  ]
+}

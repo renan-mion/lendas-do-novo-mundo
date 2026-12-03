@@ -1,0 +1,8 @@
+{
+  "habilitado": true,
+  "modoProducaoBloqueado": false,
+  "atalhoTeclado": "F9",
+  "atalhoSecundario": "Backquote",
+  "preservarSaveNormal": true,
+  "prefixoEstadoTeste": "[DEV TESTE]"
+}

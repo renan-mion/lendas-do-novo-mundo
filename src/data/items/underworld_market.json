@@ -1,0 +1,101 @@
+{
+  "taxaAvaliacaoPorRaridade": {
+    "paramecia": 1200,
+    "zoan": 1200,
+    "zoan_ancestral": 2200,
+    "logia": 3000,
+    "zoan_mitica": 4000
+  },
+  "chanceBaseAvaliador": 0.5,
+  "bonusChanceArqueologo": 0.25,
+  "precoEnciclopedia": 6000,
+  "estoqueClandestino": [
+    {
+      "id": "uw_enciclopedia_akuma",
+      "tipo": "enciclopedia",
+      "nome": "Enciclopédia Ilustrada das Akuma no Mi",
+      "preco": 6000,
+      "prestigioMinimo": 1,
+      "descricao": "Tomo raríssimo que garante 100% de precisão na avaliação de qualquer Akuma no Mi misteriosa sem pagar taxa."
+    },
+    {
+      "id": "uw_fruta_misteriosa_comum",
+      "tipo": "fruta_misteriosa",
+      "nome": "Akuma no Mi Misteriosa (Lote do Submundo)",
+      "raridadeAlvo": [
+        "paramecia",
+        "zoan"
+      ],
+      "preco": 5500,
+      "prestigioMinimo": 1,
+      "descricao": "Fruta espiralada sem identificação. Avalie antes de comer ou arrisque consumi-la às cegas!"
+    },
+    {
+      "id": "uw_fruta_misteriosa_rara",
+      "tipo": "fruta_misteriosa",
+      "nome": "Akuma no Mi Misteriosa (Cofre de Leilão)",
+      "raridadeAlvo": [
+        "logia",
+        "zoan_ancestral",
+        "zoan_mitica"
+      ],
+      "preco": 14000,
+      "prestigioMinimo": 3,
+      "descricao": "Fruta lendária selada em baú de Kairoseki — alta chance de Logia ou Zoan Ancestral/Mítica!"
+    },
+    {
+      "id": "uw_reject_dial",
+      "tipo": "item_catalogo",
+      "itemId": "dial_reject",
+      "nome": "Reject Dial (Contrabando de Skypiea)",
+      "preco": 6500,
+      "prestigioMinimo": 2,
+      "descricao": "Dial proibido capaz de absorver até 60 de dano e descarregar com multiplicador 1.6x."
+    },
+    {
+      "id": "uw_storm_dial",
+      "tipo": "item_catalogo",
+      "itemId": "dial_storm",
+      "nome": "Storm Dial (Contrabando de Skypiea)",
+      "preco": 4800,
+      "prestigioMinimo": 1,
+      "descricao": "Concha tempestuosa que cria um vórtice de raios em área."
+    },
+    {
+      "id": "uw_meito_kashu",
+      "tipo": "item_catalogo",
+      "itemId": "meito_kashu",
+      "nome": "Kashu — Ryo Wazamono (Leilão Clandestino)",
+      "preco": 6500,
+      "prestigioMinimo": 2,
+      "descricao": "Uma das 50 Lâminas Habilidosas do mundo (+10 Dano, +2 DES, +1 FOR)."
+    },
+    {
+      "id": "uw_meito_enma",
+      "tipo": "item_catalogo",
+      "itemId": "meito_enma",
+      "nome": "Enma — O Wazamono (Relíquia de Wano)",
+      "preco": 18000,
+      "prestigioMinimo": 4,
+      "descricao": "Uma das 21 Grandes Lâminas (+16 Dano, ignora 3 Defesa)."
+    },
+    {
+      "id": "uw_chopperphage",
+      "tipo": "item_catalogo",
+      "itemId": "chopperphage_cure",
+      "nome": "Anticorpo Chopperphage (Mercado Médico Clandestino)",
+      "preco": 3200,
+      "prestigioMinimo": 1,
+      "descricao": "Cura instantaneamente a Praga Ice Oni e a Praga da Múmia."
+    },
+    {
+      "id": "uw_panaceia",
+      "tipo": "item_catalogo",
+      "itemId": "panaceia_medica",
+      "nome": "Panaceia da Ilha de Drum",
+      "preco": 4500,
+      "prestigioMinimo": 1,
+      "descricao": "Cura todas as doenças ativas e restaura +25 HP e +15 Energia."
+    }
+  ]
+}

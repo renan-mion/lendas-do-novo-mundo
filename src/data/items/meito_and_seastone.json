@@ -1,0 +1,350 @@
+{
+  "grausArmas": {
+    "comum": {
+      "id": "comum",
+      "nome": "Comum",
+      "bonusDanoGrau": 0,
+      "cor": "#94a3b8",
+      "ordem": 0
+    },
+    "wazamono": {
+      "id": "wazamono",
+      "nome": "Wazamono (Grau)",
+      "bonusDanoGrau": 2,
+      "cor": "#22c55e",
+      "ordem": 1
+    },
+    "ryo_wazamono": {
+      "id": "ryo_wazamono",
+      "nome": "Ryo Wazamono (Habilidosa)",
+      "bonusDanoGrau": 4,
+      "cor": "#38bdf8",
+      "ordem": 2
+    },
+    "o_wazamono": {
+      "id": "o_wazamono",
+      "nome": "O Wazamono (Grande Grau)",
+      "bonusDanoGrau": 7,
+      "cor": "#a855f7",
+      "ordem": 3
+    },
+    "saijo_o_wazamono": {
+      "id": "saijo_o_wazamono",
+      "nome": "Saijo O Wazamono (Grau Supremo)",
+      "bonusDanoGrau": 11,
+      "cor": "#f59e0b",
+      "ordem": 4
+    }
+  },
+  "armasMeito": [
+    {
+      "id": "meito_shigure",
+      "nome": "Shigure (Wazamono)",
+      "categoria": "arma",
+      "slot": "arma",
+      "grau": "wazamono",
+      "meito": true,
+      "preco": 3200,
+      "bonus": {
+        "dano": 7,
+        "destreza": 1
+      },
+      "descricao": "Katana equilibrada de Grau Wazamono, admirada por espadachins velozes.",
+      "visual": {
+        "camada": "weaponFront",
+        "camadaRepouso": "weaponBack",
+        "camadaCombate": "weaponFront",
+        "partId": "wpn_katana_meito",
+        "cor": "#e2e8f0",
+        "duasMaos": false
+      }
+    },
+    {
+      "id": "meito_kashu",
+      "nome": "Kashu (Ryo Wazamono)",
+      "categoria": "arma",
+      "slot": "arma",
+      "grau": "ryo_wazamono",
+      "meito": true,
+      "preco": 6500,
+      "bonus": {
+        "dano": 10,
+        "destreza": 2,
+        "forca": 1
+      },
+      "descricao": "Uma das 50 Lâminas Habilidosas do mundo, com fio espelhado de precisão cirúrgica.",
+      "visual": {
+        "camada": "weaponFront",
+        "camadaRepouso": "weaponBack",
+        "camadaCombate": "weaponFront",
+        "partId": "wpn_katana_meito",
+        "cor": "#f8fafc",
+        "duasMaos": false
+      }
+    },
+    {
+      "id": "meito_wado_ichimonji",
+      "nome": "Wado Ichimonji (O Wazamono)",
+      "categoria": "arma",
+      "slot": "arma",
+      "grau": "o_wazamono",
+      "meito": true,
+      "preco": 14000,
+      "bonus": {
+        "dano": 14,
+        "forca": 2,
+        "destreza": 2,
+        "sabedoria": 1
+      },
+      "descricao": "Uma das 21 Grandes Lâminas forjada em Wano, símbolo de promessa inabalável.",
+      "visual": {
+        "camada": "weaponFront",
+        "camadaRepouso": "weaponBack",
+        "camadaCombate": "weaponFront",
+        "partId": "wpn_katana_meito",
+        "cor": "#ffffff",
+        "duasMaos": false
+      }
+    },
+    {
+      "id": "meito_enma",
+      "nome": "Enma (O Wazamono)",
+      "categoria": "arma",
+      "slot": "arma",
+      "grau": "o_wazamono",
+      "meito": true,
+      "ignoraDefesa": 3,
+      "preco": 18000,
+      "bonus": {
+        "dano": 16,
+        "forca": 3,
+        "carisma": 1
+      },
+      "descricao": "Lâmina lendária que drena o Haki do portador para desferir cortes capazes de ferir imperadores.",
+      "visual": {
+        "camada": "weaponFront",
+        "camadaRepouso": "weaponBack",
+        "camadaCombate": "weaponFront",
+        "partId": "wpn_katana_meito",
+        "cor": "#a855f7",
+        "duasMaos": false
+      }
+    },
+    {
+      "id": "meito_ace",
+      "nome": "Ace (Saijo O Wazamono)",
+      "categoria": "arma",
+      "slot": "arma",
+      "grau": "saijo_o_wazamono",
+      "meito": true,
+      "ignoraDefesa": 4,
+      "preco": 35000,
+      "bonus": {
+        "dano": 22,
+        "forca": 3,
+        "carisma": 3
+      },
+      "descricao": "Uma das 12 Lâminas de Grau Supremo da história — cutelo digno do Rei dos Piratas.",
+      "visual": {
+        "camada": "weaponFront",
+        "camadaRepouso": "weaponBack",
+        "camadaCombate": "weaponFront",
+        "partId": "wpn_espada_cutelo",
+        "cor": "#facc15",
+        "duasMaos": false
+      }
+    },
+    {
+      "id": "meito_yoru",
+      "nome": "Yoru — Lâmina Negra (Saijo O Wazamono)",
+      "categoria": "arma",
+      "slot": "arma",
+      "grau": "saijo_o_wazamono",
+      "meito": true,
+      "laminaNegra": true,
+      "ignoraDefesa": 5,
+      "preco": 45000,
+      "bonus": {
+        "dano": 26,
+        "forca": 4,
+        "destreza": 3
+      },
+      "descricao": "A lendária Grande Espada Negra de Grau Supremo, temida em todos os mares.",
+      "visual": {
+        "camada": "weaponFront",
+        "camadaRepouso": "weaponBack",
+        "camadaCombate": "weaponFront",
+        "partId": "wpn_katana_meito",
+        "cor": "#0f172a",
+        "duasMaos": true
+      }
+    }
+  ],
+  "equipamentosKairoseki": [
+    {
+      "id": "jitte_kairoseki",
+      "nome": "Jitte com Ponta de Kairoseki",
+      "categoria": "arma",
+      "slot": "arma",
+      "grau": "wazamono",
+      "kairoseki": true,
+      "pontaApenas": true,
+      "preco": 4200,
+      "bonus": {
+        "dano": 8,
+        "forca": 1,
+        "defesa": 1
+      },
+      "descricao": "Arma tática com ponta de Pedra do Mar: anula intangibilidade Logia e suprime poderes de Akuma no Mi sem ferir o portador.",
+      "visual": {
+        "camada": "weaponFront",
+        "camadaRepouso": "weaponBack",
+        "camadaCombate": "weaponFront",
+        "partId": "wpn_bastao_kairoseki",
+        "cor": "#38bdf8",
+        "duasMaos": false
+      }
+    },
+    {
+      "id": "bastao_kairoseki",
+      "nome": "Bastão Pesado de Kairoseki",
+      "categoria": "arma",
+      "slot": "arma",
+      "grau": "ryo_wazamono",
+      "kairoseki": true,
+      "pontaApenas": false,
+      "preco": 5600,
+      "bonus": {
+        "dano": 11,
+        "forca": 2
+      },
+      "descricao": "Bastão maciço de Pedra do Mar (+5 dano extra e supressão contra usuários de Akuma no Mi).",
+      "visual": {
+        "camada": "weaponFront",
+        "camadaRepouso": "weaponBack",
+        "camadaCombate": "weaponFront",
+        "partId": "wpn_bastao_kairoseki",
+        "cor": "#0284c7",
+        "duasMaos": true
+      }
+    },
+    {
+      "id": "algemas_kairoseki",
+      "nome": "Algemas de Kairoseki",
+      "categoria": "especial",
+      "subcategoria": "kairoseki_tatico",
+      "kairoseki": true,
+      "preco": 2000,
+      "descricao": "Dispositivo de Pedra do Mar usado em combate para suprimir poderes de Akuma no Mi por 2 turnos."
+    },
+    {
+      "id": "escudo_kairoseki",
+      "nome": "Broquel Reforçado de Kairoseki",
+      "categoria": "acessorio",
+      "slot": "acessorio",
+      "kairoseki": true,
+      "pontaApenas": true,
+      "preco": 4800,
+      "bonus": {
+        "defesa": 3,
+        "hpMax": 8
+      },
+      "descricao": "Acessório defensivo com incrustações de Pedra do Mar que reduz dano de poderes de Akuma no Mi.",
+      "visual": {
+        "camada": "weaponBack",
+        "partId": "wpn_escudo_kairoseki",
+        "cor": "#38bdf8",
+        "duasMaos": false
+      }
+    }
+  ],
+  "materiaisForja": [
+    {
+      "id": "minerio_kairoseki",
+      "nome": "Minério de Kairoseki (Pedra do Mar)",
+      "categoria": "material",
+      "preco": 1600,
+      "descricao": "Minério raríssimo extraído de Wano capaz de anular poderes de Akuma no Mi."
+    },
+    {
+      "id": "aco_wano",
+      "nome": "Lingote de Aço Wano (Tamahagane)",
+      "categoria": "material",
+      "preco": 900,
+      "descricao": "Aço dobrado de altíssima pureza usado para aprimorar armas e armaduras na forja."
+    },
+    {
+      "id": "pedra_amolar_lendaria",
+      "nome": "Pedra de Amolar do Novo Mundo",
+      "categoria": "material",
+      "preco": 1400,
+      "descricao": "Catalisador de forja usado para temperar lâminas de alto grau e despertar Lâminas Negras."
+    }
+  ],
+  "receitasForja": [
+    {
+      "id": "forja_jitte_kairoseki",
+      "nome": "Forjar Jitte com Ponta de Kairoseki",
+      "itemResultadoId": "jitte_kairoseki",
+      "custoBerries": 1500,
+      "materiais": [
+        {
+          "id": "minerio_kairoseki",
+          "quantidade": 1
+        },
+        {
+          "id": "aco_wano",
+          "quantidade": 1
+        }
+      ],
+      "descricao": "Forja uma Jitte segura para qualquer usuário com ponta de Pedra do Mar."
+    },
+    {
+      "id": "forja_meito_shigure",
+      "nome": "Forjar Katana Shigure (Wazamono)",
+      "itemResultadoId": "meito_shigure",
+      "custoBerries": 1800,
+      "materiais": [
+        {
+          "id": "aco_wano",
+          "quantidade": 2
+        }
+      ],
+      "descricao": "Forja uma lâmina de Grau Wazamono (+7 Dano, +1 Destreza)."
+    },
+    {
+      "id": "forja_escudo_kairoseki",
+      "nome": "Forjar Broquel de Kairoseki",
+      "itemResultadoId": "escudo_kairoseki",
+      "custoBerries": 2000,
+      "materiais": [
+        {
+          "id": "minerio_kairoseki",
+          "quantidade": 1
+        },
+        {
+          "id": "aco_wano",
+          "quantidade": 1
+        }
+      ],
+      "descricao": "Cria um acessório defensivo que protege contra usuários de Akuma no Mi."
+    },
+    {
+      "id": "forja_casco_kairoseki_navio",
+      "nome": "Revestir Casco do Navio com Kairoseki",
+      "tipoEspecial": "melhoria_navio_kairoseki",
+      "custoBerries": 3500,
+      "materiais": [
+        {
+          "id": "minerio_kairoseki",
+          "quantidade": 2
+        },
+        {
+          "id": "madeira_adam",
+          "quantidade": 1
+        }
+      ],
+      "descricao": "Reveste a quilha do navio com Pedra do Mar (+25 Casco Máx e camuflagem contra Reis dos Mares)."
+    }
+  ]
+}
