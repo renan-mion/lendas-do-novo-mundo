@@ -33,7 +33,7 @@ export const RACAS_EXCLUIDAS_BIBLIOTECA_RACIAL = Object.freeze([
 export const RIG_BIBLIOTECA_RACIAL = 'humanoide_sd_hd_128';
 export const DIMENSAO_QUADRO_RACIAL = 256;
 export const LINHA_PES_RACIAL = 232;
-export const ESCALA_RENDER_RACIAL = 0.24;
+export const ESCALA_RENDER_RACIAL = 0.168;
 
 export const MAPA_DIRECAO_PT_PARA_EN = Object.freeze({
   baixo: 'down',
