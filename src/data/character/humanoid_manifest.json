@@ -47,8 +47,8 @@
       "animacao": "idle",
       "quadroIndice": 1,
       "fallenUnificadoFrente": false,
-      "caminho": "assets/humanoid/male/idle/down/frame_01.png",
-      "caminhoFisico": "public/assets/humanoid/male/idle/down/frame_01.png",
+      "caminho": "assets/sprites/characters/bodies/male/idle/down/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/bodies/male/idle/down/frame_01.png",
       "dimensoes": {
         "largura": 256,
         "altura": 256
@@ -95,8 +95,8 @@
       "animacao": "walk",
       "quadroIndice": 1,
       "fallenUnificadoFrente": false,
-      "caminho": "assets/humanoid/male/walk/down/frame_01.png",
-      "caminhoFisico": "public/assets/humanoid/male/walk/down/frame_01.png",
+      "caminho": "assets/sprites/characters/bodies/male/walk/down/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/bodies/male/walk/down/frame_01.png",
       "dimensoes": {
         "largura": 256,
         "altura": 256
@@ -143,8 +143,8 @@
       "animacao": "walk",
       "quadroIndice": 2,
       "fallenUnificadoFrente": false,
-      "caminho": "assets/humanoid/male/walk/down/frame_02.png",
-      "caminhoFisico": "public/assets/humanoid/male/walk/down/frame_02.png",
+      "caminho": "assets/sprites/characters/bodies/male/walk/down/frame_02.png",
+      "caminhoFisico": "public/assets/sprites/characters/bodies/male/walk/down/frame_02.png",
       "dimensoes": {
         "largura": 256,
         "altura": 256
@@ -191,8 +191,8 @@
       "animacao": "fallen",
       "quadroIndice": 1,
       "fallenUnificadoFrente": true,
-      "caminho": "assets/humanoid/male/fallen/down/frame_01.png",
-      "caminhoFisico": "public/assets/humanoid/male/fallen/down/frame_01.png",
+      "caminho": "assets/sprites/characters/bodies/male/fallen/down/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/bodies/male/fallen/down/frame_01.png",
       "dimensoes": {
         "largura": 256,
         "altura": 256
@@ -239,8 +239,8 @@
       "animacao": "idle",
       "quadroIndice": 1,
       "fallenUnificadoFrente": false,
-      "caminho": "assets/humanoid/male/idle/up/frame_01.png",
-      "caminhoFisico": "public/assets/humanoid/male/idle/up/frame_01.png",
+      "caminho": "assets/sprites/characters/bodies/male/idle/up/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/bodies/male/idle/up/frame_01.png",
       "dimensoes": {
         "largura": 256,
         "altura": 256
@@ -287,8 +287,8 @@
       "animacao": "walk",
       "quadroIndice": 1,
       "fallenUnificadoFrente": false,
-      "caminho": "assets/humanoid/male/walk/up/frame_01.png",
-      "caminhoFisico": "public/assets/humanoid/male/walk/up/frame_01.png",
+      "caminho": "assets/sprites/characters/bodies/male/walk/up/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/bodies/male/walk/up/frame_01.png",
       "dimensoes": {
         "largura": 256,
         "altura": 256
@@ -335,8 +335,8 @@
       "animacao": "walk",
       "quadroIndice": 2,
       "fallenUnificadoFrente": false,
-      "caminho": "assets/humanoid/male/walk/up/frame_02.png",
-      "caminhoFisico": "public/assets/humanoid/male/walk/up/frame_02.png",
+      "caminho": "assets/sprites/characters/bodies/male/walk/up/frame_02.png",
+      "caminhoFisico": "public/assets/sprites/characters/bodies/male/walk/up/frame_02.png",
       "dimensoes": {
         "largura": 256,
         "altura": 256
@@ -383,8 +383,8 @@
       "animacao": "idle",
       "quadroIndice": 1,
       "fallenUnificadoFrente": false,
-      "caminho": "assets/humanoid/male/idle/left/frame_01.png",
-      "caminhoFisico": "public/assets/humanoid/male/idle/left/frame_01.png",
+      "caminho": "assets/sprites/characters/bodies/male/idle/left/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/bodies/male/idle/left/frame_01.png",
       "dimensoes": {
         "largura": 256,
         "altura": 256
@@ -431,8 +431,8 @@
       "animacao": "walk",
       "quadroIndice": 1,
       "fallenUnificadoFrente": false,
-      "caminho": "assets/humanoid/male/walk/left/frame_01.png",
-      "caminhoFisico": "public/assets/humanoid/male/walk/left/frame_01.png",
+      "caminho": "assets/sprites/characters/bodies/male/walk/left/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/bodies/male/walk/left/frame_01.png",
       "dimensoes": {
         "largura": 256,
         "altura": 256
@@ -479,8 +479,8 @@
       "animacao": "walk",
       "quadroIndice": 2,
       "fallenUnificadoFrente": false,
-      "caminho": "assets/humanoid/male/walk/left/frame_02.png",
-      "caminhoFisico": "public/assets/humanoid/male/walk/left/frame_02.png",
+      "caminho": "assets/sprites/characters/bodies/male/walk/left/frame_02.png",
+      "caminhoFisico": "public/assets/sprites/characters/bodies/male/walk/left/frame_02.png",
       "dimensoes": {
         "largura": 256,
         "altura": 256
@@ -527,8 +527,8 @@
       "animacao": "idle",
       "quadroIndice": 1,
       "fallenUnificadoFrente": false,
-      "caminho": "assets/humanoid/female/idle/down/frame_01.png",
-      "caminhoFisico": "public/assets/humanoid/female/idle/down/frame_01.png",
+      "caminho": "assets/sprites/characters/bodies/female/idle/down/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/bodies/female/idle/down/frame_01.png",
       "dimensoes": {
         "largura": 256,
         "altura": 256
@@ -575,8 +575,8 @@
       "animacao": "walk",
       "quadroIndice": 1,
       "fallenUnificadoFrente": false,
-      "caminho": "assets/humanoid/female/walk/down/frame_01.png",
-      "caminhoFisico": "public/assets/humanoid/female/walk/down/frame_01.png",
+      "caminho": "assets/sprites/characters/bodies/female/walk/down/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/bodies/female/walk/down/frame_01.png",
       "dimensoes": {
         "largura": 256,
         "altura": 256
@@ -623,8 +623,8 @@
       "animacao": "walk",
       "quadroIndice": 2,
       "fallenUnificadoFrente": false,
-      "caminho": "assets/humanoid/female/walk/down/frame_02.png",
-      "caminhoFisico": "public/assets/humanoid/female/walk/down/frame_02.png",
+      "caminho": "assets/sprites/characters/bodies/female/walk/down/frame_02.png",
+      "caminhoFisico": "public/assets/sprites/characters/bodies/female/walk/down/frame_02.png",
       "dimensoes": {
         "largura": 256,
         "altura": 256
@@ -671,8 +671,8 @@
       "animacao": "fallen",
       "quadroIndice": 1,
       "fallenUnificadoFrente": true,
-      "caminho": "assets/humanoid/female/fallen/down/frame_01.png",
-      "caminhoFisico": "public/assets/humanoid/female/fallen/down/frame_01.png",
+      "caminho": "assets/sprites/characters/bodies/female/fallen/down/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/bodies/female/fallen/down/frame_01.png",
       "dimensoes": {
         "largura": 256,
         "altura": 256
@@ -719,8 +719,8 @@
       "animacao": "idle",
       "quadroIndice": 1,
       "fallenUnificadoFrente": false,
-      "caminho": "assets/humanoid/female/idle/up/frame_01.png",
-      "caminhoFisico": "public/assets/humanoid/female/idle/up/frame_01.png",
+      "caminho": "assets/sprites/characters/bodies/female/idle/up/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/bodies/female/idle/up/frame_01.png",
       "dimensoes": {
         "largura": 256,
         "altura": 256
@@ -767,8 +767,8 @@
       "animacao": "walk",
       "quadroIndice": 1,
       "fallenUnificadoFrente": false,
-      "caminho": "assets/humanoid/female/walk/up/frame_01.png",
-      "caminhoFisico": "public/assets/humanoid/female/walk/up/frame_01.png",
+      "caminho": "assets/sprites/characters/bodies/female/walk/up/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/bodies/female/walk/up/frame_01.png",
       "dimensoes": {
         "largura": 256,
         "altura": 256
@@ -815,8 +815,8 @@
       "animacao": "walk",
       "quadroIndice": 2,
       "fallenUnificadoFrente": false,
-      "caminho": "assets/humanoid/female/walk/up/frame_02.png",
-      "caminhoFisico": "public/assets/humanoid/female/walk/up/frame_02.png",
+      "caminho": "assets/sprites/characters/bodies/female/walk/up/frame_02.png",
+      "caminhoFisico": "public/assets/sprites/characters/bodies/female/walk/up/frame_02.png",
       "dimensoes": {
         "largura": 256,
         "altura": 256
@@ -863,8 +863,8 @@
       "animacao": "idle",
       "quadroIndice": 1,
       "fallenUnificadoFrente": false,
-      "caminho": "assets/humanoid/female/idle/left/frame_01.png",
-      "caminhoFisico": "public/assets/humanoid/female/idle/left/frame_01.png",
+      "caminho": "assets/sprites/characters/bodies/female/idle/left/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/bodies/female/idle/left/frame_01.png",
       "dimensoes": {
         "largura": 256,
         "altura": 256
@@ -911,8 +911,8 @@
       "animacao": "walk",
       "quadroIndice": 1,
       "fallenUnificadoFrente": false,
-      "caminho": "assets/humanoid/female/walk/left/frame_01.png",
-      "caminhoFisico": "public/assets/humanoid/female/walk/left/frame_01.png",
+      "caminho": "assets/sprites/characters/bodies/female/walk/left/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/bodies/female/walk/left/frame_01.png",
       "dimensoes": {
         "largura": 256,
         "altura": 256
@@ -959,8 +959,8 @@
       "animacao": "walk",
       "quadroIndice": 2,
       "fallenUnificadoFrente": false,
-      "caminho": "assets/humanoid/female/walk/left/frame_02.png",
-      "caminhoFisico": "public/assets/humanoid/female/walk/left/frame_02.png",
+      "caminho": "assets/sprites/characters/bodies/female/walk/left/frame_02.png",
+      "caminhoFisico": "public/assets/sprites/characters/bodies/female/walk/left/frame_02.png",
       "dimensoes": {
         "largura": 256,
         "altura": 256

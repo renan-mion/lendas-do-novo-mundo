@@ -44,8 +44,8 @@
       "animacao": "idle",
       "quadroIndice": 1,
       "fallenUnificadoFrente": false,
-      "caminho": "assets/sd_top_adventurer/idle/down/frame_01.png",
-      "caminhoFisico": "public/assets/sd_top_adventurer/idle/down/frame_01.png",
+      "caminho": "assets/sprites/characters/clothes/adventurer/top/idle/down/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothes/adventurer/top/idle/down/frame_01.png",
       "dimensoes": {
         "largura": 256,
         "altura": 256
@@ -86,8 +86,8 @@
       "animacao": "walk",
       "quadroIndice": 1,
       "fallenUnificadoFrente": false,
-      "caminho": "assets/sd_top_adventurer/walk/down/frame_01.png",
-      "caminhoFisico": "public/assets/sd_top_adventurer/walk/down/frame_01.png",
+      "caminho": "assets/sprites/characters/clothes/adventurer/top/walk/down/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothes/adventurer/top/walk/down/frame_01.png",
       "dimensoes": {
         "largura": 256,
         "altura": 256
@@ -128,8 +128,8 @@
       "animacao": "walk",
       "quadroIndice": 2,
       "fallenUnificadoFrente": false,
-      "caminho": "assets/sd_top_adventurer/walk/down/frame_02.png",
-      "caminhoFisico": "public/assets/sd_top_adventurer/walk/down/frame_02.png",
+      "caminho": "assets/sprites/characters/clothes/adventurer/top/walk/down/frame_02.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothes/adventurer/top/walk/down/frame_02.png",
       "dimensoes": {
         "largura": 256,
         "altura": 256
@@ -170,8 +170,8 @@
       "animacao": "fallen",
       "quadroIndice": 1,
       "fallenUnificadoFrente": true,
-      "caminho": "assets/sd_top_adventurer/fallen/down/frame_01.png",
-      "caminhoFisico": "public/assets/sd_top_adventurer/fallen/down/frame_01.png",
+      "caminho": "assets/sprites/characters/clothes/adventurer/top/fallen/down/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothes/adventurer/top/fallen/down/frame_01.png",
       "dimensoes": {
         "largura": 256,
         "altura": 256
@@ -212,8 +212,8 @@
       "animacao": "idle",
       "quadroIndice": 1,
       "fallenUnificadoFrente": false,
-      "caminho": "assets/sd_top_adventurer/idle/up/frame_01.png",
-      "caminhoFisico": "public/assets/sd_top_adventurer/idle/up/frame_01.png",
+      "caminho": "assets/sprites/characters/clothes/adventurer/top/idle/up/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothes/adventurer/top/idle/up/frame_01.png",
       "dimensoes": {
         "largura": 256,
         "altura": 256
@@ -254,8 +254,8 @@
       "animacao": "walk",
       "quadroIndice": 1,
       "fallenUnificadoFrente": false,
-      "caminho": "assets/sd_top_adventurer/walk/up/frame_01.png",
-      "caminhoFisico": "public/assets/sd_top_adventurer/walk/up/frame_01.png",
+      "caminho": "assets/sprites/characters/clothes/adventurer/top/walk/up/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothes/adventurer/top/walk/up/frame_01.png",
       "dimensoes": {
         "largura": 256,
         "altura": 256
@@ -296,8 +296,8 @@
       "animacao": "walk",
       "quadroIndice": 2,
       "fallenUnificadoFrente": false,
-      "caminho": "assets/sd_top_adventurer/walk/up/frame_02.png",
-      "caminhoFisico": "public/assets/sd_top_adventurer/walk/up/frame_02.png",
+      "caminho": "assets/sprites/characters/clothes/adventurer/top/walk/up/frame_02.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothes/adventurer/top/walk/up/frame_02.png",
       "dimensoes": {
         "largura": 256,
         "altura": 256
@@ -338,8 +338,8 @@
       "animacao": "idle",
       "quadroIndice": 1,
       "fallenUnificadoFrente": false,
-      "caminho": "assets/sd_top_adventurer/idle/left/frame_01.png",
-      "caminhoFisico": "public/assets/sd_top_adventurer/idle/left/frame_01.png",
+      "caminho": "assets/sprites/characters/clothes/adventurer/top/idle/left/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothes/adventurer/top/idle/left/frame_01.png",
       "dimensoes": {
         "largura": 256,
         "altura": 256
@@ -380,8 +380,8 @@
       "animacao": "walk",
       "quadroIndice": 1,
       "fallenUnificadoFrente": false,
-      "caminho": "assets/sd_top_adventurer/walk/left/frame_01.png",
-      "caminhoFisico": "public/assets/sd_top_adventurer/walk/left/frame_01.png",
+      "caminho": "assets/sprites/characters/clothes/adventurer/top/walk/left/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothes/adventurer/top/walk/left/frame_01.png",
       "dimensoes": {
         "largura": 256,
         "altura": 256
@@ -422,8 +422,8 @@
       "animacao": "walk",
       "quadroIndice": 2,
       "fallenUnificadoFrente": false,
-      "caminho": "assets/sd_top_adventurer/walk/left/frame_02.png",
-      "caminhoFisico": "public/assets/sd_top_adventurer/walk/left/frame_02.png",
+      "caminho": "assets/sprites/characters/clothes/adventurer/top/walk/left/frame_02.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothes/adventurer/top/walk/left/frame_02.png",
       "dimensoes": {
         "largura": 256,
         "altura": 256

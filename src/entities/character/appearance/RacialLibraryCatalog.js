@@ -113,7 +113,7 @@ export function resolverCorpoBaseCompartilhado(racaId, genero = 'masculino') {
     genero: generoNormalizado,
     generoPasta,
     modeloBase,
-    caminhoBase: `humanoid/${generoPasta}`,
+    caminhoBase: `sprites/characters/bodies/${generoPasta}`,
     estilo: 'zoro_sd_2_5_cabecas',
     direcoesNativas: [...DIRECOES_NATIVAS_SD],
     espelhamentoDireita: 'flipX',
@@ -200,8 +200,8 @@ export function avaliarElegibilidadeAsset(asset, opcoes = {}) {
   }
   if (!asset.id) erros.push('ID ausente.');
   if (!['masculino', 'feminino'].includes(asset.genero)) erros.push(`Gênero inválido: "${asset.genero}".`);
-  if (!asset.caminho || !asset.caminho.includes('humanoid/')) {
-    erros.push(`Asset fora da biblioteca SD ("humanoid/"): "${asset.caminho}".`);
+  if (!asset.caminho || !asset.caminho.includes('sprites/characters/bodies/')) {
+    erros.push(`Asset fora da biblioteca de corpos ("sprites/characters/bodies/"): "${asset.caminho}".`);
   }
   if (asset.dimensoes?.largura !== DIMENSAO_QUADRO_RACIAL || asset.dimensoes?.altura !== DIMENSAO_QUADRO_RACIAL) {
     erros.push('Dimensões devem ser 128x128.');
