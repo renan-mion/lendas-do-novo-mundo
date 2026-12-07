@@ -11,7 +11,11 @@ export async function carregarManifestoCorposPrototipo(versao = 'v3') {
   }
 
   let modulo;
-  if (chave === 'sd_v1' || chave === 'humanoid_sd_v1' || chave === '24.10.5.3') {
+  if (chave === 'humanoid' || chave === 'humanoid_v1' || chave === '24.11') {
+    modulo = await import('../data/character/humanoid_manifest.json');
+  } else if (chave === 'sd_top_adventurer') {
+    modulo = await import('../data/character/sd_top_adventurer_manifest.json');
+  } else if (chave === 'sd_v1' || chave === 'humanoid_sd_v1' || chave === '24.10.5.3') {
     modulo = await import('../data/character/humanoid_sd_v1_manifest.json');
   } else if (chave === 'clothing_sd_v1') {
     modulo = await import('../data/character/clothing_sd_v1_manifest.json');

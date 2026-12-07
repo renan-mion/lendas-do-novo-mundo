@@ -585,7 +585,7 @@ export class CharacterCreationScreenController {
     this.caracteristicasRaciaisSelecionadas = obterCaracteristicasPadraoPorRaca(racaId);
     this.atualizarResumoCorpoLateral();
 
-    // 3. Popula exclusivamente as peças modulares de vestuário com assets reais (`clothing_side_v1`)
+    // 3. Popula exclusivamente as peças modulares de vestuário com assets reais (`sd_top_adventurer`)
     this.atualizarSelectoresVestuario();
   }
 
@@ -734,7 +734,7 @@ export class CharacterCreationScreenController {
     // Desenho síncrono imediato (preserva 100% compatibilidade síncrona)
     this.previewRenderer.desenharNoCanvas(canvas, aparencia, estadoAnim);
 
-    // Aprimoramento assíncrono real com os PNGs 96x96 da racial_library_v1 sob demanda
+    // Aprimoramento assíncrono real com os PNGs 256x256 da biblioteca racial (`humanoid`) sob demanda
     const seq = ++this.sequenciaPreview;
     if (ehRacaSuportadaBibliotecaRacial(aparencia.racaId)) {
       const normalizada = this.appearanceManager.construirAparencia(aparencia.racaId, aparencia, false);

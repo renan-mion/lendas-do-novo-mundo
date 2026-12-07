@@ -29,7 +29,7 @@ export class CharacterAppearancePreviewRenderer {
   }
 
   /**
-   * Pré-visualização assíncrona real com os PNGs 96x96 da biblioteca racial (`racial_library_v1`),
+   * Pré-visualização assíncrona real com os PNGs 256x256 da biblioteca racial (`humanoid`),
    * caindo com segurança para `desenharNoCanvas` em raças fora do escopo ou quando assets não estão acessíveis.
    */
   async desenharComBibliotecaRacial(

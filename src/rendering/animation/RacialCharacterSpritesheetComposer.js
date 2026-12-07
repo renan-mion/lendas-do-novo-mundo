@@ -73,13 +73,13 @@ function criarFonteCorpoRecolorida(imagem, corHexAlvo, criarCanvasFn) {
 }
 
 /**
- * Compositor oficial dos corpos-base humanos laterais 3/4 (`humanoid_side_v1`, 128x128 RGBA).
+ * Compositor oficial dos corpos-base humanos (`humanoid`, 256x256 RGBA).
  *
- * - Utiliza exclusivamente os 8 novos sprites (`idle: 1`, `walk: 2`, `fallen: 1` x `male`/`female`).
+ * - Utiliza os sprites da nova biblioteca unificada `humanoid/{male,female}`.
  * - Mantém orientação nativa voltada para a esquerda e aplica espelhamento horizontal (`flipX`)
  *   para a direita.
- * - Gera spritesheet 4x1 (512x128 RGBA: `[idle, walk_01, walk_02, fallen]`) e registra frames
- *   no Phaser com `rigId: 'humanoide_side_hd_128'` (`linhaPesPx: 116`, `escalaRender: 0.46`).
+ * - Gera spritesheet 4x1 (1024x256 RGBA: `[idle, walk_01, walk_02, fallen]`) e registra frames
+ *   no Phaser com `rigId: 'humanoide_sd_hd_128'` (`linhaPesPx: 232`, `escalaRender: 0.24`).
  */
 export class RacialCharacterSpritesheetComposer {
   constructor(opcoes = {}) {
@@ -116,10 +116,10 @@ export class RacialCharacterSpritesheetComposer {
     return ehRacaSuportadaBibliotecaRacial(racaId);
   }
 
-  /**
-   * Compõe um único quadro 128x128 em `(offsetX, offsetY)` usando exclusivamente o corpo-base
-   * lateral 3/4 (`humanoid_side_v1/{male,female}`). Aplica espelhamento horizontal quando `espelharX` é true.
-   */
+   /**
+    * Compõe um único quadro 256x256 em `(offsetX, offsetY)` usando exclusivamente o corpo-base
+    * da biblioteca unificada (`humanoid/{male,female}`). Aplica espelhamento horizontal quando `espelharX` é true.
+    */
   async comporQuadroNoContexto({
     ctx,
     offsetX = 0,
@@ -155,12 +155,12 @@ export class RacialCharacterSpritesheetComposer {
     if (!resCorpo.ok || !resCorpo.imagem) {
       return {
         ok: false,
-        motivo: resCorpo.motivo || 'Falha ao carregar sprite de humanoid_side_v1.',
+        motivo: resCorpo.motivo || 'Falha ao carregar sprite de humanoid.',
         camadasDesenhadas: []
       };
     }
 
-    // Resolve camadas modulares de roupas (`clothing_side_v1`: bottom -> footwear -> top)
+    // Resolve camadas modulares de roupas (`sd_top_adventurer`: bottom -> footwear -> top)
     const vestuarioIds = {
       bottom: aparencia?.vestimentas?.bottom?.id || aparencia?.vestuario?.bottom?.id || null,
       footwear: aparencia?.vestimentas?.footwear?.id || aparencia?.vestuario?.footwear?.id || null,
@@ -238,7 +238,7 @@ export class RacialCharacterSpritesheetComposer {
 
     return {
       ok: true,
-      origem: 'humanoid_side_v1',
+      origem: 'humanoid',
       racaId,
       genero,
       corpoBase: corpoCfg,
@@ -333,7 +333,7 @@ export class RacialCharacterSpritesheetComposer {
       return {
         ok: false,
         origem: 'nao_suportada',
-        motivo: `Raça "${racaId}" não utiliza humanoid_side_v1.`
+        motivo: `Raça "${racaId}" não utiliza humanoid.`
       };
     }
 
@@ -345,7 +345,7 @@ export class RacialCharacterSpritesheetComposer {
 
     const chaveCache = CharacterSheetLRUCache.gerarChaveDeterministica(
       {
-        tipo: 'humanoid_side_v1_sheet',
+        tipo: 'humanoid_sheet',
         racaId,
         genero,
         corPele: aparencia?.anatomia?.paletaPele?.hex || aparencia?.corPele || '#f1c27d',
@@ -419,7 +419,7 @@ export class RacialCharacterSpritesheetComposer {
       ok: true,
       doCache: false,
       origem: 'modular',
-      fonteBiblioteca: 'humanoid_side_v1',
+      fonteBiblioteca: 'humanoid',
       usouFallbackProcedural: false,
       chaveCache,
       chaveTextura,

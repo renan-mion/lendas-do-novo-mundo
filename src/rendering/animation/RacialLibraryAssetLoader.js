@@ -17,11 +17,11 @@ export class RacialLibraryAssetLoader {
     this.manifestoCarregadorFn =
       typeof opcoes.manifestoCarregadorFn === 'function'
         ? opcoes.manifestoCarregadorFn
-        : () => carregarManifestoCorposPrototipo('sd_v1');
+        : () => carregarManifestoCorposPrototipo('humanoid');
     this.manifestoRoupasCarregadorFn =
       typeof opcoes.manifestoRoupasCarregadorFn === 'function'
         ? opcoes.manifestoRoupasCarregadorFn
-        : () => carregarManifestoCorposPrototipo('clothing_sd_v1');
+        : () => carregarManifestoCorposPrototipo('sd_top_adventurer');
     this.carregarImagemFn = typeof opcoes.carregarImagemFn === 'function' ? opcoes.carregarImagemFn : null;
     this.verificarExistenciaFn =
       typeof opcoes.verificarExistenciaFn === 'function' ? opcoes.verificarExistenciaFn : null;

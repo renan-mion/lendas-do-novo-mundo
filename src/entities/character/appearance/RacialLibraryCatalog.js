@@ -31,9 +31,9 @@ export const RACAS_EXCLUIDAS_BIBLIOTECA_RACIAL = Object.freeze([
 ]);
 
 export const RIG_BIBLIOTECA_RACIAL = 'humanoide_sd_hd_128';
-export const DIMENSAO_QUADRO_RACIAL = 128;
-export const LINHA_PES_RACIAL = 116;
-export const ESCALA_RENDER_RACIAL = 0.48;
+export const DIMENSAO_QUADRO_RACIAL = 256;
+export const LINHA_PES_RACIAL = 232;
+export const ESCALA_RENDER_RACIAL = 0.24;
 
 export const MAPA_DIRECAO_PT_PARA_EN = Object.freeze({
   baixo: 'down',
@@ -104,7 +104,7 @@ export function resolverCorpoBaseCompartilhado(racaId, genero = 'masculino') {
   }
   const generoNormalizado = normalizarGeneroLocal(genero, 'masculino');
   const generoPasta = generoNormalizado === 'feminino' ? 'female' : 'male';
-  const modeloBase = generoPasta === 'female' ? 'humanoid_sd_female' : 'humanoid_sd_male';
+  const modeloBase = generoPasta === 'female' ? 'humanoid_female' : 'humanoid_male';
 
   return {
     racaSolicitada: racaId,
@@ -113,7 +113,7 @@ export function resolverCorpoBaseCompartilhado(racaId, genero = 'masculino') {
     genero: generoNormalizado,
     generoPasta,
     modeloBase,
-    caminhoBase: `humanoid_sd_v1/${generoPasta}`,
+    caminhoBase: `humanoid/${generoPasta}`,
     estilo: 'zoro_sd_2_5_cabecas',
     direcoesNativas: [...DIRECOES_NATIVAS_SD],
     espelhamentoDireita: 'flipX',
@@ -200,8 +200,8 @@ export function avaliarElegibilidadeAsset(asset, opcoes = {}) {
   }
   if (!asset.id) erros.push('ID ausente.');
   if (!['masculino', 'feminino'].includes(asset.genero)) erros.push(`Gênero inválido: "${asset.genero}".`);
-  if (!asset.caminho || !asset.caminho.includes('humanoid_sd_v1/')) {
-    erros.push(`Asset fora da biblioteca SD ("humanoid_sd_v1/"): "${asset.caminho}".`);
+  if (!asset.caminho || !asset.caminho.includes('humanoid/')) {
+    erros.push(`Asset fora da biblioteca SD ("humanoid/"): "${asset.caminho}".`);
   }
   if (asset.dimensoes?.largura !== DIMENSAO_QUADRO_RACIAL || asset.dimensoes?.altura !== DIMENSAO_QUADRO_RACIAL) {
     erros.push('Dimensões devem ser 128x128.');
