@@ -1,0 +1,994 @@
+{
+  "versao": 1,
+  "etapa": "24.11",
+  "descricao": "Corpos-base humanos masculino e feminino (256x256 RGBA) em 3 direções nativas (down, up, left + flipX para right), com Fallen unificado somente na vista Frente (down) para todas as 4 direções.",
+  "estilo": "zoro_sd_2_5_cabecas",
+  "direcoesNativas": [
+    "baixo",
+    "cima",
+    "esquerda"
+  ],
+  "espelhamentoDireita": "flipX",
+  "fallenUnificadoFrente": true,
+  "rigAlvo": {
+    "id": "humanoide_sd_hd_256",
+    "largura": 256,
+    "altura": 256,
+    "linhaPesPx": 232,
+    "ancoraFisica": {
+      "x": 0.5,
+      "y": 0.9062
+    },
+    "escalaRender": 0.24
+  },
+  "racasCompartilhadas": [
+    "humano",
+    "homem_peixe",
+    "habitante_do_ceu",
+    "mink",
+    "ciborgue"
+  ],
+  "totalQuadrosIndividuais": 20,
+  "assets": [
+    {
+      "id": "humanoid_male_idle_down_01",
+      "genero": "masculino",
+      "generoPasta": "male",
+      "racasCompartilhadas": [
+        "humano",
+        "homem_peixe",
+        "habitante_do_ceu",
+        "mink",
+        "ciborgue"
+      ],
+      "estilo": "zoro_sd_2_5_cabecas",
+      "direcao": "down",
+      "direcaoPt": "baixo",
+      "animacao": "idle",
+      "quadroIndice": 1,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/humanoid/male/idle/down/frame_01.png",
+      "caminhoFisico": "public/assets/humanoid/male/idle/down/frame_01.png",
+      "dimensoes": {
+        "largura": 256,
+        "altura": 256
+      },
+      "areaOcupada": {
+        "x": 33,
+        "y": 17,
+        "largura": 62,
+        "altura": 100
+      },
+      "ancoras": {
+        "pontoAncoraFisica": "pes",
+        "pes": {
+          "x": 64,
+          "y": 116
+        }
+      },
+      "espelhamentoPermitido": false,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 3737,
+        "pixelsTransparentes": 12647,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "3c1ff32eba2a36de6aed42436ac4f1e72817f778695f3e6e0c49bcb9b537d60d"
+    },
+    {
+      "id": "humanoid_male_walk_down_01",
+      "genero": "masculino",
+      "generoPasta": "male",
+      "racasCompartilhadas": [
+        "humano",
+        "homem_peixe",
+        "habitante_do_ceu",
+        "mink",
+        "ciborgue"
+      ],
+      "estilo": "zoro_sd_2_5_cabecas",
+      "direcao": "down",
+      "direcaoPt": "baixo",
+      "animacao": "walk",
+      "quadroIndice": 1,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/humanoid/male/walk/down/frame_01.png",
+      "caminhoFisico": "public/assets/humanoid/male/walk/down/frame_01.png",
+      "dimensoes": {
+        "largura": 256,
+        "altura": 256
+      },
+      "areaOcupada": {
+        "x": 34,
+        "y": 19,
+        "largura": 61,
+        "altura": 98
+      },
+      "ancoras": {
+        "pontoAncoraFisica": "pes",
+        "pes": {
+          "x": 64,
+          "y": 116
+        }
+      },
+      "espelhamentoPermitido": false,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 3471,
+        "pixelsTransparentes": 12913,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "6d2660081d7d56e6efaf3f64da90c7ac526374c489a2d3891ae88da6899bdade"
+    },
+    {
+      "id": "humanoid_male_walk_down_02",
+      "genero": "masculino",
+      "generoPasta": "male",
+      "racasCompartilhadas": [
+        "humano",
+        "homem_peixe",
+        "habitante_do_ceu",
+        "mink",
+        "ciborgue"
+      ],
+      "estilo": "zoro_sd_2_5_cabecas",
+      "direcao": "down",
+      "direcaoPt": "baixo",
+      "animacao": "walk",
+      "quadroIndice": 2,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/humanoid/male/walk/down/frame_02.png",
+      "caminhoFisico": "public/assets/humanoid/male/walk/down/frame_02.png",
+      "dimensoes": {
+        "largura": 256,
+        "altura": 256
+      },
+      "areaOcupada": {
+        "x": 34,
+        "y": 19,
+        "largura": 61,
+        "altura": 98
+      },
+      "ancoras": {
+        "pontoAncoraFisica": "pes",
+        "pes": {
+          "x": 64,
+          "y": 116
+        }
+      },
+      "espelhamentoPermitido": false,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 3459,
+        "pixelsTransparentes": 12925,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "b3b0a885cadfc7cc85b3ca180b3c78b503e3501564978284967e346403f93763"
+    },
+    {
+      "id": "humanoid_male_fallen_down_01",
+      "genero": "masculino",
+      "generoPasta": "male",
+      "racasCompartilhadas": [
+        "humano",
+        "homem_peixe",
+        "habitante_do_ceu",
+        "mink",
+        "ciborgue"
+      ],
+      "estilo": "zoro_sd_2_5_cabecas",
+      "direcao": "down",
+      "direcaoPt": "baixo",
+      "animacao": "fallen",
+      "quadroIndice": 1,
+      "fallenUnificadoFrente": true,
+      "caminho": "assets/humanoid/male/fallen/down/frame_01.png",
+      "caminhoFisico": "public/assets/humanoid/male/fallen/down/frame_01.png",
+      "dimensoes": {
+        "largura": 256,
+        "altura": 256
+      },
+      "areaOcupada": {
+        "x": 15,
+        "y": 72,
+        "largura": 98,
+        "altura": 45
+      },
+      "ancoras": {
+        "pontoAncoraFisica": "pes",
+        "pes": {
+          "x": 64,
+          "y": 116
+        }
+      },
+      "espelhamentoPermitido": false,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 3121,
+        "pixelsTransparentes": 13263,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "3aa4ed824bd4d1a1c680315be3527837404266ee4cd330b13e128aef570e2a7d"
+    },
+    {
+      "id": "humanoid_male_idle_up_01",
+      "genero": "masculino",
+      "generoPasta": "male",
+      "racasCompartilhadas": [
+        "humano",
+        "homem_peixe",
+        "habitante_do_ceu",
+        "mink",
+        "ciborgue"
+      ],
+      "estilo": "zoro_sd_2_5_cabecas",
+      "direcao": "up",
+      "direcaoPt": "cima",
+      "animacao": "idle",
+      "quadroIndice": 1,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/humanoid/male/idle/up/frame_01.png",
+      "caminhoFisico": "public/assets/humanoid/male/idle/up/frame_01.png",
+      "dimensoes": {
+        "largura": 256,
+        "altura": 256
+      },
+      "areaOcupada": {
+        "x": 33,
+        "y": 17,
+        "largura": 62,
+        "altura": 100
+      },
+      "ancoras": {
+        "pontoAncoraFisica": "pes",
+        "pes": {
+          "x": 64,
+          "y": 116
+        }
+      },
+      "espelhamentoPermitido": false,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 3726,
+        "pixelsTransparentes": 12658,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "bd595c147194364ad1c8f92b73b0a97afed003e4483ac7820eb3312bf13c9941"
+    },
+    {
+      "id": "humanoid_male_walk_up_01",
+      "genero": "masculino",
+      "generoPasta": "male",
+      "racasCompartilhadas": [
+        "humano",
+        "homem_peixe",
+        "habitante_do_ceu",
+        "mink",
+        "ciborgue"
+      ],
+      "estilo": "zoro_sd_2_5_cabecas",
+      "direcao": "up",
+      "direcaoPt": "cima",
+      "animacao": "walk",
+      "quadroIndice": 1,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/humanoid/male/walk/up/frame_01.png",
+      "caminhoFisico": "public/assets/humanoid/male/walk/up/frame_01.png",
+      "dimensoes": {
+        "largura": 256,
+        "altura": 256
+      },
+      "areaOcupada": {
+        "x": 34,
+        "y": 17,
+        "largura": 61,
+        "altura": 100
+      },
+      "ancoras": {
+        "pontoAncoraFisica": "pes",
+        "pes": {
+          "x": 64,
+          "y": 116
+        }
+      },
+      "espelhamentoPermitido": false,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 3528,
+        "pixelsTransparentes": 12856,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "d75a3a969470fc6e1eafab30b7c99cf5b88797e07f5756a143ceb303935ee5d5"
+    },
+    {
+      "id": "humanoid_male_walk_up_02",
+      "genero": "masculino",
+      "generoPasta": "male",
+      "racasCompartilhadas": [
+        "humano",
+        "homem_peixe",
+        "habitante_do_ceu",
+        "mink",
+        "ciborgue"
+      ],
+      "estilo": "zoro_sd_2_5_cabecas",
+      "direcao": "up",
+      "direcaoPt": "cima",
+      "animacao": "walk",
+      "quadroIndice": 2,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/humanoid/male/walk/up/frame_02.png",
+      "caminhoFisico": "public/assets/humanoid/male/walk/up/frame_02.png",
+      "dimensoes": {
+        "largura": 256,
+        "altura": 256
+      },
+      "areaOcupada": {
+        "x": 34,
+        "y": 17,
+        "largura": 61,
+        "altura": 100
+      },
+      "ancoras": {
+        "pontoAncoraFisica": "pes",
+        "pes": {
+          "x": 64,
+          "y": 116
+        }
+      },
+      "espelhamentoPermitido": false,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 3486,
+        "pixelsTransparentes": 12898,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "d5eea6d0552dd19d70976c0d2435d4140d9455dd69636260ca050939f8034107"
+    },
+    {
+      "id": "humanoid_male_idle_left_01",
+      "genero": "masculino",
+      "generoPasta": "male",
+      "racasCompartilhadas": [
+        "humano",
+        "homem_peixe",
+        "habitante_do_ceu",
+        "mink",
+        "ciborgue"
+      ],
+      "estilo": "zoro_sd_2_5_cabecas",
+      "direcao": "left",
+      "direcaoPt": "esquerda",
+      "animacao": "idle",
+      "quadroIndice": 1,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/humanoid/male/idle/left/frame_01.png",
+      "caminhoFisico": "public/assets/humanoid/male/idle/left/frame_01.png",
+      "dimensoes": {
+        "largura": 256,
+        "altura": 256
+      },
+      "areaOcupada": {
+        "x": 37,
+        "y": 17,
+        "largura": 54,
+        "altura": 100
+      },
+      "ancoras": {
+        "pontoAncoraFisica": "pes",
+        "pes": {
+          "x": 64,
+          "y": 116
+        }
+      },
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 3478,
+        "pixelsTransparentes": 12906,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "03b134a768a99d7084aa36392c20ab6a4b38ebf123392b3210977251380e00be"
+    },
+    {
+      "id": "humanoid_male_walk_left_01",
+      "genero": "masculino",
+      "generoPasta": "male",
+      "racasCompartilhadas": [
+        "humano",
+        "homem_peixe",
+        "habitante_do_ceu",
+        "mink",
+        "ciborgue"
+      ],
+      "estilo": "zoro_sd_2_5_cabecas",
+      "direcao": "left",
+      "direcaoPt": "esquerda",
+      "animacao": "walk",
+      "quadroIndice": 1,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/humanoid/male/walk/left/frame_01.png",
+      "caminhoFisico": "public/assets/humanoid/male/walk/left/frame_01.png",
+      "dimensoes": {
+        "largura": 256,
+        "altura": 256
+      },
+      "areaOcupada": {
+        "x": 36,
+        "y": 17,
+        "largura": 57,
+        "altura": 100
+      },
+      "ancoras": {
+        "pontoAncoraFisica": "pes",
+        "pes": {
+          "x": 64,
+          "y": 116
+        }
+      },
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 3291,
+        "pixelsTransparentes": 13093,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "1c9ac954308655e49a6341b5537e2f3dda7f010a00f2321854f3d06f59c57189"
+    },
+    {
+      "id": "humanoid_male_walk_left_02",
+      "genero": "masculino",
+      "generoPasta": "male",
+      "racasCompartilhadas": [
+        "humano",
+        "homem_peixe",
+        "habitante_do_ceu",
+        "mink",
+        "ciborgue"
+      ],
+      "estilo": "zoro_sd_2_5_cabecas",
+      "direcao": "left",
+      "direcaoPt": "esquerda",
+      "animacao": "walk",
+      "quadroIndice": 2,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/humanoid/male/walk/left/frame_02.png",
+      "caminhoFisico": "public/assets/humanoid/male/walk/left/frame_02.png",
+      "dimensoes": {
+        "largura": 256,
+        "altura": 256
+      },
+      "areaOcupada": {
+        "x": 36,
+        "y": 17,
+        "largura": 56,
+        "altura": 100
+      },
+      "ancoras": {
+        "pontoAncoraFisica": "pes",
+        "pes": {
+          "x": 64,
+          "y": 116
+        }
+      },
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 2993,
+        "pixelsTransparentes": 13391,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "5d8545cff8f31fb873815a39ba343c077408442a1c83802927fdea14fcc6af50"
+    },
+    {
+      "id": "humanoid_female_idle_down_01",
+      "genero": "feminino",
+      "generoPasta": "female",
+      "racasCompartilhadas": [
+        "humano",
+        "homem_peixe",
+        "habitante_do_ceu",
+        "mink",
+        "ciborgue"
+      ],
+      "estilo": "zoro_sd_2_5_cabecas",
+      "direcao": "down",
+      "direcaoPt": "baixo",
+      "animacao": "idle",
+      "quadroIndice": 1,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/humanoid/female/idle/down/frame_01.png",
+      "caminhoFisico": "public/assets/humanoid/female/idle/down/frame_01.png",
+      "dimensoes": {
+        "largura": 256,
+        "altura": 256
+      },
+      "areaOcupada": {
+        "x": 32,
+        "y": 17,
+        "largura": 63,
+        "altura": 100
+      },
+      "ancoras": {
+        "pontoAncoraFisica": "pes",
+        "pes": {
+          "x": 64,
+          "y": 116
+        }
+      },
+      "espelhamentoPermitido": false,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 3687,
+        "pixelsTransparentes": 12697,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "bdbe7cc39947c56761e832beeae2b2e4df8659191edcba763e03c20832d65386"
+    },
+    {
+      "id": "humanoid_female_walk_down_01",
+      "genero": "feminino",
+      "generoPasta": "female",
+      "racasCompartilhadas": [
+        "humano",
+        "homem_peixe",
+        "habitante_do_ceu",
+        "mink",
+        "ciborgue"
+      ],
+      "estilo": "zoro_sd_2_5_cabecas",
+      "direcao": "down",
+      "direcaoPt": "baixo",
+      "animacao": "walk",
+      "quadroIndice": 1,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/humanoid/female/walk/down/frame_01.png",
+      "caminhoFisico": "public/assets/humanoid/female/walk/down/frame_01.png",
+      "dimensoes": {
+        "largura": 256,
+        "altura": 256
+      },
+      "areaOcupada": {
+        "x": 34,
+        "y": 19,
+        "largura": 61,
+        "altura": 98
+      },
+      "ancoras": {
+        "pontoAncoraFisica": "pes",
+        "pes": {
+          "x": 64,
+          "y": 116
+        }
+      },
+      "espelhamentoPermitido": false,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 3465,
+        "pixelsTransparentes": 12919,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "b64e0d842c1662c046c6a409f1d3868b35993206fee24a8c157f23eb3ee4d3f1"
+    },
+    {
+      "id": "humanoid_female_walk_down_02",
+      "genero": "feminino",
+      "generoPasta": "female",
+      "racasCompartilhadas": [
+        "humano",
+        "homem_peixe",
+        "habitante_do_ceu",
+        "mink",
+        "ciborgue"
+      ],
+      "estilo": "zoro_sd_2_5_cabecas",
+      "direcao": "down",
+      "direcaoPt": "baixo",
+      "animacao": "walk",
+      "quadroIndice": 2,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/humanoid/female/walk/down/frame_02.png",
+      "caminhoFisico": "public/assets/humanoid/female/walk/down/frame_02.png",
+      "dimensoes": {
+        "largura": 256,
+        "altura": 256
+      },
+      "areaOcupada": {
+        "x": 34,
+        "y": 19,
+        "largura": 61,
+        "altura": 98
+      },
+      "ancoras": {
+        "pontoAncoraFisica": "pes",
+        "pes": {
+          "x": 64,
+          "y": 116
+        }
+      },
+      "espelhamentoPermitido": false,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 3456,
+        "pixelsTransparentes": 12928,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "4dad4c7e3c7a05335d896201383163f5319e2a2438d71b1eb7e75149d8401fb5"
+    },
+    {
+      "id": "humanoid_female_fallen_down_01",
+      "genero": "feminino",
+      "generoPasta": "female",
+      "racasCompartilhadas": [
+        "humano",
+        "homem_peixe",
+        "habitante_do_ceu",
+        "mink",
+        "ciborgue"
+      ],
+      "estilo": "zoro_sd_2_5_cabecas",
+      "direcao": "down",
+      "direcaoPt": "baixo",
+      "animacao": "fallen",
+      "quadroIndice": 1,
+      "fallenUnificadoFrente": true,
+      "caminho": "assets/humanoid/female/fallen/down/frame_01.png",
+      "caminhoFisico": "public/assets/humanoid/female/fallen/down/frame_01.png",
+      "dimensoes": {
+        "largura": 256,
+        "altura": 256
+      },
+      "areaOcupada": {
+        "x": 15,
+        "y": 72,
+        "largura": 98,
+        "altura": 45
+      },
+      "ancoras": {
+        "pontoAncoraFisica": "pes",
+        "pes": {
+          "x": 64,
+          "y": 116
+        }
+      },
+      "espelhamentoPermitido": false,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 3135,
+        "pixelsTransparentes": 13249,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "a4ba393d0b5cfc2b54acf2a4f3f0785f74090aa199c7ed7601eb73332731180f"
+    },
+    {
+      "id": "humanoid_female_idle_up_01",
+      "genero": "feminino",
+      "generoPasta": "female",
+      "racasCompartilhadas": [
+        "humano",
+        "homem_peixe",
+        "habitante_do_ceu",
+        "mink",
+        "ciborgue"
+      ],
+      "estilo": "zoro_sd_2_5_cabecas",
+      "direcao": "up",
+      "direcaoPt": "cima",
+      "animacao": "idle",
+      "quadroIndice": 1,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/humanoid/female/idle/up/frame_01.png",
+      "caminhoFisico": "public/assets/humanoid/female/idle/up/frame_01.png",
+      "dimensoes": {
+        "largura": 256,
+        "altura": 256
+      },
+      "areaOcupada": {
+        "x": 32,
+        "y": 17,
+        "largura": 63,
+        "altura": 100
+      },
+      "ancoras": {
+        "pontoAncoraFisica": "pes",
+        "pes": {
+          "x": 64,
+          "y": 116
+        }
+      },
+      "espelhamentoPermitido": false,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 3652,
+        "pixelsTransparentes": 12732,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "594b9defbf9bdf18320df7fc9a7553cd86c8e7b3017dc0e7f8c49f5579b0e288"
+    },
+    {
+      "id": "humanoid_female_walk_up_01",
+      "genero": "feminino",
+      "generoPasta": "female",
+      "racasCompartilhadas": [
+        "humano",
+        "homem_peixe",
+        "habitante_do_ceu",
+        "mink",
+        "ciborgue"
+      ],
+      "estilo": "zoro_sd_2_5_cabecas",
+      "direcao": "up",
+      "direcaoPt": "cima",
+      "animacao": "walk",
+      "quadroIndice": 1,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/humanoid/female/walk/up/frame_01.png",
+      "caminhoFisico": "public/assets/humanoid/female/walk/up/frame_01.png",
+      "dimensoes": {
+        "largura": 256,
+        "altura": 256
+      },
+      "areaOcupada": {
+        "x": 34,
+        "y": 17,
+        "largura": 61,
+        "altura": 100
+      },
+      "ancoras": {
+        "pontoAncoraFisica": "pes",
+        "pes": {
+          "x": 64,
+          "y": 116
+        }
+      },
+      "espelhamentoPermitido": false,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 3446,
+        "pixelsTransparentes": 12938,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "d991b6e4a98c6a59e1e314a882cb3178e5dfccdf071348f795c7db85b5b62599"
+    },
+    {
+      "id": "humanoid_female_walk_up_02",
+      "genero": "feminino",
+      "generoPasta": "female",
+      "racasCompartilhadas": [
+        "humano",
+        "homem_peixe",
+        "habitante_do_ceu",
+        "mink",
+        "ciborgue"
+      ],
+      "estilo": "zoro_sd_2_5_cabecas",
+      "direcao": "up",
+      "direcaoPt": "cima",
+      "animacao": "walk",
+      "quadroIndice": 2,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/humanoid/female/walk/up/frame_02.png",
+      "caminhoFisico": "public/assets/humanoid/female/walk/up/frame_02.png",
+      "dimensoes": {
+        "largura": 256,
+        "altura": 256
+      },
+      "areaOcupada": {
+        "x": 34,
+        "y": 17,
+        "largura": 61,
+        "altura": 100
+      },
+      "ancoras": {
+        "pontoAncoraFisica": "pes",
+        "pes": {
+          "x": 64,
+          "y": 116
+        }
+      },
+      "espelhamentoPermitido": false,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 3463,
+        "pixelsTransparentes": 12921,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "8fb25305985e40435a09bb6dc9a95409968b887c1e4cb03e65ee20c1ebe8ad02"
+    },
+    {
+      "id": "humanoid_female_idle_left_01",
+      "genero": "feminino",
+      "generoPasta": "female",
+      "racasCompartilhadas": [
+        "humano",
+        "homem_peixe",
+        "habitante_do_ceu",
+        "mink",
+        "ciborgue"
+      ],
+      "estilo": "zoro_sd_2_5_cabecas",
+      "direcao": "left",
+      "direcaoPt": "esquerda",
+      "animacao": "idle",
+      "quadroIndice": 1,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/humanoid/female/idle/left/frame_01.png",
+      "caminhoFisico": "public/assets/humanoid/female/idle/left/frame_01.png",
+      "dimensoes": {
+        "largura": 256,
+        "altura": 256
+      },
+      "areaOcupada": {
+        "x": 37,
+        "y": 17,
+        "largura": 54,
+        "altura": 100
+      },
+      "ancoras": {
+        "pontoAncoraFisica": "pes",
+        "pes": {
+          "x": 64,
+          "y": 116
+        }
+      },
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 3337,
+        "pixelsTransparentes": 13047,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "2974a799b79367610d8b4872570e239bb9b68a6d19169f47f83ec22c06667e87"
+    },
+    {
+      "id": "humanoid_female_walk_left_01",
+      "genero": "feminino",
+      "generoPasta": "female",
+      "racasCompartilhadas": [
+        "humano",
+        "homem_peixe",
+        "habitante_do_ceu",
+        "mink",
+        "ciborgue"
+      ],
+      "estilo": "zoro_sd_2_5_cabecas",
+      "direcao": "left",
+      "direcaoPt": "esquerda",
+      "animacao": "walk",
+      "quadroIndice": 1,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/humanoid/female/walk/left/frame_01.png",
+      "caminhoFisico": "public/assets/humanoid/female/walk/left/frame_01.png",
+      "dimensoes": {
+        "largura": 256,
+        "altura": 256
+      },
+      "areaOcupada": {
+        "x": 35,
+        "y": 17,
+        "largura": 58,
+        "altura": 100
+      },
+      "ancoras": {
+        "pontoAncoraFisica": "pes",
+        "pes": {
+          "x": 64,
+          "y": 116
+        }
+      },
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 3262,
+        "pixelsTransparentes": 13122,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "06eac80ef3fd174f117412351162c521e865a3d21a9fc9cba1f54d48dea2b4f8"
+    },
+    {
+      "id": "humanoid_female_walk_left_02",
+      "genero": "feminino",
+      "generoPasta": "female",
+      "racasCompartilhadas": [
+        "humano",
+        "homem_peixe",
+        "habitante_do_ceu",
+        "mink",
+        "ciborgue"
+      ],
+      "estilo": "zoro_sd_2_5_cabecas",
+      "direcao": "left",
+      "direcaoPt": "esquerda",
+      "animacao": "walk",
+      "quadroIndice": 2,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/humanoid/female/walk/left/frame_02.png",
+      "caminhoFisico": "public/assets/humanoid/female/walk/left/frame_02.png",
+      "dimensoes": {
+        "largura": 256,
+        "altura": 256
+      },
+      "areaOcupada": {
+        "x": 36,
+        "y": 17,
+        "largura": 56,
+        "altura": 100
+      },
+      "ancoras": {
+        "pontoAncoraFisica": "pes",
+        "pes": {
+          "x": 64,
+          "y": 116
+        }
+      },
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 3010,
+        "pixelsTransparentes": 13374,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "a18a1363556f10a1b44e71005ceadb679ea2a8f9b9e1c4d9ce537feccc441945"
+    }
+  ]
+}

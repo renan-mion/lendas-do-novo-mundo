@@ -12,9 +12,11 @@ export async function carregarManifestoCorposPrototipo(versao = 'v3') {
 
   let modulo;
   if (chave === 'humanoid' || chave === 'humanoid_v1' || chave === '24.11') {
-    modulo = await import('../data/character/humanoid_manifest.json');
+    const caminho = '../data/character/humanoid_manifest.json';
+    modulo = await import(/* @vite-ignore */ caminho);
   } else if (chave === 'sd_top_adventurer') {
-    modulo = await import('../data/character/sd_top_adventurer_manifest.json');
+    const caminho = '../data/character/sd_top_adventurer_manifest.json';
+    modulo = await import(/* @vite-ignore */ caminho);
   } else if (chave === 'sd_v1' || chave === 'humanoid_sd_v1' || chave === '24.10.5.3') {
     modulo = await import('../data/character/humanoid_sd_v1_manifest.json');
   } else if (chave === 'clothing_sd_v1') {

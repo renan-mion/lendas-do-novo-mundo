@@ -1,0 +1,450 @@
+{
+  "versao": 1,
+  "etapa": "24.11",
+  "descricao": "Biblioteca modular unissex (256x256 RGBA) com roupas de aventureiro.",
+  "unissex": true,
+  "direcoesNativas": [
+    "baixo",
+    "cima",
+    "esquerda"
+  ],
+  "espelhamentoDireita": "flipX",
+  "fallenUnificadoFrente": true,
+  "rigCompativel": "humanoide_sd_hd_128",
+  "ordemCamadas": [
+    "body",
+    "bottom",
+    "footwear",
+    "top"
+  ],
+  "racasCompativeis": [
+    "humano",
+    "homem_peixe",
+    "habitante_do_ceu",
+    "mink",
+    "ciborgue"
+  ],
+  "totalSprites": 10,
+  "assets": [
+    {
+      "id": "sd_top_adventurer_sd_top_adventurer_idle_down_01",
+      "pecaId": "sd_top_adventurer",
+      "nome": "Camisa de Aventureiro",
+      "estilo": "aventureiro",
+      "categoria": "top",
+      "categoriaPasta": "tops",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#d6c5a3",
+      "direcao": "down",
+      "direcaoPt": "baixo",
+      "animacao": "idle",
+      "quadroIndice": 1,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sd_top_adventurer/idle/down/frame_01.png",
+      "caminhoFisico": "public/assets/sd_top_adventurer/idle/down/frame_01.png",
+      "dimensoes": {
+        "largura": 256,
+        "altura": 256
+      },
+      "areaOcupada": {
+        "x": 32,
+        "y": 55,
+        "largura": 62,
+        "altura": 33
+      },
+      "espelhamentoPermitido": false,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 1322,
+        "pixelsTransparentes": 15062,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "85991cc57f90e9a17049b0b4c4a5f0a7f52eb57b5743d7723ff124bd024a7bbc"
+    },
+    {
+      "id": "sd_top_adventurer_sd_top_adventurer_walk_down_01",
+      "pecaId": "sd_top_adventurer",
+      "nome": "Camisa de Aventureiro",
+      "estilo": "aventureiro",
+      "categoria": "top",
+      "categoriaPasta": "tops",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#d6c5a3",
+      "direcao": "down",
+      "direcaoPt": "baixo",
+      "animacao": "walk",
+      "quadroIndice": 1,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sd_top_adventurer/walk/down/frame_01.png",
+      "caminhoFisico": "public/assets/sd_top_adventurer/walk/down/frame_01.png",
+      "dimensoes": {
+        "largura": 256,
+        "altura": 256
+      },
+      "areaOcupada": {
+        "x": 32,
+        "y": 56,
+        "largura": 57,
+        "altura": 33
+      },
+      "espelhamentoPermitido": false,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 1099,
+        "pixelsTransparentes": 15285,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "940cd8e24b61b0f7c88acacd0fccf856844909d62b3b6cf0b7542d00c320ce05"
+    },
+    {
+      "id": "sd_top_adventurer_sd_top_adventurer_walk_down_02",
+      "pecaId": "sd_top_adventurer",
+      "nome": "Camisa de Aventureiro",
+      "estilo": "aventureiro",
+      "categoria": "top",
+      "categoriaPasta": "tops",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#d6c5a3",
+      "direcao": "down",
+      "direcaoPt": "baixo",
+      "animacao": "walk",
+      "quadroIndice": 2,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sd_top_adventurer/walk/down/frame_02.png",
+      "caminhoFisico": "public/assets/sd_top_adventurer/walk/down/frame_02.png",
+      "dimensoes": {
+        "largura": 256,
+        "altura": 256
+      },
+      "areaOcupada": {
+        "x": 33,
+        "y": 56,
+        "largura": 62,
+        "altura": 33
+      },
+      "espelhamentoPermitido": false,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 1196,
+        "pixelsTransparentes": 15188,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "7613eebab56f920bc2023ac1dd453455fbe0935af8e95908af88d0f1e45018ef"
+    },
+    {
+      "id": "sd_top_adventurer_sd_top_adventurer_fallen_down_01",
+      "pecaId": "sd_top_adventurer",
+      "nome": "Camisa de Aventureiro",
+      "estilo": "aventureiro",
+      "categoria": "top",
+      "categoriaPasta": "tops",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#d6c5a3",
+      "direcao": "down",
+      "direcaoPt": "baixo",
+      "animacao": "fallen",
+      "quadroIndice": 1,
+      "fallenUnificadoFrente": true,
+      "caminho": "assets/sd_top_adventurer/fallen/down/frame_01.png",
+      "caminhoFisico": "public/assets/sd_top_adventurer/fallen/down/frame_01.png",
+      "dimensoes": {
+        "largura": 256,
+        "altura": 256
+      },
+      "areaOcupada": {
+        "x": 49,
+        "y": 74,
+        "largura": 35,
+        "altura": 40
+      },
+      "espelhamentoPermitido": false,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 897,
+        "pixelsTransparentes": 15487,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "d9daff80acafbfccf872b7498096738f9f4541d98446970b8cd96140ed9a471d"
+    },
+    {
+      "id": "sd_top_adventurer_sd_top_adventurer_idle_up_01",
+      "pecaId": "sd_top_adventurer",
+      "nome": "Camisa de Aventureiro",
+      "estilo": "aventureiro",
+      "categoria": "top",
+      "categoriaPasta": "tops",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#d6c5a3",
+      "direcao": "up",
+      "direcaoPt": "cima",
+      "animacao": "idle",
+      "quadroIndice": 1,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sd_top_adventurer/idle/up/frame_01.png",
+      "caminhoFisico": "public/assets/sd_top_adventurer/idle/up/frame_01.png",
+      "dimensoes": {
+        "largura": 256,
+        "altura": 256
+      },
+      "areaOcupada": {
+        "x": 32,
+        "y": 54,
+        "largura": 63,
+        "altura": 34
+      },
+      "espelhamentoPermitido": false,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 1446,
+        "pixelsTransparentes": 14938,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "06e9f18ae1f3504cdb2c6d3fbbdb43460b3933a7e87f86cf5cee8d282f43b72f"
+    },
+    {
+      "id": "sd_top_adventurer_sd_top_adventurer_walk_up_01",
+      "pecaId": "sd_top_adventurer",
+      "nome": "Camisa de Aventureiro",
+      "estilo": "aventureiro",
+      "categoria": "top",
+      "categoriaPasta": "tops",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#d6c5a3",
+      "direcao": "up",
+      "direcaoPt": "cima",
+      "animacao": "walk",
+      "quadroIndice": 1,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sd_top_adventurer/walk/up/frame_01.png",
+      "caminhoFisico": "public/assets/sd_top_adventurer/walk/up/frame_01.png",
+      "dimensoes": {
+        "largura": 256,
+        "altura": 256
+      },
+      "areaOcupada": {
+        "x": 38,
+        "y": 54,
+        "largura": 57,
+        "altura": 34
+      },
+      "espelhamentoPermitido": false,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 1271,
+        "pixelsTransparentes": 15113,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "5605995b60b940faf8088a2cf0c558024dc2891f9963373de22b8bddc4e241e7"
+    },
+    {
+      "id": "sd_top_adventurer_sd_top_adventurer_walk_up_02",
+      "pecaId": "sd_top_adventurer",
+      "nome": "Camisa de Aventureiro",
+      "estilo": "aventureiro",
+      "categoria": "top",
+      "categoriaPasta": "tops",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#d6c5a3",
+      "direcao": "up",
+      "direcaoPt": "cima",
+      "animacao": "walk",
+      "quadroIndice": 2,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sd_top_adventurer/walk/up/frame_02.png",
+      "caminhoFisico": "public/assets/sd_top_adventurer/walk/up/frame_02.png",
+      "dimensoes": {
+        "largura": 256,
+        "altura": 256
+      },
+      "areaOcupada": {
+        "x": 32,
+        "y": 54,
+        "largura": 63,
+        "altura": 34
+      },
+      "espelhamentoPermitido": false,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 1385,
+        "pixelsTransparentes": 14999,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "b835d1de691fc66aa6ccfcb6cd956e6e678d35d1130a9fb43340f8cba0fe7ac0"
+    },
+    {
+      "id": "sd_top_adventurer_sd_top_adventurer_idle_left_01",
+      "pecaId": "sd_top_adventurer",
+      "nome": "Camisa de Aventureiro",
+      "estilo": "aventureiro",
+      "categoria": "top",
+      "categoriaPasta": "tops",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#d6c5a3",
+      "direcao": "left",
+      "direcaoPt": "esquerda",
+      "animacao": "idle",
+      "quadroIndice": 1,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sd_top_adventurer/idle/left/frame_01.png",
+      "caminhoFisico": "public/assets/sd_top_adventurer/idle/left/frame_01.png",
+      "dimensoes": {
+        "largura": 256,
+        "altura": 256
+      },
+      "areaOcupada": {
+        "x": 36,
+        "y": 54,
+        "largura": 56,
+        "altura": 33
+      },
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 1101,
+        "pixelsTransparentes": 15283,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "80b6e1c6f3d7ec64e87851e08911e6a56e34b0e9c63697269f09cdc347060ba4"
+    },
+    {
+      "id": "sd_top_adventurer_sd_top_adventurer_walk_left_01",
+      "pecaId": "sd_top_adventurer",
+      "nome": "Camisa de Aventureiro",
+      "estilo": "aventureiro",
+      "categoria": "top",
+      "categoriaPasta": "tops",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#d6c5a3",
+      "direcao": "left",
+      "direcaoPt": "esquerda",
+      "animacao": "walk",
+      "quadroIndice": 1,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sd_top_adventurer/walk/left/frame_01.png",
+      "caminhoFisico": "public/assets/sd_top_adventurer/walk/left/frame_01.png",
+      "dimensoes": {
+        "largura": 256,
+        "altura": 256
+      },
+      "areaOcupada": {
+        "x": 40,
+        "y": 56,
+        "largura": 50,
+        "altura": 33
+      },
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 977,
+        "pixelsTransparentes": 15407,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "c0481ee1d36969d51f9472fd2e435d5355108608a75acaf321117070861259aa"
+    },
+    {
+      "id": "sd_top_adventurer_sd_top_adventurer_walk_left_02",
+      "pecaId": "sd_top_adventurer",
+      "nome": "Camisa de Aventureiro",
+      "estilo": "aventureiro",
+      "categoria": "top",
+      "categoriaPasta": "tops",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#d6c5a3",
+      "direcao": "left",
+      "direcaoPt": "esquerda",
+      "animacao": "walk",
+      "quadroIndice": 2,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sd_top_adventurer/walk/left/frame_02.png",
+      "caminhoFisico": "public/assets/sd_top_adventurer/walk/left/frame_02.png",
+      "dimensoes": {
+        "largura": 256,
+        "altura": 256
+      },
+      "areaOcupada": {
+        "x": 50,
+        "y": 57,
+        "largura": 38,
+        "altura": 33
+      },
+      "espelhamentoPermitido": true,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 764,
+        "pixelsTransparentes": 15620,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "d0a2a33d4f2f396f21e377bf895cd34cf80b19e28f923ecf4adeb214f433e1e5"
+    }
+  ]
+}
