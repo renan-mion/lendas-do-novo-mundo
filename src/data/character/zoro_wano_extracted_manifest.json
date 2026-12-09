@@ -6371,12 +6371,12 @@
       }
     },
     {
-      "id": "zoro_footwear_sandal_01",
+      "id": "zoro_shoes_sandal_01",
       "nome": "Sandália Wano 01 (Esquerda/Perfil)",
-      "categoria": "footwear",
-      "camada": "footwear",
-      "caminho": "assets/sprites/characters/zoro_wano/footwear/footwear_wano_sandal_left_01.png",
-      "caminhoFisico": "public/assets/sprites/characters/zoro_wano/footwear/footwear_wano_sandal_left_01.png",
+      "categoria": "shoes",
+      "camada": "shoes",
+      "caminho": "assets/sprites/characters/zoro_wano/shoes/shoes_wano_sandal_left_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/zoro_wano/shoes/shoes_wano_sandal_left_01.png",
       "dimensoes": {
         "largura": 44,
         "altura": 34
@@ -6466,8 +6466,8 @@
         "habilitada": true,
         "algoritmo": "luminance_ramp_hsl_v1",
         "politicaCategoria": "conforme_materiais",
-        "mascaraCaminho": "assets/sprites/characters/zoro_wano/masks/footwear/footwear_wano_sandal_left_01_mask.png",
-        "mascaraCaminhoFisico": "public/assets/sprites/characters/zoro_wano/masks/footwear/footwear_wano_sandal_left_01_mask.png",
+        "mascaraCaminho": "assets/sprites/characters/zoro_wano/masks/shoes/shoes_wano_sandal_left_01_mask.png",
+        "mascaraCaminhoFisico": "public/assets/sprites/characters/zoro_wano/masks/shoes/shoes_wano_sandal_left_01_mask.png",
         "mascaraSha256": "20f85aa4291840dd4655e82e010e031844806892b3c8cc4614257369d38d307d",
         "mascaraDimensoes": {
           "largura": 44,
@@ -6504,12 +6504,12 @@
       }
     },
     {
-      "id": "zoro_footwear_sandal_02",
+      "id": "zoro_shoes_sandal_02",
       "nome": "Sandália Wano 02 (Frontal)",
-      "categoria": "footwear",
-      "camada": "footwear",
-      "caminho": "assets/sprites/characters/zoro_wano/footwear/footwear_wano_sandal_front_02.png",
-      "caminhoFisico": "public/assets/sprites/characters/zoro_wano/footwear/footwear_wano_sandal_front_02.png",
+      "categoria": "shoes",
+      "camada": "shoes",
+      "caminho": "assets/sprites/characters/zoro_wano/shoes/shoes_wano_sandal_front_02.png",
+      "caminhoFisico": "public/assets/sprites/characters/zoro_wano/shoes/shoes_wano_sandal_front_02.png",
       "dimensoes": {
         "largura": 44,
         "altura": 33
@@ -6599,8 +6599,8 @@
         "habilitada": true,
         "algoritmo": "luminance_ramp_hsl_v1",
         "politicaCategoria": "conforme_materiais",
-        "mascaraCaminho": "assets/sprites/characters/zoro_wano/masks/footwear/footwear_wano_sandal_front_02_mask.png",
-        "mascaraCaminhoFisico": "public/assets/sprites/characters/zoro_wano/masks/footwear/footwear_wano_sandal_front_02_mask.png",
+        "mascaraCaminho": "assets/sprites/characters/zoro_wano/masks/shoes/shoes_wano_sandal_front_02_mask.png",
+        "mascaraCaminhoFisico": "public/assets/sprites/characters/zoro_wano/masks/shoes/shoes_wano_sandal_front_02_mask.png",
         "mascaraSha256": "27109921a591d311f47b775c98a69711b31936749daf01a330e3f7edffbf2729",
         "mascaraDimensoes": {
           "largura": 44,
@@ -6637,12 +6637,12 @@
       }
     },
     {
-      "id": "zoro_footwear_sandal_03",
+      "id": "zoro_shoes_sandal_03",
       "nome": "Sandália Wano 03 (Direita/Perfil)",
-      "categoria": "footwear",
-      "camada": "footwear",
-      "caminho": "assets/sprites/characters/zoro_wano/footwear/footwear_wano_sandal_right_03.png",
-      "caminhoFisico": "public/assets/sprites/characters/zoro_wano/footwear/footwear_wano_sandal_right_03.png",
+      "categoria": "shoes",
+      "camada": "shoes",
+      "caminho": "assets/sprites/characters/zoro_wano/shoes/shoes_wano_sandal_right_03.png",
+      "caminhoFisico": "public/assets/sprites/characters/zoro_wano/shoes/shoes_wano_sandal_right_03.png",
       "dimensoes": {
         "largura": 45,
         "altura": 35
@@ -6732,8 +6732,8 @@
         "habilitada": true,
         "algoritmo": "luminance_ramp_hsl_v1",
         "politicaCategoria": "conforme_materiais",
-        "mascaraCaminho": "assets/sprites/characters/zoro_wano/masks/footwear/footwear_wano_sandal_right_03_mask.png",
-        "mascaraCaminhoFisico": "public/assets/sprites/characters/zoro_wano/masks/footwear/footwear_wano_sandal_right_03_mask.png",
+        "mascaraCaminho": "assets/sprites/characters/zoro_wano/masks/shoes/shoes_wano_sandal_right_03_mask.png",
+        "mascaraCaminhoFisico": "public/assets/sprites/characters/zoro_wano/masks/shoes/shoes_wano_sandal_right_03_mask.png",
         "mascaraSha256": "cee1ed080d2f5b93a5424bd7eafab40627ac379517c10b2b47c594dfb131fc78",
         "mascaraDimensoes": {
           "largura": 45,
@@ -6770,12 +6770,12 @@
       }
     },
     {
-      "id": "zoro_footwear_boot_01",
+      "id": "zoro_shoes_boot_01",
       "nome": "Bota de Couro 01 (Perfil)",
-      "categoria": "footwear",
-      "camada": "footwear",
-      "caminho": "assets/sprites/characters/zoro_wano/footwear/footwear_leather_boot_side_01.png",
-      "caminhoFisico": "public/assets/sprites/characters/zoro_wano/footwear/footwear_leather_boot_side_01.png",
+      "categoria": "shoes",
+      "camada": "shoes",
+      "caminho": "assets/sprites/characters/zoro_wano/shoes/shoes_leather_boot_side_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/zoro_wano/shoes/shoes_leather_boot_side_01.png",
       "dimensoes": {
         "largura": 64,
         "altura": 48
@@ -6865,8 +6865,8 @@
         "habilitada": true,
         "algoritmo": "luminance_ramp_hsl_v1",
         "politicaCategoria": "conforme_materiais",
-        "mascaraCaminho": "assets/sprites/characters/zoro_wano/masks/footwear/footwear_leather_boot_side_01_mask.png",
-        "mascaraCaminhoFisico": "public/assets/sprites/characters/zoro_wano/masks/footwear/footwear_leather_boot_side_01_mask.png",
+        "mascaraCaminho": "assets/sprites/characters/zoro_wano/masks/shoes/shoes_leather_boot_side_01_mask.png",
+        "mascaraCaminhoFisico": "public/assets/sprites/characters/zoro_wano/masks/shoes/shoes_leather_boot_side_01_mask.png",
         "mascaraSha256": "83a9d3fb3a979dc0107655af7e2ddcd5a327c87a536cc2e5688c47562f3d6cab",
         "mascaraDimensoes": {
           "largura": 64,
@@ -6892,12 +6892,12 @@
       }
     },
     {
-      "id": "zoro_footwear_boot_02",
+      "id": "zoro_shoes_boot_02",
       "nome": "Bota de Couro 02 (Frontal)",
-      "categoria": "footwear",
-      "camada": "footwear",
-      "caminho": "assets/sprites/characters/zoro_wano/footwear/footwear_leather_boot_front_02.png",
-      "caminhoFisico": "public/assets/sprites/characters/zoro_wano/footwear/footwear_leather_boot_front_02.png",
+      "categoria": "shoes",
+      "camada": "shoes",
+      "caminho": "assets/sprites/characters/zoro_wano/shoes/shoes_leather_boot_front_02.png",
+      "caminhoFisico": "public/assets/sprites/characters/zoro_wano/shoes/shoes_leather_boot_front_02.png",
       "dimensoes": {
         "largura": 45,
         "altura": 48
@@ -6987,8 +6987,8 @@
         "habilitada": true,
         "algoritmo": "luminance_ramp_hsl_v1",
         "politicaCategoria": "conforme_materiais",
-        "mascaraCaminho": "assets/sprites/characters/zoro_wano/masks/footwear/footwear_leather_boot_front_02_mask.png",
-        "mascaraCaminhoFisico": "public/assets/sprites/characters/zoro_wano/masks/footwear/footwear_leather_boot_front_02_mask.png",
+        "mascaraCaminho": "assets/sprites/characters/zoro_wano/masks/shoes/shoes_leather_boot_front_02_mask.png",
+        "mascaraCaminhoFisico": "public/assets/sprites/characters/zoro_wano/masks/shoes/shoes_leather_boot_front_02_mask.png",
         "mascaraSha256": "93af57106d69396750c45483f5d77dfd3a1088ea3f2f9e62dea638aece60e0ff",
         "mascaraDimensoes": {
           "largura": 45,
@@ -7014,12 +7014,12 @@
       }
     },
     {
-      "id": "zoro_footwear_boot_03",
+      "id": "zoro_shoes_boot_03",
       "nome": "Bota de Couro 03 (3/4)",
-      "categoria": "footwear",
-      "camada": "footwear",
-      "caminho": "assets/sprites/characters/zoro_wano/footwear/footwear_leather_boot_angle_03.png",
-      "caminhoFisico": "public/assets/sprites/characters/zoro_wano/footwear/footwear_leather_boot_angle_03.png",
+      "categoria": "shoes",
+      "camada": "shoes",
+      "caminho": "assets/sprites/characters/zoro_wano/shoes/shoes_leather_boot_angle_03.png",
+      "caminhoFisico": "public/assets/sprites/characters/zoro_wano/shoes/shoes_leather_boot_angle_03.png",
       "dimensoes": {
         "largura": 52,
         "altura": 47
@@ -7109,8 +7109,8 @@
         "habilitada": true,
         "algoritmo": "luminance_ramp_hsl_v1",
         "politicaCategoria": "conforme_materiais",
-        "mascaraCaminho": "assets/sprites/characters/zoro_wano/masks/footwear/footwear_leather_boot_angle_03_mask.png",
-        "mascaraCaminhoFisico": "public/assets/sprites/characters/zoro_wano/masks/footwear/footwear_leather_boot_angle_03_mask.png",
+        "mascaraCaminho": "assets/sprites/characters/zoro_wano/masks/shoes/shoes_leather_boot_angle_03_mask.png",
+        "mascaraCaminhoFisico": "public/assets/sprites/characters/zoro_wano/masks/shoes/shoes_leather_boot_angle_03_mask.png",
         "mascaraSha256": "227f609fdeb1ab9b43cb13fedd5f95b5b15d3b19a8bf229ff0f2435ec8d9072c",
         "mascaraDimensoes": {
           "largura": 52,
@@ -12599,7 +12599,7 @@
       "headgear": 4,
       "face": 4,
       "bottom": 3,
-      "footwear": 6,
+      "shoes": 6,
       "accessories": 6,
       "weapons": 4
     }

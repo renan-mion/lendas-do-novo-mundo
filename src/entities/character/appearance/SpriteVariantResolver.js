@@ -80,8 +80,8 @@ export class SpriteVariantResolver {
       bottom: vest.bottom?.spriteKey
         ? { spriteKey: vest.bottom.spriteKey, cor: vest.bottom.cor, id: vest.bottom.id }
         : null,
-      footwear: vest.footwear?.spriteKey
-        ? { spriteKey: vest.footwear.spriteKey, cor: vest.footwear.cor, id: vest.footwear.id }
+      shoes: vest.shoes?.spriteKey
+        ? { spriteKey: vest.shoes.spriteKey, cor: vest.shoes.cor, id: vest.shoes.id }
         : null,
       accessories: vest.accessory?.spriteKey
         ? { spriteKey: vest.accessory.spriteKey, cor: vest.accessory.cor, id: vest.accessory.id }
@@ -164,9 +164,9 @@ export class SpriteVariantResolver {
         grupo: aparenciaNormalizada.anatomia?.paletaPele?.grupo || 'humana',
         statusDisponibilidade: STATUS_DISPONIBILIDADE_ASSET.PLANEJADO
       },
-      footwear:
-        !caudaSereianaAtiva && vest.footwear?.spriteKey
-          ? { ...this.enriquecerComManifesto(vest.footwear.id, vest.footwear.spriteKey), cor: vest.footwear.cor, id: vest.footwear.id }
+      shoes:
+        !caudaSereianaAtiva && vest.shoes?.spriteKey
+          ? { ...this.enriquecerComManifesto(vest.shoes.id, vest.shoes.spriteKey), cor: vest.shoes.cor, id: vest.shoes.id }
           : null,
       bottom: caudaSereianaAtiva
         ? { ...this.enriquecerComManifesto('race_sereiano_cauda', 'races/race_sereiano_cauda'), cor: corPele, id: 'cauda_sereiana' }

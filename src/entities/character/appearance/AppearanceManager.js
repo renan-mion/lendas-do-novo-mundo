@@ -109,7 +109,7 @@ export class AppearanceManager {
         ? varEntrada
         : variacoesPermitidas[0];
 
-    // Normaliza vestuário legado (top, bottom, footwear, accessory)
+    // Normaliza vestuário legado (top, bottom, shoes, accessory)
     const padraoVest = this.clothingManager.obterConjuntoPadraoParaRaca(
       racaId,
       defRacial,
@@ -132,7 +132,7 @@ export class AppearanceManager {
         id: padraoVest.bottom?.id || 'bottom_calca_aventureiro',
         cor: dadosEntrada.corCalca || padraoVest.bottom?.cor || '#1d4ed8'
       },
-      footwear: entradaVest.footwear || entradaVestMod.footwear || padraoVest.footwear,
+      shoes: entradaVest.shoes || entradaVestMod.shoes || padraoVest.shoes,
       accessory:
         entradaVest.accessory ||
         (acessorioLegadoId ? { id: acessorioLegadoId, cor: '#facc15' } : padraoVest.accessory)

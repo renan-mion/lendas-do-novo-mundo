@@ -9,7 +9,7 @@ export const ORDEM_CAMADAS_PERSONAGEM = Object.freeze([
   'face',
   'racialFeatures',
   'hair',
-  'footwear',
+  'shoes',
   'bottom',
   'top',
   'accessories'
@@ -22,7 +22,7 @@ export const ORDEM_CAMADAS_PERSONAGEM = Object.freeze([
  * - shadow: sombra elíptica de contato no solo (sempre abaixo dos pés).
  * - body: silhueta anatômica / estrutura corporal do rig (contornos e volumes neutros).
  * - skin: tonalização/textura cutânea, pelagem (Mink), escamas (Homem-Peixe/Sereiano) ou chassi (Ciborgue) sobre `body`.
- * - footwear: calçados acoplados aos pés (desativado quando cauda sereiana aquática está ativa).
+ * - shoes: calçados acoplados aos pés (desativado quando cauda sereiana aquática está ativa).
  * - bottom: calças, bermudas, saias ou cauda sereiana.
  * - top: camisas, coletes, túnicas, luvas e uniformes base.
  * - outerwear: casacos abertos, sobretudos e sobreposições de ombro (suporta segmentos frente/costas).
@@ -43,7 +43,7 @@ export const RESPONSABILIDADES_CAMADAS = Object.freeze({
   shadow: 'Sombra de contato no solo sob a linha física dos pés.',
   body: 'Estrutura anatômica e silhueta base do rig (volumes e contornos neutros).',
   skin: 'Tonalização e textura de pele, pelagem (Mink), escamas ou chassi metálico aplicada sobre body.',
-  footwear: 'Calçados acoplados à linha dos pés.',
+  shoes: 'Calçados acoplados à linha dos pés.',
   bottom: 'Peças inferiores (calças, bermudas, saias) ou cauda aquática sereiana.',
   top: 'Peças superiores base (camisas, coletes, túnicas, luvas e uniformes).',
   outerwear: 'Sobreposições externas (sobretudos, casacos longos), suportando segmentos frente/costas.',
@@ -67,7 +67,7 @@ export const ORDEM_CAMADAS_MODULARES = Object.freeze([
   'weaponBack',
   'body',
   'skin',
-  'footwear',
+  'shoes',
   'bottom',
   'top',
   'outerwear',
@@ -97,7 +97,7 @@ export const ORDEM_CAMADAS_POR_DIRECAO = Object.freeze({
     'weaponBack',
     'body',
     'skin',
-    'footwear',
+    'shoes',
     'bottom',
     'top',
     'outerwear',
@@ -117,7 +117,7 @@ export const ORDEM_CAMADAS_POR_DIRECAO = Object.freeze({
     'weaponFront',
     'body',
     'skin',
-    'footwear',
+    'shoes',
     'bottom',
     'top',
     'outerwear',
@@ -135,7 +135,7 @@ export const ORDEM_CAMADAS_POR_DIRECAO = Object.freeze({
     'weaponBack',
     'body',
     'skin',
-    'footwear',
+    'shoes',
     'bottom',
     'top',
     'outerwear',
@@ -156,7 +156,7 @@ export const ORDEM_CAMADAS_POR_DIRECAO = Object.freeze({
     'weaponBack',
     'body',
     'skin',
-    'footwear',
+    'shoes',
     'bottom',
     'top',
     'outerwear',

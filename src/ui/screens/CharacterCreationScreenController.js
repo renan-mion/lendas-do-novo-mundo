@@ -48,7 +48,7 @@ const ROTULOS_CATEGORIA_DEMO = Object.freeze({
   headgear: '🏴 Bandanas',
   face: '👁️ Rostos',
   bottom: '👖 Calças / Hakama',
-  footwear: '🩴 Calçados',
+  shoes: '🩴 Calçados',
   accessories: '🎗️ Acessórios',
   weapons: '⚔️ Armas'
 });
@@ -171,7 +171,7 @@ export class CharacterCreationScreenController {
       'criacao-cor-pele',
       'criacao-roupa-top',
       'criacao-roupa-bottom',
-      'criacao-roupa-footwear'
+      'criacao-roupa-shoes'
     ].forEach((id) => {
       document.getElementById(id)?.addEventListener('change', () => {
         if (id === 'criacao-genero') {
@@ -608,7 +608,7 @@ export class CharacterCreationScreenController {
     const grupos = [
       ['criacao-roupa-top', 'top'],
       ['criacao-roupa-bottom', 'bottom'],
-      ['criacao-roupa-footwear', 'footwear']
+      ['criacao-roupa-shoes', 'shoes']
     ];
 
     for (const [selPecaId, cat] of grupos) {
@@ -716,7 +716,7 @@ export class CharacterCreationScreenController {
       vestuario: {
         top: resolverPeca('criacao-roupa-top', 'top'),
         bottom: resolverPeca('criacao-roupa-bottom', 'bottom'),
-        footwear: resolverPeca('criacao-roupa-footwear', 'footwear'),
+        shoes: resolverPeca('criacao-roupa-shoes', 'shoes'),
         accessory: { id: 'acc_nenhum', cor: '#ffffff' }
       }
     };

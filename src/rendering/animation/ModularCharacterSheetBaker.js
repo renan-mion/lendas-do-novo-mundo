@@ -36,7 +36,7 @@ const ANCORA_POR_CAMADA = Object.freeze({
   shadow: 'pes',
   body: 'pes',
   skin: 'pes',
-  footwear: 'pes',
+  shoes: 'pes',
   bottom: 'quadril',
   top: 'ombros',
   outerwear: 'ombros',

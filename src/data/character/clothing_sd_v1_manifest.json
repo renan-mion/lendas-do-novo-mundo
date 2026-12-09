@@ -14,7 +14,7 @@
   "ordemCamadas": [
     "body",
     "bottom",
-    "footwear",
+    "shoes",
     "top"
   ],
   "racasCompativeis": [
@@ -2551,8 +2551,8 @@
       "pecaId": "sd_boots_adventurer",
       "nome": "Botas de Couro Dobradas",
       "estilo": "aventureiro",
-      "categoria": "footwear",
-      "categoriaPasta": "footwear",
+      "categoria": "shoes",
+      "categoriaPasta": "shoes",
       "unissex": true,
       "generosCompativeis": [
         "masculino",
@@ -2564,8 +2564,8 @@
       "animacao": "idle",
       "quadroIndice": 1,
       "fallenUnificadoFrente": false,
-      "caminho": "assets/sprites/characters/clothing_sd_v1/footwear/sd_boots_adventurer/idle/down/frame_01.png",
-      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/footwear/sd_boots_adventurer/idle/down/frame_01.png",
+      "caminho": "assets/sprites/characters/clothing_sd_v1/shoes/sd_boots_adventurer/idle/down/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/shoes/sd_boots_adventurer/idle/down/frame_01.png",
       "dimensoes": {
         "largura": 128,
         "altura": 128
@@ -2593,8 +2593,8 @@
       "pecaId": "sd_boots_adventurer",
       "nome": "Botas de Couro Dobradas",
       "estilo": "aventureiro",
-      "categoria": "footwear",
-      "categoriaPasta": "footwear",
+      "categoria": "shoes",
+      "categoriaPasta": "shoes",
       "unissex": true,
       "generosCompativeis": [
         "masculino",
@@ -2606,8 +2606,8 @@
       "animacao": "walk",
       "quadroIndice": 1,
       "fallenUnificadoFrente": false,
-      "caminho": "assets/sprites/characters/clothing_sd_v1/footwear/sd_boots_adventurer/walk/down/frame_01.png",
-      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/footwear/sd_boots_adventurer/walk/down/frame_01.png",
+      "caminho": "assets/sprites/characters/clothing_sd_v1/shoes/sd_boots_adventurer/walk/down/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/shoes/sd_boots_adventurer/walk/down/frame_01.png",
       "dimensoes": {
         "largura": 128,
         "altura": 128
@@ -2635,8 +2635,8 @@
       "pecaId": "sd_boots_adventurer",
       "nome": "Botas de Couro Dobradas",
       "estilo": "aventureiro",
-      "categoria": "footwear",
-      "categoriaPasta": "footwear",
+      "categoria": "shoes",
+      "categoriaPasta": "shoes",
       "unissex": true,
       "generosCompativeis": [
         "masculino",
@@ -2648,8 +2648,8 @@
       "animacao": "walk",
       "quadroIndice": 2,
       "fallenUnificadoFrente": false,
-      "caminho": "assets/sprites/characters/clothing_sd_v1/footwear/sd_boots_adventurer/walk/down/frame_02.png",
-      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/footwear/sd_boots_adventurer/walk/down/frame_02.png",
+      "caminho": "assets/sprites/characters/clothing_sd_v1/shoes/sd_boots_adventurer/walk/down/frame_02.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/shoes/sd_boots_adventurer/walk/down/frame_02.png",
       "dimensoes": {
         "largura": 128,
         "altura": 128
@@ -2677,8 +2677,8 @@
       "pecaId": "sd_boots_adventurer",
       "nome": "Botas de Couro Dobradas",
       "estilo": "aventureiro",
-      "categoria": "footwear",
-      "categoriaPasta": "footwear",
+      "categoria": "shoes",
+      "categoriaPasta": "shoes",
       "unissex": true,
       "generosCompativeis": [
         "masculino",
@@ -2690,8 +2690,8 @@
       "animacao": "fallen",
       "quadroIndice": 1,
       "fallenUnificadoFrente": true,
-      "caminho": "assets/sprites/characters/clothing_sd_v1/footwear/sd_boots_adventurer/fallen/down/frame_01.png",
-      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/footwear/sd_boots_adventurer/fallen/down/frame_01.png",
+      "caminho": "assets/sprites/characters/clothing_sd_v1/shoes/sd_boots_adventurer/fallen/down/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/shoes/sd_boots_adventurer/fallen/down/frame_01.png",
       "dimensoes": {
         "largura": 128,
         "altura": 128
@@ -2719,8 +2719,8 @@
       "pecaId": "sd_boots_adventurer",
       "nome": "Botas de Couro Dobradas",
       "estilo": "aventureiro",
-      "categoria": "footwear",
-      "categoriaPasta": "footwear",
+      "categoria": "shoes",
+      "categoriaPasta": "shoes",
       "unissex": true,
       "generosCompativeis": [
         "masculino",
@@ -2732,8 +2732,8 @@
       "animacao": "idle",
       "quadroIndice": 1,
       "fallenUnificadoFrente": false,
-      "caminho": "assets/sprites/characters/clothing_sd_v1/footwear/sd_boots_adventurer/idle/up/frame_01.png",
-      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/footwear/sd_boots_adventurer/idle/up/frame_01.png",
+      "caminho": "assets/sprites/characters/clothing_sd_v1/shoes/sd_boots_adventurer/idle/up/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/shoes/sd_boots_adventurer/idle/up/frame_01.png",
       "dimensoes": {
         "largura": 128,
         "altura": 128
@@ -2761,8 +2761,8 @@
       "pecaId": "sd_boots_adventurer",
       "nome": "Botas de Couro Dobradas",
       "estilo": "aventureiro",
-      "categoria": "footwear",
-      "categoriaPasta": "footwear",
+      "categoria": "shoes",
+      "categoriaPasta": "shoes",
       "unissex": true,
       "generosCompativeis": [
         "masculino",
@@ -2774,8 +2774,8 @@
       "animacao": "walk",
       "quadroIndice": 1,
       "fallenUnificadoFrente": false,
-      "caminho": "assets/sprites/characters/clothing_sd_v1/footwear/sd_boots_adventurer/walk/up/frame_01.png",
-      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/footwear/sd_boots_adventurer/walk/up/frame_01.png",
+      "caminho": "assets/sprites/characters/clothing_sd_v1/shoes/sd_boots_adventurer/walk/up/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/shoes/sd_boots_adventurer/walk/up/frame_01.png",
       "dimensoes": {
         "largura": 128,
         "altura": 128
@@ -2803,8 +2803,8 @@
       "pecaId": "sd_boots_adventurer",
       "nome": "Botas de Couro Dobradas",
       "estilo": "aventureiro",
-      "categoria": "footwear",
-      "categoriaPasta": "footwear",
+      "categoria": "shoes",
+      "categoriaPasta": "shoes",
       "unissex": true,
       "generosCompativeis": [
         "masculino",
@@ -2816,8 +2816,8 @@
       "animacao": "walk",
       "quadroIndice": 2,
       "fallenUnificadoFrente": false,
-      "caminho": "assets/sprites/characters/clothing_sd_v1/footwear/sd_boots_adventurer/walk/up/frame_02.png",
-      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/footwear/sd_boots_adventurer/walk/up/frame_02.png",
+      "caminho": "assets/sprites/characters/clothing_sd_v1/shoes/sd_boots_adventurer/walk/up/frame_02.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/shoes/sd_boots_adventurer/walk/up/frame_02.png",
       "dimensoes": {
         "largura": 128,
         "altura": 128
@@ -2845,8 +2845,8 @@
       "pecaId": "sd_boots_adventurer",
       "nome": "Botas de Couro Dobradas",
       "estilo": "aventureiro",
-      "categoria": "footwear",
-      "categoriaPasta": "footwear",
+      "categoria": "shoes",
+      "categoriaPasta": "shoes",
       "unissex": true,
       "generosCompativeis": [
         "masculino",
@@ -2858,8 +2858,8 @@
       "animacao": "idle",
       "quadroIndice": 1,
       "fallenUnificadoFrente": false,
-      "caminho": "assets/sprites/characters/clothing_sd_v1/footwear/sd_boots_adventurer/idle/left/frame_01.png",
-      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/footwear/sd_boots_adventurer/idle/left/frame_01.png",
+      "caminho": "assets/sprites/characters/clothing_sd_v1/shoes/sd_boots_adventurer/idle/left/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/shoes/sd_boots_adventurer/idle/left/frame_01.png",
       "dimensoes": {
         "largura": 128,
         "altura": 128
@@ -2887,8 +2887,8 @@
       "pecaId": "sd_boots_adventurer",
       "nome": "Botas de Couro Dobradas",
       "estilo": "aventureiro",
-      "categoria": "footwear",
-      "categoriaPasta": "footwear",
+      "categoria": "shoes",
+      "categoriaPasta": "shoes",
       "unissex": true,
       "generosCompativeis": [
         "masculino",
@@ -2900,8 +2900,8 @@
       "animacao": "walk",
       "quadroIndice": 1,
       "fallenUnificadoFrente": false,
-      "caminho": "assets/sprites/characters/clothing_sd_v1/footwear/sd_boots_adventurer/walk/left/frame_01.png",
-      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/footwear/sd_boots_adventurer/walk/left/frame_01.png",
+      "caminho": "assets/sprites/characters/clothing_sd_v1/shoes/sd_boots_adventurer/walk/left/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/shoes/sd_boots_adventurer/walk/left/frame_01.png",
       "dimensoes": {
         "largura": 128,
         "altura": 128
@@ -2929,8 +2929,8 @@
       "pecaId": "sd_boots_adventurer",
       "nome": "Botas de Couro Dobradas",
       "estilo": "aventureiro",
-      "categoria": "footwear",
-      "categoriaPasta": "footwear",
+      "categoria": "shoes",
+      "categoriaPasta": "shoes",
       "unissex": true,
       "generosCompativeis": [
         "masculino",
@@ -2942,8 +2942,8 @@
       "animacao": "walk",
       "quadroIndice": 2,
       "fallenUnificadoFrente": false,
-      "caminho": "assets/sprites/characters/clothing_sd_v1/footwear/sd_boots_adventurer/walk/left/frame_02.png",
-      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/footwear/sd_boots_adventurer/walk/left/frame_02.png",
+      "caminho": "assets/sprites/characters/clothing_sd_v1/shoes/sd_boots_adventurer/walk/left/frame_02.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/shoes/sd_boots_adventurer/walk/left/frame_02.png",
       "dimensoes": {
         "largura": 128,
         "altura": 128
@@ -2971,8 +2971,8 @@
       "pecaId": "sd_boots_sailor",
       "nome": "Botas Navais Pretas",
       "estilo": "marinheiro",
-      "categoria": "footwear",
-      "categoriaPasta": "footwear",
+      "categoria": "shoes",
+      "categoriaPasta": "shoes",
       "unissex": true,
       "generosCompativeis": [
         "masculino",
@@ -2984,8 +2984,8 @@
       "animacao": "idle",
       "quadroIndice": 1,
       "fallenUnificadoFrente": false,
-      "caminho": "assets/sprites/characters/clothing_sd_v1/footwear/sd_boots_sailor/idle/down/frame_01.png",
-      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/footwear/sd_boots_sailor/idle/down/frame_01.png",
+      "caminho": "assets/sprites/characters/clothing_sd_v1/shoes/sd_boots_sailor/idle/down/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/shoes/sd_boots_sailor/idle/down/frame_01.png",
       "dimensoes": {
         "largura": 128,
         "altura": 128
@@ -3013,8 +3013,8 @@
       "pecaId": "sd_boots_sailor",
       "nome": "Botas Navais Pretas",
       "estilo": "marinheiro",
-      "categoria": "footwear",
-      "categoriaPasta": "footwear",
+      "categoria": "shoes",
+      "categoriaPasta": "shoes",
       "unissex": true,
       "generosCompativeis": [
         "masculino",
@@ -3026,8 +3026,8 @@
       "animacao": "walk",
       "quadroIndice": 1,
       "fallenUnificadoFrente": false,
-      "caminho": "assets/sprites/characters/clothing_sd_v1/footwear/sd_boots_sailor/walk/down/frame_01.png",
-      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/footwear/sd_boots_sailor/walk/down/frame_01.png",
+      "caminho": "assets/sprites/characters/clothing_sd_v1/shoes/sd_boots_sailor/walk/down/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/shoes/sd_boots_sailor/walk/down/frame_01.png",
       "dimensoes": {
         "largura": 128,
         "altura": 128
@@ -3055,8 +3055,8 @@
       "pecaId": "sd_boots_sailor",
       "nome": "Botas Navais Pretas",
       "estilo": "marinheiro",
-      "categoria": "footwear",
-      "categoriaPasta": "footwear",
+      "categoria": "shoes",
+      "categoriaPasta": "shoes",
       "unissex": true,
       "generosCompativeis": [
         "masculino",
@@ -3068,8 +3068,8 @@
       "animacao": "walk",
       "quadroIndice": 2,
       "fallenUnificadoFrente": false,
-      "caminho": "assets/sprites/characters/clothing_sd_v1/footwear/sd_boots_sailor/walk/down/frame_02.png",
-      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/footwear/sd_boots_sailor/walk/down/frame_02.png",
+      "caminho": "assets/sprites/characters/clothing_sd_v1/shoes/sd_boots_sailor/walk/down/frame_02.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/shoes/sd_boots_sailor/walk/down/frame_02.png",
       "dimensoes": {
         "largura": 128,
         "altura": 128
@@ -3097,8 +3097,8 @@
       "pecaId": "sd_boots_sailor",
       "nome": "Botas Navais Pretas",
       "estilo": "marinheiro",
-      "categoria": "footwear",
-      "categoriaPasta": "footwear",
+      "categoria": "shoes",
+      "categoriaPasta": "shoes",
       "unissex": true,
       "generosCompativeis": [
         "masculino",
@@ -3110,8 +3110,8 @@
       "animacao": "fallen",
       "quadroIndice": 1,
       "fallenUnificadoFrente": true,
-      "caminho": "assets/sprites/characters/clothing_sd_v1/footwear/sd_boots_sailor/fallen/down/frame_01.png",
-      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/footwear/sd_boots_sailor/fallen/down/frame_01.png",
+      "caminho": "assets/sprites/characters/clothing_sd_v1/shoes/sd_boots_sailor/fallen/down/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/shoes/sd_boots_sailor/fallen/down/frame_01.png",
       "dimensoes": {
         "largura": 128,
         "altura": 128
@@ -3139,8 +3139,8 @@
       "pecaId": "sd_boots_sailor",
       "nome": "Botas Navais Pretas",
       "estilo": "marinheiro",
-      "categoria": "footwear",
-      "categoriaPasta": "footwear",
+      "categoria": "shoes",
+      "categoriaPasta": "shoes",
       "unissex": true,
       "generosCompativeis": [
         "masculino",
@@ -3152,8 +3152,8 @@
       "animacao": "idle",
       "quadroIndice": 1,
       "fallenUnificadoFrente": false,
-      "caminho": "assets/sprites/characters/clothing_sd_v1/footwear/sd_boots_sailor/idle/up/frame_01.png",
-      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/footwear/sd_boots_sailor/idle/up/frame_01.png",
+      "caminho": "assets/sprites/characters/clothing_sd_v1/shoes/sd_boots_sailor/idle/up/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/shoes/sd_boots_sailor/idle/up/frame_01.png",
       "dimensoes": {
         "largura": 128,
         "altura": 128
@@ -3181,8 +3181,8 @@
       "pecaId": "sd_boots_sailor",
       "nome": "Botas Navais Pretas",
       "estilo": "marinheiro",
-      "categoria": "footwear",
-      "categoriaPasta": "footwear",
+      "categoria": "shoes",
+      "categoriaPasta": "shoes",
       "unissex": true,
       "generosCompativeis": [
         "masculino",
@@ -3194,8 +3194,8 @@
       "animacao": "walk",
       "quadroIndice": 1,
       "fallenUnificadoFrente": false,
-      "caminho": "assets/sprites/characters/clothing_sd_v1/footwear/sd_boots_sailor/walk/up/frame_01.png",
-      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/footwear/sd_boots_sailor/walk/up/frame_01.png",
+      "caminho": "assets/sprites/characters/clothing_sd_v1/shoes/sd_boots_sailor/walk/up/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/shoes/sd_boots_sailor/walk/up/frame_01.png",
       "dimensoes": {
         "largura": 128,
         "altura": 128
@@ -3223,8 +3223,8 @@
       "pecaId": "sd_boots_sailor",
       "nome": "Botas Navais Pretas",
       "estilo": "marinheiro",
-      "categoria": "footwear",
-      "categoriaPasta": "footwear",
+      "categoria": "shoes",
+      "categoriaPasta": "shoes",
       "unissex": true,
       "generosCompativeis": [
         "masculino",
@@ -3236,8 +3236,8 @@
       "animacao": "walk",
       "quadroIndice": 2,
       "fallenUnificadoFrente": false,
-      "caminho": "assets/sprites/characters/clothing_sd_v1/footwear/sd_boots_sailor/walk/up/frame_02.png",
-      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/footwear/sd_boots_sailor/walk/up/frame_02.png",
+      "caminho": "assets/sprites/characters/clothing_sd_v1/shoes/sd_boots_sailor/walk/up/frame_02.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/shoes/sd_boots_sailor/walk/up/frame_02.png",
       "dimensoes": {
         "largura": 128,
         "altura": 128
@@ -3265,8 +3265,8 @@
       "pecaId": "sd_boots_sailor",
       "nome": "Botas Navais Pretas",
       "estilo": "marinheiro",
-      "categoria": "footwear",
-      "categoriaPasta": "footwear",
+      "categoria": "shoes",
+      "categoriaPasta": "shoes",
       "unissex": true,
       "generosCompativeis": [
         "masculino",
@@ -3278,8 +3278,8 @@
       "animacao": "idle",
       "quadroIndice": 1,
       "fallenUnificadoFrente": false,
-      "caminho": "assets/sprites/characters/clothing_sd_v1/footwear/sd_boots_sailor/idle/left/frame_01.png",
-      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/footwear/sd_boots_sailor/idle/left/frame_01.png",
+      "caminho": "assets/sprites/characters/clothing_sd_v1/shoes/sd_boots_sailor/idle/left/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/shoes/sd_boots_sailor/idle/left/frame_01.png",
       "dimensoes": {
         "largura": 128,
         "altura": 128
@@ -3307,8 +3307,8 @@
       "pecaId": "sd_boots_sailor",
       "nome": "Botas Navais Pretas",
       "estilo": "marinheiro",
-      "categoria": "footwear",
-      "categoriaPasta": "footwear",
+      "categoria": "shoes",
+      "categoriaPasta": "shoes",
       "unissex": true,
       "generosCompativeis": [
         "masculino",
@@ -3320,8 +3320,8 @@
       "animacao": "walk",
       "quadroIndice": 1,
       "fallenUnificadoFrente": false,
-      "caminho": "assets/sprites/characters/clothing_sd_v1/footwear/sd_boots_sailor/walk/left/frame_01.png",
-      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/footwear/sd_boots_sailor/walk/left/frame_01.png",
+      "caminho": "assets/sprites/characters/clothing_sd_v1/shoes/sd_boots_sailor/walk/left/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/shoes/sd_boots_sailor/walk/left/frame_01.png",
       "dimensoes": {
         "largura": 128,
         "altura": 128
@@ -3349,8 +3349,8 @@
       "pecaId": "sd_boots_sailor",
       "nome": "Botas Navais Pretas",
       "estilo": "marinheiro",
-      "categoria": "footwear",
-      "categoriaPasta": "footwear",
+      "categoria": "shoes",
+      "categoriaPasta": "shoes",
       "unissex": true,
       "generosCompativeis": [
         "masculino",
@@ -3362,8 +3362,8 @@
       "animacao": "walk",
       "quadroIndice": 2,
       "fallenUnificadoFrente": false,
-      "caminho": "assets/sprites/characters/clothing_sd_v1/footwear/sd_boots_sailor/walk/left/frame_02.png",
-      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/footwear/sd_boots_sailor/walk/left/frame_02.png",
+      "caminho": "assets/sprites/characters/clothing_sd_v1/shoes/sd_boots_sailor/walk/left/frame_02.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothing_sd_v1/shoes/sd_boots_sailor/walk/left/frame_02.png",
       "dimensoes": {
         "largura": 128,
         "altura": 128

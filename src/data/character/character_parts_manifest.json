@@ -2222,13 +2222,13 @@
       "statusDisponibilidade": "planejado"
     },
     {
-      "id": "footwear_botas_couro",
+      "id": "shoes_botas_couro",
       "nome": "Botas de Couro Naval",
-      "categoria": "footwear",
-      "subcategoria": "footwear",
-      "camada": "footwear",
+      "categoria": "shoes",
+      "subcategoria": "shoes",
+      "camada": "shoes",
       "caminho": null,
-      "caminhoPrevisto": "assets/sprites/characters/clothing/footwear/footwear_botas_couro_move.png",
+      "caminhoPrevisto": "assets/sprites/characters/clothing/shoes/shoes_botas_couro_move.png",
       "racasCompativeis": [
         "*"
       ],
@@ -2273,13 +2273,13 @@
       "statusDisponibilidade": "planejado"
     },
     {
-      "id": "footwear_sandalias_palha",
+      "id": "shoes_sandalias_palha",
       "nome": "Sandálias Leves de Viagem",
-      "categoria": "footwear",
-      "subcategoria": "footwear",
-      "camada": "footwear",
+      "categoria": "shoes",
+      "subcategoria": "shoes",
+      "camada": "shoes",
       "caminho": null,
-      "caminhoPrevisto": "assets/sprites/characters/clothing/footwear/footwear_sandalias_palha_move.png",
+      "caminhoPrevisto": "assets/sprites/characters/clothing/shoes/shoes_sandalias_palha_move.png",
       "racasCompativeis": [
         "*"
       ],

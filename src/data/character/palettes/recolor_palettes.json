@@ -37,7 +37,7 @@
       "paletaGrupo": "bandana",
       "descricao": "Bandanas e chapéus: recoloração com preservação de dobras e contornos."
     },
-    "footwear": {
+    "shoes": {
       "recolorivel": true,
       "modo": "conforme_materiais",
       "permitirCorPersonalizada": true,

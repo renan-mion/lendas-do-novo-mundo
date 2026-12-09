@@ -5,7 +5,7 @@ import { ClothingLayerResolver } from './ClothingLayerResolver.js';
 const TODAS_CATEGORIAS_VALIDAVEIS = Object.freeze([
   'top',
   'bottom',
-  'footwear',
+  'shoes',
   'accessory',
   'outerwear',
   'cape',
@@ -67,7 +67,7 @@ export class ClothingManager {
     return {
       top: pick('top', 'top_camisa_pirata'),
       bottom: pick('bottom', 'bottom_calca_aventureiro'),
-      footwear: pick('footwear', 'footwear_botas_couro'),
+      shoes: pick('shoes', 'shoes_botas_couro'),
       accessory: pick('accessory', 'acc_chapeu_palha')
     };
   }

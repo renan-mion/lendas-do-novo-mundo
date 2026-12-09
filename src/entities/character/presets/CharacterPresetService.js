@@ -74,13 +74,13 @@ export class CharacterPresetService {
       vestuario: {
         top: pecas.top ? { id: pecas.top, cor: cores.corTop } : null,
         bottom: pecas.bottom ? { id: pecas.bottom, cor: cores.corBottom } : null,
-        footwear: pecas.footwear ? { id: pecas.footwear, cor: cores.corFootwear } : null,
+        shoes: pecas.shoes ? { id: pecas.shoes, cor: cores.corshoes } : null,
         accessory: acess.accessory ? { id: acess.accessory, cor: cores.corAccessory || '#ffffff' } : null
       },
       vestimentas: {
         top: pecas.top ? { id: pecas.top, cor: cores.corTop } : null,
         bottom: pecas.bottom ? { id: pecas.bottom, cor: cores.corBottom } : null,
-        footwear: pecas.footwear ? { id: pecas.footwear, cor: cores.corFootwear } : null,
+        shoes: pecas.shoes ? { id: pecas.shoes, cor: cores.corshoes } : null,
         outerwear: pecas.outerwear ? { id: pecas.outerwear, cor: cores.corOuterwear } : null,
         cape: pecas.backGear && String(pecas.backGear).startsWith('cape_')
           ? { id: pecas.backGear, cor: cores.corCape }

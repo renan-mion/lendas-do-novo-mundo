@@ -1,4 +1,4 @@
-const CATEGORIAS_LEGADAS = Object.freeze(['top', 'bottom', 'footwear', 'accessory']);
+const CATEGORIAS_LEGADAS = Object.freeze(['top', 'bottom', 'shoes', 'accessory']);
 const CATEGORIAS_MODULARES_EXTRAS = Object.freeze([
   'outerwear',
   'cape',

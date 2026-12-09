@@ -477,7 +477,7 @@ export class AppearanceEditorModalController {
       'marcaFacial',
       'top',
       'bottom',
-      'footwear',
+      'shoes',
       'outerwear',
       'cape',
       'gloves',
@@ -548,7 +548,7 @@ export class AppearanceEditorModalController {
     } else if (campo === 'corCabelo') {
       candidato.corCabelo = valor;
       candidato.cabecaERosto.cabelo.cor = valor;
-    } else if (['top', 'bottom', 'footwear', 'accessory'].includes(campo)) {
+    } else if (['top', 'bottom', 'shoes', 'accessory'].includes(campo)) {
       const pecaId = typeof valor === 'object' ? valor?.id : valor;
       const pecaDef = this.appearanceManager.clothingManager.registry.obter(pecaId);
       const cor = (typeof valor === 'object' && valor?.cor) || opcoes.cor || pecaDef?.corPadrao || '#ffffff';
@@ -710,7 +710,7 @@ export class AppearanceEditorModalController {
         this.rascunho.cabecaERosto.cabelo.cor = hexResolvido;
       } else if (camada === 'eyes') {
         this.rascunho.cabecaERosto.olhos.cor = hexResolvido;
-      } else if (['top', 'bottom', 'footwear', 'outerwear', 'cape', 'gloves', 'belt'].includes(camada)) {
+      } else if (['top', 'bottom', 'shoes', 'outerwear', 'cape', 'gloves', 'belt'].includes(camada)) {
         if (this.rascunho.vestimentas?.[camada]) this.rascunho.vestimentas[camada].cor = hexResolvido;
         if (this.rascunho.vestuario?.[camada]) this.rascunho.vestuario[camada].cor = hexResolvido;
         if (camada === 'top') this.rascunho.corRoupa = hexResolvido;
@@ -747,7 +747,7 @@ export class AppearanceEditorModalController {
       this.rascunho.cabecaERosto.cabelo.cor = this.snapshotInicial.cabecaERosto?.cabelo?.cor || this.snapshotInicial.corCabelo;
     } else if (camada === 'eyes') {
       this.rascunho.cabecaERosto.olhos.cor = this.snapshotInicial.cabecaERosto?.olhos?.cor || '#0f172a';
-    } else if (['top', 'bottom', 'footwear'].includes(camada)) {
+    } else if (['top', 'bottom', 'shoes'].includes(camada)) {
       const orig = this.snapshotInicial.vestuario?.[camada]?.cor;
       if (orig) {
         if (this.rascunho.vestuario?.[camada]) this.rascunho.vestuario[camada].cor = orig;
@@ -786,7 +786,7 @@ export class AppearanceEditorModalController {
     if (campo === 'marcaFacial') return this.rascunho.cabecaERosto?.marcasFaciais?.[0] || 'marca_nenhuma';
     if (campo === 'cabeloId') return this.rascunho.cabeloId;
     if (campo === 'corCabelo') return this.rascunho.corCabelo;
-    if (['top', 'bottom', 'footwear', 'accessory'].includes(campo)) return this.rascunho.vestuario?.[campo]?.id || null;
+    if (['top', 'bottom', 'shoes', 'accessory'].includes(campo)) return this.rascunho.vestuario?.[campo]?.id || null;
     if (['outerwear', 'cape', 'gloves', 'belt'].includes(campo)) return this.rascunho.vestimentas?.[campo]?.id || null;
     if (['headgear', 'eyewear', 'mask', 'backpack'].includes(campo)) {
       return this.rascunho.acessoriosEEquipamentos?.[campo]?.id || null;
@@ -1169,18 +1169,18 @@ export class AppearanceEditorModalController {
 
     const tops = mapearAtivas('top');
     const bottoms = mapearAtivas('bottom');
-    const footwears = mapearAtivas('footwear');
+    const shoess = mapearAtivas('shoes');
 
     container.innerHTML = `
       ${this.renderizarSecaoOpcoesPecas('Camisa (Top)', 'top', tops)}
       ${this.renderizarSecaoOpcoesPecas('Calça (Bottom)', 'bottom', bottoms)}
-      ${this.renderizarSecaoOpcoesPecas('Calçado (Footwear)', 'footwear', footwears)}
+      ${this.renderizarSecaoOpcoesPecas('Calçado', 'shoes', shoess)}
     `;
 
     this.vincularEventosOpcoes(container, {
       top: tops,
       bottom: bottoms,
-      footwear: footwears
+      shoes: shoess
     });
   }
 

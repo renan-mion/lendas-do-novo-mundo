@@ -36,7 +36,7 @@
       "categoriasRoupasCompatíveis": [
         "top",
         "bottom",
-        "footwear",
+        "shoes",
         "accessory"
       ],
       "variacoesVisuais": [
@@ -106,7 +106,7 @@
         "marca_sardas"
       ],
       "categoriasModularesCompativeis": [
-        "footwear",
+        "shoes",
         "bottom",
         "top",
         "outerwear",
@@ -166,7 +166,7 @@
       "categoriasRoupasCompatíveis": [
         "top",
         "bottom",
-        "footwear",
+        "shoes",
         "accessory"
       ],
       "variacoesVisuais": [
@@ -257,7 +257,7 @@
         "marca_escamas_face"
       ],
       "categoriasModularesCompativeis": [
-        "footwear",
+        "shoes",
         "bottom",
         "top",
         "outerwear",
@@ -315,7 +315,7 @@
       "categoriasRoupasCompatíveis": [
         "top",
         "bottom",
-        "footwear",
+        "shoes",
         "accessory"
       ],
       "variacoesVisuais": [
@@ -366,7 +366,7 @@
           "opcional": true,
           "sobrescreveSlots": [
             "bottom",
-            "footwear"
+            "shoes"
           ]
         }
       ],
@@ -400,7 +400,7 @@
         "marca_escamas_face"
       ],
       "categoriasModularesCompativeis": [
-        "footwear",
+        "shoes",
         "bottom",
         "top",
         "outerwear",
@@ -456,7 +456,7 @@
       "categoriasRoupasCompatíveis": [
         "top",
         "bottom",
-        "footwear",
+        "shoes",
         "accessory"
       ],
       "variacoesVisuais": [
@@ -533,7 +533,7 @@
         "marca_cicatriz_olho"
       ],
       "categoriasModularesCompativeis": [
-        "footwear",
+        "shoes",
         "bottom",
         "top",
         "outerwear",
@@ -592,7 +592,7 @@
       "categoriasRoupasCompatíveis": [
         "top",
         "bottom",
-        "footwear",
+        "shoes",
         "accessory"
       ],
       "variacoesVisuais": [
@@ -679,7 +679,7 @@
         "marca_cicatriz_olho"
       ],
       "categoriasModularesCompativeis": [
-        "footwear",
+        "shoes",
         "bottom",
         "top",
         "outerwear",
@@ -739,7 +739,7 @@
       "categoriasRoupasCompatíveis": [
         "top",
         "bottom",
-        "footwear",
+        "shoes",
         "accessory"
       ],
       "variacoesVisuais": [
@@ -815,7 +815,7 @@
         "marca_juntas_metalicas"
       ],
       "categoriasModularesCompativeis": [
-        "footwear",
+        "shoes",
         "bottom",
         "top",
         "outerwear",
@@ -872,7 +872,7 @@
       "categoriasRoupasCompatíveis": [
         "top",
         "bottom",
-        "footwear",
+        "shoes",
         "accessory"
       ],
       "variacoesVisuais": [
@@ -947,7 +947,7 @@
         "marca_tatuagem_tribo"
       ],
       "categoriasModularesCompativeis": [
-        "footwear",
+        "shoes",
         "bottom",
         "top",
         "outerwear",

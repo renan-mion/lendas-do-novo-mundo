@@ -95,7 +95,7 @@ export const STATUS_DISPONIBILIDADE_ASSET = Object.freeze({
 });
 
 export const CATEGORIAS_VESTIMENTA_MODULAR = Object.freeze([
-  'footwear',
+  'shoes',
   'bottom',
   'top',
   'outerwear',
@@ -331,7 +331,7 @@ export function adaptarParaContratoModular({
   };
 
   const vestimentas = {
-    footwear: normalizarPecaOpcional(camadasVestuario.footwear, entradaVestMod.footwear),
+    shoes: normalizarPecaOpcional(camadasVestuario.shoes, entradaVestMod.shoes),
     bottom: normalizarPecaOpcional(camadasVestuario.bottom, entradaVestMod.bottom),
     top: normalizarPecaOpcional(camadasVestuario.top, entradaVestMod.top),
     outerwear: normalizarPecaOpcional(camadasModularesExtras.outerwear, entradaVestMod.outerwear),

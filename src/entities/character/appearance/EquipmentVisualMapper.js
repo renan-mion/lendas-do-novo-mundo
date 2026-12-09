@@ -13,8 +13,8 @@ export const CAMADA_PADRAO_POR_SLOT_EQUIPAMENTO = Object.freeze({
   armadura: 'outerwear',
   casaco: 'outerwear',
   outerwear: 'outerwear',
-  calcado: 'footwear',
-  footwear: 'footwear',
+  calcado: 'shoes',
+  shoes: 'shoes',
   chapeu: 'headgear',
   headgear: 'headgear',
   costas: 'backGear',
@@ -34,7 +34,7 @@ const CAMADAS_MODULARES_EQUIPAVEIS = new Set([
   'top',
   'bottom',
   'outerwear',
-  'footwear',
+  'shoes',
   'headgear',
   'accessories',
   'backGear',
@@ -190,9 +190,9 @@ export class EquipmentVisualMapper {
         copia.vestimentas.bottom = pecaVisual;
         copia.vestuario.bottom = pecaVisual;
         copia.corCalca = proj.cor;
-      } else if (proj.camada === 'footwear') {
-        copia.vestimentas.footwear = pecaVisual;
-        copia.vestuario.footwear = pecaVisual;
+      } else if (proj.camada === 'shoes') {
+        copia.vestimentas.shoes = pecaVisual;
+        copia.vestuario.shoes = pecaVisual;
       } else if (proj.camada === 'outerwear') {
         copia.vestimentas.outerwear = pecaVisual;
       } else if (proj.camada === 'headgear') {

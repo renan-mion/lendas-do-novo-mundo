@@ -297,7 +297,7 @@
         "pes": {
           "x": 32,
           "y": 56,
-          "zReferencia": "footwear"
+          "zReferencia": "shoes"
         },
         "costas": {
           "x": 32,
@@ -936,7 +936,7 @@
         "pes": {
           "x": 32,
           "y": 56,
-          "zReferencia": "footwear"
+          "zReferencia": "shoes"
         },
         "costas": {
           "x": 32,
@@ -1522,7 +1522,7 @@
         "pes": {
           "x": 32,
           "y": 64,
-          "zReferencia": "footwear"
+          "zReferencia": "shoes"
         },
         "costas": {
           "x": 32,
@@ -2113,7 +2113,7 @@
         "pes": {
           "x": 32,
           "y": 56,
-          "zReferencia": "footwear"
+          "zReferencia": "shoes"
         },
         "costas": {
           "x": 32,
@@ -2699,7 +2699,7 @@
         "pes": {
           "x": 32,
           "y": 56,
-          "zReferencia": "footwear"
+          "zReferencia": "shoes"
         },
         "costas": {
           "x": 32,
@@ -3290,7 +3290,7 @@
         "pes": {
           "x": 32,
           "y": 56,
-          "zReferencia": "footwear"
+          "zReferencia": "shoes"
         },
         "costas": {
           "x": 32,
@@ -3876,7 +3876,7 @@
         "pes": {
           "x": 32,
           "y": 64,
-          "zReferencia": "footwear"
+          "zReferencia": "shoes"
         },
         "costas": {
           "x": 32,
@@ -4457,7 +4457,7 @@
         "pes": {
           "x": 48,
           "y": 86,
-          "zReferencia": "footwear"
+          "zReferencia": "shoes"
         },
         "costas": {
           "x": 48,
@@ -5038,7 +5038,7 @@
         "pes": {
           "x": 32,
           "y": 56,
-          "zReferencia": "footwear"
+          "zReferencia": "shoes"
         },
         "costas": {
           "x": 32,
@@ -5678,17 +5678,17 @@
         "tornozeloEsquerdo": {
           "x": 43,
           "y": 84,
-          "zReferencia": "footwear"
+          "zReferencia": "shoes"
         },
         "tornozeloDireito": {
           "x": 53,
           "y": 84,
-          "zReferencia": "footwear"
+          "zReferencia": "shoes"
         },
         "pes": {
           "x": 48,
           "y": 88,
-          "zReferencia": "footwear"
+          "zReferencia": "shoes"
         },
         "costas": {
           "x": 48,
@@ -10955,12 +10955,12 @@
         "tornozeloEsquerdo": {
           "x": 58,
           "y": 110,
-          "zReferencia": "footwear"
+          "zReferencia": "shoes"
         },
         "tornozeloDireito": {
           "x": 69,
           "y": 110,
-          "zReferencia": "footwear"
+          "zReferencia": "shoes"
         },
         "pes": {
           "x": 64,

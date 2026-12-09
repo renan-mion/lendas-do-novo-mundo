@@ -284,7 +284,7 @@ export class ProceduralTextureFactory {
           px(xTorso + 1, yPernas + shiftEsq, 2, altPernas - 1, camada.cor);
           px(xTorso + largTorso - 3, yPernas + shiftDir, 2, altPernas - 1, camada.cor);
         }
-      } else if (camada.camada === 'footwear') {
+      } else if (camada.camada === 'shoes') {
         const yPe = Math.min(14, yPernas + altPernas - 1);
         px(xTorso + 1, yPe + shiftEsq, 2, 1, camada.cor);
         px(xTorso + largTorso - 3, yPe + shiftDir, 2, 1, camada.cor);

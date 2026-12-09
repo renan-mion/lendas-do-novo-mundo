@@ -14,7 +14,7 @@
   "ordemCamadas": [
     "body",
     "bottom",
-    "footwear",
+    "shoes",
     "top"
   ],
   "racasCompativeis": [
@@ -445,6 +445,762 @@
         "transparenciaValida": true
       },
       "sha256": "d0a2a33d4f2f396f21e377bf895cd34cf80b19e28f923ecf4adeb214f433e1e5"
+    },
+    {
+      "id": "sd_top_adventurer_sd_shoes_adventurer_idle_down_01",
+      "pecaId": "sd_boots_adventurer",
+      "nome": "Bota de Aventureiro",
+      "estilo": "aventureiro",
+      "categoria": "shoes",
+      "categoriaPasta": "shoes",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#78350f",
+      "direcao": "down",
+      "direcaoPt": "baixo",
+      "animacao": "idle",
+      "quadroIndice": 1,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sprites/characters/clothes/adventurer/shoes/down/idle/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothes/adventurer/shoes/down/idle/frame_01.png",
+      "dimensoes": {
+        "largura": 256,
+        "altura": 256
+      },
+      "areaOcupada": {
+        "x": 32,
+        "y": 55,
+        "largura": 62,
+        "altura": 33
+      },
+      "espelhamentoPermitido": false,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 1322,
+        "pixelsTransparentes": 15062,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "85991cc57f90e9a17049b0b4c4a5f0a7f52eb57b5743d7723ff124bd024a7bbc"
+    },
+    {
+      "id": "sd_top_adventurer_sd_shoes_adventurer_walk_down_01",
+      "pecaId": "sd_boots_adventurer",
+      "nome": "Bota de Aventureiro",
+      "estilo": "aventureiro",
+      "categoria": "shoes",
+      "categoriaPasta": "shoes",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#78350f",
+      "direcao": "down",
+      "direcaoPt": "baixo",
+      "animacao": "walk",
+      "quadroIndice": 1,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sprites/characters/clothes/adventurer/shoes/down/walk/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothes/adventurer/shoes/down/walk/frame_01.png",
+      "dimensoes": {
+        "largura": 256,
+        "altura": 256
+      },
+      "areaOcupada": {
+        "x": 32,
+        "y": 55,
+        "largura": 62,
+        "altura": 33
+      },
+      "espelhamentoPermitido": false,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 1322,
+        "pixelsTransparentes": 15062,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "85991cc57f90e9a17049b0b4c4a5f0a7f52eb57b5743d7723ff124bd024a7bbc"
+    },
+    {
+      "id": "sd_top_adventurer_sd_shoes_adventurer_walk_down_02",
+      "pecaId": "sd_boots_adventurer",
+      "nome": "Bota de Aventureiro",
+      "estilo": "aventureiro",
+      "categoria": "shoes",
+      "categoriaPasta": "shoes",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#78350f",
+      "direcao": "down",
+      "direcaoPt": "baixo",
+      "animacao": "walk",
+      "quadroIndice": 2,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sprites/characters/clothes/adventurer/shoes/down/walk/frame_02.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothes/adventurer/shoes/down/walk/frame_02.png",
+      "dimensoes": {
+        "largura": 256,
+        "altura": 256
+      },
+      "areaOcupada": {
+        "x": 32,
+        "y": 55,
+        "largura": 62,
+        "altura": 33
+      },
+      "espelhamentoPermitido": false,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 1322,
+        "pixelsTransparentes": 15062,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "85991cc57f90e9a17049b0b4c4a5f0a7f52eb57b5743d7723ff124bd024a7bbc"
+    },
+    {
+      "id": "sd_top_adventurer_sd_shoes_adventurer_idle_left_01",
+      "pecaId": "sd_boots_adventurer",
+      "nome": "Bota de Aventureiro",
+      "estilo": "aventureiro",
+      "categoria": "shoes",
+      "categoriaPasta": "shoes",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#78350f",
+      "direcao": "left",
+      "direcaoPt": "esquerda",
+      "animacao": "idle",
+      "quadroIndice": 1,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sprites/characters/clothes/adventurer/shoes/left/idle/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothes/adventurer/shoes/left/idle/frame_01.png",
+      "dimensoes": {
+        "largura": 256,
+        "altura": 256
+      },
+      "areaOcupada": {
+        "x": 32,
+        "y": 55,
+        "largura": 62,
+        "altura": 33
+      },
+      "espelhamentoPermitido": false,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 1322,
+        "pixelsTransparentes": 15062,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "85991cc57f90e9a17049b0b4c4a5f0a7f52eb57b5743d7723ff124bd024a7bbc"
+    },
+    {
+      "id": "sd_top_adventurer_sd_shoes_adventurer_walk_left_01",
+      "pecaId": "sd_boots_adventurer",
+      "nome": "Bota de Aventureiro",
+      "estilo": "aventureiro",
+      "categoria": "shoes",
+      "categoriaPasta": "shoes",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#78350f",
+      "direcao": "left",
+      "direcaoPt": "esquerda",
+      "animacao": "walk",
+      "quadroIndice": 1,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sprites/characters/clothes/adventurer/shoes/left/walk/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothes/adventurer/shoes/left/walk/frame_01.png",
+      "dimensoes": {
+        "largura": 256,
+        "altura": 256
+      },
+      "areaOcupada": {
+        "x": 32,
+        "y": 55,
+        "largura": 62,
+        "altura": 33
+      },
+      "espelhamentoPermitido": false,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 1322,
+        "pixelsTransparentes": 15062,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "85991cc57f90e9a17049b0b4c4a5f0a7f52eb57b5743d7723ff124bd024a7bbc"
+    },
+    {
+      "id": "sd_top_adventurer_sd_shoes_adventurer_walk_left_02",
+      "pecaId": "sd_boots_adventurer",
+      "nome": "Bota de Aventureiro",
+      "estilo": "aventureiro",
+      "categoria": "shoes",
+      "categoriaPasta": "shoes",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#78350f",
+      "direcao": "left",
+      "direcaoPt": "esquerda",
+      "animacao": "walk",
+      "quadroIndice": 2,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sprites/characters/clothes/adventurer/shoes/left/walk/frame_02.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothes/adventurer/shoes/left/walk/frame_02.png",
+      "dimensoes": {
+        "largura": 256,
+        "altura": 256
+      },
+      "areaOcupada": {
+        "x": 32,
+        "y": 55,
+        "largura": 62,
+        "altura": 33
+      },
+      "espelhamentoPermitido": false,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 1322,
+        "pixelsTransparentes": 15062,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "85991cc57f90e9a17049b0b4c4a5f0a7f52eb57b5743d7723ff124bd024a7bbc"
+    },
+    {
+      "id": "sd_top_adventurer_sd_shoes_adventurer_idle_up_01",
+      "pecaId": "sd_boots_adventurer",
+      "nome": "Bota de Aventureiro",
+      "estilo": "aventureiro",
+      "categoria": "shoes",
+      "categoriaPasta": "shoes",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#78350f",
+      "direcao": "up",
+      "direcaoPt": "cima",
+      "animacao": "idle",
+      "quadroIndice": 1,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sprites/characters/clothes/adventurer/shoes/up/idle/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothes/adventurer/shoes/up/idle/frame_01.png",
+      "dimensoes": {
+        "largura": 256,
+        "altura": 256
+      },
+      "areaOcupada": {
+        "x": 32,
+        "y": 55,
+        "largura": 62,
+        "altura": 33
+      },
+      "espelhamentoPermitido": false,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 1322,
+        "pixelsTransparentes": 15062,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "85991cc57f90e9a17049b0b4c4a5f0a7f52eb57b5743d7723ff124bd024a7bbc"
+    },
+    {
+      "id": "sd_top_adventurer_sd_shoes_adventurer_walk_up_01",
+      "pecaId": "sd_boots_adventurer",
+      "nome": "Bota de Aventureiro",
+      "estilo": "aventureiro",
+      "categoria": "shoes",
+      "categoriaPasta": "shoes",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#78350f",
+      "direcao": "up",
+      "direcaoPt": "cima",
+      "animacao": "walk",
+      "quadroIndice": 1,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sprites/characters/clothes/adventurer/shoes/up/walk/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothes/adventurer/shoes/up/walk/frame_01.png",
+      "dimensoes": {
+        "largura": 256,
+        "altura": 256
+      },
+      "areaOcupada": {
+        "x": 32,
+        "y": 55,
+        "largura": 62,
+        "altura": 33
+      },
+      "espelhamentoPermitido": false,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 1322,
+        "pixelsTransparentes": 15062,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "85991cc57f90e9a17049b0b4c4a5f0a7f52eb57b5743d7723ff124bd024a7bbc"
+    },
+    {
+      "id": "sd_top_adventurer_sd_shoes_adventurer_walk_up_02",
+      "pecaId": "sd_boots_adventurer",
+      "nome": "Bota de Aventureiro",
+      "estilo": "aventureiro",
+      "categoria": "shoes",
+      "categoriaPasta": "shoes",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#78350f",
+      "direcao": "up",
+      "direcaoPt": "cima",
+      "animacao": "walk",
+      "quadroIndice": 2,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sprites/characters/clothes/adventurer/shoes/up/walk/frame_02.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothes/adventurer/shoes/up/walk/frame_02.png",
+      "dimensoes": {
+        "largura": 256,
+        "altura": 256
+      },
+      "areaOcupada": {
+        "x": 32,
+        "y": 55,
+        "largura": 62,
+        "altura": 33
+      },
+      "espelhamentoPermitido": false,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 1322,
+        "pixelsTransparentes": 15062,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "85991cc57f90e9a17049b0b4c4a5f0a7f52eb57b5743d7723ff124bd024a7bbc"
+    },
+    {
+      "id": "sd_top_adventurer_sd_bottom_adventurer_idle_down_01",
+      "pecaId": "sd_bottom_adventurer",
+      "nome": "Calça de Aventureiro",
+      "estilo": "aventureiro",
+      "categoria": "bottom",
+      "categoriaPasta": "bottoms",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#78350f",
+      "direcao": "down",
+      "direcaoPt": "baixo",
+      "animacao": "idle",
+      "quadroIndice": 1,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sprites/characters/clothes/adventurer/bottom/down/idle/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothes/adventurer/bottom/down/idle/frame_01.png",
+      "dimensoes": {
+        "largura": 256,
+        "altura": 256
+      },
+      "areaOcupada": {
+        "x": 32,
+        "y": 55,
+        "largura": 62,
+        "altura": 33
+      },
+      "espelhamentoPermitido": false,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 1322,
+        "pixelsTransparentes": 15062,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "85991cc57f90e9a17049b0b4c4a5f0a7f52eb57b5743d7723ff124bd024a7bbc"
+    },
+    {
+      "id": "sd_top_adventurer_sd_bottom_adventurer_walk_down_01",
+      "pecaId": "sd_bottom_adventurer",
+      "nome": "Calça de Aventureiro",
+      "estilo": "aventureiro",
+      "categoria": "bottom",
+      "categoriaPasta": "bottoms",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#78350f",
+      "direcao": "down",
+      "direcaoPt": "baixo",
+      "animacao": "walk",
+      "quadroIndice": 1,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sprites/characters/clothes/adventurer/bottom/down/walk/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothes/adventurer/bottom/down/walk/frame_01.png",
+      "dimensoes": {
+        "largura": 256,
+        "altura": 256
+      },
+      "areaOcupada": {
+        "x": 32,
+        "y": 55,
+        "largura": 62,
+        "altura": 33
+      },
+      "espelhamentoPermitido": false,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 1322,
+        "pixelsTransparentes": 15062,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "85991cc57f90e9a17049b0b4c4a5f0a7f52eb57b5743d7723ff124bd024a7bbc"
+    },
+    {
+      "id": "sd_top_adventurer_sd_bottom_adventurer_walk_down_02",
+      "pecaId": "sd_bottom_adventurer",
+      "nome": "Calça de Aventureiro",
+      "estilo": "aventureiro",
+      "categoria": "bottom",
+      "categoriaPasta": "bottoms",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#78350f",
+      "direcao": "down",
+      "direcaoPt": "baixo",
+      "animacao": "walk",
+      "quadroIndice": 2,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sprites/characters/clothes/adventurer/bottom/down/walk/frame_02.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothes/adventurer/bottom/down/walk/frame_02.png",
+      "dimensoes": {
+        "largura": 256,
+        "altura": 256
+      },
+      "areaOcupada": {
+        "x": 32,
+        "y": 55,
+        "largura": 62,
+        "altura": 33
+      },
+      "espelhamentoPermitido": false,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 1322,
+        "pixelsTransparentes": 15062,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "85991cc57f90e9a17049b0b4c4a5f0a7f52eb57b5743d7723ff124bd024a7bbc"
+    },
+    {
+      "id": "sd_top_adventurer_sd_bottom_adventurer_idle_left_01",
+      "pecaId": "sd_bottom_adventurer",
+      "nome": "Calça de Aventureiro",
+      "estilo": "aventureiro",
+      "categoria": "bottom",
+      "categoriaPasta": "bottoms",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#78350f",
+      "direcao": "left",
+      "direcaoPt": "esquerda",
+      "animacao": "idle",
+      "quadroIndice": 1,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sprites/characters/clothes/adventurer/bottom/left/idle/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothes/adventurer/bottom/left/idle/frame_01.png",
+      "dimensoes": {
+        "largura": 256,
+        "altura": 256
+      },
+      "areaOcupada": {
+        "x": 32,
+        "y": 55,
+        "largura": 62,
+        "altura": 33
+      },
+      "espelhamentoPermitido": false,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 1322,
+        "pixelsTransparentes": 15062,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "85991cc57f90e9a17049b0b4c4a5f0a7f52eb57b5743d7723ff124bd024a7bbc"
+    },
+    {
+      "id": "sd_top_adventurer_sd_bottom_adventurer_walk_left_01",
+      "pecaId": "sd_bottom_adventurer",
+      "nome": "Calça de Aventureiro",
+      "estilo": "aventureiro",
+      "categoria": "bottom",
+      "categoriaPasta": "bottoms",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#78350f",
+      "direcao": "left",
+      "direcaoPt": "esquerda",
+      "animacao": "walk",
+      "quadroIndice": 1,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sprites/characters/clothes/adventurer/bottom/left/walk/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothes/adventurer/bottom/left/walk/frame_01.png",
+      "dimensoes": {
+        "largura": 256,
+        "altura": 256
+      },
+      "areaOcupada": {
+        "x": 32,
+        "y": 55,
+        "largura": 62,
+        "altura": 33
+      },
+      "espelhamentoPermitido": false,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 1322,
+        "pixelsTransparentes": 15062,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "85991cc57f90e9a17049b0b4c4a5f0a7f52eb57b5743d7723ff124bd024a7bbc"
+    },
+    {
+      "id": "sd_top_adventurer_sd_bottom_adventurer_walk_left_02",
+      "pecaId": "sd_bottom_adventurer",
+      "nome": "Calça de Aventureiro",
+      "estilo": "aventureiro",
+      "categoria": "bottom",
+      "categoriaPasta": "bottoms",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#78350f",
+      "direcao": "left",
+      "direcaoPt": "esquerda",
+      "animacao": "walk",
+      "quadroIndice": 2,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sprites/characters/clothes/adventurer/bottom/left/walk/frame_02.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothes/adventurer/bottom/left/walk/frame_02.png",
+      "dimensoes": {
+        "largura": 256,
+        "altura": 256
+      },
+      "areaOcupada": {
+        "x": 32,
+        "y": 55,
+        "largura": 62,
+        "altura": 33
+      },
+      "espelhamentoPermitido": false,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 1322,
+        "pixelsTransparentes": 15062,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "85991cc57f90e9a17049b0b4c4a5f0a7f52eb57b5743d7723ff124bd024a7bbc"
+    },
+    {
+      "id": "sd_top_adventurer_sd_bottom_adventurer_idle_up_01",
+      "pecaId": "sd_bottom_adventurer",
+      "nome": "Calça de Aventureiro",
+      "estilo": "aventureiro",
+      "categoria": "bottom",
+      "categoriaPasta": "bottoms",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#78350f",
+      "direcao": "up",
+      "direcaoPt": "cima",
+      "animacao": "idle",
+      "quadroIndice": 1,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sprites/characters/clothes/adventurer/bottom/up/idle/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothes/adventurer/bottom/up/idle/frame_01.png",
+      "dimensoes": {
+        "largura": 256,
+        "altura": 256
+      },
+      "areaOcupada": {
+        "x": 32,
+        "y": 55,
+        "largura": 62,
+        "altura": 33
+      },
+      "espelhamentoPermitido": false,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 1322,
+        "pixelsTransparentes": 15062,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "85991cc57f90e9a17049b0b4c4a5f0a7f52eb57b5743d7723ff124bd024a7bbc"
+    },
+    {
+      "id": "sd_top_adventurer_sd_bottom_adventurer_walk_up_01",
+      "pecaId": "sd_bottom_adventurer",
+      "nome": "Calça de Aventureiro",
+      "estilo": "aventureiro",
+      "categoria": "bottom",
+      "categoriaPasta": "bottoms",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#78350f",
+      "direcao": "up",
+      "direcaoPt": "cima",
+      "animacao": "walk",
+      "quadroIndice": 1,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sprites/characters/clothes/adventurer/bottom/up/walk/frame_01.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothes/adventurer/bottom/up/walk/frame_01.png",
+      "dimensoes": {
+        "largura": 256,
+        "altura": 256
+      },
+      "areaOcupada": {
+        "x": 32,
+        "y": 55,
+        "largura": 62,
+        "altura": 33
+      },
+      "espelhamentoPermitido": false,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 1322,
+        "pixelsTransparentes": 15062,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "85991cc57f90e9a17049b0b4c4a5f0a7f52eb57b5743d7723ff124bd024a7bbc"
+    },
+    {
+      "id": "sd_top_adventurer_sd_bottom_adventurer_walk_up_02",
+      "pecaId": "sd_bottom_adventurer",
+      "nome": "Calça de Aventureiro",
+      "estilo": "aventureiro",
+      "categoria": "bottom",
+      "categoriaPasta": "bottoms",
+      "unissex": true,
+      "generosCompativeis": [
+        "masculino",
+        "feminino"
+      ],
+      "corReferencia": "#78350f",
+      "direcao": "up",
+      "direcaoPt": "cima",
+      "animacao": "walk",
+      "quadroIndice": 2,
+      "fallenUnificadoFrente": false,
+      "caminho": "assets/sprites/characters/clothes/adventurer/bottom/up/walk/frame_02.png",
+      "caminhoFisico": "public/assets/sprites/characters/clothes/adventurer/bottom/up/walk/frame_02.png",
+      "dimensoes": {
+        "largura": 256,
+        "altura": 256
+      },
+      "areaOcupada": {
+        "x": 32,
+        "y": 55,
+        "largura": 62,
+        "altura": 33
+      },
+      "espelhamentoPermitido": false,
+      "disponivelParaJogo": true,
+      "estadoValidacao": "aprovado_producao",
+      "auditoria": {
+        "modo": "RGBA",
+        "pixelsOpacos": 1322,
+        "pixelsTransparentes": 15062,
+        "pixelsSemiTransparentesHaze": 0,
+        "transparenciaValida": true
+      },
+      "sha256": "85991cc57f90e9a17049b0b4c4a5f0a7f52eb57b5743d7723ff124bd024a7bbc"
     }
   ]
 }

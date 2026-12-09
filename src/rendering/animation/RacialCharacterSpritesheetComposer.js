@@ -160,10 +160,10 @@ export class RacialCharacterSpritesheetComposer {
       };
     }
 
-    // Resolve camadas modulares de roupas (`sd_top_adventurer`: bottom -> footwear -> top)
+    // Resolve camadas modulares de roupas (`sd_top_adventurer`: bottom -> shoes -> top)
     const vestuarioIds = {
       bottom: aparencia?.vestimentas?.bottom?.id || aparencia?.vestuario?.bottom?.id || null,
-      footwear: aparencia?.vestimentas?.footwear?.id || aparencia?.vestuario?.footwear?.id || null,
+      shoes: aparencia?.vestimentas?.shoes?.id || aparencia?.vestuario?.shoes?.id || null,
       top: aparencia?.vestimentas?.top?.id || aparencia?.vestuario?.top?.id || null
     };
     const precisaRoupas = ORDEM_CAMADAS_ROUPA_LATERAL.some(
@@ -352,7 +352,7 @@ export class RacialCharacterSpritesheetComposer {
         vestuario: {
           top: aparencia?.vestimentas?.top?.id || aparencia?.vestuario?.top?.id || null,
           bottom: aparencia?.vestimentas?.bottom?.id || aparencia?.vestuario?.bottom?.id || null,
-          footwear: aparencia?.vestimentas?.footwear?.id || aparencia?.vestuario?.footwear?.id || null
+          shoes: aparencia?.vestimentas?.shoes?.id || aparencia?.vestuario?.shoes?.id || null
         }
       },
       `side_${racaId}_${genero}`

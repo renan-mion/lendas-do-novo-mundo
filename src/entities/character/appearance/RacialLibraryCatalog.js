@@ -297,14 +297,14 @@ export const CATALOGO_ROUPAS_LATERAIS_ATIVAS = Object.freeze({
     Object.freeze({ id: 'sd_bottom_sailor', nome: 'Calça Naval', estilo: 'marinheiro', corPadrao: '#1e3a8a', vazio: false }),
     Object.freeze({ id: 'sd_bottom_none', nome: 'Sem Calça', estilo: 'nenhum', corPadrao: '#ffffff', vazio: true })
   ]),
-  footwear: Object.freeze([
-    Object.freeze({ id: 'sd_boots_adventurer', nome: 'Botas de Couro Dobradas', estilo: 'aventureiro', corPadrao: '#78350f', vazio: false }),
+  shoes: Object.freeze([
+    Object.freeze({ id: 'sd_boots_adventurer', nome: 'Bota de Aventureiro', estilo: 'aventureiro', corPadrao: '#78350f', vazio: false }),
     Object.freeze({ id: 'sd_boots_sailor', nome: 'Botas Navais Pretas', estilo: 'marinheiro', corPadrao: '#1e293b', vazio: false }),
-    Object.freeze({ id: 'sd_footwear_none', nome: 'Descalço', estilo: 'nenhum', corPadrao: '#ffffff', vazio: true })
+    Object.freeze({ id: 'sd_shoes_none', nome: 'Descalço', estilo: 'nenhum', corPadrao: '#ffffff', vazio: true })
   ])
 });
 
-export const ORDEM_CAMADAS_ROUPA_LATERAL = Object.freeze(['bottom', 'footwear', 'top']);
+export const ORDEM_CAMADAS_ROUPA_LATERAL = Object.freeze(['bottom', 'shoes', 'top']);
 
 const INDICE_ROUPAS_LATERAIS = new Map();
 for (const [cat, lista] of Object.entries(CATALOGO_ROUPAS_LATERAIS_ATIVAS)) {

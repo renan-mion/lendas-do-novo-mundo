@@ -271,10 +271,10 @@
     {
       "id": "sd_boots_adventurer",
       "nome": "Botas de Couro Dobradas",
-      "categoria": "footwear",
+      "categoria": "shoes",
       "subcategoria": "botas",
-      "spriteKey": "clothing_sd_v1/footwear/sd_boots_adventurer",
-      "camadaRenderizacao": "footwear",
+      "spriteKey": "clothing_sd_v1/shoes/sd_boots_adventurer",
+      "camadaRenderizacao": "shoes",
       "racasCompativeis": [
         "*"
       ],
@@ -305,10 +305,10 @@
     {
       "id": "sd_boots_sailor",
       "nome": "Botas Navais Pretas",
-      "categoria": "footwear",
+      "categoria": "shoes",
       "subcategoria": "botas",
-      "spriteKey": "clothing_sd_v1/footwear/sd_boots_sailor",
-      "camadaRenderizacao": "footwear",
+      "spriteKey": "clothing_sd_v1/shoes/sd_boots_sailor",
+      "camadaRenderizacao": "shoes",
       "racasCompativeis": [
         "*"
       ],
@@ -337,12 +337,12 @@
       ]
     },
     {
-      "id": "sd_footwear_none",
+      "id": "sd_shoes_none",
       "nome": "Descalço",
-      "categoria": "footwear",
+      "categoria": "shoes",
       "subcategoria": "nenhum",
       "spriteKey": null,
-      "camadaRenderizacao": "footwear",
+      "camadaRenderizacao": "shoes",
       "racasCompativeis": [
         "*"
       ],
@@ -637,10 +637,10 @@
     {
       "id": "side_boots_adventurer",
       "nome": "Botas de Couro Dobradas",
-      "categoria": "footwear",
+      "categoria": "shoes",
       "subcategoria": "botas",
-      "spriteKey": "clothing_side_v1/footwear/side_boots_adventurer",
-      "camadaRenderizacao": "footwear",
+      "spriteKey": "clothing_side_v1/shoes/side_boots_adventurer",
+      "camadaRenderizacao": "shoes",
       "racasCompativeis": [
         "*"
       ],
@@ -673,10 +673,10 @@
     {
       "id": "side_boots_sailor",
       "nome": "Botas Navais Pretas",
-      "categoria": "footwear",
+      "categoria": "shoes",
       "subcategoria": "botas",
-      "spriteKey": "clothing_side_v1/footwear/side_boots_sailor",
-      "camadaRenderizacao": "footwear",
+      "spriteKey": "clothing_side_v1/shoes/side_boots_sailor",
+      "camadaRenderizacao": "shoes",
       "racasCompativeis": [
         "*"
       ],
@@ -706,12 +706,12 @@
       ]
     },
     {
-      "id": "side_footwear_none",
+      "id": "side_shoes_none",
       "nome": "Descalço",
-      "categoria": "footwear",
+      "categoria": "shoes",
       "subcategoria": "nenhum",
       "spriteKey": null,
-      "camadaRenderizacao": "footwear",
+      "camadaRenderizacao": "shoes",
       "racasCompativeis": [
         "*"
       ],
@@ -995,12 +995,12 @@
       ]
     },
     {
-      "id": "footwear_botas_couro",
+      "id": "shoes_botas_couro",
       "nome": "Botas de Couro Naval",
-      "categoria": "footwear",
+      "categoria": "shoes",
       "subcategoria": "botas",
-      "spriteKey": "clothing/footwear/footwear_botas_couro",
-      "camadaRenderizacao": "footwear",
+      "spriteKey": "clothing/shoes/shoes_botas_couro",
+      "camadaRenderizacao": "shoes",
       "racasCompativeis": [
         "*"
       ],
@@ -1030,12 +1030,12 @@
       ]
     },
     {
-      "id": "footwear_sandalias_palha",
+      "id": "shoes_sandalias_palha",
       "nome": "Sandálias Leves de Viagem",
-      "categoria": "footwear",
+      "categoria": "shoes",
       "subcategoria": "sandalias",
-      "spriteKey": "clothing/footwear/footwear_sandalias_palha",
-      "camadaRenderizacao": "footwear",
+      "spriteKey": "clothing/shoes/shoes_sandalias_palha",
+      "camadaRenderizacao": "shoes",
       "racasCompativeis": [
         "*"
       ],
